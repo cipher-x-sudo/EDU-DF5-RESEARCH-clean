@@ -1,0 +1,28 @@
+// Lyc1;->n(Landroid/app/PendingIntent;)V
+
+    public static void n(android.app.PendingIntent p3)
+    {
+        android.os.Bundle v0_0 = android.os.Build$VERSION.SDK_INT;
+        if (v0_0 < 34) {
+            p3.send();
+            return;
+        } else {
+            try {
+                StringBuilder v1_3 = android.app.ActivityOptions.makeBasic();
+            } catch (android.os.Bundle v0_1) {
+                StringBuilder v1_2 = new StringBuilder("error sending pendingIntent: ");
+                v1_2.append(p3);
+                v1_2.append(" error: ");
+                v1_2.append(v0_1);
+                android.util.Log.e("TextClassification", v1_2.toString());
+                return;
+            }
+            if (v0_0 < 36) {
+                g50.z(v1_3);
+            } else {
+                g50.s(v1_3);
+            }
+            g50.t(p3, v1_3.toBundle());
+            return;
+        }
+    }

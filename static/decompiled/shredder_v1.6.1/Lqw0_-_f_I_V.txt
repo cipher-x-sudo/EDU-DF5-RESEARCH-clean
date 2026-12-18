@@ -1,0 +1,43 @@
+// Lqw0;->f(I)V
+
+    public final void f(int p11)
+    {
+        long[] v11_1;
+        if (p11 <= null) {
+            v11_1 = 0;
+        } else {
+            v11_1 = Math.max(7, me1.c(p11));
+        }
+        long[] v1_3;
+        this.f = v11_1;
+        if (v11_1 != null) {
+            long[] v1_2 = (((v11_1 + 15) & -8) >> 3);
+            long v2_0 = new long[v1_2];
+            java.util.Arrays.fill(v2_0, 0, v1_2, -9187201950435737472);
+            v1_3 = v2_0;
+        } else {
+            v1_3 = me1.a;
+        }
+        long[] v1_7;
+        this.a = v1_3;
+        long v2_1 = (v11_1 >> 3);
+        long v6_1 = (255 << ((v11_1 & 7) << 3));
+        v1_3[v2_1] = ((v1_3[v2_1] & (~ v6_1)) | v6_1);
+        this.h = (me1.a(this.f) - this.g);
+        if (v11_1 != null) {
+            v1_7 = new Object[v11_1];
+        } else {
+            v1_7 = ph0.l;
+        }
+        long[] v11_3;
+        this.b = v1_7;
+        if (v11_1 != null) {
+            long[] v1_8 = new long[v11_1];
+            java.util.Arrays.fill(v1_8, 0, v11_1, 4611686018427387903);
+            v11_3 = v1_8;
+        } else {
+            v11_3 = ft0.l;
+        }
+        this.c = v11_3;
+        return;
+    }

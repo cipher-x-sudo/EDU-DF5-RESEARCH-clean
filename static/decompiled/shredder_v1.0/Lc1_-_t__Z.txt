@@ -1,0 +1,6 @@
+// Lc1;->t()Z
+
+    public static bridge synthetic boolean t()
+    {
+        return android.os.Environment.isExternalStorageManager();
+    }

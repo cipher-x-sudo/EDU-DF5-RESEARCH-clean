@@ -1,0 +1,9 @@
+2026-12-18T09:30:39.527216+00:00  start run ctlD_ashes_r3: action=benign package=com.norypt.ashes (1 pkg records, 1.0.0)
+2026-12-18T09:30:39.531912+00:00  examiner: pushed test files (dfx testfiles --real)
+2026-12-18T09:30:40.621107+00:00  rawscan pre done
+2026-12-18T09:30:51.041365+00:00  examiner: launched Fossify Clock 1.6.0 for ~10 s, then HOME and force-stop; no file deleted
+2026-12-18T09:30:51.104526+00:00  files left in test folder: 10
+2026-12-18T09:30:52.098086+00:00  rawscan post done
+2026-12-18T09:30:52.294576+00:00  thumbnail files created since push: 0
+2026-12-18T09:30:55.075863+00:00  acquired (dfx acquire --sdcard Documents/DF_Test Documents/.thumbnails DCIM/.thumbnails Android/.thumbnails)
+2026-12-18T09:30:56.165480+00:00  traces, sources, schema done

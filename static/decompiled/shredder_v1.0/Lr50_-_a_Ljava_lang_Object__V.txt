@@ -1,0 +1,76 @@
+// Lr50;->a(Ljava/lang/Object;)V
+
+    public final void a(Object p7)
+    {
+        k50 v1_0 = this.b;
+        switch (this.a) {
+            case 0:
+                int v4_0 = new String[0];
+                ((java.util.Map) p7).keySet().toArray(v4_0);
+                String v0_9 = new java.util.ArrayList(((java.util.Map) p7).values());
+                StringBuilder v7_15 = new int[v0_9.size()];
+                int v4_1 = 0;
+                while (v4_1 < v0_9.size()) {
+                    int v5_4;
+                    if (!((Boolean) v0_9.get(v4_1)).booleanValue()) {
+                        v5_4 = -1;
+                    } else {
+                        v5_4 = 0;
+                    }
+                    v7_15[v4_1] = v5_4;
+                    v4_1++;
+                }
+                StringBuilder v7_18 = ((w50) v1_0.C.pollFirst());
+                if (v7_18 != null) {
+                    String v6_8 = v7_18.f;
+                    if (v1_0.c.l(v6_8) == null) {
+                        StringBuilder v7_22 = new StringBuilder("Permission request result delivered for unknown Fragment ");
+                        v7_22.append(v6_8);
+                        android.util.Log.w("FragmentManager", v7_22.toString());
+                    }
+                } else {
+                    StringBuilder v7_24 = new StringBuilder("No permissions were requested for ");
+                    v7_24.append(this);
+                    android.util.Log.w("FragmentManager", v7_24.toString());
+                }
+                return;
+            case 1:
+                String v0_14 = ((w50) v1_0.C.pollLast());
+                if (v0_14 != null) {
+                    String v6_1 = v0_14.f;
+                    String v0_2 = v0_14.g;
+                    k50 v1_2 = v1_0.c.l(v6_1);
+                    if (v1_2 != null) {
+                        v1_2.t(v0_2, ((s2) p7).f, ((s2) p7).g);
+                    } else {
+                        StringBuilder v7_8 = new StringBuilder("Activity result delivered for unknown Fragment ");
+                        v7_8.append(v6_1);
+                        android.util.Log.w("FragmentManager", v7_8.toString());
+                    }
+                } else {
+                    StringBuilder v7_10 = new StringBuilder("No Activities were started for result for ");
+                    v7_10.append(this);
+                    android.util.Log.w("FragmentManager", v7_10.toString());
+                }
+                return;
+            default:
+                String v0_17 = ((w50) v1_0.C.pollFirst());
+                if (v0_17 != null) {
+                    String v6_11 = v0_17.f;
+                    String v0_18 = v0_17.g;
+                    k50 v1_4 = v1_0.c.l(v6_11);
+                    if (v1_4 != null) {
+                        v1_4.t(v0_18, ((s2) p7).f, ((s2) p7).g);
+                    } else {
+                        StringBuilder v7_3 = new StringBuilder("Intent Sender result delivered for unknown Fragment ");
+                        v7_3.append(v6_11);
+                        android.util.Log.w("FragmentManager", v7_3.toString());
+                    }
+                } else {
+                    StringBuilder v7_5 = new StringBuilder("No IntentSenders were started for ");
+                    v7_5.append(this);
+                    android.util.Log.w("FragmentManager", v7_5.toString());
+                }
+                return;
+        }
+    }

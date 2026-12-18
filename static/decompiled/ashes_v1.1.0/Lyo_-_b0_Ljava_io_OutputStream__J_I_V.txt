@@ -1,0 +1,13 @@
+// Lyo;->b0(Ljava/io/OutputStream; J I)V
+
+    public static void b0(java.io.OutputStream p6, long p7, int p9)
+    {
+        byte[] v0 = new byte[p9];
+        int v1 = 0;
+        while (v1 < p9) {
+            v0[v1] = ((byte) ((int) ((p7 >> (v1 << 3)) & 255)));
+            v1++;
+        }
+        p6.write(v0);
+        return;
+    }

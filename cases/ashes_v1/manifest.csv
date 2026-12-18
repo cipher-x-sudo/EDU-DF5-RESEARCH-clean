@@ -1,0 +1,9 @@
+name,device_path,size,device_mtime,device_mtime_iso,sha256,marker,kind
+DF_ashes_v1_jpg1.jpg,/sdcard/Download/DF_Test/DF_ashes_v1_jpg1.jpg,131094,1797370706,2026-12-15T21:38:26+00:00,d4f79cf5a55a4374c5448970eaf8568eaf186bddb91d0e2017f319f475c8db15,DFMARK-ashes_v1-jpg1-,jpg
+DF_ashes_v1_jpg2.jpg,/sdcard/Download/DF_Test/DF_ashes_v1_jpg2.jpg,131094,1797370706,2026-12-15T21:38:26+00:00,c4e96b649975c2cbbbec7bec8e898e15d00aa7489899cf5022e885604d62f0e4,DFMARK-ashes_v1-jpg2-,jpg
+DF_ashes_v1_pdf1.pdf,/sdcard/Download/DF_Test/DF_ashes_v1_pdf1.pdf,65552,1797370706,2026-12-15T21:38:26+00:00,c481d0ce40620a6ae5b21d20610f12b3909e9b3ecef7d577c6e1fe62cd8423ba,DFMARK-ashes_v1-pdf1-,pdf
+DF_ashes_v1_pdf2.pdf,/sdcard/Download/DF_Test/DF_ashes_v1_pdf2.pdf,262160,1797370706,2026-12-15T21:38:26+00:00,2dde7249e6908d4a1b38409018570476b13e2f183a0dad79e9e9fb858ba36fb7,DFMARK-ashes_v1-pdf2-,pdf
+DF_ashes_v1_doc1.doc,/sdcard/Download/DF_Test/DF_ashes_v1_doc1.doc,65544,1797370706,2026-12-15T21:38:26+00:00,1dcaa235ccf9e919412a65e2244355acd05edaafa90e150c9ce0e43b97261bca,DFMARK-ashes_v1-doc1-,doc
+DF_ashes_v1_doc2.doc,/sdcard/Download/DF_Test/DF_ashes_v1_doc2.doc,65544,1797370706,2026-12-15T21:38:26+00:00,00df40da1da0e69063baeb4b9402f84b2e18e859fc8adcfd5f308e3ca0173aff,DFMARK-ashes_v1-doc2-,doc
+DF_ashes_v1_txt1.txt,/sdcard/Download/DF_Test/DF_ashes_v1_txt1.txt,262144,1797370706,2026-12-15T21:38:26+00:00,abd226a932f9d9350c9ce65cf799144c0740ee3d31aa5f404c65c0916df377b1,DFMARK-ashes_v1-txt1-,txt
+DF_ashes_v1_txt2.txt,/sdcard/Download/DF_Test/DF_ashes_v1_txt2.txt,65536,1797370707,2026-12-15T21:38:27+00:00,8ef4087ee6cd7d63c375cb5e6eb3f8aee5f74d937189f38150b81aa88686e430,DFMARK-ashes_v1-txt2-,txt

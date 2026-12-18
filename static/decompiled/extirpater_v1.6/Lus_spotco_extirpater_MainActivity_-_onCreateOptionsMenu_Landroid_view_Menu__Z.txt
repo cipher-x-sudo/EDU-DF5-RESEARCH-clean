@@ -1,0 +1,8 @@
+// Lus/spotco/extirpater/MainActivity;->onCreateOptionsMenu(Landroid/view/Menu;)Z
+
+    public boolean onCreateOptionsMenu(android.view.Menu p3)
+    {
+        this.getMenuInflater().inflate(2131034112, p3);
+        p3.findItem(2130903050).setChecked(us.spotco.extirpater.MainActivity.fillFileTable);
+        return 1;
+    }

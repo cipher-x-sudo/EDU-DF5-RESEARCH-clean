@@ -1,0 +1,148 @@
+// Lp50;->onCreateView(Landroid/view/View; Ljava/lang/String; Landroid/content/Context; Landroid/util/AttributeSet;)Landroid/view/View;
+
+    public final android.view.View onCreateView(android.view.View p10, String p11, android.content.Context p12, android.util.AttributeSet p13)
+    {
+        String v9_4 = this.f;
+        if (!o50.getName().equals(p11)) {
+            if ("fragment".equals(p11)) {
+                String v11_2 = p13.getAttributeValue(0, "class");
+                k50 v1_2 = p12.obtainStyledAttributes(p13, m21.a);
+                String v2_2 = 0;
+                if (v11_2 == null) {
+                    v11_2 = v1_2.getString(0);
+                }
+                int v5 = v1_2.getResourceId(1, -1);
+                String v7 = v1_2.getString(2);
+                v1_2.recycle();
+                if (v11_2 != null) {
+                    try {
+                        k50 v1_5 = k50.isAssignableFrom(u50.b(p12.getClassLoader(), v11_2));
+                    } catch (ClassNotFoundException) {
+                        v1_5 = 0;
+                    }
+                    if (v1_5 != null) {
+                        if (p10 != null) {
+                            v2_2 = p10.getId();
+                        }
+                        if ((v2_2 == -1) && ((v5 == -1) && (v7 == null))) {
+                            String v9_3 = new IllegalArgumentException;
+                            android.view.ViewGroup v10_4 = p13.getPositionDescription();
+                            String v12_18 = new StringBuilder();
+                            v12_18.append(v10_4);
+                            v12_18.append(": Must specify unique android:id, android:tag, or have a parent with an id for ");
+                            v12_18.append(v11_2);
+                            v9_3(v12_18.toString());
+                            throw v9_3;
+                        } else {
+                            k50 v1_0;
+                            if (v5 == -1) {
+                                v1_0 = 0;
+                            } else {
+                                v1_0 = v9_4.A(v5);
+                            }
+                            if ((v1_0 == null) && (v7 != null)) {
+                                v1_0 = v9_4.B(v7);
+                            }
+                            if ((v1_0 == null) && (v2_2 != -1)) {
+                                v1_0 = v9_4.A(v2_2);
+                            }
+                            String v9_1;
+                            if (v1_0 != null) {
+                                if (v1_0.s) {
+                                    String v9_5 = new IllegalArgumentException;
+                                    android.view.ViewGroup v10_7 = p13.getPositionDescription();
+                                    String v12_20 = Integer.toHexString(v5);
+                                    String v13_10 = Integer.toHexString(v2_2);
+                                    StringBuilder v0_6 = new StringBuilder();
+                                    v0_6.append(v10_7);
+                                    v0_6.append(": Duplicate id 0x");
+                                    v0_6.append(v12_20);
+                                    v0_6.append(", tag ");
+                                    v0_6.append(v7);
+                                    v0_6.append(", or parent id 0x");
+                                    v0_6.append(v13_10);
+                                    v0_6.append(" with another fragment for ");
+                                    v0_6.append(v11_2);
+                                    v9_5(v0_6.toString());
+                                    throw v9_5;
+                                } else {
+                                    String v12_2;
+                                    v1_0.s = 1;
+                                    v1_0.w = v9_4;
+                                    String v12_1 = v9_4.t;
+                                    v1_0.x = v12_1;
+                                    v1_0.H = 1;
+                                    if (v12_1 != null) {
+                                        v12_2 = v12_1.v;
+                                    } else {
+                                        v12_2 = 0;
+                                    }
+                                    if (v12_2 != null) {
+                                        v1_0.H = 1;
+                                    }
+                                    v9_1 = v9_4.f(v1_0);
+                                    if (z50.H(2)) {
+                                        String v12_5 = new StringBuilder("Retained Fragment ");
+                                        v12_5.append(v1_0);
+                                        v12_5.append(" has been re-attached via the <fragment> tag: id=0x");
+                                        v12_5.append(Integer.toHexString(v5));
+                                        android.util.Log.v("FragmentManager", v12_5.toString());
+                                    }
+                                }
+                            } else {
+                                String v12_7;
+                                String v13_4 = v9_4.E();
+                                p12.getClassLoader();
+                                v1_0 = v13_4.a(v11_2);
+                                v1_0.r = 1;
+                                if (v5 == 0) {
+                                    v12_7 = v2_2;
+                                } else {
+                                    v12_7 = v5;
+                                }
+                                String v12_9;
+                                v1_0.A = v12_7;
+                                v1_0.B = v2_2;
+                                v1_0.C = v7;
+                                v1_0.s = 1;
+                                v1_0.w = v9_4;
+                                String v12_8 = v9_4.t;
+                                v1_0.x = v12_8;
+                                v1_0.H = 1;
+                                if (v12_8 != null) {
+                                    v12_9 = v12_8.v;
+                                } else {
+                                    v12_9 = 0;
+                                }
+                                if (v12_9 != null) {
+                                    v1_0.H = 1;
+                                }
+                                v9_1 = v9_4.a(v1_0);
+                                if (z50.H(2)) {
+                                    String v12_12 = new StringBuilder("Fragment ");
+                                    v12_12.append(v1_0);
+                                    v12_12.append(" has been inflated via the <fragment> tag: id=0x");
+                                    v12_12.append(Integer.toHexString(v5));
+                                    android.util.Log.v("FragmentManager", v12_12.toString());
+                                }
+                            }
+                            String v13_8 = new StringBuilder("Attempting to use <fragment> tag to add fragment ");
+                            v13_8.append(v1_0);
+                            v13_8.append(" to container ");
+                            v13_8.append(((android.view.ViewGroup) p10));
+                            i60.b(new e60(v1_0, v13_8.toString()));
+                            i60.a(v1_0).getClass();
+                            v1_0.I = ((android.view.ViewGroup) p10);
+                            v9_1.j();
+                            v9_1.i();
+                            pj.g(v11_2, " did not create a view.", "Fragment ");
+                            return 0;
+                        }
+                    }
+                }
+            }
+            return 0;
+        } else {
+            return new o50(p12, p13, v9_4);
+        }
+    }

@@ -1,0 +1,17 @@
+// Lr3;->b(Landroid/os/Bundle;)V
+
+    public final void b(android.os.Bundle p4)
+    {
+        String v0_4 = ((pc) this.a());
+        String v1_2 = android.view.LayoutInflater.from(v0_4.i);
+        if (v1_2.getFactory() != null) {
+            if (!(v1_2.getFactory2() instanceof pc)) {
+                android.util.Log.i("AppCompatDelegate", "The Activity\'s LayoutInflater already has a Factory installed so we can not install AppCompat\'s");
+            }
+        } else {
+            v1_2.setFactory2(v0_4);
+        }
+        super.onCreate(p4);
+        this.a().a();
+        return;
+    }

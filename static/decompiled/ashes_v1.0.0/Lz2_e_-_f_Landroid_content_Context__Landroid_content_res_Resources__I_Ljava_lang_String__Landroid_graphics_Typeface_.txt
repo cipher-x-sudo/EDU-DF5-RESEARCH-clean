@@ -1,0 +1,31 @@
+// Lz2/e;->f(Landroid/content/Context; Landroid/content/res/Resources; I Ljava/lang/String;)Landroid/graphics/Typeface;
+
+    public final android.graphics.Typeface f(android.content.Context p9, android.content.res.Resources p10, int p11, String p12)
+    {
+        z2.e v0_0 = this.c;
+        if (v0_0 == null) {
+            android.util.Log.w("TypefaceCompatApi26Impl", "Unable to collect necessary private methods. Fallback to legacy implementation.");
+        }
+        if (v0_0 == null) {
+            return super.f(p9, p10, p11, p12);
+        } else {
+            try {
+                int v2_0 = this.b.newInstance(0);
+                try {
+                    if (v2_0 != 0) {
+                        if (this.h(p9, v2_0, p12, 0, -1, -1, 0)) {
+                            if (this.k(v2_0)) {
+                                return this.j(v2_0);
+                            }
+                        } else {
+                            this.f.invoke(v2_0, 0);
+                        }
+                    }
+                } catch (reflect.InvocationTargetException) {
+                }
+                return 0;
+            } catch (reflect.InvocationTargetException) {
+                v2_0 = 0;
+            }
+        }
+    }

@@ -1,0 +1,25 @@
+// Lgk1;->z(Landroid/content/Context; Z)V
+
+    public static void z(android.content.Context p3, boolean p4)
+    {
+        try {
+            if ((gk1.v == null) && (p3 != null)) {
+                gk1.m(p3);
+            }
+        } catch (android.content.SharedPreferences$Editor v3_5) {
+            throw v3_5;
+        }
+        gk1.u = p4;
+        android.content.SharedPreferences$Editor v3_6 = gk1.m;
+        String v1_2 = Boolean.valueOf(p4);
+        v3_6.getClass();
+        v3_6.i(0, v1_2);
+        android.content.SharedPreferences$Editor v3_1 = gk1.v;
+        if (v3_1 != null) {
+            android.content.SharedPreferences$Editor v3_4 = ((android.content.SharedPreferences) v3_1.f).edit();
+            v3_4.getClass();
+            v3_4.putBoolean("delete_after_shred", p4);
+            v3_4.commit();
+        }
+        return;
+    }

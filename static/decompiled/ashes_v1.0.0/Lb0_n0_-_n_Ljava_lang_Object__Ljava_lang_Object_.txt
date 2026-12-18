@@ -1,0 +1,983 @@
+// Lb0/n0;->n(Ljava/lang/Object;)Ljava/lang/Object;
+
+    public final Object n(Object p32)
+    {
+        float v10_12 = 0;
+        switch (this.h) {
+            case 0:
+                i5.u v0_32 = m5.a.d;
+                int v2_25 = this.i;
+                if (v2_25 == 0) {
+                    a.a.T(p32);
+                    int v2_27 = ((e6.w) this.j);
+                    u1.u v3_22 = new h4.m(new i0.m2(new b0.j0(((i0.o2) this.k), 1), 0));
+                    w1.a v4_34 = new b0.m0(0, ((m.c) this.l), v2_27);
+                    this.i = 1;
+                    if (v3_22.a(v4_34, this) != v0_32) {
+                        v0_32 = h5.n.a;
+                    }
+                } else {
+                    if (v2_25 != 1) {
+                        throw new IllegalStateException("call to \'resume\' before \'invoke\' with coroutine");
+                    } else {
+                        a.a.T(p32);
+                    }
+                }
+                return v0_32;
+            case 1:
+                int v8_2;
+                w1.a v4_20;
+                w1.a v4_23;
+                u1.u v3_10;
+                int v5_8;
+                int v5_14;
+                u1.u v3_11;
+                u1.u v3_8;
+                i5.u v0_23 = h5.n.a;
+                int v2_12 = ((b0.c1) this.l);
+                u1.u v3_5 = m5.a.d;
+                w1.a v4_6 = this.i;
+                if (v4_6 == null) {
+                    a.a.T(p32);
+                    if (v2_12.i()) {
+                        w1.a v4_8 = v2_12.d;
+                        if ((v4_8 == null) || (((Boolean) v4_8.q.getValue()).booleanValue())) {
+                            if (e2.l0.b(v2_12.k().b)) {
+                                v5_8 = 0;
+                            } else {
+                                v5_8 = new b0.a1(v2_12, 1);
+                            }
+                            if ((e2.l0.b(v2_12.k().b)) || (!v2_12.h())) {
+                                v4_20 = 0;
+                            } else {
+                                v4_20 = new b0.a1(v2_12, 2);
+                            }
+                            if (!v2_12.h()) {
+                                v3_11 = v5_8;
+                                v5_14 = 0;
+                                float v7_14;
+                                if (e2.l0.c(v2_12.k().b) == v2_12.k().a.e.length()) {
+                                    v7_14 = 0;
+                                } else {
+                                    v7_14 = new b0.a1(v2_12, 4);
+                                }
+                                if ((!v2_12.h()) || (!e2.l0.b(v2_12.k().b))) {
+                                    int v8_15 = 0;
+                                } else {
+                                    v8_15 = new b0.a1(v2_12, 0);
+                                }
+                                u1.s0 v9_1 = v2_12.j;
+                                if (v9_1 != null) {
+                                    float v7_16;
+                                    b0.a1 v24_0;
+                                    int v20_0;
+                                    float v10_1 = v2_12.d;
+                                    if (v10_1 == 0) {
+                                        v20_0 = v7_14;
+                                        v24_0 = v8_15;
+                                        v7_16 = a1.c.e;
+                                    } else {
+                                        if (v10_1.p) {
+                                            v10_1 = 0;
+                                        }
+                                        if (v10_1 == 0) {
+                                        } else {
+                                            float v6_1;
+                                            long v11_3 = v2_12.b.b(((int) (v2_12.k().b >> 32)));
+                                            float v12_6 = v2_12.b.b(((int) (v2_12.k().b & 4294967295)));
+                                            long v13_3 = v2_12.d;
+                                            if (v13_3 == 0) {
+                                                v20_0 = v7_14;
+                                                v6_1 = 0;
+                                            } else {
+                                                long v13_4 = v13_3.c();
+                                                if (v13_4 == 0) {
+                                                } else {
+                                                    v20_0 = v7_14;
+                                                    v6_1 = v13_4.V(v2_12.j(1));
+                                                }
+                                            }
+                                            long v21_0;
+                                            long v18_0;
+                                            long v13_5 = v2_12.d;
+                                            if (v13_5 == 0) {
+                                                v21_0 = v6_1;
+                                                v18_0 = 0;
+                                            } else {
+                                                long v13_6 = v13_5.c();
+                                                if (v13_6 == 0) {
+                                                } else {
+                                                    v21_0 = v6_1;
+                                                    v18_0 = v13_6.V(v2_12.j(0));
+                                                }
+                                            }
+                                            int v25_0;
+                                            float v6_7;
+                                            float v6_5 = v2_12.d;
+                                            if (v6_5 == 0) {
+                                                v25_0 = 0;
+                                                v24_0 = v8_15;
+                                                v6_7 = 0;
+                                            } else {
+                                                float v6_6 = v6_5.c();
+                                                if (v6_6 == 0) {
+                                                } else {
+                                                    long v11_4;
+                                                    long v13_7 = v10_1.d();
+                                                    if (v13_7 == 0) {
+                                                        v11_4 = 0;
+                                                    } else {
+                                                        v11_4 = v13_7.a.c(v11_3).b;
+                                                    }
+                                                    v25_0 = 0;
+                                                    v24_0 = v8_15;
+                                                    v6_7 = Float.intBitsToFloat(((int) (v6_6.V(((((long) Float.floatToRawIntBits(v11_4)) & 4294967295) | (((long) Float.floatToRawIntBits(0)) << 32))) & 4294967295)));
+                                                }
+                                            }
+                                            float v7_21;
+                                            int v2_15 = v2_12.d;
+                                            if (v2_15 == 0) {
+                                                v7_21 = v25_0;
+                                            } else {
+                                                int v2_16 = v2_15.c();
+                                                if (v2_16 == 0) {
+                                                } else {
+                                                    float v7_23;
+                                                    float v7_22 = v10_1.d();
+                                                    if (v7_22 == 0) {
+                                                        v7_23 = v25_0;
+                                                    } else {
+                                                        v7_23 = v7_22.a.c(v12_6).b;
+                                                    }
+                                                    v7_21 = Float.intBitsToFloat(((int) (v2_16.V(((((long) Float.floatToRawIntBits(v7_23)) & 4294967295) | (((long) Float.floatToRawIntBits(v25_0)) << 32))) & 4294967295)));
+                                                }
+                                            }
+                                            int v2_18 = ((int) (v21_0 >> 32));
+                                            long v11_11 = ((int) (v18_0 >> 32));
+                                            v7_16 = new a1.c(Math.min(Float.intBitsToFloat(v2_18), Float.intBitsToFloat(v11_11)), Math.min(v6_7, v7_21), Math.max(Float.intBitsToFloat(v2_18), Float.intBitsToFloat(v11_11)), ((v10_1.a.g.b() * ((float) 25)) + Math.max(Float.intBitsToFloat(((int) (v21_0 & 4294967295))), Float.intBitsToFloat(((int) (v18_0 & 4294967295))))));
+                                        }
+                                    }
+                                    u1.s0 v9_2 = ((u1.s0) v9_1);
+                                    int v2_22 = v9_2.c;
+                                    v2_22.b = v7_16;
+                                    v2_22.c = v3_11;
+                                    v2_22.e = v4_20;
+                                    v2_22.d = v5_14;
+                                    v2_22.f = v20_0;
+                                    v2_22.g = v24_0;
+                                    u1.u v3_16 = v9_2.b;
+                                    if (v3_16 != null) {
+                                        v3_16.invalidate();
+                                    } else {
+                                        v9_2.d = u1.e2.d;
+                                        v9_2.b = v9_2.a.startActionMode(new w1.a(v2_22), 1);
+                                    }
+                                }
+                            } else {
+                                float v7_4 = v2_12.h;
+                                if (v7_4 == 0) {
+                                    v3_10 = 0;
+                                    if (v3_10 == null) {
+                                    } else {
+                                        v5_14 = new b0.a1(v2_12, 3);
+                                        v3_11 = v5_8;
+                                    }
+                                } else {
+                                    this.j = v5_8;
+                                    this.k = v4_20;
+                                    this.i = 1;
+                                    float v7_8 = ((u1.h) v7_4).a.a.getPrimaryClip();
+                                    if (v7_8 == 0) {
+                                        v8_2 = 0;
+                                    } else {
+                                        v8_2 = new u1.d1(v7_8);
+                                    }
+                                    if (v8_2 != v3_5) {
+                                        v3_8 = v4_20;
+                                        v4_23 = v5_8;
+                                        int v8_4 = ((u1.d1) v8_2);
+                                        if ((v8_4 == 0) || (v8_4.a.getDescription().hasMimeType("text/*") != 1)) {
+                                            v5_8 = v4_23;
+                                            v4_20 = v3_8;
+                                        } else {
+                                            v5_8 = v4_23;
+                                            v4_20 = v3_8;
+                                            v3_10 = 1;
+                                        }
+                                    } else {
+                                        v0_23 = v3_5;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                } else {
+                    if (v4_6 != 1) {
+                        throw new IllegalStateException("call to \'resume\' before \'invoke\' with coroutine");
+                    } else {
+                        v3_8 = ((b0.a1) this.k);
+                        v4_23 = ((b0.a1) this.j);
+                        a.a.T(p32);
+                        v8_2 = p32;
+                    }
+                }
+                return v0_23;
+            case 2:
+                u1.u v3_3;
+                int v2_8 = ((u2.i) this.l);
+                i5.u v0_14 = m5.a.d;
+                u1.u v3_0 = this.i;
+                try {
+                    if (v3_0 == null) {
+                        a.a.T(p32);
+                        u1.u v3_2 = ((e6.w) this.j);
+                        w1.a v4_5 = ((n5.i) this.k);
+                        int v5_6 = 1;
+                        this.i = 1;
+                        v3_3 = v4_5.e(v3_2, this);
+                        if (v3_3 != v0_14) {
+                            v2_8.a(v3_3);
+                            v0_14 = h5.n.a;
+                        } else {
+                        }
+                    } else {
+                        if (v3_0 != 1) {
+                            throw new IllegalStateException("call to \'resume\' before \'invoke\' with coroutine");
+                        } else {
+                            a.a.T(p32);
+                            v3_3 = p32;
+                        }
+                    }
+                } catch (java.util.concurrent.CancellationException) {
+                    v5_6 = 1;
+                    v2_8.d = v5_6;
+                    i5.u v0_19 = v2_8.b;
+                    if ((v0_19 == null) || (!v0_19.e.cancel(v5_6))) {
+                    } else {
+                        v2_8.a = 0;
+                        v2_8.b = 0;
+                        v2_8.c = 0;
+                    }
+                } catch (i5.u v0_18) {
+                    v2_8.b(v0_18);
+                } catch (Throwable) {
+                }
+                return v0_14;
+            case 3:
+                i5.u v0_9;
+                u1.u v3_94 = ((androidx.work.Worker) this.k);
+                i5.u v0_135 = ((d4.g0) this.j);
+                w1.a v4_90 = v0_135.a;
+                u1.s0 v9_29 = m5.a.d;
+                int v2_101 = this.i;
+                if (v2_101 == 0) {
+                    a.a.T(p32);
+                    float v6_37 = v0_135.b;
+                    int v5_77 = ((m4.n) this.l);
+                    i5.u v0_137 = v0_135.d;
+                    this.i = 1;
+                    float v10_0 = h5.n.a;
+                    if ((v4_90.q) && (android.os.Build$VERSION.SDK_INT < 31)) {
+                        i5.u v0_139 = ((c3.o) v0_137.g);
+                        v5.j.d(v0_139, "taskExecutor.mainThreadExecutor");
+                        i5.u v0_3 = e6.z.A(e6.z.k(v0_139), new a2.c(v3_94, v4_90, v5_77, v6_37, 0, 7), this);
+                        if (v0_3 == v9_29) {
+                            v10_0 = v0_3;
+                        }
+                    }
+                    if (v10_0 != v9_29) {
+                        int v2_2 = c4.t.e();
+                        int v5_2 = new StringBuilder("Starting work for ");
+                        v5_2.append(v4_90.c);
+                        v2_2.a(d4.h0.a, v5_2.toString());
+                        i5.u v0_6 = v3_94.b.b;
+                        v5.j.d(v0_6, "backgroundExecutor");
+                        i5.u v0_8 = l1.c.u(new c4.m(v0_6, new c4.a0(v3_94, 1)));
+                        this.i = 2;
+                        v0_9 = d4.h0.a(v0_8, v3_94, this);
+                        if (v0_9 == v9_29) {
+                            v0_9 = v9_29;
+                        }
+                    }
+                } else {
+                    if (v2_101 == 1) {
+                        a.a.T(p32);
+                    } else {
+                        if (v2_101 != 2) {
+                            throw new IllegalStateException("call to \'resume\' before \'invoke\' with coroutine");
+                        } else {
+                            a.a.T(p32);
+                            v0_9 = p32;
+                        }
+                    }
+                }
+                return v0_9;
+            case 4:
+                int v2_99;
+                i5.u v28_1;
+                int v2_88 = h5.n.a;
+                float v10_13 = m5.a.d;
+                i5.u v0_112 = this.i;
+                if (v0_112 == null) {
+                    a.a.T(p32);
+                    e6.z.w(l5.i.d, new d5.h(((com.norypt.ashes.service.WipeService) this.l), 0, 0));
+                    try {
+                        long v13_25 = ((d5.a) this.k);
+                        i5.u v0_117 = ((d5.e) this.j).d(v13_25, new d5.g(0, ((com.norypt.ashes.service.WipeService) this.l), v13_25));
+                        int v14_25 = 0;
+                    } catch (i5.u v0_118) {
+                        long v13_27 = ((d5.e) this.j);
+                        int v14_27 = ((d5.a) this.k);
+                        v13_27.getClass();
+                        v13_27.e = 0;
+                        v13_27.f = 0;
+                        android.util.Log.e("Ashes", "failed", v0_118);
+                        long v13_28 = v13_27.c;
+                        long v18_4 = v0_118.getMessage();
+                        if (v18_4 == 0) {
+                            v18_4 = v0_118.getClass().getSimpleName();
+                        }
+                        int v15_12 = new d5.i(v14_27, v18_4);
+                        v13_28.getClass();
+                        v14_25 = 0;
+                        v13_28.j(0, v15_12);
+                        v0_117 = 0;
+                    }
+                    int v25_2;
+                    if (v0_117 == null) {
+                        v28_1 = v2_88;
+                        v25_2 = v10_13;
+                    } else {
+                        int v27_2;
+                        String v1_2;
+                        long v13_30 = ((d5.e) this.j);
+                        int v15_14 = ((d5.a) this.k);
+                        v13_30.getClass();
+                        v13_30.e = v14_25;
+                        v13_30.f = v14_25;
+                        int v14_28 = v0_117.f;
+                        u1.u v3_70 = v0_117.h;
+                        float v7_61 = (v0_117.q - v0_117.p);
+                        long v11_21 = i5.m.o0(v0_117.n, 0, 0, 0, new c6.i(2), 31);
+                        float v12_10 = v0_117.o;
+                        if (v12_10 == 0) {
+                            v28_1 = v2_88;
+                            v27_2 = "Ashes";
+                            v25_2 = v10_13;
+                            v1_2 = "off";
+                        } else {
+                            v25_2 = v10_13;
+                            u1.s0 v9_27 = v12_10.b;
+                            v27_2 = "Ashes";
+                            int v5_59 = v12_10.e;
+                            v28_1 = v2_88;
+                            String v1_1 = v12_10.c;
+                            float v12_12 = new StringBuilder();
+                            v12_12.append(v9_27);
+                            v12_12.append(" B/");
+                            v12_12.append(v5_59);
+                            v12_12.append(" ms, mismatched=");
+                            v12_12.append(v1_1);
+                            v1_2 = v12_12.toString();
+                            if (v1_2 == null) {
+                            }
+                        }
+                        int v2_92 = v0_117.r;
+                        int v5_62 = new StringBuilder("finished: ");
+                        v5_62.append(v14_28);
+                        v5_62.append(" filled=");
+                        v5_62.append(v3_70);
+                        v5_62.append(" in ");
+                        v5_62.append(v7_61);
+                        v5_62.append(" ms; passes=");
+                        v5_62.append(v11_21);
+                        v5_62.append("; verify=");
+                        v5_62.append(v1_2);
+                        v5_62.append("; warnings=");
+                        v5_62.append(v2_92);
+                        android.util.Log.i(v27_2, v5_62.toString());
+                        String v1_5 = v13_30.c;
+                        int v2_95 = new d5.j(v15_14, v0_117);
+                        v1_5.getClass();
+                        v1_5.j(0, v2_95);
+                    }
+                    w1.a v4_76;
+                    int v2_97 = ((com.norypt.ashes.service.WipeService) this.l);
+                    u1.u v3_78 = ((d5.a) this.k);
+                    if (v0_117 == null) {
+                        v4_76 = 0;
+                    } else {
+                        v4_76 = v0_117.f;
+                    }
+                    w1.a v4_78;
+                    if (v4_76 != null) {
+                        v4_78 = d5.b.a[v4_76.ordinal()];
+                    } else {
+                        v4_78 = -1;
+                    }
+                    w1.a v4_80;
+                    if (v4_78 == -1) {
+                        v4_80 = v2_97.getString(2131427413);
+                    } else {
+                        if (v4_78 == 1) {
+                            v4_80 = v2_97.getString(2131427411);
+                        } else {
+                            if (v4_78 == 2) {
+                                v4_80 = v2_97.getString(2131427412);
+                            } else {
+                                if (v4_78 == 3) {
+                                    v4_80 = v2_97.getString(2131427410);
+                                } else {
+                                    if (v4_78 != 4) {
+                                        throw new e6.p();
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    i5.u v0_123;
+                    v5.j.b(v4_80);
+                    if (v0_117 == null) {
+                        v0_123 = v3_78.c;
+                    } else {
+                        v0_123 = v2_97.getString(2131427418, new Object[] {x2.a.d(v0_117.m), x2.a.b((v0_117.q - v0_117.p))}));
+                    }
+                    v5.j.b(v0_123);
+                    i5.u v0_127 = new android.app.Notification$Builder(v2_97, "wipe_result").setSmallIcon(2131034120).setContentTitle(v4_80).setContentText(v0_123).setAutoCancel(1);
+                    u1.u v3_90 = android.app.PendingIntent.getActivity(v2_97, 0, new android.content.Intent(v2_97, com.norypt.ashes.ui.MainActivity).addFlags(536870912), 201326592);
+                    v5.j.d(v3_90, "getActivity(...)");
+                    i5.u v0_129 = v0_127.setContentIntent(v3_90).build();
+                    v5.j.d(v0_129, "build(...)");
+                    this.i = 1;
+                    u1.u v3 = e6.i0.a;
+                    i5.u v0_130 = e6.z.A(j6.n.a, new d5.f(v2_97, v0_129, 0), this);
+                    v2_99 = v25_2;
+                    if (v0_130 != v2_99) {
+                        v0_130 = v28_1;
+                    }
+                    if (v0_130 != v2_99) {
+                        v2_99 = v28_1;
+                    }
+                } else {
+                    if (v0_112 != 1) {
+                        throw new IllegalStateException("call to \'resume\' before \'invoke\' with coroutine");
+                    } else {
+                        a.a.T(p32);
+                        v28_1 = v2_88;
+                    }
+                }
+                return v2_99;
+            case 5:
+                float v6_30 = h5.n.a;
+                int v8_25 = m5.a.d;
+                i5.u v0_96 = this.i;
+                if (v0_96 == null) {
+                    a.a.T(p32);
+                    try {
+                        u1.s0 v9_17 = ((d5.c) this.k);
+                        String v17_0 = ((d5.e) this.j).e(v9_17, new d5.g(1, ((com.norypt.ashes.service.WipeService) this.l), v9_17));
+                    } catch (i5.u v0_100) {
+                        u1.s0 v9_19 = ((d5.e) this.j);
+                        long v13_19 = ((d5.c) this.k);
+                        v9_19.getClass();
+                        v9_19.e = 0;
+                        v9_19.f = 0;
+                        android.util.Log.e("Ashes", "shred failed", v0_100);
+                        int v14_11 = v13_19.c;
+                        int v15_2 = new java.util.ArrayList(i5.o.d0(v14_11));
+                        int v2_72 = v14_11.iterator();
+                    }
+                    long v13_20;
+                    if (v17_0 == null) {
+                        v13_20 = v17_0;
+                    } else {
+                        i5.u v0_103 = ((d5.e) this.j);
+                        int v2_76 = ((d5.c) this.k);
+                        v0_103.getClass();
+                        v0_103.e = 0;
+                        v0_103.f = 0;
+                        u1.s0 v9_22 = i5.m.o0(v17_0, 0, 0, 0, new c6.i(1), 31);
+                        v13_20 = v17_0;
+                        int v14_20 = new StringBuilder("shred finished: ");
+                        v14_20.append(v9_22);
+                        android.util.Log.i("Ashes", v14_20.toString());
+                        i5.u v0_104 = v0_103.c;
+                        float v7_51 = new d5.m(v2_76, v13_20);
+                        v0_104.getClass();
+                        v0_104.j(0, v7_51);
+                    }
+                    u1.s0 v9_24;
+                    String v17_3;
+                    i5.u v0_106 = ((com.norypt.ashes.service.WipeService) this.l);
+                    int v2_78 = ((d5.c) this.k);
+                    if (v13_20 == 0) {
+                        v17_3 = 0;
+                        v9_24 = 0;
+                    } else {
+                        if (!v13_20.isEmpty()) {
+                            float v7_53 = v13_20.size();
+                            v9_24 = 0;
+                            int v14_21 = 0;
+                            while (v14_21 < v7_53) {
+                                int v15_4 = v13_20.get(v14_21);
+                                v14_21++;
+                                int v15_6 = ((y4.f) v15_4).c;
+                                String v17_4 = v10_12;
+                                if ((v15_6 == y4.g.d) || (v15_6 == y4.g.e)) {
+                                    v9_24++;
+                                    if (v9_24 < null) {
+                                        i5.n.b0();
+                                        throw v17_4;
+                                    }
+                                }
+                                v10_12 = v17_4;
+                            }
+                        } else {
+                            v9_24 = 0;
+                        }
+                        v17_3 = v10_12;
+                    }
+                    int v5_53;
+                    if (v13_20 != 0) {
+                        if (v9_24 != v13_20.size()) {
+                            v5_53 = v0_106.getString(2131427422, new Object[] {Integer.valueOf(v9_24), Integer.valueOf(v13_20.size())}));
+                        } else {
+                            v5_53 = v0_106.getString(2131427421, new Object[] {Integer.valueOf(v9_24)}));
+                        }
+                    } else {
+                        v5_53 = v0_106.getString(2131427413);
+                    }
+                    v5.j.b(v5_53);
+                    int v2_84 = new android.app.Notification$Builder(v0_106, "wipe_result").setSmallIcon(2131034120).setContentTitle(v5_53).setContentText(v2_78.a().b).setAutoCancel(1);
+                    u1.u v3_67 = android.app.PendingIntent.getActivity(v0_106, 0, new android.content.Intent(v0_106, com.norypt.ashes.ui.MainActivity).addFlags(536870912), 201326592);
+                    v5.j.d(v3_67, "getActivity(...)");
+                    int v2_86 = v2_84.setContentIntent(v3_67).build();
+                    v5.j.d(v2_86, "build(...)");
+                    this.i = 1;
+                    v3 = e6.i0.a;
+                    i5.u v0_109 = e6.z.A(j6.n.a, new d5.f(v0_106, v2_86, v17_3), this);
+                    if (v0_109 != v8_25) {
+                        v0_109 = v6_30;
+                    }
+                    if (v0_109 == v8_25) {
+                        v6_30 = v8_25;
+                    }
+                } else {
+                    if (v0_96 != 1) {
+                        throw new IllegalStateException("call to \'resume\' before \'invoke\' with coroutine");
+                    } else {
+                        a.a.T(p32);
+                    }
+                }
+                return v6_30;
+            case 6:
+                i5.u v0_93 = m5.a.d;
+                int v2_64 = this.i;
+                if (v2_64 == 0) {
+                    a.a.T(p32);
+                    u1.u v3_63 = ((q.i) this.k).a;
+                    w1.a v4_63 = new b0.m0(1, ((e0.a) this.l), ((e6.w) this.j));
+                    this.i = 1;
+                    v3_63.getClass();
+                    h6.a0.k(v3_63, v4_63, this);
+                } else {
+                    if (v2_64 != 1) {
+                        throw new IllegalStateException("call to \'resume\' before \'invoke\' with coroutine");
+                    } else {
+                        a.a.T(p32);
+                        v0_93 = h5.n.a;
+                    }
+                }
+                return v0_93;
+            case 7:
+                i5.u v0_88;
+                int v2_62;
+                i5.u v0_87 = m5.a.d;
+                int v2_59 = this.i;
+                if (v2_59 == 0) {
+                    a.a.T(p32);
+                    int v2_61 = ((e5.c) this.k);
+                    u1.u v3_60 = v2_61.i;
+                    int v5_45 = new e5.a(v2_61, ((String) this.l), 0);
+                    this.j = v3_60;
+                    this.i = 1;
+                    v2_62 = e6.z.A(l6.d.f, v5_45, this);
+                    if (v2_62 != v0_87) {
+                        v0_88 = v3_60;
+                        v0_88.i(v2_62);
+                        v0_87 = h5.n.a;
+                    }
+                } else {
+                    if (v2_59 != 1) {
+                        throw new IllegalStateException("call to \'resume\' before \'invoke\' with coroutine");
+                    } else {
+                        v0_88 = ((h6.l0) this.j);
+                        a.a.T(p32);
+                        v2_62 = p32;
+                    }
+                }
+                return v0_87;
+            case 8:
+                int v2_55 = m5.a.d;
+                i5.u v0_70 = this.i;
+                if (v0_70 == null) {
+                    a.a.T(p32);
+                    u1.u v3_58 = ((g6.t) this.j);
+                    i5.u v0_74 = ((c4.d) this.k).a();
+                    if (v0_74 != null) {
+                        int v5_41;
+                        int v5_38 = new b1.k(8, e6.z.t(v3_58, 0, 0, new a2.b(((h4.g) this.l), v3_58, 0, 7), 3), v3_58);
+                        if (android.os.Build$VERSION.SDK_INT < 30) {
+                            w1.a v4_59 = ((h4.g) this.l).a;
+                            float v7_47 = new h4.e(v5_38);
+                            int v8_22 = new v5.q();
+                            try {
+                                c4.t.e().a(h4.n.a, "NetworkRequestConstraintController register callback");
+                                v4_59.registerNetworkCallback(v0_74, v7_47);
+                                v8_22.d = 1;
+                            } catch (i5.u v0_75) {
+                                if (!v0_75.getClass().getName().endsWith("TooManyRequestsException")) {
+                                    throw v0_75;
+                                } else {
+                                    c4.t.e().b(h4.n.a, "NetworkRequestConstraintController couldn\'t register callback", v0_75);
+                                    v5_38.g(new h4.b(7));
+                                }
+                            }
+                            v5_41 = new h4.d(v8_22, v4_59, v7_47, 0);
+                        } else {
+                            w1.a v4_60 = h4.j.a;
+                            float v6_26 = ((h4.g) this.l).a;
+                            v4_60.getClass();
+                            try {
+                                int v8_23 = h4.j.c;
+                                u1.s0 v9_14 = v8_23.isEmpty();
+                                v8_23.put(v0_74, v5_38);
+                            } catch (i5.u v0_79) {
+                                throw v0_79;
+                            }
+                            if (v9_14 != null) {
+                                c4.t.e().a(h4.n.a, "NetworkRequestConstraintController register shared callback");
+                                v6_26.registerDefaultNetworkCallback(v4_60);
+                            }
+                            v5_41 = new h4.d(v0_74, v6_26, v4_60, 1);
+                        }
+                        i5.u v0_82 = new h4.f(v5_41, 0);
+                        this.i = 1;
+                        if (a.a.c(v3_58, v0_82, this) != v2_55) {
+                            v2_55 = h5.n.a;
+                        }
+                    } else {
+                        u1.u v3_59 = ((g6.s) v3_58);
+                        v3_59.getClass();
+                        v3_59.g.i(0, 0);
+                        v2_55 = h5.n.a;
+                    }
+                } else {
+                    if (v0_70 != 1) {
+                        throw new IllegalStateException("call to \'resume\' before \'invoke\' with coroutine");
+                    } else {
+                        a.a.T(p32);
+                    }
+                }
+                return v2_55;
+            case 9:
+                i5.u v0_66 = ((l4.n) this.k);
+                int v2_51 = m5.a.d;
+                u1.u v3_44 = this.i;
+                if (v3_44 == null) {
+                    a.a.T(p32);
+                    u1.u v3_46 = ((h1.g) this.j);
+                    v3_46.getClass();
+                    v5.j.e(v0_66, "spec");
+                    u1.u v3_47 = v3_46.a;
+                    w1.a v4_47 = new java.util.ArrayList();
+                    int v5_30 = v3_47.size();
+                    float v6_21 = 0;
+                    while (v6_21 < v5_30) {
+                        float v7_43 = v3_47.get(v6_21);
+                        v6_21++;
+                        if (((i4.d) v7_43).c(v0_66)) {
+                            v4_47.add(v7_43);
+                        }
+                    }
+                    u1.u v3_50 = new java.util.ArrayList(i5.o.d0(v4_47));
+                    int v5_32 = v4_47.size();
+                    float v6_22 = 0;
+                    while (v6_22 < v5_32) {
+                        float v7_40 = v4_47.get(v6_22);
+                        v6_22++;
+                        v3_50.add(((i4.d) v7_40).b(v0_66.j));
+                    }
+                    w1.a v4_48 = new h6.g[0];
+                    u1.u v3_55 = h6.b0.f(new h4.m(((h6.g[]) i5.m.u0(v3_50).toArray(v4_48))));
+                    w1.a v4_52 = new b0.m0(4, ((h4.i) this.l), v0_66);
+                    this.i = 1;
+                    if (v3_55.a(v4_52, this) != v2_51) {
+                        v2_51 = h5.n.a;
+                    }
+                } else {
+                    if (v3_44 != 1) {
+                        throw new IllegalStateException("call to \'resume\' before \'invoke\' with coroutine");
+                    } else {
+                        a.a.T(p32);
+                    }
+                }
+                return v2_51;
+            case 10:
+                i5.u v0_62 = m5.a.d;
+                int v2_45 = this.i;
+                if (v2_45 == 0) {
+                    a.a.T(p32);
+                    int v2_47 = ((e6.w) this.j);
+                    u1.u v3_43 = ((i0.v1) this.k);
+                    w1.a v4_43 = ((i0.u0) this.l);
+                    this.i = 1;
+                    v3_43.c(v2_47, v4_43, this);
+                } else {
+                    if (v2_45 != 1) {
+                        throw new IllegalStateException("call to \'resume\' before \'invoke\' with coroutine");
+                    } else {
+                        a.a.T(p32);
+                        v0_62 = h5.n.a;
+                    }
+                }
+                return v0_62;
+            case 11:
+                i5.u v0_57 = h5.n.a;
+                int v2_42 = m5.a.d;
+                u1.u v3_36 = this.i;
+                if (v3_36 == null) {
+                    a.a.T(p32);
+                    u1.u v3_38 = ((e6.w) this.j);
+                    w1.a v4_41 = ((h6.h) this.k);
+                    int v5_28 = ((i6.e) this.l);
+                    float v6_17 = v5_28.d;
+                    float v7_37 = v5_28.e;
+                    if (v7_37 == -3) {
+                        v7_37 = -2;
+                    }
+                    u1.s0 v9_4 = v5_28.f;
+                    long v13_13 = new a2.b(v5_28, 0, 9);
+                    int v5_29 = x5.a.a(v7_37, 4, v9_4);
+                    u1.u v3_40 = e6.z.j(v3_38.g(), v6_17, 1);
+                    float v6_18 = e6.i0.a;
+                    if ((v3_40 != v6_18) && (v3_40.p(l5.d.d) == null)) {
+                        v3_40 = v3_40.x(v6_18);
+                    }
+                    float v6_20 = new g6.s(v3_40, v5_29);
+                    v6_20.i0(e6.x.f, v6_20, v13_13);
+                    this.i = 1;
+                    u1.u v3_41 = h6.b0.g(v4_41, v6_20, 1, this);
+                    if (v3_41 != v2_42) {
+                        v3_41 = v0_57;
+                    }
+                    if (v3_41 == v2_42) {
+                        v0_57 = v2_42;
+                    }
+                } else {
+                    if (v3_36 != 1) {
+                        throw new IllegalStateException("call to \'resume\' before \'invoke\' with coroutine");
+                    } else {
+                        a.a.T(p32);
+                    }
+                }
+                return v0_57;
+            case 12:
+                i5.u v0_52 = ((m.e1) this.k);
+                int v2_40 = m5.a.d;
+                u1.u v3_32 = this.i;
+                if (v3_32 == null) {
+                    a.a.T(p32);
+                    u1.u v3_35 = ((i0.n1) this.j);
+                    w1.a v4_39 = new h4.m(new i0.m2(new l.e(v0_52, 0), 0));
+                    int v5_26 = new h6.o(v3_35, v0_52, ((i0.y0) this.l), 2);
+                    this.i = 1;
+                    if (v4_39.a(v5_26, this) != v2_40) {
+                        v2_40 = h5.n.a;
+                    }
+                } else {
+                    if (v3_32 != 1) {
+                        throw new IllegalStateException("call to \'resume\' before \'invoke\' with coroutine");
+                    } else {
+                        a.a.T(p32);
+                    }
+                }
+                return v2_40;
+            case 13:
+                i5.u v0_45 = ((i0.n1) this.l);
+                int v2_38 = ((h6.g) this.k);
+                u1.u v3_29 = ((l5.h) this.j);
+                w1.a v4_35 = m5.a.d;
+                int v5_18 = this.i;
+                if (v5_18 == 0) {
+                    a.a.T(p32);
+                    if (!v5.j.a(v3_29, l5.i.d)) {
+                        int v5_22 = new a2.b(v2_38, v0_45, 0, 12);
+                        this.i = 2;
+                        if (e6.z.A(v3_29, v5_22, this) != v4_35) {
+                            v4_35 = h5.n.a;
+                        }
+                    } else {
+                        u1.u v3_31 = new m3.a(v0_45, 0);
+                        this.i = 1;
+                        if (v2_38.a(v3_31, this) != v4_35) {
+                        }
+                    }
+                } else {
+                    if ((v5_18 != 1) && (v5_18 != 2)) {
+                        throw new IllegalStateException("call to \'resume\' before \'invoke\' with coroutine");
+                    } else {
+                        a.a.T(p32);
+                    }
+                }
+                return v4_35;
+            case 14:
+                i5.u v0_30 = m5.a.d;
+                int v2_21 = this.i;
+                if (v2_21 == 0) {
+                    a.a.T(p32);
+                    int v2_28 = ((q.i) this.j);
+                    u1.u v3_24 = ((q.h) this.k);
+                    this.i = 1;
+                    if (v2_28.a(v3_24, this) != v0_30) {
+                        i5.u v0_43 = ((e6.k0) this.l);
+                        if (v0_43 != null) {
+                            v0_43.a();
+                        }
+                        v0_30 = h5.n.a;
+                    }
+                } else {
+                    if (v2_21 != 1) {
+                        throw new IllegalStateException("call to \'resume\' before \'invoke\' with coroutine");
+                    } else {
+                        a.a.T(p32);
+                    }
+                }
+                return v0_30;
+            case 15:
+                int v2_9 = ((p.k) this.k).d;
+                i5.u v0_20 = m5.a.d;
+                u1.u v3_4 = this.i;
+                try {
+                    if (v3_4 == null) {
+                        a.a.T(p32);
+                        u1.u v3_7 = ((p.v0) this.j);
+                        v2_9.setValue(Boolean.TRUE);
+                        w1.a v4_26 = ((b0.n0) this.l);
+                        this.i = 1;
+                        if (v4_26.e(v3_7, this) != v0_20) {
+                            v2_9.setValue(Boolean.FALSE);
+                            v0_20 = h5.n.a;
+                        }
+                    } else {
+                        if (v3_4 != 1) {
+                            throw new IllegalStateException("call to \'resume\' before \'invoke\' with coroutine");
+                        } else {
+                            a.a.T(p32);
+                        }
+                    }
+                } catch (i5.u v0_28) {
+                    v2_9.setValue(Boolean.FALSE);
+                    throw v0_28;
+                }
+                return v0_20;
+            case 16:
+                i5.u v0_7 = m5.a.d;
+                int v2_89 = this.i;
+                if (v2_89 == 0) {
+                    a.a.T(p32);
+                    int v2_91 = ((p.k) this.j);
+                    int v5_58 = v2_91.c;
+                    float v7_62 = v2_91.b;
+                    w1.a v4_75 = ((n.n0) this.k);
+                    float v6_36 = new b0.n0(v2_91, ((b0.n0) this.l), 0, 15);
+                    this.i = 1;
+                    v5_58.getClass();
+                    if (e6.z.g(new n.p0(v4_75, v5_58, v6_36, v7_62, 0), this) != v0_7) {
+                        v0_7 = h5.n.a;
+                    }
+                } else {
+                    if (v2_89 != 1) {
+                        throw new IllegalStateException("call to \'resume\' before \'invoke\' with coroutine");
+                    } else {
+                        a.a.T(p32);
+                    }
+                }
+                return v0_7;
+            case 17:
+                i5.u v0_91 = m5.a.d;
+                int v2_65 = this.i;
+                if (v2_65 == 0) {
+                    a.a.T(p32);
+                    u1.u v3_65 = ((p.c0) this.k);
+                    w1.a v4_65 = new b1.k(25, ((p.o1) this.j), ((p.q1) this.l));
+                    this.i = 1;
+                    if (v3_65.e(v4_65, this) != v0_91) {
+                        v0_91 = h5.n.a;
+                    }
+                } else {
+                    if (v2_65 != 1) {
+                        throw new IllegalStateException("call to \'resume\' before \'invoke\' with coroutine");
+                    } else {
+                        a.a.T(p32);
+                    }
+                }
+                return v0_91;
+            case 18:
+                i5.u v0_59 = m5.a.d;
+                int v2_43 = this.i;
+                if (v2_43 == 0) {
+                    a.a.T(p32);
+                    u1.u v3_51 = ((p.q1) this.k);
+                    v3_51.j = ((p.v0) this.j);
+                    int v2_53 = ((u5.e) this.l);
+                    u1.u v3_56 = v3_51.k;
+                    this.i = 1;
+                    if (v2_53.e(v3_56, this) != v0_59) {
+                        v0_59 = h5.n.a;
+                    }
+                } else {
+                    if (v2_43 != 1) {
+                        throw new IllegalStateException("call to \'resume\' before \'invoke\' with coroutine");
+                    } else {
+                        a.a.T(p32);
+                    }
+                }
+                return v0_59;
+            case 19:
+                return this.p(p32);
+            case 20:
+                return this.q(p32);
+            case 21:
+                return this.s(p32);
+            case 22:
+                return this.t(p32);
+            default:
+                u1.u v3_27;
+                i5.u v0_36;
+                i5.u v0_35 = m5.a.d;
+                int v2_31 = this.i;
+                if (v2_31 == 0) {
+                    a.a.T(p32);
+                    int v2_33 = ((i0.y0) this.k);
+                    u1.u v3_26 = ((b0.c1) this.l);
+                    this.j = v2_33;
+                    this.i = 1;
+                    v3_27 = x.l0.r(v3_26, this);
+                    if (v3_27 != v0_35) {
+                        v0_36 = v2_33;
+                        v0_36.setValue(v3_27);
+                        v0_35 = h5.n.a;
+                    }
+                } else {
+                    if (v2_31 != 1) {
+                        throw new IllegalStateException("call to \'resume\' before \'invoke\' with coroutine");
+                    } else {
+                        v0_36 = ((i0.y0) this.j);
+                        a.a.T(p32);
+                        v3_27 = p32;
+                    }
+                }
+                return v0_35;
+        }
+    }

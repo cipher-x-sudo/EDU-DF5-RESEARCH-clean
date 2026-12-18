@@ -1,0 +1,22 @@
+// Lg60;->i()V
+
+    public final void i()
+    {
+        k50 v3_1 = this.c;
+        if ((v3_1.r) && ((v3_1.s) && (!v3_1.u))) {
+            if (z50.H(3)) {
+                int v0_2 = new StringBuilder("moveto CREATE_VIEW: ");
+                v0_2.append(v3_1);
+                android.util.Log.d("FragmentManager", v0_2.toString());
+            }
+            int v0_5;
+            int v0_4 = v3_1.g;
+            if (v0_4 == 0) {
+                v0_5 = 0;
+            } else {
+                v0_5 = v0_4.getBundle("savedInstanceState");
+            }
+            v3_1.E(v3_1.y(v0_5), 0, v0_5);
+        }
+        return;
+    }

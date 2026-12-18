@@ -1,0 +1,47 @@
+/data/data/us.spotco.extirpater:
+total 1124
+drwx------  4 u0_a61 u0_a61          4096 2026-12-16 02:46 .
+drwxrwx--x 84 system system          4096 2026-12-16 02:46 ..
+drwxrws--x  3 u0_a61 u0_a61_cache 1130496 2026-12-16 02:47 cache
+drwxrws--x  2 u0_a61 u0_a61_cache    4096 2026-12-16 02:46 code_cache
+
+/data/data/us.spotco.extirpater/cache:
+total 1116
+drwxrws--x 3 u0_a61 u0_a61_cache 1130496 2026-12-16 02:47 .
+drwx------ 4 u0_a61 u0_a61          4096 2026-12-16 02:46 ..
+drwx--S--- 3 u0_a61 u0_a61_cache    4096 2026-12-16 02:46 oat_primary
+
+/data/data/us.spotco.extirpater/cache/oat_primary:
+total 1112
+drwx--S--- 3 u0_a61 u0_a61_cache    4096 2026-12-16 02:46 .
+drwxrws--x 3 u0_a61 u0_a61_cache 1130496 2026-12-16 02:47 ..
+drwx--S--- 2 u0_a61 u0_a61_cache    4096 2026-12-16 02:46 x86_64
+
+/data/data/us.spotco.extirpater/cache/oat_primary/x86_64:
+total 20
+drwx--S--- 2 u0_a61 u0_a61_cache 4096 2026-12-16 02:46 .
+drwx--S--- 3 u0_a61 u0_a61_cache 4096 2026-12-16 02:46 ..
+-rw------- 1 u0_a61 u0_a61_cache 8368 2026-12-16 02:46 base.art
+
+/data/data/us.spotco.extirpater/code_cache:
+total 12
+drwxrws--x 2 u0_a61 u0_a61_cache 4096 2026-12-16 02:46 .
+drwx------ 4 u0_a61 u0_a61       4096 2026-12-16 02:46 ..
+
+/data/user_de/0/us.spotco.extirpater:
+total 20
+drwx------  4 u0_a61 u0_a61       4096 2026-12-16 02:46 .
+drwxrwx--x 84 system system       4096 2026-12-16 02:46 ..
+drwxrws--x  2 u0_a61 u0_a61_cache 4096 2026-12-16 02:47 cache
+drwxrws--x  2 u0_a61 u0_a61_cache 4096 2026-12-16 02:46 code_cache
+
+/data/user_de/0/us.spotco.extirpater/cache:
+total 44
+drwxrws--x 2 u0_a61 u0_a61_cache  4096 2026-12-16 02:47 .
+drwx------ 4 u0_a61 u0_a61        4096 2026-12-16 02:46 ..
+-r-------- 1 u0_a61 u0_a61_cache 33220 2026-12-16 02:47 com.android.skia.shaders_cache
+
+/data/user_de/0/us.spotco.extirpater/code_cache:
+total 8
+drwxrws--x 2 u0_a61 u0_a61_cache 4096 2026-12-16 02:46 .
+drwx------ 4 u0_a61 u0_a61       4096 2026-12-16 02:46 ..

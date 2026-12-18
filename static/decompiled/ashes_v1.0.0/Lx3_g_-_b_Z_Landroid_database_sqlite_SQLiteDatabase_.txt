@@ -1,0 +1,14 @@
+// Lx3/g;->b(Z)Landroid/database/sqlite/SQLiteDatabase;
+
+    public final android.database.sqlite.SQLiteDatabase b(boolean p2)
+    {
+        if (p2 == null) {
+            android.database.sqlite.SQLiteDatabase v2_1 = this.getReadableDatabase();
+            v5.j.d(v2_1, "{\n                super.\u2026eDatabase()\n            }");
+            return v2_1;
+        } else {
+            android.database.sqlite.SQLiteDatabase v2_2 = this.getWritableDatabase();
+            v5.j.d(v2_2, "{\n                super.\u2026eDatabase()\n            }");
+            return v2_2;
+        }
+    }

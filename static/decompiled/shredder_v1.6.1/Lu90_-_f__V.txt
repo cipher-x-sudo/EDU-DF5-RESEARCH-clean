@@ -1,0 +1,77 @@
+// Lu90;->f()V
+
+    public final void f()
+    {
+        a90 v1 = this.c;
+        if (n90.H(3)) {
+            a90 v0_12 = new StringBuilder("movefrom CREATED: ");
+            v0_12.append(v1);
+            android.util.Log.d("FragmentManager", v0_12.toString());
+        }
+        a90 v0_5;
+        int v3 = 0;
+        if ((!v1.p) || (v1.s())) {
+            v0_5 = 0;
+        } else {
+            v0_5 = 1;
+        }
+        vg v5 = this.b;
+        if (v0_5 == null) {
+            a90 v6_2;
+            a90 v6_1 = ((q90) v5.h);
+            if ((!v6_1.b.containsKey(v1.i)) || (!v6_1.e)) {
+                v6_2 = 1;
+            } else {
+                v6_2 = v6_1.f;
+            }
+            if (v6_2 == null) {
+                a90 v9_1 = v1.l;
+                if (v9_1 != null) {
+                    a90 v9_2 = v5.k(v9_1);
+                    if ((v9_2 != null) && (v9_2.E)) {
+                        v1.k = v9_2;
+                    }
+                }
+                v1.e = 0;
+                return;
+            }
+        } else {
+            v5.w(v1.i, 0);
+        }
+        a90 v6_7;
+        a90 v6_4 = v1.w;
+        if (v6_4 == null) {
+            v6_7 = (v6_4.q.isChangingConfigurations() ^ 1);
+        } else {
+            v6_7 = ((q90) v5.h).f;
+        }
+        if ((v0_5 != null) || (v6_7 != null)) {
+            ((q90) v5.h).c(v1, 0);
+        }
+        v1.x.k();
+        v1.P.d(ln0.ON_DESTROY);
+        v1.e = 0;
+        v1.M = 0;
+        v1.G = 1;
+        this.a.q(0);
+        a90 v0_14 = v5.n();
+        int v2_3 = v0_14.size();
+        while (v3 < v2_3) {
+            a90 v6_11 = v0_14.get(v3);
+            v3++;
+            a90 v6_12 = ((u90) v6_11);
+            if (v6_12 != null) {
+                a90 v6_13 = v6_12.c;
+                if (v1.i.equals(v6_13.l)) {
+                    v6_13.k = v1;
+                    v6_13.l = 0;
+                }
+            }
+        }
+        a90 v0_15 = v1.l;
+        if (v0_15 != null) {
+            v1.k = v5.k(v0_15);
+        }
+        v5.t(this);
+        return;
+    }

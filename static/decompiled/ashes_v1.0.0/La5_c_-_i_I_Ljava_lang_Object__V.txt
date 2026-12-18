@@ -1,0 +1,53 @@
+// La5/c;->i(I Ljava/lang/Object;)V
+
+    public void i(int p4, Object p5)
+    {
+        switch (this.d) {
+            case 27:
+                break;
+            default:
+                String v0_1;
+                switch (p4) {
+                    case 1:
+                        v0_1 = "RESULT_INSTALL_SUCCESS";
+                        break;
+                    case 2:
+                        v0_1 = "RESULT_ALREADY_INSTALLED";
+                        break;
+                    case 3:
+                        v0_1 = "RESULT_UNSUPPORTED_ART_VERSION";
+                        break;
+                    case 4:
+                        v0_1 = "RESULT_NOT_WRITABLE";
+                        break;
+                    case 5:
+                        v0_1 = "RESULT_DESIRED_FORMAT_UNSUPPORTED";
+                        break;
+                    case 6:
+                        v0_1 = "RESULT_BASELINE_PROFILE_NOT_FOUND";
+                        break;
+                    case 7:
+                        v0_1 = "RESULT_IO_EXCEPTION";
+                        break;
+                    case 8:
+                        v0_1 = "RESULT_PARSE_EXCEPTION";
+                        break;
+                    case 9:
+                    default:
+                        v0_1 = "";
+                        break;
+                    case 10:
+                        v0_1 = "RESULT_INSTALL_SKIP_FILE_SUCCESS";
+                        break;
+                    case 11:
+                        v0_1 = "RESULT_DELETE_SKIP_FILE_SUCCESS";
+                        break;
+                }
+                if ((p4 == 6) || ((p4 == 7) || (p4 == 8))) {
+                    android.util.Log.e("ProfileInstaller", v0_1, ((Throwable) p5));
+                } else {
+                    android.util.Log.d("ProfileInstaller", v0_1);
+                }
+        }
+        return;
+    }

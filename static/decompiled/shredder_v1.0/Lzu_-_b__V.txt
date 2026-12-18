@@ -1,0 +1,54 @@
+// Lzu;->b()V
+
+    public final void b()
+    {
+        if (!this.e) {
+            if (this.a.isAttachedToWindow()) {
+                if (!this.b.isEmpty()) {
+                    java.util.ArrayList v2_2 = am.h0(this.c);
+                    this.c.clear();
+                    boolean v3_1 = v2_2.size();
+                    int v4_0 = 0;
+                    while (v4_0 < v3_1) {
+                        ge1 v6_2 = v2_2.get(v4_0);
+                        v4_0++;
+                        ge1 v6_3 = ((ge1) v6_2);
+                        if (z50.H(2)) {
+                            String v7_1 = new StringBuilder();
+                            v7_1.append("SpecialEffectsController: Cancelling operation ");
+                            v7_1.append(v6_3);
+                            android.util.Log.v("FragmentManager", v7_1.toString());
+                        }
+                        v6_3.a();
+                        this.c.add(v6_3);
+                    }
+                    this.e();
+                    java.util.ArrayList v2_4 = am.h0(this.b);
+                    this.b.clear();
+                    this.c.addAll(v2_4);
+                    if (z50.H(2)) {
+                        android.util.Log.v("FragmentManager", "SpecialEffectsController: Executing pending operations");
+                    }
+                    boolean v3_6 = v2_4.size();
+                    int v4_2 = 0;
+                    while (v4_2 < v3_6) {
+                        ge1 v6_0 = v2_4.get(v4_2);
+                        v4_2++;
+                        ((ge1) v6_0).c();
+                    }
+                    this.a(v2_4, this.d);
+                    this.d = 0;
+                    if (z50.H(2)) {
+                        android.util.Log.v("FragmentManager", "SpecialEffectsController: Finished executing pending operations");
+                    }
+                }
+                return;
+            } else {
+                this.c();
+                this.d = 0;
+                return;
+            }
+        } else {
+            return;
+        }
+    }

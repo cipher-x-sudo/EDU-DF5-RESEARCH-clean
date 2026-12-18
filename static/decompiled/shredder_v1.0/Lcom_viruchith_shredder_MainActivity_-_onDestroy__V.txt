@@ -1,0 +1,9 @@
+// Lcom/viruchith/shredder/MainActivity;->onDestroy()V
+
+    public final void onDestroy()
+    {
+        super.onDestroy();
+        ((m50) this.x.g).y.k();
+        this.y.d(hj0.ON_DESTROY);
+        return;
+    }

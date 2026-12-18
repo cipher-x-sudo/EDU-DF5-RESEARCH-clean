@@ -1,0 +1,36 @@
+{
+ "app": "newpipe",
+ "old": 8,
+ "new": 9,
+ "db": "newpipe.db",
+ "changes": [
+  {
+   "kind": "column_added",
+   "table": "playlists",
+   "column": "display_index",
+   "new_type": "INTEGER",
+   "evidence": "app/src/main/java/org/schabi/newpipe/database/Migrations.kt:295-313 MIGRATION_8_9 playlists_tmp with `display_index` INTEGER NOT NULL, copied with -1, DROP playlists, RENAME playlists_tmp TO playlists"
+  },
+  {
+   "kind": "column_added",
+   "table": "remote_playlists",
+   "column": "display_index",
+   "new_type": "INTEGER",
+   "evidence": "app/src/main/java/org/schabi/newpipe/database/Migrations.kt:318-336 MIGRATION_8_9 remote_playlists_tmp with `display_index` INTEGER NOT NULL, copied with -1, DROP/RENAME back"
+  }
+ ],
+ "index_changes": [
+  {
+   "kind": "index_removed",
+   "table": "playlists",
+   "index": "index_playlists_name",
+   "evidence": "app/src/main/java/org/schabi/newpipe/database/Migrations.kt:310-311 comment 'this also removes the index on the name'; absent from 9.json"
+  },
+  {
+   "kind": "index_removed",
+   "table": "remote_playlists",
+   "index": "index_remote_playlists_name",
+   "evidence": "app/src/main/java/org/schabi/newpipe/database/Migrations.kt:333-334 comment; only index_remote_playlists_service_id_url recreated (line 338-341)"
+  }
+ ]
+}

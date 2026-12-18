@@ -1,0 +1,64 @@
+// Lcom/viruchith/shredder/MainActivity;->onCreate(Landroid/os/Bundle;)V
+
+    public final void onCreate(android.os.Bundle p9)
+    {
+        sr v9_6;
+        this.J(p9);
+        sr v9_1 = this.getApplicationContext();
+        v9_1.getClass();
+        gk1.m(v9_1);
+        sr v9_12 = z11.p;
+        int v1_7 = new op1(0, 0, v9_12);
+        int v2_1 = new op1(-419430401, -2145707237, v9_12);
+        android.view.View v4 = this.getWindow().getDecorView();
+        v4.getClass();
+        android.view.ViewGroup$LayoutParams v0_2 = v4.getResources();
+        v0_2.getClass();
+        boolean v5 = ((Boolean) v9_12.k(v0_2)).booleanValue();
+        android.view.ViewGroup$LayoutParams v0_5 = v4.getResources();
+        v0_5.getClass();
+        boolean v6 = ((Boolean) v9_12.k(v0_5)).booleanValue();
+        sr v9_4 = android.os.Build$VERSION.SDK_INT;
+        if (v9_4 < 29) {
+            if (v9_4 < 26) {
+                v9_6 = new b30();
+            } else {
+                v9_6 = new c30();
+            }
+        } else {
+            v9_6 = new d30();
+        }
+        sr v9_17;
+        android.view.ViewGroup$LayoutParams v0_8 = v9_6;
+        android.view.Window v3_1 = this.getWindow();
+        v3_1.getClass();
+        v0_8.a(v1_7, v2_1, v3_1, v4, v5, v6);
+        android.view.ViewGroup$LayoutParams v0_10 = new sq(-1999188716, 1, new uq0(this, 0));
+        sr v9_16 = ((android.view.ViewGroup) this.getWindow().getDecorView().findViewById(16908290)).getChildAt(0);
+        if (!(v9_16 instanceof sr)) {
+            v9_17 = 0;
+        } else {
+            v9_17 = ((sr) v9_16);
+        }
+        if (v9_17 == null) {
+            sr v9_19 = new sr(this);
+            v9_19.setParentCompositionContext(0);
+            v9_19.setContent(v0_10);
+            android.view.ViewGroup$LayoutParams v0_12 = this.getWindow().getDecorView();
+            if (d20.s(v0_12) == null) {
+                v0_12.setTag(2131296472, this);
+            }
+            if (t20.r(v0_12) == null) {
+                v0_12.setTag(2131296475, this);
+            }
+            if (q20.y(v0_12) == null) {
+                v0_12.setTag(2131296474, this);
+            }
+            this.setContentView(v9_19, oq.a);
+            return;
+        } else {
+            v9_17.setParentCompositionContext(0);
+            v9_17.setContent(v0_10);
+            return;
+        }
+    }

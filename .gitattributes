@@ -1,0 +1,14 @@
+# Text files are stored and checked out with LF on every OS, so SHA-256 values verify on a fresh clone.
+* text=auto eol=lf
+*.py text eol=lf
+*.tex text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+# Case folders are evidence-derived (test files, runlogs, hash lists): stored byte-for-byte, never converted.
+cases/** -text
+*.pdf binary
+*.png binary
+*.jpg binary
+*.db binary
+*.apk binary

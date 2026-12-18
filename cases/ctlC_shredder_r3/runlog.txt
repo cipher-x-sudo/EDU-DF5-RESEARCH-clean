@@ -1,0 +1,10 @@
+2026-12-18T09:26:05.105948+00:00  examiner: emptied test folder before push (10 file(s) left by earlier runs removed with rm)
+2026-12-18T09:26:05.207045+00:00  start run ctlC_shredder_r3: action=fm package=com.viruchith.shredder (1 pkg records, 1.0)
+2026-12-18T09:26:05.210087+00:00  examiner: pushed test files (dfx testfiles --real)
+2026-12-18T09:26:06.220844+00:00  rawscan pre done
+2026-12-18T09:26:46.305498+00:00  examiner: Fossify File Manager 1.6.5: Documents > DF_Test > long-press > Select all (10) > Delete > 'Are you sure you want to delete 10 items?' > Yes
+2026-12-18T09:26:46.367378+00:00  files left in test folder: 0
+2026-12-18T09:26:47.407836+00:00  rawscan post done
+2026-12-18T09:26:47.593010+00:00  thumbnail files created since push: 0
+2026-12-18T09:26:50.333491+00:00  acquired (dfx acquire --sdcard Documents/DF_Test Documents/.thumbnails DCIM/.thumbnails Android/.thumbnails)
+2026-12-18T09:26:51.328202+00:00  traces, sources, schema done

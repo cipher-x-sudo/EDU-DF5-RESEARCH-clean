@@ -1,0 +1,6 @@
+// Lus/spotco/extirpater/Drive;->access$400(Lus/spotco/extirpater/Drive;)Landroid/widget/ProgressBar;
+
+    static synthetic android.widget.ProgressBar access$400(us.spotco.extirpater.Drive p0)
+    {
+        return p0.prg;
+    }

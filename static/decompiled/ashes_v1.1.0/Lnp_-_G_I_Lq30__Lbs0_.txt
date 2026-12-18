@@ -1,0 +1,475 @@
+// Lnp;->G(I Lq30;)Lbs0;
+
+    public static final bs0 G(int p56, q30 p57)
+    {
+        ref.WeakReference v2_11 = ((android.content.Context) p57.j(v4.b));
+        String v3_4 = ((android.content.res.Resources) p57.j(v4.c));
+        dn1 v4_2 = ((u01) p57.j(v4.e));
+        try {
+            bk v5_3 = ((android.util.TypedValue) v4_2.a.b(p56));
+            int v6_0 = 1;
+        } catch (java.util.ArrayList v0_42) {
+            throw v0_42;
+        }
+        if (v5_3 == null) {
+            v5_3 = new android.util.TypedValue();
+            v3_4.getValue(p56, v5_3, 1);
+            u60 v7_3 = v4_2.a;
+            t60 v8_2 = v7_3.d(p56);
+            long v9_6 = v7_3.c;
+            v7_3.b[v8_2] = p56;
+            v9_6[v8_2] = v5_3;
+        }
+        u60 v7_5 = v5_3.string;
+        if (v7_5 != null) {
+            t60 v8_6;
+            if (!(v7_5 instanceof String)) {
+                v8_6 = ad1.y(v7_5, (v7_5.length() - 4), ".xml", 0, 4, 0);
+            } else {
+                v8_6 = ((String) v7_5).endsWith(".xml");
+            }
+            if (v8_6 == 1) {
+                long v9_3;
+                p57.W(-1771798434);
+                ref.WeakReference v2_0 = v2_11.getTheme();
+                bk v5_0 = v5_3.changingConfigurations;
+                u60 v7_2 = ((u60) p57.j(v4.d));
+                t60 v8_1 = new t60(v2_0, p56);
+                long v9_2 = ((ref.WeakReference) v7_2.a.get(v8_1));
+                if (v9_2 == 0) {
+                    v9_3 = 0;
+                } else {
+                    v9_3 = ((s60) v9_2.get());
+                }
+                if (v9_3 == 0) {
+                    long v9_5 = v3_4.getXml(p56);
+                    java.util.ArrayList v0_1 = v9_5.next();
+                    while (v0_1 != 2) {
+                        if (v0_1 == 1) {
+                            throw new org.xmlpull.v1.XmlPullParserException("No start tag found");
+                        } else {
+                            v0_1 = v9_5.next();
+                        }
+                        p57.W(-1771643000);
+                        dn1 v4_36 = ((p57.f(v7_5) | p57.d(p56)) | p57.f(v2_11.getTheme()));
+                        ref.WeakReference v2_14 = p57.L();
+                        if ((v4_36 != null) || (v2_14 == nl.a)) {
+                            try {
+                                java.util.ArrayList v0_90 = v3_4.getDrawable(p56, 0);
+                                v0_90.getClass();
+                                v2_14 = new k6(((android.graphics.drawable.BitmapDrawable) v0_90).getBitmap());
+                                p57.f0(v2_14);
+                            } catch (java.util.ArrayList v0_99) {
+                                ref.WeakReference v2_18 = new StringBuilder("Error attempting to load resource: ");
+                                v2_18.append(v7_5);
+                                throw new ak(v2_18.toString(), v0_99);
+                            }
+                        }
+                        java.util.ArrayList v0_101 = new qd(((k6) v2_14));
+                        p57.p(0);
+                        return v0_101;
+                    }
+                    if (!da0.s(v9_5.getName(), "vector")) {
+                        kb.o("Only VectorDrawables and rasterized asset types are supported ex. PNG, JPG, WEBP");
+                        return 0;
+                    } else {
+                        java.util.ArrayList v0_8;
+                        android.util.AttributeSet v11_1 = android.util.Xml.asAttributeSet(v9_5);
+                        a9 v12_1 = new a9();
+                        v12_1.c = v9_5;
+                        v12_1.a = 0;
+                        java.util.ArrayList v0_6 = new i2();
+                        int v15_1 = new float[64];
+                        v0_6.b = v15_1;
+                        v12_1.e = v0_6;
+                        java.util.ArrayList v0_7 = ca0.a;
+                        if (v2_0 != null) {
+                            v0_8 = v2_0.obtainStyledAttributes(v11_1, v0_7, 0, 0);
+                        } else {
+                            v0_8 = v3_4.obtainAttributes(v11_1, v0_7);
+                        }
+                        int v26;
+                        int v15_2 = v0_8;
+                        v12_1.h(v15_2.getChangingConfigurations());
+                        if (v9_5.getAttributeValue("http://schemas.android.com/apk/res/android", "autoMirrored") == null) {
+                            v26 = 0;
+                        } else {
+                            v26 = v15_2.getBoolean(5, 0);
+                        }
+                        v12_1.h(v15_2.getChangingConfigurations());
+                        int v21_0 = v12_1.e(v15_2, "viewportWidth", 7, 0);
+                        String v22_0 = v12_1.e(v15_2, "viewportHeight", 8, 0);
+                        if (v21_0 <= 0) {
+                            UnsupportedOperationException v1_1 = v15_2.getPositionDescription();
+                            ref.WeakReference v2_2 = new StringBuilder();
+                            v2_2.append(v1_1);
+                            v2_2.append("<VectorGraphic> tag requires viewportWidth > 0");
+                            throw new org.xmlpull.v1.XmlPullParserException(v2_2.toString());
+                        } else {
+                            if (v22_0 <= 0) {
+                                UnsupportedOperationException v1_4 = v15_2.getPositionDescription();
+                                ref.WeakReference v2_4 = new StringBuilder();
+                                v2_4.append(v1_4);
+                                v2_4.append("<VectorGraphic> tag requires viewportHeight > 0");
+                                throw new org.xmlpull.v1.XmlPullParserException(v2_4.toString());
+                            } else {
+                                int v19_0;
+                                int v17_0 = v15_2.getDimension(3, 0);
+                                v12_1.h(v15_2.getChangingConfigurations());
+                                int v18_0 = v15_2.getDimension(2, 0);
+                                v12_1.h(v15_2.getChangingConfigurations());
+                                if (!v15_2.hasValue(1)) {
+                                    v19_0 = ca0.a(0, 0, 0, 0, xi.u);
+                                } else {
+                                    java.util.ArrayList v0_27 = new android.util.TypedValue();
+                                    v15_2.getValue(1, v0_27);
+                                    if (v0_27.type != 2) {
+                                        java.util.ArrayList v0_35;
+                                        if (v9_5.getAttributeValue("http://schemas.android.com/apk/res/android", "tint") == null) {
+                                            v0_35 = 0;
+                                        } else {
+                                            java.util.ArrayList v0_32 = new android.util.TypedValue();
+                                            v15_2.getValue(1, v0_32);
+                                            int v14_4 = v0_32.type;
+                                            if (v14_4 == 2) {
+                                                ref.WeakReference v2_7 = new StringBuilder("Failed to resolve attribute at index 1: ");
+                                                v2_7.append(v0_32);
+                                                throw new UnsupportedOperationException(v2_7.toString());
+                                            } else {
+                                                if ((v14_4 < 28) || (v14_4 > 31)) {
+                                                    java.util.ArrayList v0_34 = v15_2.getResources();
+                                                    try {
+                                                        v0_35 = yi.a(v0_34, v0_34.getXml(v15_2.getResourceId(1, 0)), v2_0);
+                                                    } catch (java.util.ArrayList v0_36) {
+                                                        android.util.Log.e("CSLCompat", "Failed to inflate ColorStateList.", v0_36);
+                                                    }
+                                                } else {
+                                                    v0_35 = android.content.res.ColorStateList.valueOf(v0_32.data);
+                                                }
+                                            }
+                                        }
+                                        v12_1.h(v15_2.getChangingConfigurations());
+                                        if (v0_35 == null) {
+                                            v19_0 = ca0.a(0, 0, 0, 0, xi.u);
+                                        } else {
+                                            v19_0 = (((long) v0_35.getDefaultColor()) << 32);
+                                        }
+                                    } else {
+                                        v19_0 = ca0.a(0, 0, 0, 0, xi.u);
+                                    }
+                                }
+                                int v25;
+                                int v23_0 = v19_0;
+                                int v14_6 = v15_2.getInt(6, -1);
+                                v12_1.h(v15_2.getChangingConfigurations());
+                                if (v14_6 == -1) {
+                                    v25 = 5;
+                                } else {
+                                    if (v14_6 == 3) {
+                                        v25 = 3;
+                                    } else {
+                                        if (v14_6 == 5) {
+                                        } else {
+                                            if (v14_6 == 9) {
+                                                v25 = 9;
+                                            } else {
+                                                switch (v14_6) {
+                                                    case 14:
+                                                        v25 = 13;
+                                                    case 15:
+                                                        v25 = 14;
+                                                        break;
+                                                    case 16:
+                                                        v25 = 12;
+                                                        break;
+                                                    default:
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                                int v19_1 = ((v17_0 / v3_4.getDisplayMetrics().density) + 0);
+                                float v20 = ((v18_0 / v3_4.getDisplayMetrics().density) + 0);
+                                v15_2.recycle();
+                                int v13_9 = new q60(0, v19_1, v20, v21_0, v22_0, v23_0, v25, v26, 1);
+                                int v14_7 = 0;
+                                while ((v9_5.getEventType() != v6_0) && ((v9_5.getDepth() >= v6_0) || (v9_5.getEventType() != 3))) {
+                                    int v15_7;
+                                    String v22_1;
+                                    int v23_1;
+                                    java.util.ArrayList v40_0 = tw.e;
+                                    java.util.ArrayList v0_49 = ((android.content.res.XmlResourceParser) v12_1.c);
+                                    int v19_2 = v6_0;
+                                    int v6_2 = ((i2) v12_1.e);
+                                    dn1 v4_6 = v0_49.getEventType();
+                                    int v21_2 = v5_0;
+                                    if (v4_6 == 2) {
+                                        dn1 v4_7 = v0_49.getName();
+                                        if (v4_7 == null) {
+                                            v22_1 = v9_5;
+                                            v23_1 = v14_7;
+                                            v15_7 = v19_2;
+                                        } else {
+                                            bk v5_7 = v4_7.hashCode();
+                                            v22_1 = v9_5;
+                                            if (v5_7 == -1649314686) {
+                                                v23_1 = v14_7;
+                                                if (v4_7.equals("clip-path")) {
+                                                    int v10_12;
+                                                    java.util.ArrayList v0_53;
+                                                    java.util.ArrayList v0_52 = ca0.d;
+                                                    if (v2_0 != null) {
+                                                        v10_12 = 0;
+                                                        v0_53 = v2_0.obtainStyledAttributes(v11_1, v0_52, 0, 0);
+                                                    } else {
+                                                        v0_53 = v3_4.obtainAttributes(v11_1, v0_52);
+                                                        v10_12 = 0;
+                                                    }
+                                                    String v42_0;
+                                                    v12_1.h(v0_53.getChangingConfigurations());
+                                                    dn1 v4_9 = v0_53.getString(v10_12);
+                                                    v12_1.h(v0_53.getChangingConfigurations());
+                                                    if (v4_9 != null) {
+                                                        v42_0 = v4_9;
+                                                    } else {
+                                                        v42_0 = "";
+                                                    }
+                                                    v15_7 = 1;
+                                                    dn1 v4_10 = v0_53.getString(1);
+                                                    v12_1.h(v0_53.getChangingConfigurations());
+                                                    if (v4_10 != null) {
+                                                        v40_0 = i2.a(v6_2, v4_10);
+                                                    }
+                                                    int v50_0 = v40_0;
+                                                    v0_53.recycle();
+                                                    if (v13_9.k) {
+                                                        f80.b("ImageVector.Builder is single use, create a new instance to create a new ImageVector");
+                                                    }
+                                                    v13_9.i.add(new p60(v42_0, 0, 0, 0, 1065353216, 1065353216, 0, 0, v50_0, 512));
+                                                    v23_1++;
+                                                    v22_1.next();
+                                                    v6_0 = v15_7;
+                                                    v5_0 = v21_2;
+                                                    v9_5 = v22_1;
+                                                    v14_7 = v23_1;
+                                                }
+                                            } else {
+                                                v23_1 = v14_7;
+                                                if (v5_7 == 3433509) {
+                                                    if (v4_7.equals("path")) {
+                                                        dn1 v4_14;
+                                                        int v10_14;
+                                                        dn1 v4_13 = ca0.c;
+                                                        if (v2_0 != null) {
+                                                            v10_14 = 0;
+                                                            v4_14 = v2_0.obtainStyledAttributes(v11_1, v4_13, 0, 0);
+                                                        } else {
+                                                            v4_14 = v3_4.obtainAttributes(v11_1, v4_13);
+                                                            v10_14 = 0;
+                                                        }
+                                                        v12_1.h(v4_14.getChangingConfigurations());
+                                                        if (v0_49.getAttributeValue("http://schemas.android.com/apk/res/android", "pathData") == null) {
+                                                            kb.o("No path data available");
+                                                            return 0;
+                                                        } else {
+                                                            String v42_1;
+                                                            java.util.ArrayList v0_60 = v4_14.getString(v10_14);
+                                                            v12_1.h(v4_14.getChangingConfigurations());
+                                                            if (v0_60 != null) {
+                                                                v42_1 = v0_60;
+                                                            } else {
+                                                                v42_1 = "";
+                                                            }
+                                                            java.util.ArrayList v0_61 = v4_14.getString(2);
+                                                            v12_1.h(v4_14.getChangingConfigurations());
+                                                            if (v0_61 != null) {
+                                                                v40_0 = i2.a(v6_2, v0_61);
+                                                            }
+                                                            int v6_6;
+                                                            int v43_1 = v40_0;
+                                                            java.util.ArrayList v0_63 = v12_1.d(v4_14, v2_0, "fillColor", 1);
+                                                            float v46_1 = v12_1.e(v4_14, "fillAlpha", 12, 1065353216);
+                                                            if (ge1.h(((android.content.res.XmlResourceParser) v12_1.c), "strokeLineCap")) {
+                                                                v6_6 = v4_14.getInt(8, -1);
+                                                            } else {
+                                                                v6_6 = -1;
+                                                            }
+                                                            int v50_1;
+                                                            v12_1.h(v4_14.getChangingConfigurations());
+                                                            if (v6_6 == 0) {
+                                                                v50_1 = 0;
+                                                            } else {
+                                                                if (v6_6 == 1) {
+                                                                    v50_1 = 1;
+                                                                } else {
+                                                                    if (v6_6 != 2) {
+                                                                    } else {
+                                                                        v50_1 = 2;
+                                                                    }
+                                                                }
+                                                            }
+                                                            bk v5_19;
+                                                            if (ge1.h(((android.content.res.XmlResourceParser) v12_1.c), "strokeLineJoin")) {
+                                                                v5_19 = v4_14.getInt(9, -1);
+                                                            } else {
+                                                                v5_19 = -1;
+                                                            }
+                                                            boolean v51_1;
+                                                            v12_1.h(v4_14.getChangingConfigurations());
+                                                            if (v5_19 == null) {
+                                                                v51_1 = 0;
+                                                            } else {
+                                                                if (v5_19 == 1) {
+                                                                    v51_1 = 1;
+                                                                } else {
+                                                                    if (v5_19 != 2) {
+                                                                    } else {
+                                                                        v51_1 = 2;
+                                                                    }
+                                                                }
+                                                            }
+                                                            int v24;
+                                                            float v52 = v12_1.e(v4_14, "strokeMiterLimit", 10, 1082130432);
+                                                            bk v5_22 = v12_1.d(v4_14, v2_0, "strokeColor", 3);
+                                                            float v48_1 = v12_1.e(v4_14, "strokeAlpha", 11, 1065353216);
+                                                            float v49_1 = v12_1.e(v4_14, "strokeWidth", 4, 1065353216);
+                                                            float v54 = v12_1.e(v4_14, "trimPathEnd", 6, 1065353216);
+                                                            float v55 = v12_1.e(v4_14, "trimPathOffset", 7, 0);
+                                                            float v53 = v12_1.e(v4_14, "trimPathStart", 5, 0);
+                                                            if (ge1.h(((android.content.res.XmlResourceParser) v12_1.c), "fillType")) {
+                                                                v24 = v4_14.getInt(13, 0);
+                                                            } else {
+                                                                v24 = 0;
+                                                            }
+                                                            int v45_1;
+                                                            v12_1.h(v4_14.getChangingConfigurations());
+                                                            v4_14.recycle();
+                                                            dn1 v4_17 = ((android.graphics.Shader) v0_63.b);
+                                                            java.util.ArrayList v0_64 = v0_63.a;
+                                                            if (v4_17 == null) {
+                                                                if (v0_64 == null) {
+                                                                    v45_1 = 0;
+                                                                } else {
+                                                                    v45_1 = new pb1((((long) v0_64) << 32));
+                                                                }
+                                                            } else {
+                                                                v45_1 = new df(v4_17);
+                                                            }
+                                                            int v47_1;
+                                                            java.util.ArrayList v0_68 = ((android.graphics.Shader) v5_22.b);
+                                                            dn1 v4_20 = v5_22.a;
+                                                            if (v0_68 == null) {
+                                                                if (v4_20 == null) {
+                                                                    v47_1 = 0;
+                                                                } else {
+                                                                    v47_1 = new pb1((((long) v4_20) << 32));
+                                                                }
+                                                            } else {
+                                                                v47_1 = new df(v0_68);
+                                                            }
+                                                            int v44_1;
+                                                            if (v24 != 0) {
+                                                                v44_1 = 1;
+                                                            } else {
+                                                                v44_1 = 0;
+                                                            }
+                                                            if (v13_9.k) {
+                                                                f80.b("ImageVector.Builder is single use, create a new instance to create a new ImageVector");
+                                                            }
+                                                            java.util.ArrayList v0_73 = v13_9.i;
+                                                            ((p60) v0_73.get((v0_73.size() - 1))).j.add(new dn1(v42_1, v43_1, v44_1, v45_1, v46_1, v47_1, v48_1, v49_1, v50_1, v51_1, v52, v53, v54, v55));
+                                                        }
+                                                    }
+                                                } else {
+                                                    if ((v5_7 == 98629247) && (v4_7.equals("group"))) {
+                                                        java.util.ArrayList v0_80;
+                                                        java.util.ArrayList v0_79 = ca0.b;
+                                                        if (v2_0 != null) {
+                                                            v0_80 = v2_0.obtainStyledAttributes(v11_1, v0_79, 0, 0);
+                                                        } else {
+                                                            v0_80 = v3_4.obtainAttributes(v11_1, v0_79);
+                                                        }
+                                                        String v32_0;
+                                                        v12_1.h(v0_80.getChangingConfigurations());
+                                                        float v33_0 = v12_1.e(v0_80, "rotation", 5, 0);
+                                                        float v34_0 = v0_80.getFloat(v19_2, 0);
+                                                        v12_1.h(v0_80.getChangingConfigurations());
+                                                        float v35_0 = v0_80.getFloat(2, 0);
+                                                        v12_1.h(v0_80.getChangingConfigurations());
+                                                        float v36_0 = v12_1.e(v0_80, "scaleX", 3, 1065353216);
+                                                        float v37_0 = v12_1.e(v0_80, "scaleY", 4, 1065353216);
+                                                        float v38_0 = v12_1.e(v0_80, "translateX", 6, 0);
+                                                        float v39_0 = v12_1.e(v0_80, "translateY", 7, 0);
+                                                        dn1 v4_41 = v0_80.getString(0);
+                                                        v12_1.h(v0_80.getChangingConfigurations());
+                                                        if (v4_41 != null) {
+                                                            v32_0 = v4_41;
+                                                        } else {
+                                                            v32_0 = "";
+                                                        }
+                                                        v0_80.recycle();
+                                                        if (v13_9.k) {
+                                                            f80.b("ImageVector.Builder is single use, create a new instance to create a new ImageVector");
+                                                        }
+                                                        v13_9.i.add(new p60(v32_0, v33_0, v34_0, v35_0, v36_0, v37_0, v38_0, v39_0, v40_0, 512));
+                                                        java.util.ArrayList v0_85 = ((int[]) v12_1.d);
+                                                        if (v0_85 != null) {
+                                                            if (v12_1.b >= v0_85.length) {
+                                                                v0_85 = java.util.Arrays.copyOf(v0_85, (v0_85.length << 1));
+                                                                v12_1.d = v0_85;
+                                                            }
+                                                        } else {
+                                                            v0_85 = new int[4];
+                                                            v12_1.d = v0_85;
+                                                        }
+                                                        dn1 v4_47 = v12_1.b;
+                                                        v12_1.b = (v4_47 + 1);
+                                                        v0_85[v4_47] = v23_1;
+                                                        v15_7 = 1;
+                                                        v23_1 = 0;
+                                                    }
+                                                }
+                                            }
+                                            v15_7 = 1;
+                                        }
+                                    } else {
+                                        if ((v4_6 != 3) || (!"group".equals(v0_49.getName()))) {
+                                        } else {
+                                            int v14_11 = (v14_7 + 1);
+                                            int v10_18 = 0;
+                                            while (v10_18 < v14_11) {
+                                                java.util.ArrayList v0_91 = v13_9.i;
+                                                if (v13_9.k) {
+                                                    f80.b("ImageVector.Builder is single use, create a new instance to create a new ImageVector");
+                                                }
+                                                dn1 v4_55 = ((p60) v0_91.remove((v0_91.size() - 1)));
+                                                ((p60) v0_91.get((v0_91.size() - 1))).j.add(new zm1(v4_55.a, v4_55.b, v4_55.c, v4_55.d, v4_55.e, v4_55.f, v4_55.g, v4_55.h, v4_55.i, v4_55.j));
+                                                v10_18++;
+                                            }
+                                            java.util.ArrayList v0_89 = ((int[]) v12_1.d);
+                                            if (v0_89 != null) {
+                                                dn1 v4_48 = v12_1.b;
+                                                if (v4_48 != null) {
+                                                    dn1 v4_49 = (v4_48 - 1);
+                                                    v12_1.b = v4_49;
+                                                    v22_1 = v9_5;
+                                                    v23_1 = v0_89[v4_49];
+                                                }
+                                            }
+                                            v22_1 = v9_5;
+                                            v15_7 = v19_2;
+                                        }
+                                    }
+                                }
+                                v9_3 = new s60(v13_9.b(), (v5_0 | v12_1.a));
+                                v7_2.a.put(v8_1, new ref.WeakReference(v9_3));
+                            }
+                        }
+                    }
+                }
+                java.util.ArrayList v0_47 = ge1.j(v9_3.a, p57);
+                p57.p(0);
+                return v0_47;
+            }
+        }
+    }

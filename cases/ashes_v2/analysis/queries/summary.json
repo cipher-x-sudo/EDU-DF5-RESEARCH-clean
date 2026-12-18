@@ -1,0 +1,93 @@
+{
+  "queries_file": "cases/ashes_v1/queries.json",
+  "diff_file": "diffs/ashes_v1__ashes_v2.json",
+  "results": [
+    {
+      "id": "androidx.work.WorkName",
+      "fixed": {
+        "ok": true,
+        "rows": 0,
+        "fields": 0,
+        "error": null,
+        "notes": [],
+        "sql": "SELECT \"name\", \"work_spec_id\" FROM \"WorkName\"",
+        "db": "androidx.work.workdb",
+        "seconds": 0.016359200002625585
+      },
+      "adaptive": {
+        "ok": true,
+        "rows": 0,
+        "fields": 0,
+        "error": null,
+        "notes": [],
+        "sql": "SELECT \"name\", \"work_spec_id\" FROM \"WorkName\"",
+        "db": "androidx.work.workdb",
+        "seconds": 0.029360600005020387
+      }
+    },
+    {
+      "id": "androidx.work.WorkSpec",
+      "fixed": {
+        "ok": true,
+        "rows": 0,
+        "fields": 0,
+        "error": null,
+        "notes": [],
+        "sql": "SELECT \"id\", \"state\", \"worker_class_name\", \"input_merger_class_name\", \"input\", \"output\", \"initial_delay\", \"interval_duration\", \"flex_duration\", \"run_attempt_count\", \"backoff_policy\", \"backoff_delay_duration\", \"last_enqueue_time\", \"minimum_retention_duration\", \"schedule_requested_at\", \"run_in_foreground\", \"out_of_quota_policy\", \"period_count\", \"generation\", \"next_schedule_time_override\", \"next_schedule_time_override_generation\", \"stop_reason\", \"trace_tag\", \"required_network_type\", \"required_network_request\", \"requires_charging\", \"requires_device_idle\", \"requires_battery_not_low\", \"requires_storage_not_low\", \"trigger_content_update_delay\", \"trigger_max_content_delay\", \"content_uri_triggers\" FROM \"WorkSpec\"",
+        "db": "androidx.work.workdb",
+        "seconds": 0.014692700002342463
+      },
+      "adaptive": {
+        "ok": true,
+        "rows": 0,
+        "fields": 0,
+        "error": null,
+        "notes": [],
+        "sql": "SELECT \"id\", \"state\", \"worker_class_name\", \"input_merger_class_name\", \"input\", \"output\", \"initial_delay\", \"interval_duration\", \"flex_duration\", \"run_attempt_count\", \"backoff_policy\", \"backoff_delay_duration\", \"last_enqueue_time\", \"minimum_retention_duration\", \"schedule_requested_at\", \"run_in_foreground\", \"out_of_quota_policy\", \"period_count\", \"generation\", \"next_schedule_time_override\", \"next_schedule_time_override_generation\", \"stop_reason\", \"trace_tag\", \"required_network_type\", \"required_network_request\", \"requires_charging\", \"requires_device_idle\", \"requires_battery_not_low\", \"requires_storage_not_low\", \"trigger_content_update_delay\", \"trigger_max_content_delay\", \"content_uri_triggers\" FROM \"WorkSpec\"",
+        "db": "androidx.work.workdb",
+        "seconds": 0.02961949999735225
+      }
+    },
+    {
+      "id": "androidx.work.room_master_table",
+      "fixed": {
+        "ok": true,
+        "rows": 1,
+        "fields": 2,
+        "error": null,
+        "notes": [],
+        "sql": "SELECT \"id\", \"identity_hash\" FROM \"room_master_table\"",
+        "db": "androidx.work.workdb",
+        "seconds": 0.01390720000199508
+      },
+      "adaptive": {
+        "ok": true,
+        "rows": 1,
+        "fields": 2,
+        "error": null,
+        "notes": [],
+        "sql": "SELECT \"id\", \"identity_hash\" FROM \"room_master_table\"",
+        "db": "androidx.work.workdb",
+        "seconds": 0.02828149999550078
+      }
+    }
+  ],
+  "totals": {
+    "fixed": {
+      "queries": 3,
+      "succeeded": 3,
+      "success_rate": 100.0,
+      "rows": 1,
+      "fields": 2,
+      "seconds": 0.045
+    },
+    "adaptive": {
+      "queries": 3,
+      "succeeded": 3,
+      "success_rate": 100.0,
+      "rows": 1,
+      "fields": 2,
+      "seconds": 0.0873
+    }
+  }
+}

@@ -1,0 +1,28 @@
+// Ldy1;->c0()V
+
+    public static void c0()
+    {
+        if (!dy1.t) {
+            dy1.t = 1;
+            try {
+                reflect.Constructor v2_2 = Class.forName("android.graphics.FontFamily");
+                String v3_1 = v2_2.getConstructor(0);
+                reflect.Constructor v4_1 = v2_2.getMethod("addFontWeightStyle", new Class[] {String, Integer.TYPE, Boolean.TYPE}));
+                reflect.Constructor v0_5 = android.graphics.Typeface.getMethod("createFromFamiliesWithDefault", new Class[] {reflect.Array.newInstance(v2_2, 1).getClass()}));
+                reflect.Constructor v1_1 = v3_1;
+            } catch (reflect.Constructor v0_6) {
+                android.util.Log.e("TypefaceCompatApi21Impl", v0_6.getClass().getName(), v0_6);
+                v0_5 = v1_1;
+                v2_2 = v0_5;
+                v4_1 = v2_2;
+            } catch (reflect.Constructor v0_6) {
+            }
+            dy1.q = v1_1;
+            dy1.p = v2_2;
+            dy1.r = v4_1;
+            dy1.s = v0_5;
+            return;
+        } else {
+            return;
+        }
+    }

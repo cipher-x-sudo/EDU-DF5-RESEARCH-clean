@@ -1,0 +1,22 @@
+// Lq20;->q(Landroid/content/Context; Landroid/content/res/Resources; I Ljava/lang/String; I)Landroid/graphics/Typeface;
+
+    public android.graphics.Typeface q(android.content.Context p1, android.content.res.Resources p2, int p3, String p4, int p5)
+    {
+        this = t20.A(p1);
+        android.graphics.Typeface v1_1 = 0;
+        if (this != null) {
+            try {
+                if (t20.h(this, p2, p3)) {
+                    v1_1 = android.graphics.Typeface.createFromFile(this.getPath());
+                }
+            } catch (RuntimeException) {
+            } catch (android.graphics.Typeface v1_2) {
+                this.delete();
+                throw v1_2;
+            }
+            this.delete();
+            return v1_1;
+        } else {
+            return 0;
+        }
+    }

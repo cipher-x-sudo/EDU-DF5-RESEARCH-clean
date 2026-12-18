@@ -1,0 +1,17 @@
+// Lm0/f;->x(Lu5/c; I La2/m;)I
+
+    public final int x(u5.c p2, int p3, a2.m p4)
+    {
+        int v2_1 = this.w(p2, this.j, p3, p4);
+        if (v2_1 != p3) {
+            int v4_3 = p4.e;
+            v5.j.c(v4_3, "null cannot be cast to non-null type kotlin.Array<kotlin.Any?>");
+            int v4_4 = ((Object[]) v4_3);
+            java.util.Arrays.fill(v4_4, v2_1, p3, 0);
+            this.j = v4_4;
+            this.k = (this.k - (p3 - v2_1));
+            return v2_1;
+        } else {
+            return p3;
+        }
+    }

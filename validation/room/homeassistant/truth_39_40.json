@@ -1,0 +1,16 @@
+{
+ "app": "homeassistant",
+ "old": 39,
+ "new": 40,
+ "db": "HomeAssistantDB.db",
+ "changes": [
+  {
+   "kind": "column_added",
+   "table": "entity_state_complications",
+   "column": "show_title",
+   "new_type": "INTEGER",
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/AppDatabase.kt:102 AutoMigration(from = 39, to = 40) (no spec); field present only in 40.json"
+  }
+ ],
+ "index_changes": []
+}

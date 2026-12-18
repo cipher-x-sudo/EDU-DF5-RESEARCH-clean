@@ -1,0 +1,170 @@
+{
+ "app": "homeassistant",
+ "old": 36,
+ "new": 37,
+ "db": "HomeAssistantDB.db",
+ "changes": [
+  {
+   "kind": "table_renamed",
+   "table": "Authentication_List",
+   "new_table": "authentication_list",
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt:519-522 @RenameTable(fromTableName = \"Authentication_List\", toTableName = \"authentication_list\"); common/src/main/kotlin/io/homeassistant/companion/android/database/AppDatabase.kt:100 AutoMigration(36,37,spec=Migration36to37)"
+  },
+  {
+   "kind": "table_renamed",
+   "table": "entityStateComplications",
+   "new_table": "entity_state_complications",
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt:523-526 @RenameTable"
+  },
+  {
+   "kind": "table_renamed",
+   "table": "mediaplayctrls_widgets",
+   "new_table": "media_player_controls_widgets",
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt:527-530 @RenameTable"
+  },
+  {
+   "kind": "column_renamed",
+   "table": "Authentication_List",
+   "column": "Username",
+   "new_column": "username",
+   "old_type": "TEXT",
+   "new_type": "TEXT",
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt Migration36to37 @RenameColumn :442-446",
+   "new_table": "authentication_list"
+  },
+  {
+   "kind": "column_renamed",
+   "table": "Authentication_List",
+   "column": "Password",
+   "new_column": "password",
+   "old_type": "TEXT",
+   "new_type": "TEXT",
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt Migration36to37 @RenameColumn :447-451",
+   "new_table": "authentication_list"
+  },
+  {
+   "kind": "column_renamed",
+   "table": "qs_tiles",
+   "column": "tileId",
+   "new_column": "tile_id",
+   "old_type": "TEXT",
+   "new_type": "TEXT",
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt Migration36to37 @RenameColumn :452-456"
+  },
+  {
+   "kind": "column_renamed",
+   "table": "qs_tiles",
+   "column": "entityId",
+   "new_column": "entity_id",
+   "old_type": "TEXT",
+   "new_type": "TEXT",
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt Migration36to37 @RenameColumn :457-461"
+  },
+  {
+   "kind": "column_renamed",
+   "table": "qs_tiles",
+   "column": "shouldVibrate",
+   "new_column": "should_vibrate",
+   "old_type": "INTEGER",
+   "new_type": "INTEGER",
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt Migration36to37 @RenameColumn :462-466"
+  },
+  {
+   "kind": "column_renamed",
+   "table": "qs_tiles",
+   "column": "authRequired",
+   "new_column": "auth_required",
+   "old_type": "INTEGER",
+   "new_type": "INTEGER",
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt Migration36to37 @RenameColumn :467-471"
+  },
+  {
+   "kind": "column_renamed",
+   "table": "settings",
+   "column": "websocketSetting",
+   "new_column": "websocket_setting",
+   "old_type": "TEXT",
+   "new_type": "TEXT",
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt Migration36to37 @RenameColumn :472-476"
+  },
+  {
+   "kind": "column_renamed",
+   "table": "settings",
+   "column": "sensorUpdateFrequency",
+   "new_column": "sensor_update_frequency",
+   "old_type": "TEXT",
+   "new_type": "TEXT",
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt Migration36to37 @RenameColumn :477-481"
+  },
+  {
+   "kind": "column_renamed",
+   "table": "camera_widgets",
+   "column": "entityId",
+   "new_column": "entity_id",
+   "old_type": "TEXT",
+   "new_type": "TEXT",
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt Migration36to37 @RenameColumn :482-486"
+  },
+  {
+   "kind": "column_renamed",
+   "table": "entityStateComplications",
+   "column": "entityId",
+   "new_column": "entity_id",
+   "old_type": "TEXT",
+   "new_type": "TEXT",
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt Migration36to37 @RenameColumn :487-491",
+   "new_table": "entity_state_complications"
+  },
+  {
+   "kind": "column_renamed",
+   "table": "mediaplayctrls_widgets",
+   "column": "entityId",
+   "new_column": "entity_id",
+   "old_type": "TEXT",
+   "new_type": "TEXT",
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt Migration36to37 @RenameColumn :492-496",
+   "new_table": "media_player_controls_widgets"
+  },
+  {
+   "kind": "column_renamed",
+   "table": "mediaplayctrls_widgets",
+   "column": "showSkip",
+   "new_column": "show_skip",
+   "old_type": "INTEGER",
+   "new_type": "INTEGER",
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt Migration36to37 @RenameColumn :497-501",
+   "new_table": "media_player_controls_widgets"
+  },
+  {
+   "kind": "column_renamed",
+   "table": "mediaplayctrls_widgets",
+   "column": "showSeek",
+   "new_column": "show_seek",
+   "old_type": "INTEGER",
+   "new_type": "INTEGER",
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt Migration36to37 @RenameColumn :502-506",
+   "new_table": "media_player_controls_widgets"
+  },
+  {
+   "kind": "column_renamed",
+   "table": "mediaplayctrls_widgets",
+   "column": "showVolume",
+   "new_column": "show_volume",
+   "old_type": "INTEGER",
+   "new_type": "INTEGER",
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt Migration36to37 @RenameColumn :507-511",
+   "new_table": "media_player_controls_widgets"
+  },
+  {
+   "kind": "column_renamed",
+   "table": "mediaplayctrls_widgets",
+   "column": "showSource",
+   "new_column": "show_source",
+   "old_type": "INTEGER",
+   "new_type": "INTEGER",
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt Migration36to37 @RenameColumn :512-516",
+   "new_table": "media_player_controls_widgets"
+  }
+ ],
+ "index_changes": []
+}

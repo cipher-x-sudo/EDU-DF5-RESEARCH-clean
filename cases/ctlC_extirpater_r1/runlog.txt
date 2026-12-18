@@ -1,0 +1,10 @@
+2026-12-18T09:31:01.420171+00:00  examiner: emptied test folder before push (10 file(s) left by earlier runs removed with rm)
+2026-12-18T09:31:01.530896+00:00  start run ctlC_extirpater_r1: action=fm package=us.spotco.extirpater (1 pkg records, 1.6)
+2026-12-18T09:31:01.534402+00:00  examiner: pushed test files (dfx testfiles --real)
+2026-12-18T09:31:02.535715+00:00  rawscan pre done
+2026-12-18T09:31:42.610275+00:00  examiner: Fossify File Manager 1.6.5: Documents > DF_Test > long-press > Select all (10) > Delete > 'Are you sure you want to delete 10 items?' > Yes
+2026-12-18T09:31:42.676409+00:00  files left in test folder: 0
+2026-12-18T09:31:43.760335+00:00  rawscan post done
+2026-12-18T09:31:43.954610+00:00  thumbnail files created since push: 0
+2026-12-18T09:31:46.785435+00:00  acquired (dfx acquire --sdcard Documents/DF_Test Documents/.thumbnails DCIM/.thumbnails Android/.thumbnails)
+2026-12-18T09:31:47.841057+00:00  traces, sources, schema done

@@ -1,0 +1,20 @@
+// Luw1;-><clinit>()V
+
+    static uw1()
+    {
+        if (android.os.Build$VERSION.SDK_INT < 29) {
+            try {
+                android.os.Trace.getField("TRACE_TAG_APP").getLong(0);
+                String v2_0 = Long.TYPE;
+                android.os.Trace.getMethod("isTagEnabled", new Class[] {v2_0}));
+                Class v4 = Integer.TYPE;
+                android.os.Trace.getMethod("asyncTraceBegin", new Class[] {v2_0, String, v4}));
+                android.os.Trace.getMethod("asyncTraceEnd", new Class[] {v2_0, String, v4}));
+                android.os.Trace.getMethod("traceCounter", new Class[] {v2_0, String, v4}));
+                return;
+            } catch (Exception v0_1) {
+                android.util.Log.i("TraceCompat", "Unable to initialize via reflection.", v0_1);
+            }
+        }
+        return;
+    }

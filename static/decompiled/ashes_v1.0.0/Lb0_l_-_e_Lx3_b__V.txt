@@ -1,0 +1,97 @@
+// Lb0/l;->e(Lx3/b;)V
+
+    public void e(x3.b p9)
+    {
+        Throwable v0_3 = p9.n("SELECT 1 FROM sqlite_master WHERE type = \'table\' AND name=\'room_master_table\'");
+        try {
+            if ((!v0_3.moveToFirst()) || (v0_3.getInt(0) == 0)) {
+                java.util.Iterator v1_5 = 0;
+            } else {
+                v1_5 = 1;
+            }
+        } catch (IllegalStateException v9_6) {
+            try {
+                throw v9_6;
+            } catch (java.util.Iterator v1_0) {
+                a.a.j(v0_3, v9_6);
+                throw v1_0;
+            }
+        }
+        v0_3.close();
+        if (v1_5 == null) {
+            java.util.Iterator v1_6 = l4.l.b(p9);
+            if (!v1_6.a) {
+                Throwable v0_5 = new StringBuilder("Pre-packaged database has an invalid schema: ");
+                v0_5.append(((String) v1_6.b));
+                throw new IllegalStateException(v0_5.toString());
+            } else {
+                p9.g("CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)");
+                p9.g("INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, \'86254750241babac4b8d52996a675549\')");
+            }
+        } else {
+            java.util.Iterator v1_14 = p9.o(new j3.p("SELECT identity_hash FROM room_master_table WHERE id = 42 LIMIT 1"));
+            try {
+                StringBuilder v3_4;
+                if (!v1_14.moveToFirst()) {
+                    v3_4 = 0;
+                } else {
+                    v3_4 = v1_14.getString(0);
+                }
+            } catch (IllegalStateException v9_3) {
+                try {
+                    throw v9_3;
+                } catch (Throwable v0_7) {
+                    a.a.j(v1_14, v9_3);
+                    throw v0_7;
+                }
+            }
+            v1_14.close();
+            if ((!"86254750241babac4b8d52996a675549".equals(v3_4)) && (!"1cbd3130fa23b59692c061c594c16cc0".equals(v3_4))) {
+                Throwable v0_9 = new StringBuilder("Room cannot verify the data integrity. Looks like you\'ve changed schema but forgot to update the version number. You can simply fix this by increasing the version number. Expected identity hash: 86254750241babac4b8d52996a675549, found: ");
+                v0_9.append(v3_4);
+                throw new IllegalStateException(v0_9.toString());
+            }
+        }
+        java.util.Iterator v1_21 = ((l4.l) this.c);
+        v1_21.a.a = p9;
+        p9.g("PRAGMA foreign_keys = ON");
+        StringBuilder v3_9 = v1_21.a.d;
+        v3_9.getClass();
+        try {
+            if (!v3_9.g) {
+                p9.g("PRAGMA temp_store = MEMORY;");
+                p9.g("PRAGMA recursive_triggers=\'ON\';");
+                p9.g("CREATE TEMP TABLE room_table_modification_log (table_id INTEGER PRIMARY KEY, invalidated INTEGER NOT NULL DEFAULT 0)");
+                v3_9.d(p9);
+                v3_9.h = p9.c("UPDATE room_table_modification_log SET invalidated = 0 WHERE invalidated = 1");
+                v3_9.g = 1;
+            } else {
+                android.util.Log.e("ROOM", "Invalidation tracker is initialized twice :/.");
+            }
+        } catch (IllegalStateException v9_7) {
+            throw v9_7;
+        }
+        java.util.Iterator v1_2 = v1_21.a.f;
+        if (v1_2 != null) {
+            java.util.Iterator v1_3 = v1_2.iterator();
+            while (v1_3.hasNext()) {
+                String v2_3 = ((d4.a) v1_3.next());
+                v2_3.getClass();
+                p9.a();
+                try {
+                    StringBuilder v3_2 = new StringBuilder("DELETE FROM workspec WHERE state IN (2, 3, 5) AND (last_enqueue_time + minimum_retention_duration) < ");
+                    v2_3.a.getClass();
+                    v3_2.append((System.currentTimeMillis() - d4.r.a));
+                    v3_2.append(" AND (SELECT COUNT(*)=0 FROM dependency WHERE     prerequisite_id=id AND     work_spec_id NOT IN         (SELECT id FROM workspec WHERE state IN (2, 3, 5)))");
+                    p9.g(v3_2.toString());
+                    p9.p();
+                    p9.f();
+                } catch (Throwable v0_1) {
+                    p9.f();
+                    throw v0_1;
+                }
+            }
+        }
+        this.b = 0;
+        return;
+    }

@@ -1,0 +1,19 @@
+// Lcom/viruchith/shredder/MainActivity;-><init>()V
+
+    public MainActivity()
+    {
+        this.x = new ur1(15, new m50(this));
+        this.y = new pj0(this, 1);
+        this.B = 1;
+        ((bc0) this.j.c).J("android:support:lifecycle", new kn(this, 1));
+        this.i(new l50(this, 0));
+        this.s.add(new l50(this, 1));
+        ln v0_10 = new ln(this, 1);
+        java.util.concurrent.CopyOnWriteArraySet v4_1 = this.g;
+        v4_1.getClass();
+        if (v4_1.b != null) {
+            v0_10.a();
+        }
+        v4_1.a.add(v0_10);
+        return;
+    }

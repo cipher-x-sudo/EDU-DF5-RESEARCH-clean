@@ -1,0 +1,11 @@
+// Lcom/viruchith/shredder/MainActivity;->onCreateView(Ljava/lang/String; Landroid/content/Context; Landroid/util/AttributeSet;)Landroid/view/View;
+
+    public final android.view.View onCreateView(String p3, android.content.Context p4, android.util.AttributeSet p5)
+    {
+        o50 v0_6 = ((o50) ((m50) this.x.g).y.f.onCreateView(0, p3, p4, p5));
+        if (v0_6 != null) {
+            return v0_6;
+        } else {
+            return super.onCreateView(p3, p4, p5);
+        }
+    }

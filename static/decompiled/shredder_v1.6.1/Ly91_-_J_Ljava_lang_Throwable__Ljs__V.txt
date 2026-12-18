@@ -1,0 +1,37 @@
+// Ly91;->J(Ljava/lang/Throwable; Ljs;)V
+
+    public final void J(Throwable p5, js p6)
+    {
+        if ((!((Boolean) y91.A.get()).booleanValue()) || ((p5 instanceof ir))) {
+            try {
+                android.util.Log.e("ComposeInternal", "Error was captured in composition.", p5);
+                t91 v0_2 = this.s;
+            } catch (Throwable v4_3) {
+                throw v4_3;
+            }
+            if (v0_2 != null) {
+                throw ((Throwable) v0_2.f);
+            } else {
+                this.s = new t91(p5, 0);
+                throw p5;
+            }
+        } else {
+            try {
+                android.util.Log.e("ComposeInternal", "Error was captured in composition while live edit was enabled.", p5);
+                this.j.clear();
+                this.i.g();
+                this.h = new ww0();
+                this.k.clear();
+                this.l.a();
+                this.n.a();
+                this.s = new t91(p5, 0);
+            } catch (Throwable v4_4) {
+                throw v4_4;
+            }
+            if (p6 != null) {
+                this.L(p6);
+            }
+            this.y();
+            return;
+        }
+    }

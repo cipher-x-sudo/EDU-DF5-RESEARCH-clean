@@ -1,0 +1,49 @@
+// Lu90;->h()V
+
+    public final void h()
+    {
+        a90 v3 = this.c;
+        if (n90.H(3)) {
+            boolean v1_10 = new StringBuilder("movefrom ATTACHED: ");
+            v1_10.append(v3);
+            android.util.Log.d("FragmentManager", v1_10.toString());
+        }
+        v3.e = -1;
+        v3.G = 0;
+        v3.y();
+        if (!v3.G) {
+            gl.e(v3, " did not call through to super.onDetach()");
+            return;
+        } else {
+            xf0 v5_1 = v3.x;
+            if (!v5_1.G) {
+                v5_1.k();
+                v3.x = new n90();
+            }
+            this.a.r(0);
+            v3.e = -1;
+            v3.w = 0;
+            v3.y = 0;
+            v3.v = 0;
+            if ((v3.p) && (!v3.s())) {
+                if (n90.H(3)) {
+                    boolean v7_7 = new StringBuilder;
+                    v7_7("initState called for fragment: ");
+                    v7_7.append(v3);
+                    android.util.Log.d("FragmentManager", v7_7.toString());
+                }
+                v3.p();
+            } else {
+                boolean v7_5;
+                boolean v7_4 = ((q90) this.b.h);
+                if ((!v7_4.b.containsKey(v3.i)) || (!v7_4.e)) {
+                    v7_5 = 1;
+                } else {
+                    v7_5 = v7_4.f;
+                }
+                if (v7_5) {
+                }
+            }
+            return;
+        }
+    }

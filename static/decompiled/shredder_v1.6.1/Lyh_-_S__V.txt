@@ -1,0 +1,219 @@
+// Lyh;->S()V
+
+    public final void S()
+    {
+        if (!this.X.k) {
+            if (this.k() != null) {
+                NullPointerException v1_10 = this.X;
+                v1_10.k = 1;
+                v1_10.l = 1;
+                android.hardware.fingerprint.FingerprintManager$CryptoObject v5_0 = 0;
+                if (!this.M()) {
+                    ii v9_7;
+                    NullPointerException v1_8 = th.d(this.G().getApplicationContext());
+                    t50 v7_20 = this.X;
+                    pf v8_11 = v7_20.d;
+                    if (v8_11 == null) {
+                        v9_7 = 0;
+                    } else {
+                        v9_7 = v8_11.a;
+                    }
+                    pf v8_12;
+                    if (v8_11 == null) {
+                        v8_12 = 0;
+                    } else {
+                        v8_12 = v8_11.b;
+                    }
+                    v7_20.getClass();
+                    if (v9_7 != null) {
+                        th.g(v1_8, v9_7);
+                    }
+                    if (v8_12 != null) {
+                        th.f(v1_8, v8_12);
+                    }
+                    t50 v7_23 = this.X;
+                    pf v8_13 = v7_23.i;
+                    if (v8_13 == null) {
+                        if (v7_23.d != null) {
+                            v5_0 = "";
+                        }
+                    } else {
+                        v5_0 = v8_13;
+                    }
+                    if (!android.text.TextUtils.isEmpty(v5_0)) {
+                        t50 v7_27 = this.X.b;
+                        if (v7_27 == null) {
+                            v7_27 = new wh(1);
+                        }
+                        pf v8_14 = this.X;
+                        ii v9_8 = v8_14.h;
+                        if (v9_8 == null) {
+                            v9_8 = new ji(v8_14);
+                            v8_14.h = v9_8;
+                        }
+                        th.e(v1_8, v5_0, v7_27, v9_8);
+                    }
+                    android.hardware.fingerprint.FingerprintManager$CryptoObject v5_5 = android.os.Build$VERSION.SDK_INT;
+                    if (v5_5 >= 29) {
+                        uh.a(v1_8, 1);
+                    }
+                    pf v8_17 = this.X.c();
+                    if (v5_5 < 30) {
+                        if (v5_5 >= 29) {
+                            uh.b(v1_8, f6.B(v8_17));
+                        }
+                    } else {
+                        vh.a(v1_8, v8_17);
+                    }
+                    NullPointerException v1_11 = th.c(v1_8);
+                    android.hardware.fingerprint.FingerprintManager$CryptoObject v5_7 = this.k();
+                    android.os.CancellationSignal v6_14 = oh0.H(this.X.e);
+                    t50 v7_30 = this.X;
+                    pf v8_18 = v7_30.g;
+                    if (v8_18 == null) {
+                        v8_18 = new xf0(6, 0);
+                        v7_30.g = v8_18;
+                    }
+                    String v3_8 = ((android.os.CancellationSignal) v8_18.f);
+                    if (v3_8 == null) {
+                        v3_8 = kl.b();
+                        v8_18.f = v3_8;
+                    }
+                    t50 v7_32 = new wh(0);
+                    android.hardware.biometrics.BiometricPrompt$AuthenticationCallback v4_8 = this.X;
+                    pf v8_0 = v4_8.f;
+                    if (v8_0 == null) {
+                        v8_0 = new pf(new ii(v4_8));
+                        v4_8.f = v8_0;
+                    }
+                    android.hardware.biometrics.BiometricPrompt$AuthenticationCallback v4_0 = v8_0.a;
+                    if (v4_0 == null) {
+                        v4_0 = mf.a(v8_0.c);
+                        v8_0.a = v4_0;
+                    }
+                    if (v6_14 != null) {
+                        th.a(v1_11, v6_14, v3_8, v7_32, v4_0);
+                    } else {
+                        try {
+                            th.b(v1_11, v3_8, v7_32, v4_0);
+                        } catch (NullPointerException v1_1) {
+                            android.util.Log.e("BiometricFragment", "Got NPE while authenticating with biometric prompt.", v1_1);
+                            if (v5_7 == null) {
+                                String v0_1 = "";
+                            } else {
+                                v0_1 = v5_7.getString(2131623978);
+                            }
+                            this.O(1, v0_1);
+                        }
+                    }
+                } else {
+                    t50 v7_2;
+                    NullPointerException v1_4 = this.G().getApplicationContext();
+                    t50 v7_0 = u50.c(v1_4);
+                    if ((v7_0 == null) || (!u50.e(v7_0))) {
+                        v7_2 = 12;
+                    } else {
+                        t50 v7_3 = u50.c(v1_4);
+                        if ((v7_3 == null) || (!u50.d(v7_3))) {
+                            v7_2 = 11;
+                        } else {
+                            v7_2 = 0;
+                        }
+                    }
+                    if (v7_2 == null) {
+                        if (this.q()) {
+                            this.X.u = 1;
+                            t50 v7_7 = android.os.Build.MODEL;
+                            if ((android.os.Build$VERSION.SDK_INT != 28) || (v7_7 == null)) {
+                                this.W.postDelayed(new qh(this, 1), 500);
+                                t50 v7_10 = new s50();
+                                pf v8_6 = this.m();
+                                v7_10.j0 = 0;
+                                v7_10.k0 = 1;
+                                int v10_2 = new mg(v8_6);
+                                v10_2.o = 1;
+                                v10_2.e(0, v7_10, "androidx.biometric.FingerprintDialogFragment");
+                                v10_2.d(0);
+                            } else {
+                                pf v8_3 = v1_4.getResources().getStringArray(2130903044);
+                                int v10_0 = 0;
+                                while (v10_0 < v8_3.length) {
+                                    if (!v7_7.startsWith(v8_3[v10_0])) {
+                                        v10_0++;
+                                    }
+                                }
+                            }
+                            t50 v7_11 = this.X;
+                            v7_11.j = 0;
+                            t50 v7_12 = v7_11.e;
+                            if (v7_12 != null) {
+                                pf v8_7 = v7_12.b;
+                                if (v8_7 == null) {
+                                    pf v8_8 = v7_12.a;
+                                    if (v8_8 == null) {
+                                        pf v8_9 = v7_12.c;
+                                        if (v8_9 == null) {
+                                            if ((android.os.Build$VERSION.SDK_INT >= 30) && (v7_12.d != null)) {
+                                                android.util.Log.e("CryptoObjectUtils", "Identity credential is not supported by FingerprintManager.");
+                                            }
+                                        } else {
+                                            v5_0 = new le(v8_9);
+                                        }
+                                    } else {
+                                        v5_0 = new le(v8_8);
+                                    }
+                                } else {
+                                    v5_0 = new le(v8_7);
+                                }
+                            }
+                            android.os.CancellationSignal v6_3 = this.X;
+                            t50 v7_14 = v6_3.g;
+                            if (v7_14 == null) {
+                                v7_14 = new xf0(6, 0);
+                                v6_3.g = v7_14;
+                            }
+                            String v3_3 = ((jl) v7_14.g);
+                            if (v3_3 == null) {
+                                v3_3 = new jl();
+                                v7_14.g = v3_3;
+                            }
+                            android.hardware.biometrics.BiometricPrompt$AuthenticationCallback v4_3 = this.X;
+                            android.os.CancellationSignal v6_4 = v4_3.f;
+                            if (v6_4 == null) {
+                                v6_4 = new pf(new ii(v4_3));
+                                v4_3.f = v6_4;
+                            }
+                            android.hardware.biometrics.BiometricPrompt$AuthenticationCallback v4_4 = v6_4.b;
+                            if (v4_4 == null) {
+                                v4_4 = new hk1(v6_4, 7);
+                                v6_4.b = v4_4;
+                            }
+                            try {
+                            } catch (String v3_6) {
+                                android.util.Log.e("BiometricFragment", "Got NPE while authenticating with fingerprint.", v3_6);
+                                this.O(1, t20.v(v1_4, 1));
+                            }
+                            if (((android.os.CancellationSignal) v3_3.f) == null) {
+                                android.os.CancellationSignal v6_9 = new android.os.CancellationSignal();
+                                v3_3.f = v6_9;
+                                if (v3_3.e) {
+                                    v6_9.cancel();
+                                }
+                            }
+                            android.os.CancellationSignal v6_11 = ((android.os.CancellationSignal) v3_3.f);
+                            String v3_5 = u50.c(v1_4);
+                            if (v3_5 != null) {
+                                u50.a(v3_5, u50.g(v5_0), v6_11, new t50(v4_4));
+                            }
+                        }
+                    } else {
+                        this.O(v7_2, t20.v(v1_4, v7_2));
+                    }
+                }
+            } else {
+                android.util.Log.w("BiometricFragment", "Not showing biometric prompt. Context is null.");
+                return;
+            }
+        }
+        return;
+    }

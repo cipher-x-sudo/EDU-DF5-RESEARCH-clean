@@ -1,0 +1,71 @@
+// Lg60;->e()V
+
+    public final void e()
+    {
+        String v6_1 = this.c;
+        if (!v6_1.r) {
+            if (z50.H(3)) {
+                String v0_13 = new StringBuilder("moveto CREATE_VIEW: ");
+                v0_13.append(v6_1);
+                android.util.Log.d("FragmentManager", v0_13.toString());
+            }
+            String v0_3;
+            String v0_2 = v6_1.g;
+            IllegalArgumentException v1_1 = 0;
+            if (v0_2 == null) {
+                v0_3 = 0;
+            } else {
+                v0_3 = v0_2.getBundle("savedInstanceState");
+            }
+            String v2_1 = v6_1.y(v0_3);
+            StringBuilder v3_0 = v6_1.I;
+            if (v3_0 == null) {
+                StringBuilder v3_1 = v6_1.B;
+                if (v3_1 != null) {
+                    if (v3_1 == -1) {
+                        IllegalArgumentException v1_4 = new StringBuilder("Cannot create fragment ");
+                        v1_4.append(v6_1);
+                        v1_4.append(" for a container view with no id");
+                        throw new IllegalArgumentException(v1_4.toString());
+                    } else {
+                        v1_1 = ((android.view.ViewGroup) v6_1.w.u.y(v3_1));
+                        if (v1_1 != null) {
+                            if (!(v1_1 instanceof o50)) {
+                                String v4_1 = new StringBuilder("Attempting to add fragment ");
+                                v4_1.append(v6_1);
+                                v4_1.append(" to container ");
+                                v4_1.append(v1_1);
+                                v4_1.append(" which is not a FragmentContainerView");
+                                i60.b(new e60(v6_1, v4_1.toString()));
+                                i60.a(v6_1).getClass();
+                            }
+                        } else {
+                            if (!v6_1.t) {
+                                try {
+                                    String v0_11 = v6_1.F().getResources().getResourceName(v6_1.B);
+                                } catch (android.content.res.Resources$NotFoundException) {
+                                    v0_11 = "unknown";
+                                }
+                                String v2_4 = Integer.toHexString(v6_1.B);
+                                StringBuilder v3_8 = new StringBuilder("No view found for id 0x");
+                                v3_8.append(v2_4);
+                                v3_8.append(" (");
+                                v3_8.append(v0_11);
+                                v3_8.append(") for fragment ");
+                                v3_8.append(v6_1);
+                                throw new IllegalArgumentException(v3_8.toString());
+                            }
+                        }
+                    }
+                }
+            } else {
+                v1_1 = v3_0;
+            }
+            v6_1.I = v1_1;
+            v6_1.E(v2_1, v1_1, v0_3);
+            v6_1.f = 2;
+            return;
+        } else {
+            return;
+        }
+    }

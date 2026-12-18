@@ -1,0 +1,77 @@
+// Li2/a;->b(Li2/y;)Landroid/graphics/Typeface;
+
+    public android.graphics.Typeface b(i2.y p12)
+    {
+        String v1_0 = 0;
+        if (!(p12 instanceof i2.y)) {
+            return 0;
+        } else {
+            p12.getClass();
+            i2.a0 v2_7 = this.a;
+            android.graphics.Typeface v7 = 0;
+            if (!v2_7.isRestricted()) {
+                String v0_5 = new android.util.TypedValue();
+                int v4_1 = v2_7.getResources();
+                v4_1.getValue(2131099648, v0_5, 1);
+                String v3_4 = v0_5.string;
+                if (v3_4 == null) {
+                    String v1_2 = new StringBuilder("Resource \"");
+                    v1_2.append(v4_1.getResourceName(2131099648));
+                    v1_2.append("\" (");
+                    v1_2.append(Integer.toHexString(2131099648));
+                    v1_2.append(") is not a Font: ");
+                    v1_2.append(v0_5);
+                    throw new android.content.res.Resources$NotFoundException(v1_2.toString());
+                } else {
+                    String v5 = v3_4.toString();
+                    if (v5.startsWith("res/")) {
+                        int v6_0 = z2.d.b;
+                        String v3_10 = ((android.graphics.Typeface) v6_0.a(z2.d.b(v4_1, 2131099648, v5, v0_5.assetCookie)));
+                        if (v3_10 == null) {
+                            if (!v5.toLowerCase().endsWith(".xml")) {
+                                String v0_9 = v0_5.assetCookie;
+                                v3_10 = z2.d.a.f(v2_7, v4_1, 2131099648, v5);
+                                if (v3_10 != null) {
+                                    v6_0.b(z2.d.b(v4_1, 2131099648, v5, v0_9), v3_10);
+                                }
+                            } else {
+                                String v3_15 = y2.b.d(v4_1.getXml(2131099648), v4_1);
+                                if (v3_15 != null) {
+                                    v7 = z2.d.a(v2_7, v3_15, v4_1, v5, v0_5.assetCookie, 0);
+                                    if (v7 == null) {
+                                        String v0_17 = new StringBuilder("Font resource ID #0x");
+                                        v0_17.append(Integer.toHexString(2131099648));
+                                        v0_17.append(" could not be retrieved.");
+                                        throw new android.content.res.Resources$NotFoundException(v0_17.toString());
+                                    }
+                                    v5.j.b(v7);
+                                    android.content.res.Resources$NotFoundException v12_3 = p12.b.a;
+                                    if (v7 != null) {
+                                        if (!v12_3.isEmpty()) {
+                                            String v0_4 = i2.b0.a;
+                                            String v3_1 = ((android.graphics.Paint) v0_4.get());
+                                            if (v3_1 == null) {
+                                                v3_1 = new android.graphics.Paint();
+                                                v0_4.set(v3_1);
+                                            }
+                                            v3_1.setFontVariationSettings(0);
+                                            v3_1.setTypeface(v7);
+                                            v3_1.setFontVariationSettings(s2.a.a(v12_3, 0, new i2.a0(0, x5.a.b(v2_7)), 31));
+                                            v1_0 = v3_1.getTypeface();
+                                        } else {
+                                            v1_0 = v7;
+                                        }
+                                    }
+                                    return v1_0;
+                                } else {
+                                    android.util.Log.e("ResourcesCompat", "Failed to find font-family tag");
+                                    v7 = 0;
+                                }
+                            }
+                        }
+                        v7 = v3_10;
+                    }
+                }
+            }
+        }
+    }

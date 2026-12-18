@@ -1,0 +1,20 @@
+// Lx3/g;-><init>(Landroid/content/Context; Ljava/lang/String; Lx3/c; Lb0/l; Z)V
+
+    public g(android.content.Context p8, String p9, x3.c p10, b0.l p11, boolean p12)
+    {
+        String v9_1;
+        v5.j.e(p11, "callback");
+        x3.g v1_1 = super(p8, p9, 0, p11.a, new x3.d(p11, p10));
+        v1_1.d = p8;
+        v1_1.e = p10;
+        v1_1.f = p11;
+        v1_1.g = p12;
+        if (p9 != null) {
+            v9_1 = p9;
+        } else {
+            v9_1 = java.util.UUID.randomUUID().toString();
+            v5.j.d(v9_1, "randomUUID().toString()");
+        }
+        v1_1.i = new y3.a(v9_1, p8.getCacheDir(), 0);
+        return;
+    }

@@ -1,0 +1,91 @@
+// Le/c;->b(Landroidx/lifecycle/t; Landroidx/lifecycle/n;)V
+
+    public final void b(androidx.lifecycle.t p11, androidx.lifecycle.n p12)
+    {
+        StringBuilder v0_0 = 0;
+        androidx.lifecycle.r v3_4 = this.d;
+        String v4 = this.e;
+        if (androidx.lifecycle.n.ON_START != p12) {
+            if (androidx.lifecycle.n.ON_STOP != p12) {
+                if (androidx.lifecycle.n.ON_DESTROY == p12) {
+                    Object v11_3 = v3_4.c;
+                    e.e v12_2 = v3_4.g;
+                    androidx.lifecycle.v v5_0 = v3_4.f;
+                    if (!v3_4.d.contains(v4)) {
+                        String v6_4 = ((Integer) v3_4.b.remove(v4));
+                        if (v6_4 != null) {
+                            v3_4.a.remove(v6_4);
+                        }
+                    }
+                    v3_4.e.remove(v4);
+                    if (v5_0.containsKey(v4)) {
+                        androidx.lifecycle.r v3_3 = new StringBuilder("Dropping pending result for request ");
+                        v3_3.append(v4);
+                        v3_3.append(": ");
+                        v3_3.append(v5_0.get(v4));
+                        android.util.Log.w("ActivityResultRegistry", v3_3.toString());
+                        v5_0.remove(v4);
+                    }
+                    if (v12_2.containsKey(v4)) {
+                        if (android.os.Build$VERSION.SDK_INT < 34) {
+                            StringBuilder v1_2 = v12_2.getParcelable(v4);
+                            if (e.a.isInstance(v1_2)) {
+                                v0_0 = v1_2;
+                            }
+                        } else {
+                            v0_0 = b.h.b(v4, v12_2);
+                        }
+                        StringBuilder v0_2 = ((e.a) v0_0);
+                        StringBuilder v1_4 = new StringBuilder("Dropping pending result for request ");
+                        v1_4.append(v4);
+                        v1_4.append(": ");
+                        v1_4.append(v0_2);
+                        android.util.Log.w("ActivityResultRegistry", v1_4.toString());
+                        v12_2.remove(v4);
+                    }
+                    e.e v12_4 = ((e.e) v11_3.get(v4));
+                    if (v12_4 != null) {
+                        StringBuilder v0_4 = v12_4.b;
+                        StringBuilder v1_5 = v0_4.size();
+                        int v2_2 = 0;
+                        while (v2_2 < v1_5) {
+                            androidx.lifecycle.r v3_8 = v0_4.get(v2_2);
+                            v2_2++;
+                            v12_4.a.f(((androidx.lifecycle.r) v3_8));
+                        }
+                        v0_4.clear();
+                        v11_3.remove(v4);
+                    }
+                }
+            } else {
+                v3_4.e.remove(v4);
+                return;
+            }
+        } else {
+            e.e v12_5 = v3_4.g;
+            androidx.lifecycle.r v3_10 = v3_4.f;
+            String v6_6 = this.f;
+            java.util.LinkedHashMap v7_2 = this.g;
+            v3_4.e.put(v4, new e.d(v6_6, v7_2));
+            if (v3_10.containsKey(v4)) {
+                Object v11_11 = v3_10.get(v4);
+                v3_10.remove(v4);
+                v6_6.a(v11_11);
+            }
+            if (android.os.Build$VERSION.SDK_INT < 34) {
+                Object v11_2 = v12_5.getParcelable(v4);
+                if (e.a.isInstance(v11_2)) {
+                    v0_0 = v11_2;
+                }
+            } else {
+                v0_0 = b.h.b(v4, v12_5);
+            }
+            StringBuilder v0_1 = ((e.a) v0_0);
+            if (v0_1 != null) {
+                v12_5.remove(v4);
+                v6_6.a(v7_2.N(v0_1.e, v0_1.d));
+                return;
+            }
+        }
+        return;
+    }

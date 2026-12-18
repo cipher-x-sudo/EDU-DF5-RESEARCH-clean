@@ -1,0 +1,94 @@
+// Llo1;->e(Ljava/lang/String;)Landroid/graphics/drawable/Drawable;
+
+    public final android.graphics.drawable.Drawable e(String p11)
+    {
+        java.util.WeakHashMap v0 = this.s;
+        Throwable v2_5 = this.r;
+        Throwable v4 = 0;
+        if ((p11 != null) && ((!p11.isEmpty()) && (!"0".equals(p11)))) {
+            try {
+                StringBuilder v6_4;
+                String v5_2 = Integer.parseInt(p11);
+                StringBuilder v6_1 = new StringBuilder("android.resource://");
+                v6_1.append(v2_5.getPackageName());
+                v6_1.append("/");
+                v6_1.append(v5_2);
+                String v3_3 = v6_1.toString();
+                StringBuilder v6_3 = ((android.graphics.drawable.Drawable$ConstantState) v0.get(v3_3));
+            } catch (NumberFormatException) {
+                android.util.Log.w("SuggestionsAdapter", "Icon resource not found: ".concat(p11));
+                return 0;
+            } catch (NumberFormatException) {
+                String v3_6 = ((android.graphics.drawable.Drawable$ConstantState) v0.get(p11));
+                if (v3_6 != null) {
+                    String v3_7 = v3_6.newDrawable();
+                } else {
+                    v3_7 = 0;
+                }
+                if (v3_7 == null) {
+                    String v3_8 = android.net.Uri.parse(p11);
+                    try {
+                        if (!"android.resource".equals(v3_8.getScheme())) {
+                            java.io.IOException v10_9 = v2_5.getContentResolver().openInputStream(v3_8);
+                            if (v10_9 == null) {
+                                java.io.IOException v10_10 = new java.io.FileNotFoundException;
+                                Throwable v2_7 = new StringBuilder("Failed to open ");
+                                v2_7.append(v3_8);
+                                v10_10(v2_7.toString());
+                                throw v10_10;
+                            } else {
+                                try {
+                                    Throwable v2_9 = android.graphics.drawable.Drawable.createFromStream(v10_9, 0);
+                                    try {
+                                        v10_9.close();
+                                    } catch (java.io.IOException v10_12) {
+                                        StringBuilder v6_10 = new StringBuilder("Error closing icon stream for ");
+                                        v6_10.append(v3_8);
+                                        android.util.Log.e("SuggestionsAdapter", v6_10.toString(), v10_12);
+                                    }
+                                    v4 = v2_9;
+                                } catch (Throwable v2_10) {
+                                    try {
+                                        v10_9.close();
+                                    } catch (java.io.IOException v10_11) {
+                                        StringBuilder v6_8 = new StringBuilder("Error closing icon stream for ");
+                                        v6_8.append(v3_8);
+                                        android.util.Log.e("SuggestionsAdapter", v6_8.toString(), v10_11);
+                                    }
+                                    throw v2_10;
+                                }
+                            }
+                        } else {
+                            v4 = this.d(v3_8);
+                        }
+                    } catch (java.io.IOException v10_2) {
+                        Throwable v2_4 = new StringBuilder("Icon not found: ");
+                        v2_4.append(v3_8);
+                        v2_4.append(", ");
+                        v2_4.append(v10_2.getMessage());
+                        android.util.Log.w("SuggestionsAdapter", v2_4.toString());
+                    }
+                    if (v4 != null) {
+                        v0.put(p11, v4.getConstantState());
+                    }
+                } else {
+                    return v3_7;
+                }
+            }
+            if (v6_3 != null) {
+                v6_4 = v6_3.newDrawable();
+            } else {
+                v6_4 = 0;
+            }
+            if (v6_4 == null) {
+                String v5_3 = v2_5.getDrawable(v5_2);
+                if (v5_3 != null) {
+                    v0.put(v3_3, v5_3.getConstantState());
+                }
+                return v5_3;
+            } else {
+                return v6_4;
+            }
+        }
+        return v4;
+    }

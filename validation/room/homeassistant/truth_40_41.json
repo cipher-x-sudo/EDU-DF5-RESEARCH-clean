@@ -1,0 +1,46 @@
+{
+ "app": "homeassistant",
+ "old": 40,
+ "new": 41,
+ "db": "HomeAssistantDB.db",
+ "changes": [
+  {
+   "kind": "column_renamed",
+   "table": "button_widgets",
+   "column": "icon_id",
+   "new_column": "icon_name",
+   "old_type": "INTEGER",
+   "new_type": "TEXT",
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt:723-757 Migration40to41 (line 734): SELECT * FROM button_widgets, map \"icon_name\" to row.getIconName(\"icon_id\") (line 745), DROP/CREATE button_widgets with `icon_name` TEXT NOT NULL (755), re-insert"
+  },
+  {
+   "kind": "type_changed",
+   "table": "button_widgets",
+   "column": "icon_id",
+   "new_column": "icon_name",
+   "old_type": "INTEGER",
+   "new_type": "TEXT",
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt:745,755 icon integer id converted to 'mdi:<name>' string; same column as the rename above"
+  },
+  {
+   "kind": "column_renamed",
+   "table": "qs_tiles",
+   "column": "icon_id",
+   "new_column": "icon_name",
+   "old_type": "INTEGER",
+   "new_type": "TEXT",
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt:761-793 Migration40to41: put(\"icon_name\", row.getIconName(\"icon_id\")) (line 778), DROP/CREATE qs_tiles with `icon_name` TEXT (789)"
+  },
+  {
+   "kind": "type_changed",
+   "table": "qs_tiles",
+   "column": "icon_id",
+   "new_column": "icon_name",
+   "old_type": "INTEGER",
+   "new_type": "TEXT",
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt:778,789 icon integer id converted to 'mdi:<name>' string; same column as the rename above"
+  }
+ ],
+ "index_changes": [],
+ "notes": "Rename+type change of the same column is listed as one column_renamed (old_type INTEGER, new_type TEXT) plus one type_changed entry; count it once if your scorer is rename-centric."
+}

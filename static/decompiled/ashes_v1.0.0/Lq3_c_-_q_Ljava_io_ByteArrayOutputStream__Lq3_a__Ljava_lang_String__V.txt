@@ -1,0 +1,13 @@
+// Lq3/c;->q(Ljava/io/ByteArrayOutputStream; Lq3/a; Ljava/lang/String;)V
+
+    public static void q(java.io.ByteArrayOutputStream p4, q3.a p5, String p6)
+    {
+        java.nio.charset.Charset v0 = java.nio.charset.StandardCharsets.UTF_8;
+        q3.c.v(p4, p6.getBytes(v0).length);
+        q3.c.v(p4, p5.e);
+        q3.c.u(p4, ((long) p5.f), 4);
+        q3.c.u(p4, p5.c, 4);
+        q3.c.u(p4, ((long) p5.g), 4);
+        p4.write(p6.getBytes(v0));
+        return;
+    }

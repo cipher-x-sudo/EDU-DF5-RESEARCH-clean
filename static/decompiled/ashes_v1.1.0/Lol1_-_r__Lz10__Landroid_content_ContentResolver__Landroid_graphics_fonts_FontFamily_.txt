@@ -1,0 +1,58 @@
+// Lol1;->r([Lz10; Landroid/content/ContentResolver;)Landroid/graphics/fonts/FontFamily;
+
+    public final android.graphics.fonts.FontFamily r(z10[] p10, android.content.ContentResolver p11)
+    {
+        int v0 = p10.length;
+        int v2 = 0;
+        android.graphics.fonts.FontFamily$Builder v3_0 = 0;
+        while (v2 < v0) {
+            android.graphics.fonts.Font v4_3;
+            android.graphics.fonts.Font v4_0 = p10[v2];
+            if (!java.util.Objects.equals(v4_0.a.getScheme(), "systemfont")) {
+                try {
+                    String v6_1 = v4_0.e;
+                    Throwable v5_4 = p11.openFileDescriptor(v4_0.a, "r", 0);
+                } catch (android.graphics.fonts.Font v4_5) {
+                    android.util.Log.w("TypefaceCompatApi29Impl", "Font load failed", v4_5);
+                    v4_3 = 0;
+                }
+                if (v5_4 != null) {
+                    try {
+                        android.graphics.fonts.Font v4_2 = new android.graphics.fonts.Font$Builder(v5_4).setWeight(v4_0.c).setSlant(v4_0.d).setTtcIndex(v4_0.b);
+                    } catch (android.graphics.fonts.Font v4_4) {
+                        try {
+                            v5_4.close();
+                        } catch (Throwable v5_5) {
+                            v4_4.addSuppressed(v5_5);
+                        }
+                        throw v4_4;
+                    }
+                    if (!android.text.TextUtils.isEmpty(v6_1)) {
+                        v4_2.setFontVariationSettings(v6_1);
+                    }
+                    v4_3 = v4_2.build();
+                    v5_4.close();
+                } else {
+                    if (v5_4 == null) {
+                    } else {
+                        v5_4.close();
+                    }
+                }
+            } else {
+                v4_3 = this.s(v4_0);
+            }
+            if (v4_3 != null) {
+                if (v3_0 != null) {
+                    v3_0.addFont(v4_3);
+                } else {
+                    v3_0 = new android.graphics.fonts.FontFamily$Builder(v4_3);
+                }
+            }
+            v2++;
+        }
+        if (v3_0 != null) {
+            return v3_0.build();
+        } else {
+            return 0;
+        }
+    }

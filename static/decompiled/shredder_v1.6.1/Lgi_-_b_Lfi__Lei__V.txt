@@ -1,0 +1,58 @@
+// Lgi;->b(Lfi; Lei;)V
+
+    public final void b(fi p7, ei p8)
+    {
+        long v0_0 = this.b;
+        if (v0_0 != 0) {
+            if (!v0_0.M()) {
+                android.os.Handler v6_5 = this.b;
+                yh v1_1 = ((yh) v6_5.B("androidx.biometric.BiometricFragment"));
+                if (v1_1 == null) {
+                    v1_1 = new yh();
+                    int v4_1 = new mg(v6_5);
+                    v4_1.e(0, v1_1, "androidx.biometric.BiometricFragment");
+                    v4_1.d(1);
+                    v6_5.y(1);
+                    v6_5.C();
+                }
+                android.os.Handler v6_1 = v1_1.i();
+                if (v6_1 != null) {
+                    long v0_1 = v1_1.X;
+                    v0_1.d = p7;
+                    if ((android.os.Build$VERSION.SDK_INT >= 30) || ((p7.c != 15) || (p8 != null))) {
+                        v0_1.e = p8;
+                    } else {
+                        v0_1.e = oh0.s();
+                    }
+                    bi v8_1 = v1_1.X;
+                    if (!v1_1.L()) {
+                        v8_1.i = 0;
+                    } else {
+                        v8_1.i = v1_1.n(2131623976);
+                    }
+                    if ((!v1_1.L()) || (new ci(new bi(v6_1, 0)).a(255) == 0)) {
+                        if (!v1_1.X.n) {
+                            v1_1.S();
+                            return;
+                        } else {
+                            v1_1.W.postDelayed(new xh(v1_1), 600);
+                            return;
+                        }
+                    } else {
+                        v1_1.X.l = 1;
+                        v1_1.N();
+                        return;
+                    }
+                } else {
+                    android.util.Log.e("BiometricFragment", "Not launching prompt. Client activity was null.");
+                    return;
+                }
+            } else {
+                android.util.Log.e("BiometricPromptCompat", "Unable to start authentication. Called after onSaveInstanceState().");
+                return;
+            }
+        } else {
+            android.util.Log.e("BiometricPromptCompat", "Unable to start authentication. Client fragment manager was null.");
+            return;
+        }
+    }

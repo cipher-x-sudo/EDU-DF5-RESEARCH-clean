@@ -1,0 +1,23 @@
+// Lbc0;->k()I
+
+    public int k()
+    {
+        int v1_2 = ((bh) this.h);
+        if (v1_2 != 0) {
+            int v1_10 = v1_2.a;
+            boolean v0_1 = bh.c(v1_10);
+            if ((!v0_1) || (!v0_1.isHardwareDetected())) {
+                return 12;
+            } else {
+                int v1_4 = bh.c(v1_10);
+                if ((v1_4 == 0) || (!v1_4.hasEnrolledFingerprints())) {
+                    return 11;
+                } else {
+                    return 0;
+                }
+            }
+        } else {
+            android.util.Log.e("BiometricManager", "Failure in canAuthenticate(). FingerprintManager was null.");
+            return 1;
+        }
+    }

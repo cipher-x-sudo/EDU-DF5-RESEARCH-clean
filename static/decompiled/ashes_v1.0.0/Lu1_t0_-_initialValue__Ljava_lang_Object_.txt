@@ -1,0 +1,18 @@
+// Lu1/t0;->initialValue()Ljava/lang/Object;
+
+    public final Object initialValue()
+    {
+        switch (this.a) {
+            case 0:
+                String v1_1 = android.view.Choreographer.getInstance();
+                android.os.Handler v2_1 = android.os.Looper.myLooper();
+                if (v2_1 == null) {
+                    throw new IllegalStateException("no Looper on this thread");
+                } else {
+                    IllegalStateException v0_2 = new u1.v0(v1_1, c4.z.C(v2_1));
+                    return x5.a.O(v0_2, v0_2.o);
+                }
+            default:
+                return new java.util.Random();
+        }
+    }

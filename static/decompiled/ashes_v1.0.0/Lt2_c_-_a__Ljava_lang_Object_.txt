@@ -1,0 +1,13 @@
+// Lt2/c;->a()Ljava/lang/Object;
+
+    public final Object a()
+    {
+        switch (this.e) {
+            case 0:
+                return java.util.UUID.randomUUID();
+            case 1:
+                return "DEFAULT_TEST_TAG";
+            default:
+                return java.util.UUID.randomUUID();
+        }
+    }

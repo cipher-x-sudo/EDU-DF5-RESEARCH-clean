@@ -1,0 +1,76 @@
+{
+  "dbs": {
+    "androidx.work.workdb": {
+      "tables_renamed": {},
+      "tables_removed": [],
+      "tables_added": [],
+      "tables": {
+        "Dependency": {
+          "new_name": "Dependency",
+          "columns_renamed": {},
+          "columns_removed": [],
+          "columns_added": [],
+          "type_changed": {}
+        },
+        "Preference": {
+          "new_name": "Preference",
+          "columns_renamed": {},
+          "columns_removed": [],
+          "columns_added": [],
+          "type_changed": {}
+        },
+        "SystemIdInfo": {
+          "new_name": "SystemIdInfo",
+          "columns_renamed": {},
+          "columns_removed": [],
+          "columns_added": [],
+          "type_changed": {}
+        },
+        "WorkName": {
+          "new_name": "WorkName",
+          "columns_renamed": {},
+          "columns_removed": [],
+          "columns_added": [],
+          "type_changed": {}
+        },
+        "WorkProgress": {
+          "new_name": "WorkProgress",
+          "columns_renamed": {},
+          "columns_removed": [],
+          "columns_added": [],
+          "type_changed": {}
+        },
+        "WorkSpec": {
+          "new_name": "WorkSpec",
+          "columns_renamed": {},
+          "columns_removed": [],
+          "columns_added": [],
+          "type_changed": {}
+        },
+        "WorkTag": {
+          "new_name": "WorkTag",
+          "columns_renamed": {},
+          "columns_removed": [],
+          "columns_added": [],
+          "type_changed": {}
+        },
+        "android_metadata": {
+          "new_name": "android_metadata",
+          "columns_renamed": {},
+          "columns_removed": [],
+          "columns_added": [],
+          "type_changed": {}
+        },
+        "room_master_table": {
+          "new_name": "room_master_table",
+          "columns_renamed": {},
+          "columns_removed": [],
+          "columns_added": [],
+          "type_changed": {}
+        }
+      }
+    }
+  },
+  "dbs_removed": [],
+  "dbs_added": []
+}

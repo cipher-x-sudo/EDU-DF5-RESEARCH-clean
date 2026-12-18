@@ -1,0 +1,6 @@
+// Lus/spotco/extirpater/Drive;->access$1000(Lus/spotco/extirpater/Drive; I I)[B
+
+    static synthetic byte[] access$1000(us.spotco.extirpater.Drive p0, int p1, int p2)
+    {
+        return p0.getDataArray(p1, p2);
+    }

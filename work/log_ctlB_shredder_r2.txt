@@ -1,0 +1,18 @@
+pushed 10 test files to /sdcard/Documents/DF_Test; manifest: cases\ctlB_shredder_r2\manifest.csv
+now wipe these files with the app, then run: acquire
+2026-12-16T12:55:30.664594+00:00  start run ctlB_shredder_r2: action=rm package=com.viruchith.shredder (1 pkg records, 1.0)
+2026-12-16T12:55:30.667777+00:00  examiner: pushed test files (dfx testfiles --real)
+rawscan pre: jpg1.jpg=16, jpg2.jpg=8, pdf1.pdf=64, pdf2.pdf=64, doc1.doc=16, doc2.doc=64, txt1.txt=1192, txt2.txt=2383, realjpg1.jpg=1, realpdf1.pdf=1
+2026-12-16T12:55:31.581445+00:00  rawscan pre done
+2026-12-16T12:55:31.671094+00:00  examiner: plain delete `rm -f /sdcard/Documents/DF_Test/*` (FUSE path, as a file manager would)
+2026-12-16T12:55:31.714228+00:00  files left in test folder: 0
+rawscan post: jpg1.jpg=16/16, jpg2.jpg=8/8, pdf1.pdf=64/64, pdf2.pdf=64/64, doc1.doc=16/16, doc2.doc=64/64, txt1.txt=1192/1192, txt2.txt=2383/2383, realjpg1.jpg=1/1, realpdf1.pdf=1/1
+2026-12-16T13:04:33.570859+00:00  rawscan post (whole filesystem) done
+2026-12-16T13:04:33.834936+00:00  thumbnail files created since push: 0
+acquired 17 files into cases\ctlB_shredder_r2\acquisition; hashes: cases\ctlB_shredder_r2\hashes.csv
+2026-12-16T13:04:35.694247+00:00  acquired (dfx acquire --sdcard Documents/DF_Test Documents/.thumbnails DCIM/.thumbnails Android/.thumbnails)
+wipe outcome: removed, removed, removed, removed, removed, removed, removed, removed, removed, removed
+30 trace hits; 10/10 test files leave a trace
+ctlB_shredder_r2: mediastore_live_row=10/10; mediastore_deleted_or_wal_only=0/0; mediastore_any_bytes=10/158; logcat=10/63; app_private_data=0/0; other_sdcard_files=0/0; other_apps_data(--full)=0/0; residue_files_in_test_folder=/0; app_max_directory_inode_bytes=/4096; usagestats_app_events_since_push=/0; rawscan_post:markers_in_original_blocks=10/3809; rawscan_post:markers_whole_filesystem=10/3809; rawscan_pre:markers_in_original_blocks=10/3809
+0 databases, 0 tables -> cases\ctlB_shredder_r2\analysis\schema.json
+2026-12-16T13:04:36.525790+00:00  traces, sources, schema done

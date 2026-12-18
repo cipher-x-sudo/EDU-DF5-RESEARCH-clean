@@ -1,0 +1,16 @@
+// Lgg1;->getDropDownView(I Landroid/view/View; Landroid/view/ViewGroup;)Landroid/view/View;
+
+    public final android.view.View getDropDownView(int p2, android.view.View p3, android.view.ViewGroup p4)
+    {
+        try {
+            android.view.View v1_0 = super.getDropDownView(p2, p3, p4);
+            return v1_0;
+        } catch (String v2_2) {
+            android.util.Log.w("SuggestionsAdapter", "Search suggestions cursor threw exception.", v2_2);
+            android.view.View v1_1 = v1_0.p.inflate(v1_0.o, p4, 0);
+            if (v1_1 != null) {
+                ((fg1) v1_1.getTag()).a.setText(v2_2.toString());
+            }
+            return v1_1;
+        }
+    }

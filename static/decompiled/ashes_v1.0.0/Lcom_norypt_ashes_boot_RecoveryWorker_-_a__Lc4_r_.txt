@@ -1,0 +1,29 @@
+// Lcom/norypt/ashes/boot/RecoveryWorker;->a()Lc4/r;
+
+    public final c4.r a()
+    {
+        c4.r v0_7;
+        c4.r v0_0 = this.a;
+        if (!(v0_0 instanceof com.norypt.ashes.AshesApp)) {
+            v0_7 = 0;
+        } else {
+            v0_7 = ((com.norypt.ashes.AshesApp) v0_0);
+        }
+        if (v0_7 != null) {
+            c4.r v0_8 = v0_7.d;
+            if (v0_8 == null) {
+                v5.j.j("graph");
+                throw 0;
+            } else {
+                c4.r v0_1 = v0_8.c();
+                if ((v0_1.a > 0) || (!v0_1.d.isEmpty())) {
+                    String v1_5 = new StringBuilder("boot recovery: ");
+                    v1_5.append(v0_1);
+                    android.util.Log.i("Ashes", v1_5.toString());
+                }
+                return new c4.r();
+            }
+        } else {
+            return new c4.r();
+        }
+    }

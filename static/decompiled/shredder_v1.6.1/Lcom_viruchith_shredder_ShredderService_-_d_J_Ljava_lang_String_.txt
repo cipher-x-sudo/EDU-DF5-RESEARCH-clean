@@ -1,0 +1,16 @@
+// Lcom/viruchith/shredder/ShredderService;->d(J)Ljava/lang/String;
+
+    public static String d(long p5)
+    {
+        if (p5 > 0) {
+            double v5_1 = ((double) p5);
+            int v1_0 = 0;
+            while ((v5_1 >= 4652218415073722368) && (v1_0 < 4)) {
+                v5_1 /= 4652218415073722368;
+                v1_0++;
+            }
+            return String.format(java.util.Locale.getDefault(), "%.2f %s", java.util.Arrays.copyOf(new Object[] {Double.valueOf(v5_1), new String[] {"B", "KB", "MB", "GB", "TB"})[v1_0]}), 2));
+        } else {
+            return "0 B";
+        }
+    }

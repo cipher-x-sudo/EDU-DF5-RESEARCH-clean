@@ -1,0 +1,520 @@
+// Lqf1;->G(Lv7; Li61;)V
+
+    public final void G(v7 p32, i61 p33)
+    {
+        float v3_7 = p32.a;
+        int v1_48 = ((java.util.ArrayList) p32.b);
+        if (this.w) {
+            f02 v4_1 = this.K;
+            if (v4_1 == null) {
+                v4_1 = new cf0(this);
+                this.K = v4_1;
+            }
+            cf0 v5 = v4_1;
+            long v0_2 = v5.a;
+            f02 v4_2 = v5.f;
+            long v11_0 = 0;
+            if (v4_2 == null) {
+                v4_2 = v5.b;
+                if (v4_2 == null) {
+                    v4_2 = new xe0();
+                    v4_2.f = we0.g;
+                    v4_2.g = 0;
+                    v5.b = v4_2;
+                }
+                v5.f = v4_2;
+            }
+            long v7_9 = i61.e;
+            long v8_10 = i61.f;
+            if (!(v4_2 instanceof xe0)) {
+                long v12_0 = i61.g;
+                long v14_2 = p11.f;
+                if (!(v4_2 instanceof ze0)) {
+                    long v6_14 = v14_2;
+                    if (!(v4_2 instanceof ye0)) {
+                        if (!(v4_2 instanceof af0)) {
+                            gl.k();
+                        } else {
+                            f02 v4_8 = ((af0) v4_2);
+                            if (p33 == v8_10) {
+                                long v7_26 = v4_8.f;
+                                boolean v2_12 = v1_48.size();
+                                long v11_1 = 0;
+                                while (v11_1 < v2_12) {
+                                    long v12_5 = v1_48.get(v11_1);
+                                    if (!u00.p(((ve0) v12_5).a, v7_26)) {
+                                        v11_1++;
+                                    }
+                                    long v12_6 = ((ve0) v12_5);
+                                    if (v12_6 != 0) {
+                                        long v7_29 = v12_6.g;
+                                        long v13_2 = v12_6.c;
+                                        long v11_15 = b10.a;
+                                        if (!m10.l(v12_6)) {
+                                            if (!v12_6.i) {
+                                                int v10_0;
+                                                int v1_55 = v0_2.u;
+                                                if (v1_55 == 0) {
+                                                    v10_0 = v7_29;
+                                                } else {
+                                                    boolean v2_17;
+                                                    if (v3_7 != 1) {
+                                                        if (v3_7 != 2) {
+                                                        } else {
+                                                            v2_17 = Float.intBitsToFloat(((int) (v7_29 & 4294967295)));
+                                                        }
+                                                    } else {
+                                                        v2_17 = Float.intBitsToFloat(((int) (v7_29 >> 32)));
+                                                    }
+                                                    if (v1_55 != v6_14) {
+                                                        v10_0 = (((long) Float.floatToRawIntBits(v2_17)) & 4294967295);
+                                                    } else {
+                                                        v10_0 = (((long) Float.floatToRawIntBits(v2_17)) << 32);
+                                                    }
+                                                }
+                                                int v21_0;
+                                                int v1_3;
+                                                if (v1_55 != 0) {
+                                                    boolean v2_1;
+                                                    int v21_1 = v10_0;
+                                                    if (v3_7 != 1) {
+                                                        if (v3_7 != 2) {
+                                                            v10_0 = v21_1;
+                                                            v21_0 = v7_29;
+                                                            v1_3 = v13_2;
+                                                            if (gz0.c(gz0.d(v1_3, v10_0)) != 0) {
+                                                                long v7_1;
+                                                                long v0_1 = v0_2.u;
+                                                                if (v0_1 == 0) {
+                                                                    v7_1 = v21_0;
+                                                                } else {
+                                                                    int v1_11;
+                                                                    if (v3_7 != 1) {
+                                                                        if (v3_7 != 2) {
+                                                                        } else {
+                                                                            v1_11 = Float.intBitsToFloat(((int) (v21_0 & 4294967295)));
+                                                                        }
+                                                                    } else {
+                                                                        v1_11 = Float.intBitsToFloat(((int) (v21_0 >> 32)));
+                                                                    }
+                                                                    if (v0_1 != v6_14) {
+                                                                        v7_1 = (((long) Float.floatToRawIntBits(v1_11)) & 4294967295);
+                                                                    } else {
+                                                                        v7_1 = (((long) Float.floatToRawIntBits(v1_11)) << 32);
+                                                                    }
+                                                                }
+                                                                if (v0_1 != 0) {
+                                                                    int v1_19;
+                                                                    if (v3_7 != 1) {
+                                                                        if (v3_7 != 2) {
+                                                                            long v14_0;
+                                                                            long v0_7 = gz0.d(v13_2, v7_1);
+                                                                            if (!v12_6.i) {
+                                                                                v14_0 = v0_7;
+                                                                            } else {
+                                                                                v14_0 = 0;
+                                                                            }
+                                                                            v5.e(v12_6, new ue0(v3_7), v14_0);
+                                                                            v12_6.i = 1;
+                                                                            return;
+                                                                        } else {
+                                                                            v1_19 = Float.intBitsToFloat(((int) (v13_2 & 4294967295)));
+                                                                        }
+                                                                    } else {
+                                                                        v1_19 = Float.intBitsToFloat(((int) (v13_2 >> 32)));
+                                                                    }
+                                                                    if (v0_1 != v6_14) {
+                                                                        v13_2 = (((long) Float.floatToRawIntBits(v1_19)) & 4294967295);
+                                                                    } else {
+                                                                        v13_2 = (((long) Float.floatToRawIntBits(v1_19)) << 32);
+                                                                    }
+                                                                }
+                                                            }
+                                                            return;
+                                                        } else {
+                                                            v10_0 = v21_1;
+                                                            v21_0 = v7_29;
+                                                            v2_1 = Float.intBitsToFloat(((int) (v13_2 & 4294967295)));
+                                                        }
+                                                    } else {
+                                                        v2_1 = Float.intBitsToFloat(((int) (v13_2 >> 32)));
+                                                        v10_0 = v21_1;
+                                                        v21_0 = v7_29;
+                                                    }
+                                                    if (v1_55 != v6_14) {
+                                                        v1_3 = (((long) Float.floatToRawIntBits(v2_1)) & 4294967295);
+                                                    } else {
+                                                        v1_3 = (((long) Float.floatToRawIntBits(v2_1)) << 32);
+                                                    }
+                                                }
+                                            } else {
+                                                v0_2.U0(v11_15);
+                                                return;
+                                            }
+                                        } else {
+                                            boolean v2_5 = v1_48.size();
+                                            long v6_0 = 0;
+                                            while (v6_0 < v2_5) {
+                                                long v7_4 = v1_48.get(v6_0);
+                                                if (!((ve0) v7_4).d) {
+                                                    v6_0++;
+                                                }
+                                                long v7_5 = ((ve0) v7_4);
+                                                if (v7_5 != 0) {
+                                                    v4_8.f = v7_5.a;
+                                                    return;
+                                                } else {
+                                                    if ((v12_6.i) || (!m10.l(v12_6))) {
+                                                        v0_2.U0(v11_15);
+                                                    } else {
+                                                        m10.d(v5.d(), v12_6, v0_2.u, new ue0(v3_7), v5.j, v5.l);
+                                                        int v1_30 = v5.d().j(t20.f(((a12) nw.h(v0_2, os.s)).a(), ((a12) nw.h(v0_2, os.s)).a()));
+                                                        float v3_4 = ((cy) v5.d().f);
+                                                        f02 v4_4 = v3_4.a;
+                                                        long v6_3 = v4_4.d;
+                                                        java.util.Arrays.fill(v6_3, 0, v6_3.length, 0);
+                                                        v4_4.e = 0;
+                                                        f02 v4_5 = v3_4.b;
+                                                        long v6_4 = v4_5.d;
+                                                        java.util.Arrays.fill(v6_4, 0, v6_4.length, 0);
+                                                        v4_5.e = 0;
+                                                        v3_4.c = 0;
+                                                        v0_2.U0(new e10(w10.a(v1_30), 1));
+                                                    }
+                                                    v5.a();
+                                                    return;
+                                                }
+                                            }
+                                            v7_4 = 0;
+                                        }
+                                    }
+                                }
+                                v12_5 = 0;
+                            }
+                        }
+                    } else {
+                        f02 v4_6 = ((ye0) v4_2);
+                        if (p33 == v12_0) {
+                            boolean v2_9 = v1_48.size();
+                            long v7_8 = 0;
+                            while (v7_8 < v2_9) {
+                                if (!((ve0) v1_48.get(v7_8)).i) {
+                                    v7_8++;
+                                } else {
+                                    boolean v2_10 = 0;
+                                }
+                                long v7_10 = v1_48.size();
+                                long v11_2 = 0;
+                                while (v11_2 < v7_10) {
+                                    if (!((ve0) v1_48.get(v11_2)).d) {
+                                        v11_2++;
+                                    } else {
+                                        if (v1_48.isEmpty()) {
+                                            break;
+                                        }
+                                        if (v2_10) {
+                                            int v1_34;
+                                            int v1_33 = ((ve0) qo.X(v1_48));
+                                            boolean v2_11 = v0_2.u;
+                                            if (v2_11) {
+                                                int v1_36;
+                                                if (v3_7 != 1) {
+                                                    if (v3_7 != 2) {
+                                                        v1_34 = v1_33.c;
+                                                        long v7_16 = v4_6.f;
+                                                        v7_16.getClass();
+                                                        long v7_17 = v7_16.c;
+                                                        long v0_11 = v0_2.u;
+                                                        if (v0_11 != 0) {
+                                                            float v3_9;
+                                                            if (v3_7 != 1) {
+                                                                if (v3_7 != 2) {
+                                                                    long v9_2 = gz0.d(v1_34, v7_17);
+                                                                    long v6_10 = v4_6.f;
+                                                                    if (v6_10 == 0) {
+                                                                        gl.q("AwaitGesturePickup.initialDown was not initialized.");
+                                                                        return;
+                                                                    } else {
+                                                                        cf0.c(v5, v6_10, v4_6.g, v9_2, 8);
+                                                                        return;
+                                                                    }
+                                                                    return;
+                                                                } else {
+                                                                    v3_9 = Float.intBitsToFloat(((int) (v7_17 & 4294967295)));
+                                                                }
+                                                            } else {
+                                                                v3_9 = Float.intBitsToFloat(((int) (v7_17 >> 32)));
+                                                            }
+                                                            if (v0_11 != v6_14) {
+                                                                v7_17 = (((long) Float.floatToRawIntBits(v3_9)) & 4294967295);
+                                                            } else {
+                                                                v7_17 = (((long) Float.floatToRawIntBits(v3_9)) << 32);
+                                                            }
+                                                        }
+                                                    } else {
+                                                        v1_36 = Float.intBitsToFloat(((int) (v1_33.c & 4294967295)));
+                                                    }
+                                                } else {
+                                                    v1_36 = Float.intBitsToFloat(((int) (v1_33.c >> 32)));
+                                                }
+                                                if (v2_11 != v6_14) {
+                                                    v1_34 = (((long) Float.floatToRawIntBits(v1_36)) & 4294967295);
+                                                } else {
+                                                    v1_34 = (((long) Float.floatToRawIntBits(v1_36)) << 32);
+                                                }
+                                            } else {
+                                                v1_34 = v1_33.c;
+                                            }
+                                        }
+                                        return;
+                                    }
+                                }
+                                v5.a();
+                                return;
+                            }
+                            v2_10 = 1;
+                        }
+                    }
+                } else {
+                    f02 v4_7 = ((ze0) v4_2);
+                    if (p33 != v7_9) {
+                        long v6_11 = v1_48.size();
+                        long v7_21 = 0;
+                        while (v7_21 < v6_11) {
+                            ve0 v15_0 = v1_48.get(v7_21);
+                            t91 v23_1 = v12_0;
+                            long v24_1 = v14_2;
+                            if (!u00.p(((ve0) v15_0).a, v4_7.g)) {
+                                v7_21++;
+                                v12_0 = v23_1;
+                                v14_2 = v24_1;
+                            }
+                            ve0 v15_1 = ((ve0) v15_0);
+                            if (v15_1 == null) {
+                                long v6_12 = v1_48.size();
+                                long v7_22 = 0;
+                                while (v7_22 < v6_12) {
+                                    long v11_6 = v1_48.get(v7_22);
+                                    if (!((ve0) v11_6).d) {
+                                        v7_22++;
+                                    }
+                                    v15_1 = ((ve0) v11_6);
+                                    if (v15_1 != null) {
+                                        v4_7.g = v15_1.a;
+                                    } else {
+                                        v5.a();
+                                        return;
+                                    }
+                                }
+                                v11_6 = 0;
+                            }
+                            long v7_23 = v15_1;
+                            long v11_8 = v7_23.g;
+                            long v13_4 = v7_23.c;
+                            if (p33 == v8_10) {
+                                if (v7_23.i) {
+                                    long v0_15 = v4_7.f;
+                                    if (v0_15 == 0) {
+                                        gl.q("AwaitTouchSlop.initialDown was not initialized");
+                                        return;
+                                    } else {
+                                        int v1_43 = v5.i;
+                                        if (v1_43 == 0) {
+                                            gl.q("AwaitTouchSlop.touchSlopDetector was not initialized");
+                                            return;
+                                        } else {
+                                            v5.b(v0_15, v4_7.g, v1_43);
+                                        }
+                                    }
+                                } else {
+                                    if (!m10.l(v7_23)) {
+                                        float v30 = ((a12) nw.h(v0_2, os.s)).d();
+                                        int v1_47 = v5.i;
+                                        if (v1_47 == 0) {
+                                            gl.q("Touch slop detector not initialized.");
+                                            return;
+                                        } else {
+                                            long v26_1;
+                                            long v24_2;
+                                            long v6_18;
+                                            long v6_17 = v0_2.u;
+                                            if (v6_17 != 0) {
+                                                long v8_13;
+                                                if (v3_7 != 1) {
+                                                    if (v3_7 != 2) {
+                                                        v6_18 = v24_1;
+                                                        v24_2 = v11_8;
+                                                        v26_1 = v13_4;
+                                                        long v28_1;
+                                                        long v25_1;
+                                                        long v0_17 = v0_2.u;
+                                                        if (v0_17 == 0) {
+                                                            v28_1 = v24_2;
+                                                            v25_1 = v1_47;
+                                                        } else {
+                                                            long v8_16;
+                                                            if (v3_7 != 1) {
+                                                                if (v3_7 != 2) {
+                                                                } else {
+                                                                    v8_16 = Float.intBitsToFloat(((int) (v24_2 & 4294967295)));
+                                                                }
+                                                            } else {
+                                                                v8_16 = Float.intBitsToFloat(((int) (v24_2 >> 32)));
+                                                            }
+                                                            long v11_11;
+                                                            if (v0_17 != v6_18) {
+                                                                v11_11 = (((long) Float.floatToRawIntBits(v8_16)) & 4294967295);
+                                                            } else {
+                                                                v11_11 = (((long) Float.floatToRawIntBits(v8_16)) << 32);
+                                                            }
+                                                            v25_1 = v1_47;
+                                                            v28_1 = v11_11;
+                                                        }
+                                                        long v0_20 = v25_1.a(v26_1, v28_1, v30);
+                                                        if ((9223372034707292159 & v0_20) == 9205357640488583168) {
+                                                            v4_7.h = 1;
+                                                        } else {
+                                                            v7_23.i = 1;
+                                                            long v6_22 = v4_7.f;
+                                                            v6_22.getClass();
+                                                            long v9_3 = v0_20;
+                                                            v5.f(v6_22, v7_23, new ue0(v3_7), v9_3);
+                                                            v5.e(v7_23, new ue0(v3_7), v9_3);
+                                                            long v0_23 = v7_23.a;
+                                                            float v3_11 = v5.c;
+                                                            if (v3_11 == 0) {
+                                                                v3_11 = new af0();
+                                                                v3_11.f = 9223372036854775807;
+                                                                v5.c = v3_11;
+                                                            }
+                                                            v3_11.f = v0_23;
+                                                            v5.f = v3_11;
+                                                        }
+                                                        if ((p33 == v23_1) && (v4_7.h)) {
+                                                            if (!v7_23.i) {
+                                                                v4_7.h = 0;
+                                                                return;
+                                                            } else {
+                                                                long v0_29 = v4_7.f;
+                                                                if (v0_29 == 0) {
+                                                                    gl.q("AwaitTouchSlop.initialDown was not initialized");
+                                                                    return;
+                                                                } else {
+                                                                    float v3_14 = v5.i;
+                                                                    if (v3_14 == 0) {
+                                                                        gl.q("AwaitTouchSlop.touchSlopDetector was not initialized");
+                                                                        return;
+                                                                    } else {
+                                                                        v5.b(v0_29, v4_7.g, v3_14);
+                                                                        return;
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                        return;
+                                                    } else {
+                                                        v8_13 = Float.intBitsToFloat(((int) (v13_4 & 4294967295)));
+                                                    }
+                                                } else {
+                                                    v8_13 = Float.intBitsToFloat(((int) (v13_4 >> 32)));
+                                                }
+                                                long v13_7 = v24_1;
+                                                int v10_10;
+                                                if (v6_17 != v13_7) {
+                                                    v24_2 = v11_8;
+                                                    v10_10 = (((long) Float.floatToRawIntBits(v8_13)) & 4294967295);
+                                                } else {
+                                                    v24_2 = v11_8;
+                                                    v10_10 = (((long) Float.floatToRawIntBits(v8_13)) << 32);
+                                                }
+                                                v26_1 = v10_10;
+                                                v6_18 = v13_7;
+                                            } else {
+                                                v26_1 = v13_4;
+                                                v6_18 = v24_1;
+                                                v24_2 = v11_8;
+                                            }
+                                        }
+                                    } else {
+                                        long v0_24 = v1_48.size();
+                                        float v3_13 = 0;
+                                        while (v3_13 < v0_24) {
+                                            long v6_23 = v1_48.get(v3_13);
+                                            if (!((ve0) v6_23).d) {
+                                                v3_13++;
+                                            } else {
+                                                int v10_17 = v6_23;
+                                            }
+                                            int v10_18 = ((ve0) v10_17);
+                                            if (v10_18 != 0) {
+                                                v4_7.g = v10_18.a;
+                                            } else {
+                                                v5.a();
+                                            }
+                                        }
+                                        v10_17 = 0;
+                                    }
+                                }
+                            }
+                        }
+                        v23_1 = v12_0;
+                        v24_1 = v14_2;
+                        v15_0 = 0;
+                    }
+                }
+            } else {
+                f02 v4_9 = ((xe0) v4_2);
+                if (!v1_48.isEmpty()) {
+                    long v6_25 = v1_48.size();
+                    while (v11_0 < v6_25) {
+                        int v10_22 = ((ve0) v1_48.get(v11_0));
+                        if ((v10_22.h) || (!v10_22.d)) {
+                            return;
+                        } else {
+                            v11_0++;
+                        }
+                    }
+                    long v0_30;
+                    long v6_27 = ((ve0) qo.X(v1_48));
+                    int v10_20 = we0.f;
+                    long v11_13 = we0.e;
+                    if (bf0.a[v4_9.f.ordinal()] != 1) {
+                        v0_30 = v4_9.f;
+                    } else {
+                        if (v0_2.e1()) {
+                            v0_30 = v10_20;
+                        } else {
+                            v0_30 = v11_13;
+                        }
+                    }
+                    v4_9.f = v0_30;
+                    if ((p33 == v7_9) && (v0_30 == v10_20)) {
+                        v6_27.i = 1;
+                        v4_9.g = 1;
+                    }
+                    if (p33 == v8_10) {
+                        if (v0_30 != v11_13) {
+                            if (v4_9.g) {
+                                v5.f(v6_27, v6_27, new ue0(v3_7), 0);
+                                v5.e(v6_27, new ue0(v3_7), 0);
+                                long v0_35 = v6_27.a;
+                                boolean v2_13 = v5.c;
+                                if (!v2_13) {
+                                    v2_13 = new af0();
+                                    v2_13.f = 9223372036854775807;
+                                    v5.c = v2_13;
+                                }
+                                v2_13.f = v0_35;
+                                v5.f = v2_13;
+                                return;
+                            }
+                        } else {
+                            cf0.c(v5, v6_27, v6_27.a, 0, 12);
+                            return;
+                        }
+                    }
+                }
+            }
+        }
+        return;
+    }

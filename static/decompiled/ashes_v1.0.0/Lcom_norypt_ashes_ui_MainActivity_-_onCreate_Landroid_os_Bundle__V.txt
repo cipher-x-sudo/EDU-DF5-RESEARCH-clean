@@ -1,0 +1,72 @@
+// Lcom/norypt/ashes/ui/MainActivity;->onCreate(Landroid/os/Bundle;)V
+
+    public final void onCreate(android.os.Bundle p11)
+    {
+        android.view.ViewGroup$LayoutParams v0_12;
+        super.onCreate(p11);
+        u1.h1 v11_1 = b.j0.g;
+        int v1_5 = new b.k0(0, 0, 2, v11_1);
+        android.view.Window v3_1 = b.j0.f;
+        int v2_1 = new b.k0(b.r.a, b.r.b, 0, v3_1);
+        android.view.View v4_0 = this.getWindow().getDecorView();
+        v5.j.d(v4_0, "window.decorView");
+        android.view.ViewGroup$LayoutParams v0_3 = v4_0.getResources();
+        v5.j.d(v0_3, "view.resources");
+        v11_1.g(v0_3);
+        u1.h1 v11_3 = Boolean.TRUE.booleanValue();
+        android.view.ViewGroup$LayoutParams v0_4 = v4_0.getResources();
+        v5.j.d(v0_4, "view.resources");
+        boolean v6 = ((Boolean) v3_1.g(v0_4)).booleanValue();
+        int v8 = android.os.Build$VERSION.SDK_INT;
+        if (v8 < 30) {
+            if (v8 < 29) {
+                if (v8 < 28) {
+                    v0_12 = new b.s();
+                } else {
+                    v0_12 = new b.u();
+                }
+            } else {
+                v0_12 = new b.v();
+            }
+        } else {
+            v0_12 = new b.w();
+        }
+        android.view.Window v3_0 = this.getWindow();
+        v5.j.d(v3_0, "window");
+        v0_12.b(v1_5, v2_1, v3_0, v4_0, v11_3, v6);
+        u1.h1 v11_4 = this.getWindow();
+        v5.j.d(v11_4, "window");
+        v0_12.a(v11_4);
+        if ((v8 >= 33) && (x2.a.a(this, "android.permission.POST_NOTIFICATIONS") != 0)) {
+            this.x.t("android.permission.POST_NOTIFICATIONS");
+        }
+        u1.h1 v11_14;
+        int v1_7 = new q0.c(2093589797, new e5.l(this, 1), 1);
+        u1.h1 v11_13 = ((android.view.ViewGroup) this.getWindow().getDecorView().findViewById(16908290)).getChildAt(0);
+        if (!(v11_13 instanceof u1.h1)) {
+            v11_14 = 0;
+        } else {
+            v11_14 = ((u1.h1) v11_13);
+        }
+        if (v11_14 == null) {
+            u1.h1 v11_16 = new u1.h1(this);
+            v11_16.setParentCompositionContext(0);
+            v11_16.setContent(v1_7);
+            android.view.ViewGroup$LayoutParams v0_23 = this.getWindow().getDecorView();
+            if (androidx.lifecycle.o0.d(v0_23) == null) {
+                androidx.lifecycle.o0.h(v0_23, this);
+            }
+            if (androidx.lifecycle.o0.e(v0_23) == null) {
+                v0_23.setTag(2131165273, this);
+            }
+            if (a.a.A(v0_23) == null) {
+                v0_23.setTag(2131165272, this);
+            }
+            this.setContentView(v11_16, c.d.a);
+            return;
+        } else {
+            v11_14.setParentCompositionContext(0);
+            v11_14.setContent(v1_7);
+            return;
+        }
+    }

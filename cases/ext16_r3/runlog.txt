@@ -1,0 +1,12 @@
+2026-12-17T21:00:46.876894+00:00  start run ext16_r3: action=extirpater package=us.spotco.extirpater (1 pkg records, 1.6)
+2026-12-17T21:00:47.384823+00:00  examiner: pushed test files (dfx testfiles --real)
+2026-12-17T21:00:48.732172+00:00  rawscan pre done
+2026-12-17T21:00:48.911571+00:00  examiner: plain delete `rm -f /sdcard/Documents/DF_Test/*` (FUSE path, as a file manager would)
+2026-12-17T21:00:57.675024+00:00  examiner: Extirpater 1.6 START on primary storage (time-boxed: stop at 600 s or < 30 GB free; free at start 120 GB)
+2026-12-17T21:11:44.400097+00:00  Extirpater 1.6: ran 647 s; guest free 120 GB at start, minimum 90 GB (~30 GB written); status before stop 'Erasing', after 'Stopped'; cache entries now 1
+2026-12-17T21:11:44.642702+00:00  guest free after cleanup wait: 120 GB; app cache now 1.0M
+2026-12-17T21:11:44.728558+00:00  files left in test folder: 0
+2026-12-17T21:11:46.585201+00:00  rawscan post done
+2026-12-17T21:11:47.013602+00:00  thumbnail files created since push: 0
+2026-12-17T21:11:50.171779+00:00  acquired (dfx acquire --sdcard Documents/DF_Test Documents/.thumbnails DCIM/.thumbnails Android/.thumbnails)
+2026-12-17T21:11:51.516614+00:00  traces, sources, schema done

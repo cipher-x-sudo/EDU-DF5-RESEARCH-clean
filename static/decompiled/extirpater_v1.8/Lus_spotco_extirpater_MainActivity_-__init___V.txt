@@ -1,0 +1,6 @@
+// Lus/spotco/extirpater/MainActivity;-><init>()V
+
+    public MainActivity()
+    {
+        return;
+    }

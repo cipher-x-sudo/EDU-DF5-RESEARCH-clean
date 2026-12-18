@@ -1,0 +1,33 @@
+// Lg60;->g()V
+
+    public final void g()
+    {
+        k50 v1 = this.c;
+        if (z50.H(3)) {
+            int v0_6 = new StringBuilder("movefrom CREATE_VIEW: ");
+            v0_6.append(v1);
+            android.util.Log.d("FragmentManager", v0_6.toString());
+        }
+        v1.y.t(1);
+        v1.f = 1;
+        v1.H = 0;
+        v1.w();
+        if (!v1.H) {
+            pj.f(v1, " did not call through to super.onDestroyView()");
+            return;
+        } else {
+            sq0 v2_8 = ((al0) new ur1(v1.f(), al0.c).q(o31.a(al0))).b;
+            if (v2_8.h > 0) {
+                v2_8.d(0).getClass();
+                pj.e();
+                return;
+            } else {
+                v1.u = 0;
+                this.a.z(0);
+                v1.I = 0;
+                v1.R.e(0);
+                v1.s = 0;
+                return;
+            }
+        }
+    }

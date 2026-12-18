@@ -1,0 +1,32 @@
+// La90;->e()Law0;
+
+    public final aw0 e()
+    {
+        zv0 v0_1 = this.G().getApplicationContext();
+        while ((v0_1 instanceof android.content.ContextWrapper)) {
+            if (!(v0_1 instanceof android.app.Application)) {
+                v0_1 = ((android.content.ContextWrapper) v0_1).getBaseContext();
+            } else {
+                zv0 v0_2 = ((android.app.Application) v0_1);
+            }
+            if ((v0_2 == null) && (n90.H(3))) {
+                String v1_3 = new StringBuilder("Could not find Application instance from Context ");
+                v1_3.append(this.G().getApplicationContext());
+                v1_3.append(", you will not be able to use AndroidViewModel with the default ViewModelProvider.Factory");
+                android.util.Log.d("FragmentManager", v1_3.toString());
+            }
+            String v1_6 = new aw0();
+            String v2_5 = v1_6.a;
+            if (v0_2 != null) {
+                v2_5.put(j12.e, v0_2);
+            }
+            v2_5.put(ro.p, this);
+            v2_5.put(ro.q, this);
+            android.os.Bundle v4_1 = this.j;
+            if (v4_1 != null) {
+                v2_5.put(ro.r, v4_1);
+            }
+            return v1_6;
+        }
+        v0_2 = 0;
+    }

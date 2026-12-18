@@ -1,0 +1,15 @@
+// Lgg1;->g(Landroid/database/Cursor; I)Ljava/lang/String;
+
+    public static String g(android.database.Cursor p2, int p3)
+    {
+        if (p3 != -1) {
+            try {
+                return p2.getString(p3);
+            } catch (Exception v2_2) {
+                android.util.Log.e("SuggestionsAdapter", "unexpected error retrieving valid column from cursor, did the remote process die?", v2_2);
+                return 0;
+            }
+        } else {
+            return 0;
+        }
+    }

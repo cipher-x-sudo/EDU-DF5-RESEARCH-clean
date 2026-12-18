@@ -1,0 +1,7 @@
+// Lur1;->c()V
+
+    public void c()
+    {
+        android.util.Log.d("ProfileInstaller", "DIAGNOSTIC_PROFILE_IS_COMPRESSED");
+        return;
+    }

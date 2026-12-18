@@ -1,0 +1,10 @@
+// Lkk1;->d0()Z
+
+    public final boolean d0()
+    {
+        try {
+            return android.provider.DocumentsContract.deleteDocument(this.L0.getContentResolver(), this.M0);
+        } catch (Exception) {
+            return 0;
+        }
+    }

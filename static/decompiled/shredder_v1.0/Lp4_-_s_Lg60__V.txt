@@ -1,0 +1,19 @@
+// Lp4;->s(Lg60;)V
+
+    public void s(g60 p3)
+    {
+        k50 v0 = p3.c;
+        String v2_5 = ((java.util.HashMap) this.g);
+        if (v2_5.get(v0.j) == null) {
+            v2_5.put(v0.j, p3);
+            if (z50.H(2)) {
+                String v2_2 = new StringBuilder;
+                v2_2("Added fragment to active set ");
+                v2_2.append(v0);
+                android.util.Log.v("FragmentManager", v2_2.toString());
+            }
+            return;
+        } else {
+            return;
+        }
+    }

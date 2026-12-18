@@ -1,0 +1,43 @@
+// Lhy1;->c0([Lr80; Landroid/content/ContentResolver;)Landroid/graphics/fonts/FontFamily;
+
+    public static android.graphics.fonts.FontFamily c0(r80[] p8, android.content.ContentResolver p9)
+    {
+        int v0 = p8.length;
+        int v2 = 0;
+        android.graphics.fonts.FontFamily$Builder v3 = 0;
+        while (v2 < v0) {
+            Throwable v4_0 = p8[v2];
+            try {
+                Throwable v5_1 = p9.openFileDescriptor(v4_0.a, "r", 0);
+            } catch (Throwable v4_5) {
+                android.util.Log.w("TypefaceCompatApi29Impl", "Font load failed", v4_5);
+                v2++;
+            }
+            if (v5_1 != null) {
+                try {
+                    Throwable v4_3 = new android.graphics.fonts.Font$Builder(v5_1).setWeight(v4_0.c).setSlant(v4_0.d).setTtcIndex(v4_0.b).build();
+                } catch (Throwable v4_4) {
+                    try {
+                        v5_1.close();
+                    } catch (Throwable v5_2) {
+                        v4_4.addSuppressed(v5_2);
+                    }
+                    throw v4_4;
+                }
+                if (v3 != null) {
+                    v3.addFont(v4_3);
+                } else {
+                    v3 = new android.graphics.fonts.FontFamily$Builder(v4_3);
+                }
+            } else {
+                if (v5_1 == null) {
+                }
+            }
+            v5_1.close();
+        }
+        if (v3 != null) {
+            return v3.build();
+        } else {
+            return 0;
+        }
+    }

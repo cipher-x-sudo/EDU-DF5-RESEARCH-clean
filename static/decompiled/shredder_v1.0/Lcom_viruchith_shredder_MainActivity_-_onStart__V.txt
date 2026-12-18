@@ -1,0 +1,26 @@
+// Lcom/viruchith/shredder/MainActivity;->onStart()V
+
+    public final void onStart()
+    {
+        int v0_0 = this.x;
+        v0_0.x();
+        int v0_4 = ((m50) v0_0.g);
+        super.onStart();
+        this.B = 0;
+        if (!this.z) {
+            this.z = 1;
+            hj0 v2_0 = v0_4.y;
+            v2_0.E = 0;
+            v2_0.F = 0;
+            v2_0.L.g = 0;
+            v2_0.t(4);
+        }
+        v0_4.y.y(1);
+        this.y.d(hj0.ON_START);
+        z50 v5_2 = v0_4.y;
+        v5_2.E = 0;
+        v5_2.F = 0;
+        v5_2.L.g = 0;
+        v5_2.t(5);
+        return;
+    }

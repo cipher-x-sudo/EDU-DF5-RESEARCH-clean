@@ -1,0 +1,58 @@
+// Lc6/i;->g(Ljava/lang/Object;)Ljava/lang/Object;
+
+    public final Object g(Object p7)
+    {
+        switch (this.d) {
+            case 0:
+                v5.j.e(p7, "it");
+                y5.d.d.getClass();
+                return Integer.valueOf((y5.d.e.a().nextInt(2147418112) + 65536));
+            case 1:
+                v5.j.e(((y4.f) p7), "it");
+                String v0_8 = ((y4.f) p7).a;
+                e6.p v7_8 = ((y4.f) p7).c;
+                long v1_2 = new StringBuilder();
+                v1_2.append(v0_8);
+                v1_2.append("=");
+                v1_2.append(v7_8);
+                return v1_2.toString();
+            case 2:
+                v5.j.e(((u4.c) p7), "it");
+                String v0_2 = ((u4.c) p7).a;
+                long v1_0 = ((u4.c) p7).c;
+                long v3 = ((u4.c) p7).d;
+                e6.p v7_5 = new StringBuilder("#");
+                v7_5.append(v0_2);
+                v7_5.append(" ");
+                v7_5.append(v1_0);
+                v7_5.append(" B/");
+                v7_5.append(v3);
+                v7_5.append(" ms");
+                return v7_5.toString();
+            case 3:
+                e6.p v7_1;
+                if (!(((l5.f) p7) instanceof e6.s)) {
+                    v7_1 = 0;
+                } else {
+                    v7_1 = ((e6.s) ((l5.f) p7));
+                }
+                return v7_1;
+            case 4:
+                v5.j.e(((d1.d) p7), "$this$LinearProgressIndicator");
+                return h5.n.a;
+            default:
+                e6.p v7_23;
+                v5.j.e(((q4.i) p7), "p");
+                e6.p v7_18 = ((q4.i) p7).b;
+                if (!(v7_18 instanceof q4.c)) {
+                    if (!(v7_18 instanceof q4.d)) {
+                        throw new e6.p();
+                    } else {
+                        v7_23 = "random";
+                    }
+                } else {
+                    v7_23 = ((q4.c) v7_18).a();
+                }
+                return v7_23;
+        }
+    }

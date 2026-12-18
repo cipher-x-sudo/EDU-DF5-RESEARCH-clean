@@ -1,0 +1,39 @@
+// Lcom/norypt/ashes/service/WipeService;->d(Ljava/lang/String; I)V
+
+    public final void d(String p8, int p9)
+    {
+        android.util.Log.w("Ashes", p8.concat("; ignoring"));
+        if (this.f == null) {
+            try {
+                String v8_5 = new android.app.Notification$Builder(this, "wipe_progress").setSmallIcon(2130968584).setContentTitle(this.getString(2131361795)).setContentText(this.getString(2131361898)).setOnlyAlertOnce(1);
+                v8_5.getClass();
+                int v5 = 0;
+                String v8_7 = v8_5.setVisibility(0).setPublicVersion(new android.app.Notification$Builder(this, "wipe_progress").setSmallIcon(2130968584).setContentTitle(this.getString(2131361795)).setContentText(this.getString(2131361899)).build());
+                v8_7.getClass();
+                String v8_8 = v8_7.build();
+                v8_8.getClass();
+                int v1_4 = android.os.Build$VERSION.SDK_INT;
+            } catch (String v8_10) {
+                android.util.Log.w("Ashes", "could not enter the foreground to refuse a start: ".concat(v8_10.getClass().getSimpleName()));
+                this.stopSelf(p9);
+                return;
+            }
+            if (v1_4 >= 29) {
+                v5 = 1;
+            }
+            if (v1_4 < 34) {
+                if (v1_4 < 29) {
+                    this.startForeground(1001, v8_8);
+                } else {
+                    vm.j(this, v8_8, v5);
+                }
+            } else {
+                vm.k(this, v8_8, v5);
+            }
+            this.stopForeground(1);
+            this.stopSelf(p9);
+            return;
+        } else {
+            return;
+        }
+    }

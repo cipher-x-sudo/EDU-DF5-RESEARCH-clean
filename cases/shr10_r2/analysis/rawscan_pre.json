@@ -1,0 +1,7 @@
+{
+  "label": "pre",
+  "device": "/dev/block/sdc3",
+  "utc": "2026-12-16T13:29:48.625267+00:00",
+  "ro.crypto.state": "unsupported",
+  "ro.crypto.type": ""
+}

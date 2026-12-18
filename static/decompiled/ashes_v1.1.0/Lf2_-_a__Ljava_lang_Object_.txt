@@ -1,0 +1,98 @@
+// Lf2;->a()Ljava/lang/Object;
+
+    public final Object a()
+    {
+        z8 v1_9 = gm1.a;
+        int v3_0 = 1;
+        switch (this.e) {
+            case 0:
+                return Integer.valueOf((hv0.a.M().nextInt(2147418112) + 65536));
+            case 1:
+                return java.util.UUID.randomUUID();
+            case 2:
+                return java.util.UUID.randomUUID();
+            case 3:
+                return "DEFAULT_TEST_TAG";
+            case 4:
+                z8 v1_4;
+                if (android.os.Looper.myLooper() != android.os.Looper.getMainLooper()) {
+                    v1_4 = ((android.view.Choreographer) xp.Q(rh0.a, new u8(2, 0)));
+                } else {
+                    v1_4 = android.view.Choreographer.getInstance();
+                }
+                un1 v0_7 = new x8(v1_4, yo.r(android.os.Looper.getMainLooper()));
+                return oo.M(v0_7, v0_7.p);
+            case 5:
+                return new pb1(5620469498617266176);
+            case 6:
+                return 0;
+            case 7:
+                return v1_9;
+            case 8:
+                return new ad0(2);
+            case 9:
+            case 10:
+                return 0;
+            case 11:
+                throw new IllegalStateException("CompositionLocal LocalOwner not present".toString());
+                break;
+            case 12:
+                throw l3.u("Unexpected call to default provider");
+                break;
+            case 13:
+                return Boolean.TRUE;
+            case 14:
+                return v1_9;
+            case 15:
+                throw new IllegalStateException("CompositionLocal LocalHostDefaultProvider not present");
+                break;
+            case 16:
+                return bq.a;
+            case 17:
+                return 0;
+            case 18:
+                return new gt(1111490560);
+            case 19:
+                return new ad0(3);
+            case 20:
+                throw new IllegalStateException("CompositionLocal LocalLifecycleOwner not present");
+                break;
+            case 21:
+                return 0;
+            case 22:
+                return c3.S;
+            case 23:
+                throw new IllegalStateException("CompositionLocal LocalSavedStateRegistryOwner not present");
+                break;
+            case 24:
+                return Boolean.FALSE;
+            case 25:
+                return new ei0(ui.d(), new wl1(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 32767), new b91());
+            case 26:
+                return np.F("nist-clear");
+            case 27:
+                un1 v0_21;
+                un1 v0_13 = b3.a("nist-clear").e;
+                z8 v1_8 = v0_13.ordinal();
+                if ((v1_8 == null) || (v1_8 == 1)) {
+                    v0_21 = un1.g;
+                } else {
+                    if (v1_8 != 2) {
+                        bd1.n(v0_13);
+                        throw 0;
+                    } else {
+                        v0_21 = un1.e;
+                    }
+                }
+                return np.F(v0_21);
+            case 28:
+                return np.F(Boolean.FALSE);
+            default:
+                try {
+                    System.loadLibrary("ashes_io");
+                } catch (Throwable) {
+                    v3_0 = 0;
+                }
+                return Boolean.valueOf(v3_0);
+        }
+    }

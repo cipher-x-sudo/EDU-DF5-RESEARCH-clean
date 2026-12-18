@@ -1,0 +1,545 @@
+// Lek1;->run()V
+
+    public final void run()
+    {
+        long v9_1 = ".bin";
+        tm1 v10_1 = "wipe_";
+        long v12_42 = d31.c;
+        int v16 = 1;
+        String v13_0 = this.k;
+        int v14_0 = this.i;
+        int v5_0 = this.h;
+        long v6_0 = this.j;
+        switch (this.e) {
+            case 0:
+                String v37_0 = v5_0;
+                String v42_0 = "rw";
+                long v47_0 = ".bin";
+                tm1 v45_0 = "wipe_";
+                String v1_1 = v14_0;
+                long v6_1 = ((android.content.Context) v6_0);
+                String v13_2 = ((android.net.Uri) v13_0);
+                String v3_15 = this.f;
+                int v7_0 = this.g;
+                long v9_0 = gk1.i;
+                tm1 v10_0 = gk1.h;
+                int v14_1 = v6_1.getContentResolver();
+                Throwable v0_27 = android.provider.DocumentsContract.buildDocumentUriUsingTree(v13_2, android.provider.DocumentsContract.getTreeDocumentId(v13_2));
+                v0_27.getClass();
+                String v34_1 = v1_1;
+                int v5_3 = new java.util.concurrent.atomic.AtomicLong(0);
+                String v1_7 = new java.util.ArrayList();
+                try {
+                    long v23_0;
+                    int v27_0;
+                    boolean v2_6 = android.provider.DocumentsContract.createDocument(v14_1, v0_27, "vnd.android.document/directory", ".shredder_wipe_".concat(v3_15));
+                } catch (Throwable v0_44) {
+                    v23_0 = v3_15;
+                    v27_0 = v7_0;
+                    long v12_20 = v0_44;
+                    Throwable v0_18 = 0;
+                    boolean v39_0 = 0;
+                    if (!gk1.o(v12_20, ph0.L(v6_1, v13_2))) {
+                        v16 = v0_18;
+                        boolean v2_11 = v39_0;
+                        gk1.B(v23_0, fa0.g, v5_3.get(), v27_0, ((Number) v10_0.getValue()).floatValue(), "Cleaning up...");
+                        v9_0.getClass();
+                        v9_0.i(0, "Cleaning up...");
+                        String v3_18 = v1_7.size();
+                        String v13_3 = 0;
+                        Throwable v0_21 = 0;
+                        while (v0_21 < v3_18) {
+                            int v7_1 = (v0_21 + 1);
+                            try {
+                                gk1.t(v6_1, ((android.net.Uri) v1_7.get(v0_21)));
+                            } catch (Throwable v0_28) {
+                                if (v13_3 != null) {
+                                } else {
+                                    v13_3 = v0_28;
+                                }
+                            }
+                            v0_21 = v7_1;
+                        }
+                        try {
+                            if ((v2_11) && (!android.provider.DocumentsContract.deleteDocument(v14_1, v2_11))) {
+                                zx1.o(v6_1, v2_11).d0();
+                            }
+                        } catch (Throwable v0_23) {
+                            if (v13_3 != null) {
+                            } else {
+                                v13_3 = v0_23;
+                            }
+                        }
+                        float v29_2;
+                        long v24_4 = v5_3.get();
+                        if (v12_20 != 0) {
+                            v29_2 = v12_20;
+                        } else {
+                            v29_2 = v13_3;
+                        }
+                        Throwable v0_26 = gk1.j(v23_0, v24_4, v27_0, v16, v29_2);
+                        gk1.q.remove(v23_0);
+                        gk1.s(v37_0);
+                        v34_1.k(v0_26);
+                        return;
+                    } else {
+                        v2_11 = v39_0;
+                        v12_20 = 0;
+                    }
+                }
+                if (!v2_6) {
+                    v23_0 = v3_15;
+                    v27_0 = v7_0;
+                    try {
+                        throw new java.io.IOException("Unable to create wipe directory on external storage.");
+                    } catch (Throwable v0_44) {
+                    }
+                } else {
+                    try {
+                        Throwable v0_57 = ((dk1) qo.Y(gk1.t.c));
+                    } catch (Throwable v0_59) {
+                        v39_0 = v2_6;
+                        v23_0 = v3_15;
+                        v27_0 = v7_0;
+                        v12_20 = v0_59;
+                        v0_18 = 0;
+                    }
+                    if (v0_57 == null) {
+                        try {
+                            v0_57 = new dk1(v12_42, "Random entropy");
+                        } catch (Throwable v0_61) {
+                            v12_20 = v0_61;
+                            v39_0 = v2_6;
+                            v23_0 = v3_15;
+                            v27_0 = v7_0;
+                        }
+                    }
+                    boolean v4_3 = v0_57;
+                    Throwable v0_17 = 0;
+                    long v11_4 = 0;
+                    long v12_2 = 0;
+                    try {
+                        while ((v12_2 == 0) && (!gk1.n(v3_15))) {
+                            v23_0 = v3_15;
+                            try {
+                                int v36_0 = (v0_17 + 1);
+                                long v48_1 = v11_4;
+                                try {
+                                    long v11_1 = new StringBuilder();
+                                    Throwable v38_0 = v12_2;
+                                    long v12_0 = v45_0;
+                                    v11_1.append(v12_0);
+                                    v11_1.append(v0_17);
+                                    v45_0 = v12_0;
+                                    long v12_1 = v47_0;
+                                    v11_1.append(v12_1);
+                                    Throwable v0_3 = android.provider.DocumentsContract.createDocument(v14_1, v2_6, "application/octet-stream", v11_1.toString());
+                                    try {
+                                        if (v0_3 == null) {
+                                            v39_0 = v2_6;
+                                            v27_0 = v7_0;
+                                            throw new java.io.IOException("Unable to allocate temporary wipe file on external storage.");
+                                        } else {
+                                            v1_7.add(v0_3);
+                                            String v3_1 = v42_0;
+                                            try {
+                                                Throwable v0_6 = v14_1.openFileDescriptor(v0_3, v3_1);
+                                            } catch (Throwable v0_7) {
+                                                v39_0 = v2_6;
+                                                v42_0 = v3_1;
+                                                boolean v31_0 = v4_3;
+                                                v27_0 = v7_0;
+                                                v47_0 = v12_1;
+                                                if (!gk1.o(v0_7, ph0.L(v6_1, v13_2))) {
+                                                    throw v0_7;
+                                                } else {
+                                                    v11_4 = 1;
+                                                    v12_2 = 1;
+                                                    v3_15 = v23_0;
+                                                    v7_0 = v27_0;
+                                                    v4_3 = v31_0;
+                                                    v0_17 = v36_0;
+                                                    v2_6 = v39_0;
+                                                }
+                                            }
+                                            String v41_0;
+                                            long v11_3 = v0_6;
+                                            try {
+                                                if (v11_3 == 0) {
+                                                    v39_0 = v2_6;
+                                                    v42_0 = v3_1;
+                                                    v31_0 = v4_3;
+                                                    v27_0 = v7_0;
+                                                    v47_0 = v12_1;
+                                                    v41_0 = v13_2;
+                                                    throw new java.io.IOException("Unable to open external wipe file for writing.");
+                                                } else {
+                                                    v39_0 = v2_6;
+                                                    try {
+                                                        boolean v2_3 = new java.io.FileOutputStream(v11_3.getFileDescriptor());
+                                                        v42_0 = v3_1;
+                                                        try {
+                                                            Throwable v0_12 = new byte[1048576];
+                                                            long v24_0 = 0;
+                                                        } catch (Throwable v0_13) {
+                                                            v31_0 = v4_3;
+                                                            v27_0 = v7_0;
+                                                            v47_0 = v12_1;
+                                                            v41_0 = v13_2;
+                                                            String v3_16 = v0_13;
+                                                            try {
+                                                                throw v3_16;
+                                                            } catch (Throwable v0_15) {
+                                                                oh0.p(v2_3, v3_16);
+                                                                throw v0_15;
+                                                            }
+                                                        } catch (Throwable v0_13) {
+                                                        } catch (Throwable v0_11) {
+                                                            boolean v2_5 = v0_11;
+                                                            try {
+                                                                throw v2_5;
+                                                            } catch (Throwable v0_16) {
+                                                                oh0.p(v11_3, v2_5);
+                                                                throw v0_16;
+                                                            }
+                                                        }
+                                                        while (v24_0 < 536870912) {
+                                                            if (!gk1.n(v23_0)) {
+                                                                v31_0 = v4_3;
+                                                                v47_0 = v12_1;
+                                                                v41_0 = v13_2;
+                                                                String v3_5 = ((int) Math.min(1048576, (536870912 - v24_0)));
+                                                                boolean v4_0 = v31_0;
+                                                                gk1.i(v0_12, v3_5, v4_0, (v5_3.get() + v24_0));
+                                                                v2_3.write(v0_12, 0, v3_5);
+                                                                long v12_6 = ((long) v3_5);
+                                                                long v21_1 = (v24_0 + v12_6);
+                                                                v31_0 = v4_0;
+                                                                String v3_6 = v5_3.addAndGet(v12_6);
+                                                                if (((v3_6 % 16777216) < v12_6) || (v3_6 >= (v7_0 - 16777216))) {
+                                                                    v2_3.flush();
+                                                                    v11_3.getFileDescriptor().sync();
+                                                                }
+                                                                long v25_0;
+                                                                float v29_0;
+                                                                if (v7_0 > 0) {
+                                                                    v25_0 = v3_6;
+                                                                    v29_0 = Math.min(1065185444, ((float) (((double) v3_6) / ((double) v7_0))));
+                                                                } else {
+                                                                    v25_0 = v3_6;
+                                                                    v29_0 = 0;
+                                                                }
+                                                                String v3_11 = Float.valueOf(v29_0);
+                                                                v10_0.getClass();
+                                                                v10_0.i(0, v3_11);
+                                                                String v3_12 = gk1.l(v25_0);
+                                                                long v12_16 = new StringBuilder();
+                                                                v12_16.append("Writing... ");
+                                                                v12_16.append(v3_12);
+                                                                String v3_13 = v12_16.toString();
+                                                                v9_0.getClass();
+                                                                v9_0.i(0, v3_13);
+                                                                String v3_14 = gk1.l(v25_0);
+                                                                long v12_19 = new StringBuilder();
+                                                                v12_19.append("Writing... ");
+                                                                v12_19.append(v3_14);
+                                                                v27_0 = v7_0;
+                                                                gk1.B(v23_0, fa0.f, v25_0, v27_0, v29_0, v12_19.toString());
+                                                                v24_0 = v21_1;
+                                                                v7_0 = v27_0;
+                                                                v4_3 = v31_0;
+                                                                v13_2 = v41_0;
+                                                                v12_1 = v47_0;
+                                                            } else {
+                                                                v47_0 = v12_1;
+                                                                v12_2 = 1;
+                                                            }
+                                                            v31_0 = v4_3;
+                                                            v27_0 = v7_0;
+                                                            v41_0 = v13_2;
+                                                            v2_3.flush();
+                                                            v11_3.getFileDescriptor().sync();
+                                                            v2_3.close();
+                                                            v11_3.close();
+                                                            v11_4 = v48_1;
+                                                            v3_15 = v23_0;
+                                                            v7_0 = v27_0;
+                                                            v4_3 = v31_0;
+                                                            v0_17 = v36_0;
+                                                            v2_6 = v39_0;
+                                                            v13_2 = v41_0;
+                                                        }
+                                                        v47_0 = v12_1;
+                                                        v12_2 = v38_0;
+                                                    } catch (Throwable v0_11) {
+                                                        v42_0 = 1048576;
+                                                        v31_0 = v4_3;
+                                                        v27_0 = v7_0;
+                                                        v47_0 = v12_1;
+                                                        v41_0 = v13_2;
+                                                    }
+                                                }
+                                            } catch (Throwable v0_7) {
+                                                v13_2 = v41_0;
+                                            }
+                                        }
+                                        v12_20 = Throwable v0_1;
+                                        v0_18 = v48_1;
+                                    } catch (Throwable v0_1) {
+                                    }
+                                } catch (Throwable v0_1) {
+                                    v39_0 = v2_6;
+                                    v27_0 = v7_0;
+                                }
+                            } catch (Throwable v0_1) {
+                                v39_0 = v2_6;
+                                v27_0 = v7_0;
+                                v48_1 = v11_4;
+                            }
+                        }
+                    } catch (Throwable v0_1) {
+                        v39_0 = v2_6;
+                        v23_0 = v3_15;
+                    }
+                    v39_0 = v2_6;
+                    v23_0 = v3_15;
+                    v27_0 = v7_0;
+                    v12_20 = 0;
+                    v16 = v11_4;
+                }
+            default:
+                long v6_2 = ((java.io.File) v6_0);
+                boolean v31_1 = "rw";
+                int v7_2 = this.g;
+                String v1_4 = gk1.i;
+                String v3_19 = gk1.h;
+                String v35_0 = ((be1) v13_0);
+                String v34_0 = v14_0;
+                boolean v4_8 = new java.util.concurrent.atomic.AtomicLong(0);
+                int v14_2 = this.f;
+                String v13_7 = new java.io.File(v6_2, v14_2);
+                try {
+                    if ((v6_2.exists()) || (v6_2.mkdirs())) {
+                        if ((v13_7.exists()) || (v13_7.mkdirs())) {
+                            gk1.h(v6_2, v13_7);
+                            Throwable v0_36 = ((dk1) qo.Y(gk1.t.c));
+                            if (v0_36 == null) {
+                                v0_36 = new dk1(v12_42, "Random entropy");
+                            }
+                            long v11_5 = v0_36;
+                            Throwable v0_38 = 0;
+                            long v12_21 = 0;
+                            int v36_1 = 0;
+                            try {
+                                while ((v12_21 == 0) && (!gk1.n(v14_2))) {
+                                    String v37_1 = v5_0;
+                                    try {
+                                        Throwable v38_1 = (v0_38 + 1);
+                                        boolean v39_1 = v6_2;
+                                        try {
+                                            long v6_4 = new StringBuilder();
+                                            v6_4.append(v10_1);
+                                            v6_4.append(v0_38);
+                                            v6_4.append(v9_1);
+                                            int v5_4 = new java.io.File(v13_7, v6_4.toString());
+                                            gk1.h(v13_7, v5_4);
+                                            try {
+                                                String v40 = v13_7;
+                                                String v13_8 = v31_1;
+                                                try {
+                                                    long v6_6 = new java.io.RandomAccessFile(v5_4, v13_8);
+                                                    try {
+                                                        Throwable v0_42 = new byte[1048576];
+                                                        long v23_1 = 0;
+                                                    } catch (Throwable v0_43) {
+                                                        boolean v46 = v4_8;
+                                                        int v27_1 = v7_2;
+                                                        long v47_1 = v9_1;
+                                                        tm1 v45_1 = v10_1;
+                                                        String v42_1 = v13_8;
+                                                        v23_1 = v14_2;
+                                                        v13_8 = v35_0;
+                                                        boolean v4_18 = v0_43;
+                                                        try {
+                                                            throw v4_18;
+                                                        } catch (Throwable v0_48) {
+                                                            oh0.p(v6_6, v4_18);
+                                                            throw v0_48;
+                                                        }
+                                                    } catch (Throwable v0_43) {
+                                                    } catch (Throwable v0_41) {
+                                                        try {
+                                                            boolean v4_21 = Long.valueOf(new android.os.StatFs(v39_1.getAbsolutePath()).getAvailableBytes());
+                                                        } catch (Exception) {
+                                                            v4_21 = 0;
+                                                        } catch (Throwable v0_39) {
+                                                            int v14_3 = v36_1;
+                                                            try {
+                                                                boolean v4_26 = Long.valueOf(new android.os.StatFs(v39_1.getAbsolutePath()).getAvailableBytes());
+                                                            } catch (Exception) {
+                                                                v4_26 = 0;
+                                                            }
+                                                            if (gk1.o(v0_39, v4_26)) {
+                                                                v0_39 = 0;
+                                                            } else {
+                                                                v16 = v14_3;
+                                                            }
+                                                        }
+                                                        if (!gk1.o(v0_41, v4_21)) {
+                                                            throw v0_41;
+                                                        } else {
+                                                            v35_0 = v13_8;
+                                                            v12_21 = 1;
+                                                            v36_1 = 1;
+                                                            v14_2 = v23_1;
+                                                            v7_2 = v27_1;
+                                                            v5_0 = v37_1;
+                                                            v0_38 = v38_1;
+                                                            v6_2 = v39_1;
+                                                            v13_7 = v40;
+                                                            v31_1 = v42_1;
+                                                            v10_1 = v45_1;
+                                                            v4_8 = v46;
+                                                            v9_1 = v47_1;
+                                                        }
+                                                    }
+                                                    while (v23_1 < 536870912) {
+                                                        if (!gk1.n(v14_2)) {
+                                                            long v48_2 = v6_6;
+                                                            String v41_1 = v12_21;
+                                                            v42_1 = v13_8;
+                                                            int v5_8 = ((int) Math.min(1048576, (536870912 - v23_1)));
+                                                            gk1.i(v0_42, v5_8, v11_5, (v4_8.get() + v23_1));
+                                                            v6_6 = v48_2;
+                                                            v6_6.write(v0_42, 0, v5_8);
+                                                            long v12_26 = ((long) v5_8);
+                                                            long v43 = (v23_1 + v12_26);
+                                                            int v5_9 = v9_1;
+                                                            v45_1 = v10_1;
+                                                            long v9_2 = v4_8.addAndGet(v12_26);
+                                                            v23_1 = (v9_2 % 16777216);
+                                                            if ((v23_1 < v12_26) || (v9_2 >= (v7_2 - 16777216))) {
+                                                                v6_6.getFD().sync();
+                                                            }
+                                                            float v29_3;
+                                                            if (v7_2 > 0) {
+                                                                v46 = v4_8;
+                                                                v47_1 = v5_9;
+                                                                v29_3 = Math.min(1065185444, ((float) (((double) v9_2) / ((double) v7_2))));
+                                                            } else {
+                                                                v46 = v4_8;
+                                                                v47_1 = v5_9;
+                                                                v29_3 = 0;
+                                                            }
+                                                            boolean v4_13 = Float.valueOf(v29_3);
+                                                            v3_19.getClass();
+                                                            v3_19.i(0, v4_13);
+                                                            boolean v4_14 = gk1.l(v9_2);
+                                                            long v12_36 = new StringBuilder();
+                                                            v12_36.append("Writing... ");
+                                                            v12_36.append(v4_14);
+                                                            boolean v4_15 = v12_36.toString();
+                                                            v1_4.getClass();
+                                                            v1_4.i(0, v4_15);
+                                                            v13_8 = v35_0;
+                                                            v13_8.i(Long.valueOf(v9_2), Long.valueOf(v7_2));
+                                                            boolean v4_17 = gk1.l(v9_2);
+                                                            long v12_40 = new StringBuilder();
+                                                            v12_40.append("Writing... ");
+                                                            v12_40.append(v4_17);
+                                                            v27_1 = v7_2;
+                                                            long v23_2 = v14_2;
+                                                            gk1.B(v23_2, fa0.f, v9_2, v27_1, v29_3, v12_40.toString());
+                                                            v35_0 = v13_8;
+                                                            v14_2 = v23_2;
+                                                            v7_2 = v27_1;
+                                                            v12_21 = v41_1;
+                                                            v13_8 = v42_1;
+                                                            v23_1 = v43;
+                                                            v10_1 = v45_1;
+                                                            v4_8 = v46;
+                                                            v9_1 = v47_1;
+                                                        } else {
+                                                            v12_21 = 1;
+                                                            break;
+                                                        }
+                                                    }
+                                                    v46 = v4_8;
+                                                    v27_1 = v7_2;
+                                                    v47_1 = v9_1;
+                                                    v45_1 = v10_1;
+                                                    v42_1 = v13_8;
+                                                    v23_1 = v14_2;
+                                                    v13_8 = v35_0;
+                                                    v6_6.getFD().sync();
+                                                    v6_6.close();
+                                                    v35_0 = v13_8;
+                                                } catch (Throwable v0_41) {
+                                                    v46 = v4_8;
+                                                    v27_1 = v7_2;
+                                                    v47_1 = v9_1;
+                                                    v45_1 = v10_1;
+                                                    v42_1 = v13_8;
+                                                    v23_1 = v14_2;
+                                                    v13_8 = v35_0;
+                                                }
+                                            } catch (Throwable v0_41) {
+                                                v46 = v4_8;
+                                                v27_1 = v7_2;
+                                                v47_1 = v9_1;
+                                                v45_1 = v10_1;
+                                                v40 = v13_8;
+                                                v23_1 = v14_2;
+                                                v42_1 = v31_1;
+                                            }
+                                        } catch (Throwable v0_39) {
+                                            v46 = v4_8;
+                                            v27_1 = v7_2;
+                                            v40 = v13_7;
+                                            v23_1 = v14_2;
+                                        }
+                                    } catch (Throwable v0_39) {
+                                        v46 = v4_8;
+                                        v39_1 = v6_2;
+                                    }
+                                }
+                            } catch (Throwable v0_39) {
+                                v46 = v4_8;
+                                v37_1 = v5_0;
+                            }
+                            v46 = v4_8;
+                            v37_1 = v5_0;
+                            v27_1 = v7_2;
+                            v40 = v13_7;
+                            v23_1 = v14_2;
+                            v16 = v36_1;
+                        } else {
+                            throw new java.io.IOException("Unable to create wipe session directory.");
+                        }
+                    } else {
+                        throw new java.io.IOException("Unable to create wipe base directory.");
+                    }
+                } catch (Throwable v0_39) {
+                    v46 = v4_8;
+                    v37_1 = v5_0;
+                    v39_1 = v6_2;
+                    v27_1 = v7_2;
+                    v40 = v13_7;
+                    v23_1 = v14_2;
+                    v14_3 = 0;
+                }
+                gk1.B(v23_1, fa0.g, v46.get(), v27_1, ((Number) v3_19.getValue()).floatValue(), "Cleaning up...");
+                v1_4.getClass();
+                v1_4.i(0, "Cleaning up...");
+                String v1_8 = gk1.e(v40);
+                long v24_8 = v46.get();
+                if (v0_39 == null) {
+                    v0_39 = ((Throwable) qo.Y(v1_8));
+                }
+                Throwable v0_58 = gk1.j(v23_1, v24_8, v27_1, v16, v0_39);
+                gk1.q.remove(v23_1);
+                gk1.s(v37_1);
+                v34_0.k(v0_58);
+                return;
+        }
+    }

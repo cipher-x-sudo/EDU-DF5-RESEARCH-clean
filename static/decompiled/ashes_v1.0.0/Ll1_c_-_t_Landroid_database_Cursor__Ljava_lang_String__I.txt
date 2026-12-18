@@ -1,0 +1,48 @@
+// Ll1/c;->t(Landroid/database/Cursor; Ljava/lang/String;)I
+
+    public static final int t(android.database.Cursor p8, String p9)
+    {
+        v5.j.e(p8, "c");
+        IllegalArgumentException v0_2 = p8.getColumnIndex(p9);
+        if (v0_2 < null) {
+            IllegalArgumentException v0_9 = new StringBuilder("`");
+            v0_9.append(p9);
+            v0_9.append(96);
+            v0_2 = p8.getColumnIndex(v0_9.toString());
+            if (v0_2 < null) {
+                v0_2 = -1;
+            }
+        }
+        if (v0_2 < null) {
+            try {
+                String v8_1 = p8.getColumnNames();
+                v5.j.d(v8_1, "c.columnNames");
+                String v2_1 = new StringBuilder();
+                v2_1.append("");
+                int v3 = v8_1.length;
+                int v4 = 0;
+                int v5 = 0;
+            } catch (String v8_3) {
+                android.util.Log.d("RoomCursorUtil", "Cannot collect column names for debug purposes", v8_3);
+                String v8_2 = "unknown";
+                StringBuilder v1_3 = new StringBuilder("column \'");
+                v1_3.append(p9);
+                v1_3.append("\' does not exist. Available columns: ");
+                v1_3.append(v8_2);
+                throw new IllegalArgumentException(v1_3.toString());
+            }
+            while (v4 < v3) {
+                String v6 = v8_1[v4];
+                v5++;
+                if (v5 > 1) {
+                    v2_1.append(", ");
+                }
+                c4.z.A(v2_1, v6, 0);
+                v4++;
+            }
+            v2_1.append("");
+            v8_2 = v2_1.toString();
+        } else {
+            return v0_2;
+        }
+    }

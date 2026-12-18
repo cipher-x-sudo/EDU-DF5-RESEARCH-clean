@@ -1,0 +1,168 @@
+// Lpc;->f(Z)Z
+
+    public final boolean f(boolean p10)
+    {
+        android.util.LongSparseArray v1_0 = 0;
+        if (!this.N) {
+            int v2 = this.O;
+            if (v2 == -100) {
+                v2 = -100;
+            }
+            android.content.Context v6 = this.i;
+            String v7_1 = -1;
+            if (v2 != -100) {
+                if (v2 != -1) {
+                    if (v2 == 0) {
+                        if (((android.app.UiModeManager) v6.getApplicationContext().getSystemService(android.app.UiModeManager)).getNightMode() != 0) {
+                            v7_1 = this.p(v6).f();
+                        }
+                        String v0_33;
+                        if (v7_1 == 1) {
+                            v0_33 = 16;
+                        } else {
+                            if (v7_1 == 2) {
+                                v0_33 = 32;
+                            } else {
+                                v0_33 = (v6.getApplicationContext().getResources().getConfiguration().uiMode & 48);
+                            }
+                        }
+                        String v4_2 = new android.content.res.Configuration();
+                        v4_2.fontScale = 0;
+                        v4_2.uiMode = (v0_33 | (v4_2.uiMode & -49));
+                        this.R = 1;
+                        String v7_15 = (v6.getResources().getConfiguration().uiMode & 48);
+                        String v4_4 = (v4_2.uiMode & 48);
+                        // Both branches of the condition point to the same code.
+                        // if ((v7_15 != v4_4) && ((p10 != null) && ((!this.Q) && ((this.L) && (pc.d0))))) {
+                            if (v7_15 != v4_4) {
+                                IllegalAccessException v10_17 = v6.getResources();
+                                String v0_41 = new android.content.res.Configuration(v10_17.getConfiguration());
+                                v0_41.uiMode = ((v10_17.getConfiguration().uiMode & -49) | v4_4);
+                                v10_17.updateConfiguration(v0_41, 0);
+                                String v0_42 = android.os.Build$VERSION.SDK_INT;
+                                if ((v0_42 < 26) && (v0_42 < 28)) {
+                                    if (!d90.h) {
+                                        try {
+                                            String v0_3 = android.content.res.Resources.getDeclaredField("mResourcesImpl");
+                                            d90.g = v0_3;
+                                            v0_3.setAccessible(1);
+                                        } catch (String v0_4) {
+                                            android.util.Log.e("ResourcesFlusher", "Could not retrieve Resources#mResourcesImpl field", v0_4);
+                                        }
+                                        d90.h = 1;
+                                    }
+                                    String v0_5 = d90.g;
+                                    if (v0_5 != null) {
+                                        try {
+                                            IllegalAccessException v10_1 = v0_5.get(v10_17);
+                                        } catch (IllegalAccessException v10_2) {
+                                            android.util.Log.e("ResourcesFlusher", "Could not retrieve value from Resources#mResourcesImpl", v10_2);
+                                            v10_1 = 0;
+                                        }
+                                        if (v10_1 != null) {
+                                            if (!d90.b) {
+                                                try {
+                                                    String v0_9 = v10_1.getClass().getDeclaredField("mDrawableCache");
+                                                    d90.a = v0_9;
+                                                    v0_9.setAccessible(1);
+                                                } catch (String v0_10) {
+                                                    android.util.Log.e("ResourcesFlusher", "Could not retrieve ResourcesImpl#mDrawableCache field", v0_10);
+                                                }
+                                                d90.b = 1;
+                                            }
+                                            IllegalAccessException v10_3;
+                                            String v0_11 = d90.a;
+                                            if (v0_11 == null) {
+                                                v10_3 = 0;
+                                            } else {
+                                                try {
+                                                    v10_3 = v0_11.get(v10_1);
+                                                } catch (IllegalAccessException v10_4) {
+                                                    android.util.Log.e("ResourcesFlusher", "Could not retrieve value from ResourcesImpl#mDrawableCache", v10_4);
+                                                }
+                                            }
+                                            if (v10_3 != null) {
+                                                if (!d90.d) {
+                                                    try {
+                                                        d90.c = Class.forName("android.content.res.ThemedResourceCache");
+                                                    } catch (String v0_16) {
+                                                        android.util.Log.e("ResourcesFlusher", "Could not find ThemedResourceCache class", v0_16);
+                                                    }
+                                                    d90.d = 1;
+                                                }
+                                                String v0_17 = d90.c;
+                                                if (v0_17 != null) {
+                                                    if (!d90.f) {
+                                                        try {
+                                                            String v0_19 = v0_17.getDeclaredField("mUnthemedEntries");
+                                                            d90.e = v0_19;
+                                                            v0_19.setAccessible(1);
+                                                        } catch (String v0_20) {
+                                                            android.util.Log.e("ResourcesFlusher", "Could not retrieve ThemedResourceCache#mUnthemedEntries field", v0_20);
+                                                        }
+                                                        d90.f = 1;
+                                                    }
+                                                    String v0_21 = d90.e;
+                                                    if (v0_21 != null) {
+                                                        try {
+                                                            android.util.LongSparseArray v1_1 = ((android.util.LongSparseArray) v0_21.get(v10_3));
+                                                        } catch (IllegalAccessException v10_7) {
+                                                            android.util.Log.e("ResourcesFlusher", "Could not retrieve value from ThemedResourceCache#mUnthemedEntries", v10_7);
+                                                        }
+                                                        if (v1_1 != null) {
+                                                            v1_1.clear();
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                                IllegalAccessException v10_8 = this.P;
+                                if (v10_8 != null) {
+                                    v6.setTheme(v10_8);
+                                    v6.getTheme().applyStyle(this.P, 1);
+                                }
+                                v1_0 = 1;
+                            }
+                            if (v2 != 0) {
+                                IllegalAccessException v10_10 = this.S;
+                                if (v10_10 != null) {
+                                    v10_10.c();
+                                }
+                            } else {
+                                this.p(v6).l();
+                            }
+                            IllegalAccessException v10_12 = this.T;
+                            if (v2 != 3) {
+                                if (v10_12 != null) {
+                                    v10_12.c();
+                                }
+                            } else {
+                                if (v10_12 == null) {
+                                    this.T = new lc(this, v6);
+                                }
+                                this.T.l();
+                            }
+                            return v1_0;
+                        // }
+                    } else {
+                        if ((v2 != 1) && (v2 != 2)) {
+                            if (v2 != 3) {
+                                pj.j("Unknown value set for night mode. Please use one of the MODE_NIGHT values from AppCompatDelegate.");
+                                return 0;
+                            } else {
+                                if (this.T == null) {
+                                    this.T = new lc(this, v6);
+                                }
+                                v7_1 = this.T.f();
+                            }
+                        }
+                    }
+                }
+                v7_1 = v2;
+            }
+        } else {
+            return 0;
+        }
+    }

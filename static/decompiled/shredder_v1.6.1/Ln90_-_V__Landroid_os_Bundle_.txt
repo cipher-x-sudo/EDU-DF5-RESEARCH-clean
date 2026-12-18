@@ -1,0 +1,160 @@
+// Ln90;->V()Landroid/os/Bundle;
+
+    public final android.os.Bundle V()
+    {
+        android.os.Bundle v0_1 = new android.os.Bundle();
+        this.C();
+        String v1_7 = this.e().iterator();
+        while (v1_7.hasNext()) {
+            ((vx) v1_7.next()).b();
+        }
+        this.y(1);
+        this.E = 1;
+        this.L.g = 1;
+        String v1_1 = this.c;
+        v1_1.getClass();
+        String v3_9 = ((java.util.HashMap) v1_1.f);
+        android.os.Bundle v2_21 = new java.util.ArrayList(v3_9.size());
+        String v3_11 = v3_9.values().iterator();
+        do {
+            java.util.Map v5_2 = 0;
+            if (!v3_11.hasNext()) {
+                String v1_5 = ((java.util.HashMap) this.c.g);
+                if (!v1_5.isEmpty()) {
+                    String v3_13 = this.c;
+                    java.util.ArrayList v7_5;
+                    if (!((java.util.ArrayList) v3_13.e).isEmpty()) {
+                        v7_5 = new java.util.ArrayList(((java.util.ArrayList) v3_13.e).size());
+                        String v3_15 = ((java.util.ArrayList) v3_13.e);
+                        String v9_9 = v3_15.size();
+                        String v10_7 = 0;
+                        while (v10_7 < v9_9) {
+                            Object v11_10 = v3_15.get(v10_7);
+                            v10_7++;
+                            Object v11_11 = ((a90) v11_10);
+                            v7_5.add(v11_11.i);
+                            if (n90.H(2)) {
+                                StringBuilder v13_2 = new StringBuilder();
+                                v13_2.append("saveAllState: adding fragment (");
+                                v13_2.append(v11_11.i);
+                                v13_2.append("): ");
+                                v13_2.append(v11_11);
+                                android.util.Log.v("FragmentManager", v13_2.toString());
+                            }
+                        }
+                    } else {
+                        v7_5 = 0;
+                    }
+                    String v4_21;
+                    String v3_16 = this.d;
+                    if (v3_16 == null) {
+                        v4_21 = 0;
+                    } else {
+                        String v3_17 = v3_16.size();
+                        if (v3_17 <= null) {
+                        } else {
+                            v4_21 = new ng[v3_17];
+                            while (v5_2 < v3_17) {
+                                v4_21[v5_2] = new ng(((mg) this.d.get(v5_2)));
+                                if (n90.H(2)) {
+                                    String v10_4 = y3.l("saveAllState: adding back stack #", v5_2, ": ");
+                                    v10_4.append(this.d.get(v5_2));
+                                    android.util.Log.v("FragmentManager", v10_4.toString());
+                                }
+                                v5_2++;
+                            }
+                        }
+                    }
+                    String v3_19 = new o90();
+                    v3_19.i = 0;
+                    java.util.Map v5_15 = new java.util.ArrayList();
+                    v3_19.j = v5_15;
+                    java.util.ArrayList v6_5 = new java.util.ArrayList();
+                    v3_19.k = v6_5;
+                    v3_19.e = v2_21;
+                    v3_19.f = v7_5;
+                    v3_19.g = v4_21;
+                    v3_19.h = this.i.get();
+                    android.os.Bundle v2_2 = this.w;
+                    if (v2_2 != null) {
+                        v3_19.i = v2_2.i;
+                    }
+                    v5_15.addAll(this.j.keySet());
+                    v6_5.addAll(this.j.values());
+                    v3_19.l = new java.util.ArrayList(this.C);
+                    v0_1.putParcelable("state", v3_19);
+                    android.os.Bundle v2_14 = this.k.keySet().iterator();
+                    while (v2_14.hasNext()) {
+                        String v3_5 = ((String) v2_14.next());
+                        String v4_3 = new StringBuilder("result_");
+                        v4_3.append(v3_5);
+                        v0_1.putBundle(v4_3.toString(), ((android.os.Bundle) this.k.get(v3_5)));
+                    }
+                    java.util.Iterator v15_2 = v1_5.keySet().iterator();
+                    while (v15_2.hasNext()) {
+                        android.os.Bundle v2_17 = ((String) v15_2.next());
+                        String v3_2 = new StringBuilder("fragment_");
+                        v3_2.append(v2_17);
+                        v0_1.putBundle(v3_2.toString(), ((android.os.Bundle) v1_5.get(v2_17)));
+                    }
+                } else {
+                    if (n90.H(2)) {
+                        android.util.Log.v("FragmentManager", "saveAllState: no fragments!");
+                        return v0_1;
+                    }
+                }
+                return v0_1;
+            } else {
+                String v4_6 = ((u90) v3_11.next());
+                if (v4_6 != null) {
+                    java.util.ArrayList v7_0 = v4_6.c;
+                    int v8_0 = v7_0.i;
+                    String v9_5 = new android.os.Bundle();
+                    String v10_6 = v4_6.c;
+                    if (v10_6.e == -1) {
+                        Object v11_4 = v10_6.f;
+                        if (v11_4 != null) {
+                            v9_5.putAll(v11_4);
+                        }
+                    }
+                    v9_5.putParcelable("state", new t90(v10_6));
+                    if (v10_6.e > -1) {
+                        Object v11_9 = new android.os.Bundle();
+                        v10_6.C(v11_9);
+                        if (!v11_9.isEmpty()) {
+                            v9_5.putBundle("savedInstanceState", v11_9);
+                        }
+                        v4_6.a.w(0);
+                        String v4_10 = new android.os.Bundle();
+                        v10_6.S.K(v4_10);
+                        if (!v4_10.isEmpty()) {
+                            v9_5.putBundle("registryState", v4_10);
+                        }
+                        String v4_12 = v10_6.x.V();
+                        if (!v4_12.isEmpty()) {
+                            v9_5.putBundle("childFragmentManager", v4_12);
+                        }
+                        String v4_13 = v10_6.g;
+                        if (v4_13 != null) {
+                            v9_5.putSparseParcelableArray("viewState", v4_13);
+                        }
+                        String v4_14 = v10_6.h;
+                        if (v4_14 != null) {
+                            v9_5.putBundle("viewRegistryState", v4_14);
+                        }
+                    }
+                    String v4_15 = v10_6.j;
+                    if (v4_15 != null) {
+                        v9_5.putBundle("arguments", v4_15);
+                    }
+                    v1_1.w(v8_0, v9_5);
+                    v2_21.add(v7_0.i);
+                }
+            }
+        } while(!n90.H(2));
+        java.util.Map v5_12 = new StringBuilder("Saved state of ");
+        v5_12.append(v7_0);
+        v5_12.append(": ");
+        v5_12.append(v7_0.f);
+        android.util.Log.v("FragmentManager", v5_12.toString());
+    }

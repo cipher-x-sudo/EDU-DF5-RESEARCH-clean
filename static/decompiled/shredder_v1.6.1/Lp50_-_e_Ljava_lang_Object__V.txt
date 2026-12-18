@@ -1,0 +1,62 @@
+// Lp50;->e(Ljava/lang/Object;)V
+
+    public final void e(Object p13)
+    {
+        int v12_1 = this.f;
+        switch (this.e) {
+            case 0:
+                android.os.Handler v0_1 = v12_1.m0;
+                o5 v3_0 = v12_1.n0;
+                v0_1.removeCallbacks(v3_0);
+                android.widget.TextView v4_1 = ((Integer) p13).intValue();
+                if (v12_1.r0 != null) {
+                    ki v5_2 = v12_1.o0.w;
+                    android.widget.ImageView v7_0 = v12_1.k();
+                    android.graphics.drawable.Drawable v9 = 0;
+                    if (v7_0 != null) {
+                        int v10_0 = 2131230816;
+                        if ((v5_2 != null) || (v4_1 != 1)) {
+                            if ((v5_2 != 1) || (v4_1 != 2)) {
+                                if (((v5_2 != 2) || (v4_1 != 1)) && ((v5_2 != 1) || (v4_1 != 3))) {
+                                    if (v9 != null) {
+                                        v12_1.r0.setImageDrawable(v9);
+                                        if (((v5_2 != null) || (v4_1 != 1)) && (((v5_2 == 1) && (v4_1 == 2)) || ((v5_2 == 2) && (v4_1 == 1)))) {
+                                            q50.a(v9);
+                                        }
+                                        v12_1.o0.w = v4_1;
+                                    }
+                                    int v13_2 = ((Integer) p13).intValue();
+                                    android.widget.TextView v4_0 = v12_1.s0;
+                                    if (v4_0 != null) {
+                                        int v12_2;
+                                        if (v13_2 != 2) {
+                                            v12_2 = v12_1.q0;
+                                        } else {
+                                            v12_2 = v12_1.p0;
+                                        }
+                                        v4_0.setTextColor(v12_2);
+                                    }
+                                    v0_1.postDelayed(v3_0, 2000);
+                                    return;
+                                }
+                            } else {
+                                v10_0 = 2131230815;
+                            }
+                        }
+                        v9 = v7_0.getDrawable(v10_0);
+                    } else {
+                        android.util.Log.w("FingerprintFragment", "Unable to get asset. Context is null.");
+                    }
+                }
+            default:
+                android.os.Handler v0_2 = v12_1.m0;
+                o5 v3_1 = v12_1.n0;
+                v0_2.removeCallbacks(v3_1);
+                int v12_3 = v12_1.s0;
+                if (v12_3 != 0) {
+                    v12_3.setText(((CharSequence) p13));
+                }
+                v0_2.postDelayed(v3_1, 2000);
+                return;
+        }
+    }

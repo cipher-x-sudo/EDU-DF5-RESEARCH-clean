@@ -1,0 +1,62 @@
+run,app,condition,files,removed,intact,overwritten_in_place,mediastore_any_bytes,mediastore_live_row,mediastore_deleted_or_wal_only,logcat,app_private_data,residue_files_in_test_folder,app_max_directory_inode_bytes,usagestats_app_events_since_push,raw_pre,raw_post_blocks,raw_post_fs,raw_pre_fs,markers_written
+ash100_r1,ashes,Ashes 1.0.0,10,10,0,0,8,0,8,10,0,10,4096,3,3568,0,0,,3568
+ash100_r2,ashes,Ashes 1.0.0,10,10,0,0,10,0,10,10,0,10,4096,3,6266,0,,,6266
+ash100_r3,ashes,Ashes 1.0.0,10,10,0,0,9,0,9,10,0,10,4096,3,8418,0,,,8418
+ash110fr_r1,ashes,Ashes 1.1.0 (fresh install),10,10,0,0,9,0,9,10,0,0,4096,3,3446,0,0,,3446
+ash110fr_r2,ashes,Ashes 1.1.0 (fresh install),10,10,0,0,6,0,6,10,0,0,4096,3,3478,0,,,3478
+ash110fr_r3,ashes,Ashes 1.1.0 (fresh install),10,10,0,0,10,0,10,10,0,0,4096,3,3462,0,,,3462
+ash110up_r1,ashes,Ashes 1.1.0 (in-place upgrade),10,10,0,0,4,0,4,10,0,0,4096,3,4206,0,0,,4206
+ash110up_r2,ashes,Ashes 1.1.0 (in-place upgrade),10,10,0,0,10,0,10,10,0,0,4096,3,6732,0,,,6732
+ash110up_r3,ashes,Ashes 1.1.0 (in-place upgrade),10,10,0,0,10,0,10,10,0,0,4096,3,5404,0,,,5404
+ctlA_ashes_r1,ashes,A: no wipe,10,0,10,0,10,10,0,10,0,0,4096,0,3393,3393,,,3393
+ctlA_ashes_r2,ashes,A: no wipe,10,0,10,0,10,10,0,10,0,0,4096,0,7812,7812,,,7812
+ctlA_ashes_r3,ashes,A: no wipe,10,0,10,0,10,10,0,10,0,0,4096,0,3943,3943,,,3943
+ctlA_extirpater_r1,extirpater,A: no wipe,10,0,10,0,10,10,0,10,0,0,4096,0,3587,3587,,,3587
+ctlA_extirpater_r2,extirpater,A: no wipe,10,0,10,0,10,10,0,10,0,0,4096,0,7084,7084,,,7084
+ctlA_extirpater_r3,extirpater,A: no wipe,10,0,10,0,10,10,0,10,0,0,4096,0,5360,5360,,,5360
+ctlA_shredder_r1,shredder,A: no wipe,10,0,10,0,10,10,0,10,0,0,4096,0,5000,5000,,5000,5000
+ctlA_shredder_r2,shredder,A: no wipe,10,0,10,0,10,10,0,10,0,0,4096,0,6024,6024,,,6024
+ctlA_shredder_r3,shredder,A: no wipe,10,0,10,0,10,10,0,10,0,0,4096,0,5000,5000,,,5000
+ctlB_ashes_r1,ashes,B: plain delete,10,10,0,0,10,10,0,10,0,0,4096,0,2084,2084,,,2084
+ctlB_ashes_r2,ashes,B: plain delete,10,10,0,0,10,10,0,10,0,0,4096,0,3951,3951,,,3951
+ctlB_ashes_r3,ashes,B: plain delete,10,10,0,0,10,10,0,10,0,0,4096,0,5865,5865,,,5865
+ctlB_extirpater_r1,extirpater,B: plain delete,10,10,0,0,10,10,0,10,0,0,4096,0,2438,2438,,,2438
+ctlB_extirpater_r2,extirpater,B: plain delete,10,10,0,0,10,10,0,10,0,0,4096,0,7044,7044,,,7044
+ctlB_extirpater_r3,extirpater,B: plain delete,10,10,0,0,10,10,0,10,0,0,4096,0,3068,3068,,,3068
+ctlB_shredder_r1,shredder,B: plain delete,10,10,0,0,10,10,0,10,0,0,4096,0,,,,,2046
+ctlB_shredder_r2,shredder,B: plain delete,10,10,0,0,10,10,0,10,0,0,4096,0,3809,3809,3809,,3809
+ctlB_shredder_r3,shredder,B: plain delete,10,10,0,0,10,10,0,10,0,0,4096,0,3777,3777,,,3777
+ctlB_shredder_r4,shredder,B: plain delete,10,10,0,0,10,10,0,10,0,0,4096,0,3165,3165,,,3165
+ctlC_ashes_r1,ashes,C: file-manager delete,10,10,0,0,10,0,10,10,0,0,4096,0,5284,5284,,,5284
+ctlC_ashes_r2,ashes,C: file-manager delete,10,10,0,0,8,0,8,10,0,0,4096,0,5817,5817,,,5817
+ctlC_ashes_r3,ashes,C: file-manager delete,10,10,0,0,4,0,4,10,0,0,4096,0,3361,3361,,,3361
+ctlC_extirpater_r1,extirpater,C: file-manager delete,10,10,0,0,10,0,10,10,0,0,4096,0,7052,7052,,,7052
+ctlC_extirpater_r2,extirpater,C: file-manager delete,10,10,0,0,4,0,4,10,0,0,4096,0,5895,5895,,,5895
+ctlC_extirpater_r3,extirpater,C: file-manager delete,10,10,0,0,10,0,10,10,0,0,4096,0,4816,4816,,,4816
+ctlC_shredder_r1,shredder,C: file-manager delete,10,10,0,0,8,0,8,10,0,0,4096,0,6104,6104,,,6104
+ctlC_shredder_r2,shredder,C: file-manager delete,10,10,0,0,9,0,9,10,0,0,4096,0,7287,7287,,,7287
+ctlC_shredder_r3,shredder,C: file-manager delete,10,10,0,0,4,0,4,10,0,0,4096,0,3221,3221,,,3221
+ctlD_ashes_r1,ashes,"D: benign app, no delete",10,0,10,0,10,10,0,10,0,0,4096,0,2722,2722,,,2722
+ctlD_ashes_r2,ashes,"D: benign app, no delete",10,0,10,0,10,10,0,10,0,0,4096,0,3943,3943,,,3943
+ctlD_ashes_r3,ashes,"D: benign app, no delete",10,0,10,0,10,10,0,10,0,0,4096,0,6479,6479,,,6479
+ctlD_extirpater_r1,extirpater,"D: benign app, no delete",10,0,10,0,10,10,0,10,0,0,4096,0,2478,2478,,,2478
+ctlD_extirpater_r2,extirpater,"D: benign app, no delete",10,0,10,0,10,10,0,10,0,0,4096,0,3020,3020,,,3020
+ctlD_extirpater_r3,extirpater,"D: benign app, no delete",10,0,10,0,10,10,0,10,0,0,4096,0,5336,5336,,,5336
+ctlD_shredder_r1,shredder,"D: benign app, no delete",10,0,10,0,10,10,0,10,0,0,4096,0,5580,5580,,,5580
+ctlD_shredder_r2,shredder,"D: benign app, no delete",10,0,10,0,10,10,0,10,0,0,4096,0,1402,1402,,,1402
+ctlD_shredder_r3,shredder,"D: benign app, no delete",10,0,10,0,10,10,0,10,0,0,4096,0,3785,3785,,,3785
+ext16_r1,extirpater,Extirpater 1.6,10,10,0,0,10,10,0,10,0,0,1163264,1,7230,7230,7193,,7230
+ext16_r2,extirpater,Extirpater 1.6,10,10,0,0,10,10,0,10,0,0,1138688,1,2982,2982,,,2982
+ext16_r3,extirpater,Extirpater 1.6,10,10,0,0,10,10,0,10,0,0,1089536,1,4393,4393,,,4393
+ext18fr_r1,extirpater,Extirpater 1.8 (fresh install),10,10,0,0,10,10,0,10,0,0,1138688,1,2201,2201,2201,,2201
+ext18fr_r2,extirpater,Extirpater 1.8 (fresh install),10,10,0,0,10,10,0,10,0,0,1134592,1,4143,4141,,,4143
+ext18fr_r3,extirpater,Extirpater 1.8 (fresh install),10,10,0,0,10,10,0,10,0,0,1097728,1,6165,6163,,,6165
+ext18up_r1,extirpater,Extirpater 1.8 (in-place upgrade),10,10,0,0,10,10,0,10,0,0,1224704,2,4159,4159,1388,,4159
+ext18up_r2,extirpater,Extirpater 1.8 (in-place upgrade),10,10,0,0,10,10,0,10,0,0,1220608,1,8275,8275,,,8275
+ext18up_r3,extirpater,Extirpater 1.8 (in-place upgrade),10,10,0,0,10,10,0,10,0,0,1171456,1,6874,6874,,,6874
+shr10_r1,shredder,Shredder 1.0,10,10,0,0,3,0,3,10,0,0,4096,2,6397,0,0,,6397
+shr10_r2,shredder,Shredder 1.0,10,10,0,0,8,0,8,10,0,0,4096,2,3584,0,,,3584
+shr10_r3,shredder,Shredder 1.0,10,10,0,0,8,0,8,10,0,0,4096,2,8593,0,,,8593
+shr161_r1,shredder,Shredder 1.6.1 (fresh; different signing key),10,0,0,10,10,10,0,10,0,0,4096,2,2258,0,0,,2258
+shr161_r2,shredder,Shredder 1.6.1 (fresh; different signing key),10,0,0,10,10,10,0,10,0,0,4096,2,8410,0,,,8410
+shr161_r3,shredder,Shredder 1.6.1 (fresh; different signing key),10,0,0,10,10,10,0,10,0,0,4096,2,2234,0,,,2234

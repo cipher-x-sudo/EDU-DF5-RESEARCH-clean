@@ -1,0 +1,8 @@
+// Lcom/viruchith/shredder/MainActivity;->onActivityResult(I I Landroid/content/Intent;)V
+
+    public final void onActivityResult(int p2, int p3, android.content.Intent p4)
+    {
+        this.w.z();
+        super.onActivityResult(p2, p3, p4);
+        return;
+    }

@@ -1,0 +1,21 @@
+pushed 10 test files to /sdcard/Documents/DF_Test; manifest: cases\ctlC_shredder_r2\manifest.csv
+now wipe these files with the app, then run: acquire
+2026-12-18T09:24:52.463219+00:00  examiner: emptied test folder before push (10 file(s) left by earlier runs removed with rm)
+2026-12-18T09:24:52.571804+00:00  start run ctlC_shredder_r2: action=fm package=com.viruchith.shredder (1 pkg records, 1.0)
+2026-12-18T09:24:52.575555+00:00  examiner: pushed test files (dfx testfiles --real)
+rawscan pre: jpg1.jpg=8, jpg2.jpg=32, pdf1.pdf=32, pdf2.pdf=16, doc1.doc=16, doc2.doc=32, txt1.txt=2383, txt2.txt=4766, realjpg1.jpg=1, realpdf1.pdf=1
+2026-12-18T09:24:53.635552+00:00  rawscan pre done
+tapped 'Select all' at 677,1167
+tapped 'Yes' at 717,885
+2026-12-18T09:25:33.714947+00:00  examiner: Fossify File Manager 1.6.5: Documents > DF_Test > long-press > Select all (10) > Delete > 'Are you sure you want to delete 10 items?' > Yes
+2026-12-18T09:25:33.773976+00:00  files left in test folder: 0
+rawscan post: jpg1.jpg=8, jpg2.jpg=32, pdf1.pdf=32, pdf2.pdf=16, doc1.doc=16, doc2.doc=32, txt1.txt=2383, txt2.txt=4766, realjpg1.jpg=1, realpdf1.pdf=1
+2026-12-18T09:25:34.862118+00:00  rawscan post done
+2026-12-18T09:25:35.054536+00:00  thumbnail files created since push: 0
+acquired 17 files into cases\ctlC_shredder_r2\acquisition; hashes: cases\ctlC_shredder_r2\hashes.csv
+2026-12-18T09:25:37.968121+00:00  acquired (dfx acquire --sdcard Documents/DF_Test Documents/.thumbnails DCIM/.thumbnails Android/.thumbnails)
+wipe outcome: removed, removed, removed, removed, removed, removed, removed, removed, removed, removed
+20 trace hits; 10/10 test files leave a trace
+ctlC_shredder_r2: mediastore_live_row=0/0; mediastore_deleted_or_wal_only=9/48; mediastore_any_bytes=9/48; logcat=10/122; app_private_data=0/0; other_sdcard_files=0/0; other_apps_data(--full)=0/0; residue_files_in_test_folder=/0; app_max_directory_inode_bytes=/4096; usagestats_app_events_since_push=/0; rawscan_post:markers_in_original_blocks=10/7287; rawscan_pre:markers_in_original_blocks=10/7287
+0 databases, 0 tables -> cases\ctlC_shredder_r2\analysis\schema.json
+2026-12-18T09:25:39.132090+00:00  traces, sources, schema done

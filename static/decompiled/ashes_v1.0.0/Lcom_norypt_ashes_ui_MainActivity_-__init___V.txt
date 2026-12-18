@@ -1,0 +1,9 @@
+// Lcom/norypt/ashes/ui/MainActivity;-><init>()V
+
+    public MainActivity()
+    {
+        this.w = new androidx.lifecycle.w0(v5.u.a(e5.c), new b.n(this, 4), new androidx.lifecycle.p0(this, 2), new b.n(this, 5));
+        this.x = this.j(new b0.s(13), new e5.n(1));
+        this.y = this.j(new d4.q(this), new e5.n(0));
+        return;
+    }

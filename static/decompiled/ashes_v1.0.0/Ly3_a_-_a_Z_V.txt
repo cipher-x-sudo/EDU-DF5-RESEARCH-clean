@@ -1,0 +1,22 @@
+// Ly3/a;->a(Z)V
+
+    public final void a(boolean p3)
+    {
+        this.c.lock();
+        if (p3 != null) {
+            java.nio.channels.FileChannel v3_3 = this.b;
+            if (v3_3 == null) {
+                throw new java.io.IOException("No lock directory was provided.");
+            } else {
+                String v0_1 = v3_3.getParentFile();
+                if (v0_1 != null) {
+                    v0_1.mkdirs();
+                }
+                java.nio.channels.FileChannel v3_1 = new java.io.FileOutputStream(v3_3).getChannel();
+                v3_1.lock();
+                this.d = v3_1;
+                return;
+            }
+        }
+        return;
+    }

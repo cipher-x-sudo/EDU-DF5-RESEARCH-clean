@@ -1,0 +1,244 @@
+// Lt4;->c(I Ln1; Ljava/lang/String; Landroid/os/Bundle;)V
+
+    public final void c(int p21, n1 p22, String p23, android.os.Bundle p24)
+    {
+        android.view.accessibility.AccessibilityNodeInfo v3_1 = p22.a;
+        float v5_0 = ((o2) this.m().b(p21));
+        if (v5_0 != 0) {
+            float v5_1 = v5_0.a;
+            if (v5_1 != 0) {
+                long v6_0 = v5_1.c;
+                long v7_0 = v5_1.d;
+                android.graphics.RectF[] v8_0 = v7_0.e;
+                android.graphics.RectF v9_0 = t4.n(v5_1);
+                if (!da0.s(p23, this.G)) {
+                    if (!da0.s(p23, this.H)) {
+                        m4 v10_4 = this.h;
+                        int v13_0 = 0;
+                        if ((!v8_0.c(o71.a)) || ((p24 == null) || (!da0.s(p23, "android.view.accessibility.extra.DATA_TEXT_CHARACTER_LOCATION_KEY")))) {
+                            float v1_29 = w71.B;
+                            if ((!v8_0.c(v1_29)) || ((p24 == null) || (!da0.s(p23, "androidx.compose.ui.semantics.testTag")))) {
+                                if (!da0.s(p23, "androidx.compose.ui.semantics.id")) {
+                                    if (!da0.s(p23, "androidx.compose.ui.semantics.shapeType")) {
+                                        if (!da0.s(p23, "androidx.compose.ui.semantics.shapeRect")) {
+                                            if (!da0.s(p23, "androidx.compose.ui.semantics.shapeCorners")) {
+                                                if (!da0.s(p23, "androidx.compose.ui.semantics.shapeRegion")) {
+                                                    if ((android.os.Build$VERSION.SDK_INT >= 37) && (da0.s(p23, "android.view.accessibility.extra.DATA_RENDERING_INFO_KEY"))) {
+                                                        p4.a(v5_1, v3_1);
+                                                    }
+                                                } else {
+                                                    float v12_16;
+                                                    float v1_39 = v8_0.g(w71.U);
+                                                    if (v1_39 != 0) {
+                                                        v12_16 = v1_39;
+                                                    } else {
+                                                        v12_16 = 0;
+                                                    }
+                                                    float v12_17 = ((y81) v12_16);
+                                                    if (v12_17 != 0) {
+                                                        float v1_41 = new android.graphics.Rect();
+                                                        v3_1.getBoundsInScreen(v1_41);
+                                                        float v0_32 = this.o(v5_1, v1_41, v12_17);
+                                                        float v0_34 = t4.H(v12_17.a(v0_32.d(), v6_0.C, v10_4.getDensity()), v0_32.a, v0_32.b);
+                                                        if (v0_34 != 0) {
+                                                            v3_1.getExtras().putParcelable("androidx.compose.ui.semantics.shapeRegion", v0_34);
+                                                            return;
+                                                        }
+                                                    }
+                                                }
+                                            } else {
+                                                float v12_0;
+                                                float v1_3 = v8_0.g(w71.U);
+                                                if (v1_3 != 0) {
+                                                    v12_0 = v1_3;
+                                                } else {
+                                                    v12_0 = 0;
+                                                }
+                                                float v12_1 = ((y81) v12_0);
+                                                if (v12_1 != 0) {
+                                                    float v1_5 = new android.graphics.Rect();
+                                                    v3_1.getBoundsInScreen(v1_5);
+                                                    float v0_4 = t4.G(v12_1.a(this.o(v5_1, v1_5, v12_1).d(), v6_0.C, v10_4.getDensity()));
+                                                    if (v0_4 != 0) {
+                                                        v3_1.getExtras().putFloatArray("androidx.compose.ui.semantics.shapeCorners", v0_4);
+                                                        return;
+                                                    }
+                                                }
+                                            }
+                                        } else {
+                                            float v12_2;
+                                            float v1_8 = v8_0.g(w71.U);
+                                            if (v1_8 != 0) {
+                                                v12_2 = v1_8;
+                                            } else {
+                                                v12_2 = 0;
+                                            }
+                                            float v12_3 = ((y81) v12_2);
+                                            if (v12_3 != 0) {
+                                                float v1_10 = new android.graphics.Rect();
+                                                v3_1.getBoundsInScreen(v1_10);
+                                                float v0_5 = this.o(v5_1, v1_10, v12_3);
+                                                float v0_7 = t4.E(v12_3.a(v0_5.d(), v6_0.C, v10_4.getDensity()), v0_5.a, v0_5.b);
+                                                if (v0_7 != 0) {
+                                                    v3_1.getExtras().putParcelable("androidx.compose.ui.semantics.shapeRect", v0_7);
+                                                    return;
+                                                }
+                                            }
+                                        }
+                                    } else {
+                                        float v12_4;
+                                        float v2_3 = v8_0.g(w71.U);
+                                        if (v2_3 != 0) {
+                                            v12_4 = v2_3;
+                                        } else {
+                                            v12_4 = 0;
+                                        }
+                                        float v12_5 = ((y81) v12_4);
+                                        if (v12_5 != 0) {
+                                            float v2_5 = new android.graphics.Rect();
+                                            v3_1.getBoundsInScreen(v2_5);
+                                            float v0_8 = this.o(v5_1, v2_5, v12_5);
+                                            float v2_6 = v0_8.b;
+                                            float v4_2 = v0_8.a;
+                                            float v0_10 = v12_5.a(v0_8.d(), v6_0.C, v10_4.getDensity());
+                                            if (!(v0_10 instanceof cr0)) {
+                                                if (!(v0_10 instanceof dr0)) {
+                                                    if (!(v0_10 instanceof br0)) {
+                                                        kb.j();
+                                                        return;
+                                                    } else {
+                                                        v3_1.getExtras().putInt("androidx.compose.ui.semantics.shapeType", 2);
+                                                        v3_1.getExtras().putParcelable("androidx.compose.ui.semantics.shapeRegion", t4.H(v0_10, v4_2, v2_6));
+                                                        return;
+                                                    }
+                                                } else {
+                                                    v3_1.getExtras().putInt("androidx.compose.ui.semantics.shapeType", 1);
+                                                    v3_1.getExtras().putParcelable("androidx.compose.ui.semantics.shapeRect", t4.E(v0_10, v4_2, v2_6));
+                                                    v3_1.getExtras().putFloatArray("androidx.compose.ui.semantics.shapeCorners", t4.G(v0_10));
+                                                    return;
+                                                }
+                                            } else {
+                                                v3_1.getExtras().putInt("androidx.compose.ui.semantics.shapeType", 0);
+                                                v3_1.getExtras().putParcelable("androidx.compose.ui.semantics.shapeRect", t4.E(v0_10, v4_2, v2_6));
+                                                return;
+                                            }
+                                        }
+                                    }
+                                } else {
+                                    v3_1.getExtras().putInt(p23, v5_1.f);
+                                    return;
+                                }
+                            } else {
+                                float v12_6;
+                                float v0_15 = v8_0.g(v1_29);
+                                if (v0_15 != 0) {
+                                    v12_6 = v0_15;
+                                } else {
+                                    v12_6 = 0;
+                                }
+                                float v12_7 = ((String) v12_6);
+                                if (v12_7 != 0) {
+                                    v3_1.getExtras().putCharSequence(p23, v12_7);
+                                    return;
+                                }
+                            }
+                        } else {
+                            float v0_18 = p24.getInt("android.view.accessibility.extra.DATA_TEXT_CHARACTER_LOCATION_ARG_START_INDEX", -1);
+                            float v1_20 = p24.getInt("android.view.accessibility.extra.DATA_TEXT_CHARACTER_LOCATION_ARG_LENGTH", -1);
+                            if ((v1_20 > 0) && (v0_18 >= 0)) {
+                                float v4_3;
+                                if (v9_0 == null) {
+                                    v4_3 = 2147483647;
+                                } else {
+                                    v4_3 = v9_0.length();
+                                }
+                                if (v0_18 < v4_3) {
+                                    float v12_8;
+                                    float v4_4 = xo.B(v7_0);
+                                    if (v4_4 == 0) {
+                                        v12_8 = 0;
+                                    } else {
+                                        long v6_4 = v6_0.I.c;
+                                        if (!v6_4.f0.r) {
+                                            v6_4 = 0;
+                                        }
+                                        if (v6_4 == 0) {
+                                        } else {
+                                            long v6_5 = v6_4.W(0);
+                                            float v5_10 = v5_1.g();
+                                            android.graphics.RectF[] v8_1 = new android.graphics.RectF[v1_20];
+                                            while (v13_0 < v1_20) {
+                                                int v20_1;
+                                                pz0 v14_1;
+                                                android.os.Bundle v15;
+                                                kc0 v22_1;
+                                                android.os.Bundle v24_1;
+                                                android.graphics.RectF v9_1 = (v0_18 + v13_0);
+                                                if (v9_1 >= v4_4.a.a.f.length()) {
+                                                    v15 = v0_18;
+                                                    v24_1 = v1_20;
+                                                    v22_1 = v4_4;
+                                                    v14_1 = v5_10;
+                                                    v20_1 = v13_0;
+                                                } else {
+                                                    android.graphics.RectF v9_4;
+                                                    android.graphics.RectF v9_3 = v4_4.b(v9_1).j(v6_5);
+                                                    if (!v9_3.h(v5_10)) {
+                                                        v9_4 = 0;
+                                                    } else {
+                                                        v9_4 = v9_3.f(v5_10);
+                                                    }
+                                                    if (v9_4 == null) {
+                                                    } else {
+                                                        v20_1 = v13_0;
+                                                        long v18 = v10_4.s(((((long) Float.floatToRawIntBits(v9_4.a)) << 32) | (((long) Float.floatToRawIntBits(v9_4.b)) & 4294967295)));
+                                                        float v11_12 = v10_4.s(((((long) Float.floatToRawIntBits(v9_4.c)) << 32) | (((long) Float.floatToRawIntBits(v9_4.d)) & 4294967295)));
+                                                        int v13_2 = ((int) (v18 >> 32));
+                                                        v15 = v0_18;
+                                                        v24_1 = v1_20;
+                                                        float v0_22 = ((int) (v11_12 >> 32));
+                                                        v22_1 = v4_4;
+                                                        v14_1 = v5_10;
+                                                        float v4_6 = ((int) (v18 & 4294967295));
+                                                        float v11_14 = ((int) (v11_12 & 4294967295));
+                                                        v8_1[v20_1] = new android.graphics.RectF(Math.min(Float.intBitsToFloat(v13_2), Float.intBitsToFloat(v0_22)), Math.min(Float.intBitsToFloat(v4_6), Float.intBitsToFloat(v11_14)), Math.max(Float.intBitsToFloat(v13_2), Float.intBitsToFloat(v0_22)), Math.max(Float.intBitsToFloat(v4_6), Float.intBitsToFloat(v11_14)));
+                                                    }
+                                                }
+                                                v13_0 = (v20_1 + 1);
+                                                v4_4 = v22_1;
+                                                v1_20 = v24_1;
+                                                v5_10 = v14_1;
+                                                v0_18 = v15;
+                                            }
+                                            v12_8 = v8_1;
+                                        }
+                                    }
+                                    if (v12_8 == 0) {
+                                        return;
+                                    } else {
+                                        v3_1.getExtras().putParcelableArray(p23, ((android.os.Parcelable[]) v12_8));
+                                        return;
+                                    }
+                                }
+                            }
+                            android.util.Log.e("AccessibilityDelegate", "Invalid arguments for accessibility character locations");
+                            return;
+                        }
+                    } else {
+                        float v0_26 = this.F.d(p21, -1);
+                        if (v0_26 != -1) {
+                            v3_1.getExtras().putInt(p23, v0_26);
+                            return;
+                        }
+                    }
+                } else {
+                    float v0_28 = this.E.d(p21, -1);
+                    if (v0_28 != -1) {
+                        v3_1.getExtras().putInt(p23, v0_28);
+                        return;
+                    }
+                }
+            }
+        }
+        return;
+    }

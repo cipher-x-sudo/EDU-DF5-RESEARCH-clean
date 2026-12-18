@@ -1,0 +1,2 @@
+id,accountId,inReplyToId,content,contentWarning,attachments,failedToSend
+1,1,SYNTHETIC_DraftEntity_inReplyToId,SYNTHETIC_DraftEntity_content,SYNTHETIC_DraftEntity_contentWarning,SYNTHETIC_DraftEntity_attachments,1

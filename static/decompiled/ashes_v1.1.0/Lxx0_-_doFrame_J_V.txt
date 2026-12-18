@@ -1,0 +1,13 @@
+// Lxx0;->doFrame(J)V
+
+    public final void doFrame(long p4)
+    {
+        android.os.Handler v4_1;
+        if (android.os.Build$VERSION.SDK_INT < 28) {
+            v4_1 = new android.os.Handler(android.os.Looper.getMainLooper());
+        } else {
+            v4_1 = c1.c(android.os.Looper.getMainLooper());
+        }
+        v4_1.postDelayed(new yx0(this.e, 0), ((long) (new java.util.Random().nextInt(1000) + 5000)));
+        return;
+    }

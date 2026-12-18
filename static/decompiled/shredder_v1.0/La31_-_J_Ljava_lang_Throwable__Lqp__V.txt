@@ -1,0 +1,33 @@
+// La31;->J(Ljava/lang/Throwable; Lqp;)V
+
+    public final void J(Throwable p5, qp p6)
+    {
+        if ((!((Boolean) a31.A.get()).booleanValue()) || ((p5 instanceof po))) {
+            try {
+                android.util.Log.e("ComposeInternal", "Error was captured in composition.", p5);
+                ur1 v0_2 = this.s;
+            } catch (Throwable v4_3) {
+                throw v4_3;
+            }
+            if (v0_2 != null) {
+                throw ((Throwable) v0_2.g);
+            } else {
+                this.s = new ur1(29, p5);
+                throw p5;
+            }
+        } else {
+            android.util.Log.e("ComposeInternal", "Error was captured in composition while live edit was enabled.", p5);
+            this.j.clear();
+            this.i.g();
+            this.h = new ir0();
+            this.k.clear();
+            this.l.a();
+            this.n.a();
+            this.s = new ur1(29, p5);
+            if (p6 != null) {
+                this.L(p6);
+            }
+            this.y();
+            return;
+        }
+    }

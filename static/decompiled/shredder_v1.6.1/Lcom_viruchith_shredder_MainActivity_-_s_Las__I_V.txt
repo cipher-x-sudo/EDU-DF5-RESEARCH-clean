@@ -1,0 +1,651 @@
+// Lcom/viruchith/shredder/MainActivity;->s(Las; I)V
+
+    public final void s(as p49, int p50)
+    {
+        int v0_0;
+        as v4_0 = p49;
+        p49.Y(-1606973981);
+        if (!p49.h(this)) {
+            v0_0 = 2;
+        } else {
+            v0_0 = 4;
+        }
+        int v5_7;
+        int v0_14 = (v0_0 | p50);
+        if ((v0_14 & 3) == 2) {
+            v5_7 = 0;
+        } else {
+            v5_7 = 1;
+        }
+        com.viruchith.shredder.MainActivity v15_0;
+        if (!p49.O((v0_14 & 1), v5_7)) {
+            v15_0 = this;
+            p49.R();
+            int v0_6 = v4_0.r();
+            if (v0_6 != 0) {
+                v0_6.d = new uq0(v15_0, p50, 1);
+            }
+        } else {
+            int v13_1 = ((android.content.Context) p49.j(androidx.compose.ui.platform.AndroidCompositionLocals_androidKt.b));
+            int v5_11 = p49.L();
+            int v9_24 = ur.a;
+            if (v5_11 == v9_24) {
+                v5_11 = new mg1();
+                p49.h0(v5_11);
+            }
+            bx0 v12_2 = ((mg1) v5_11);
+            int v5_13 = p49.L();
+            if (v5_13 == v9_24) {
+                v5_13 = new g41(v13_1);
+                p49.h0(v5_13);
+            }
+            com.viruchith.shredder.MainActivity v15_8 = ((g41) v5_13);
+            int v5_15 = p49.f(v13_1);
+            int v10_7 = p49.L();
+            if ((v5_15 != 0) || (v10_7 == v9_24)) {
+                v10_7 = kn1.n.i(v13_1);
+                p49.h0(v10_7);
+            }
+            int v10_9 = ((kn1) v10_7);
+            int v5_18 = p49.L();
+            if (v5_18 == v9_24) {
+                v5_18 = d20.M(Boolean.valueOf(v12_2.c(v13_1)));
+                p49.h0(v5_18);
+            }
+            int v5_28 = ((bx0) v5_18);
+            sq v11_6 = p49.L();
+            if (v11_6 == v9_24) {
+                v11_6 = d20.M(Boolean.valueOf(v15_8.a()));
+                p49.h0(v11_6);
+            }
+            bx0 v17_6 = ((bx0) v11_6);
+            sq v11_9 = p49.L();
+            if (v11_9 == v9_24) {
+                v11_9 = new w21(0);
+                p49.h0(v11_9);
+            }
+            int v9_1;
+            bx0 v17_1;
+            com.viruchith.shredder.MainActivity v15_1;
+            int v5_5;
+            int v2_2;
+            int v27_0;
+            w21 v18_12 = ((w21) v11_9);
+            sq v11_13 = ((rn0) p49.j(ip0.a));
+            int v14_0 = (((p49.h(v10_9) | p49.h(v13_1)) | p49.h(v15_8)) | p49.h(v11_13));
+            int v2_1 = p49.L();
+            if ((v14_0 != 0) || (v2_1 == v9_24)) {
+                v2_2 = v9_24;
+                int v14_2 = v15_8;
+                bx0 v16_1 = v17_6;
+                v17_1 = v18_12;
+                v15_1 = v5_28;
+                v9_1 = new vm(v10_9, v11_13, v12_2, v13_1, v14_2, v15_1, v16_1, v17_1);
+                v5_5 = v14_2;
+                v27_0 = v16_1;
+                p49.h0(v9_1);
+            } else {
+                v9_1 = v2_1;
+                v2_2 = v9_24;
+                v15_1 = v5_28;
+                v5_5 = v15_8;
+                v27_0 = v17_6;
+                v17_1 = v18_12;
+            }
+            ph0.f(v11_13, v10_9, ((sa0) v9_1), p49);
+            if (((Boolean) v15_1.getValue()).booleanValue()) {
+                p49.W(-1663646209);
+                p49.p(0);
+                int v14_3 = p49.L();
+                if (v14_3 == v2_2) {
+                    v14_3 = d20.M(Boolean.FALSE);
+                    p49.h0(v14_3);
+                }
+                int v14_5 = ((bx0) v14_3);
+                if (((Boolean) v14_5.getValue()).booleanValue()) {
+                    p49.W(-1663646209);
+                    p49.p(0);
+                    int v9_7 = p49.L();
+                    if (v9_7 == v2_2) {
+                        v9_7 = android.os.Environment.getExternalStorageDirectory();
+                        p49.h0(v9_7);
+                    }
+                    int v14_7 = ((java.io.File) v9_7);
+                    int v9_8 = p49.L();
+                    com.viruchith.shredder.MainActivity v15_5 = ds0.e;
+                    if (v9_8 == v2_2) {
+                        v9_8 = d20.M(v15_5);
+                        p49.h0(v9_8);
+                    }
+                    ts0 v21_1 = ((bx0) v9_8);
+                    int v9_10 = p49.L();
+                    if (v9_10 == v2_2) {
+                        v9_10 = d20.M("primary");
+                        p49.h0(v9_10);
+                    }
+                    ts0 v23_1 = ((bx0) v9_10);
+                    int v9_11 = p49.L();
+                    if (v9_11 == v2_2) {
+                        v14_7.getClass();
+                        v9_11 = d20.M(new es0("primary", v14_7, v14_7, "Internal Storage"));
+                        p49.h0(v9_11);
+                    }
+                    sq v22_1 = ((bx0) v9_11);
+                    int v9_14 = p49.L();
+                    if (v9_14 == v2_2) {
+                        v9_14 = new rl1();
+                        p49.h0(v9_14);
+                    }
+                    sq v11_3 = ((rl1) v9_14);
+                    int v9_16 = p49.L();
+                    if (v9_16 == v2_2) {
+                        v9_16 = d20.M("");
+                        p49.h0(v9_16);
+                    }
+                    bx0 v25_1 = ((bx0) v9_16);
+                    int v9_18 = p49.L();
+                    if (v9_18 == v2_2) {
+                        v9_18 = d20.M(os0.e);
+                        p49.h0(v9_18);
+                    }
+                    bx0 v28_1 = ((bx0) v9_18);
+                    int v9_20 = p49.L();
+                    if (v9_20 == v2_2) {
+                        v9_20 = d20.M(ns0.e);
+                        p49.h0(v9_20);
+                    }
+                    bx0 v32_0;
+                    int v33_0;
+                    int v0_27;
+                    bx0 v29_1 = ((bx0) v9_20);
+                    int v9_23 = m10.q(v10_9.e, p49);
+                    com.viruchith.shredder.MainActivity v3_6 = m10.q(v10_9.g, p49);
+                    ha0 v8_10 = m10.q(gk1.c, p49);
+                    r91 v30 = v0_14;
+                    w21 v18_0 = m10.q(gk1.i, p49);
+                    bx0 v31 = m10.q(gk1.e, p49);
+                    int v0_20 = m10.q(gk1.f, p49);
+                    if ((((Number) v8_10.getValue()).floatValue() <= 0) || (((Number) v8_10.getValue()).floatValue() >= 1065353216)) {
+                        v32_0 = v0_20;
+                        v33_0 = v3_6;
+                        if ((tn1.o0(((String) v18_0.getValue()), "Writing")) || (tn1.o0(((String) v18_0.getValue()), "Cleaning up"))) {
+                            v0_27 = 1;
+                        } else {
+                            v0_27 = 0;
+                        }
+                    } else {
+                        v32_0 = v0_20;
+                        v33_0 = v3_6;
+                    }
+                    com.viruchith.shredder.MainActivity v3_10;
+                    if (!(v13_1 instanceof android.app.Activity)) {
+                        v3_10 = 0;
+                    } else {
+                        v3_10 = ((android.app.Activity) v13_1);
+                    }
+                    int v6_4 = Boolean.valueOf(v0_27);
+                    w21 v18_2 = (p49.g(v0_27) | p49.h(v3_10));
+                    bx0 v35 = v8_10;
+                    ha0 v8_11 = p49.L();
+                    if ((v18_2 != null) || (v8_11 == v2_2)) {
+                        v8_11 = new wq0(v3_10, v0_27);
+                        p49.h0(v8_11);
+                    }
+                    ph0.e(v6_4, ((sa0) v8_11), p49);
+                    int v0_32 = (p49.f(((java.util.List) v9_23.getValue())) | p49.f(((String) v23_1.getValue())));
+                    com.viruchith.shredder.MainActivity v3_15 = p49.L();
+                    if ((v0_32 != 0) || (v3_15 == v2_2)) {
+                        int v0_35 = ((java.util.List) v9_23.getValue()).iterator();
+                        while (v0_35.hasNext()) {
+                            com.viruchith.shredder.MainActivity v3_17 = v0_35.next();
+                            if (ph0.n(((gn1) v3_17).a, ((String) v23_1.getValue()))) {
+                            }
+                            v3_15 = ((gn1) v3_17);
+                            p49.h0(v3_15);
+                        }
+                        v3_17 = 0;
+                    }
+                    w21 v18_3;
+                    com.viruchith.shredder.MainActivity v3_18 = ((gn1) v3_15);
+                    int v0_38 = p49.f(((java.util.List) v9_23.getValue()));
+                    int v6_9 = p49.L();
+                    if ((v0_38 != 0) || (v6_9 == v2_2)) {
+                        int v0_40 = ((java.util.List) v9_23.getValue());
+                        int v6_11 = new java.util.ArrayList();
+                        int v0_41 = v0_40.iterator();
+                        while (v0_41.hasNext()) {
+                            ha0 v8_18 = v0_41.next();
+                            w21 v18_4 = v0_41;
+                            if (!((gn1) v8_18).g) {
+                                v6_11.add(v8_18);
+                            }
+                            v0_41 = v18_4;
+                        }
+                        int v0_43 = new java.util.ArrayList();
+                        ha0 v8_17 = v6_11.size();
+                        v18_3 = v10_9;
+                        int v10_1 = 0;
+                        while (v10_1 < v8_17) {
+                            ts0 v19_10 = v6_11.get(v10_1);
+                            v10_1++;
+                            sq v20_2 = v6_11;
+                            int v6_14 = ((gn1) v19_10).h;
+                            if (v6_14 != 0) {
+                                v0_43.add(v6_14);
+                            }
+                            v6_11 = v20_2;
+                        }
+                        p49.h0(v0_43);
+                        v6_9 = v0_43;
+                    } else {
+                        v18_3 = v10_9;
+                    }
+                    bx0 v39;
+                    int v9_26;
+                    sq v11_4;
+                    bx0 v37;
+                    bx0 v12_3;
+                    int v6_17;
+                    com.viruchith.shredder.MainActivity v15_6;
+                    int v1_10;
+                    bx0 v16_2;
+                    int v6_15 = ((java.util.List) v6_9);
+                    int v0_48 = ((java.util.List) v9_23.getValue());
+                    ha0 v8_21 = Long.valueOf(((Number) v33_0.getValue()).longValue());
+                    int v10_4 = ((p49.f(v9_23) | p49.h(v13_1)) | p49.h(v14_7));
+                    java.util.List v36 = v6_15;
+                    int v6_16 = p49.L();
+                    if ((v10_4 != 0) || (v6_16 == v2_2)) {
+                        v6_17 = v18_3;
+                        v37 = v12_2;
+                        int v10_6 = v13_1;
+                        v1_10 = v15_5;
+                        v16_2 = v22_1;
+                        int v13_2 = v23_1;
+                        v12_3 = v9_23;
+                        v15_6 = v25_1;
+                        v9_26 = new ks0(v10_6, v11_3, v12_3, v13_2, v14_7, v15_6, v16_2, v17_1, 0);
+                        v39 = v11_3;
+                        v11_4 = v13_2;
+                        v13_1 = v10_6;
+                        p49.h0(v9_26);
+                    } else {
+                        v39 = v11_3;
+                        v37 = v12_2;
+                        v1_10 = v15_5;
+                        v16_2 = v22_1;
+                        v11_4 = v23_1;
+                        v15_6 = v25_1;
+                        v12_3 = v9_23;
+                        v9_26 = v6_16;
+                        v6_17 = v18_3;
+                    }
+                    int v0_53;
+                    ph0.i(v0_48, v8_21, ((wa0) v9_26), p49);
+                    int v0_50 = ((gs0) v16_2.getValue());
+                    if (!(v0_50 instanceof es0)) {
+                        if (!(v0_50 instanceof fs0)) {
+                            gl.k();
+                            return;
+                        } else {
+                            v0_53 = ((fs0) v0_50).e.isEmpty();
+                        }
+                    } else {
+                        int v0_54 = ((es0) v0_50);
+                        v0_53 = ph0.n(v0_54.b, v0_54.c);
+                    }
+                    if ((((ds0) v21_1.getValue()) != v1_10) || ((v0_53 == 0) || (!ph0.n(((String) v11_4.getValue()), "primary")))) {
+                        int v1_14 = 1;
+                    } else {
+                        v1_14 = 0;
+                    }
+                    int v0_56;
+                    sq v20_3;
+                    sq v22_2;
+                    bx0 v25_2;
+                    Object[] v7_7 = ((p49.g(v0_53) | p49.f(v12_3)) | p49.h(v14_7));
+                    ha0 v8_29 = p49.L();
+                    if ((v7_7 != null) || (v8_29 == v2_2)) {
+                        v20_3 = v14_7;
+                        v25_2 = v15_6;
+                        v22_2 = v16_2;
+                        v8_29 = new xq0(v0_53, v20_3, v21_1, v22_2, v11_4, v12_3, v25_2, v17_1);
+                        v0_56 = v21_1;
+                        p49.h0(v8_29);
+                    } else {
+                        v20_3 = v14_7;
+                        v25_2 = v15_6;
+                        v22_2 = v16_2;
+                        v0_56 = v21_1;
+                    }
+                    int v10_8;
+                    com.viruchith.shredder.MainActivity v15_9;
+                    int v5_17;
+                    nw.a(v1_14, ((ha0) v8_29), p49, 0);
+                    int v1_16 = new x2(2);
+                    Object[] v7_11 = (p49.h(v5_5) | p49.h(v6_17));
+                    ha0 v8_32 = p49.L();
+                    if ((v7_11 != null) || (v8_32 == v2_2)) {
+                        v15_9 = v5_5;
+                        bx0 v16_3 = v6_17;
+                        w21 v18_8 = v17_1;
+                        bx0 v17_2 = v27_0;
+                        int v14_9 = new yq0(v15_9, v16_3, v17_2, v18_8, 0);
+                        v10_8 = v16_3;
+                        v5_17 = v17_2;
+                        v17_1 = v18_8;
+                        p49.h0(v14_9);
+                        v8_32 = v14_9;
+                    } else {
+                        v15_9 = v5_5;
+                        v10_8 = v6_17;
+                        v5_17 = v27_0;
+                    }
+                    ts0 v21_2 = nw.C(v1_16, ((sa0) v8_32), p49, 0);
+                    int v1_18 = new x2(1);
+                    int v6_20 = (p49.h(v15_9) | p49.h(v10_8));
+                    Object[] v7_14 = p49.L();
+                    ha0 v8_7 = 6;
+                    if ((v6_20 != 0) || (v7_14 == v2_2)) {
+                        v7_14 = new sa(v15_9, v10_8, v5_17, 6);
+                        p49.h0(v7_14);
+                    }
+                    bx0 v17_3;
+                    w21 v18_10;
+                    com.viruchith.shredder.MainActivity v15_10;
+                    ts0 v23_3 = nw.C(v1_18, ((sa0) v7_14), p49, 0);
+                    int v1_20 = new x2(0);
+                    int v6_23 = (p49.h(v15_9) | p49.h(v10_8));
+                    Object[] v7_18 = p49.L();
+                    if ((v6_23 != 0) || (v7_18 == v2_2)) {
+                        bx0 v16_4 = v10_8;
+                        w21 v18_9 = v17_1;
+                        v17_3 = v5_17;
+                        int v14_11 = new yq0(v15_9, v16_4, v17_3, v18_9, 1);
+                        v18_10 = v15_9;
+                        v15_10 = v18_9;
+                        v10_8 = v16_4;
+                        p49.h0(v14_11);
+                        v7_18 = v14_11;
+                    } else {
+                        v18_10 = v15_9;
+                        v15_10 = v17_1;
+                        v17_3 = v5_17;
+                    }
+                    ts0 v19_17 = nw.C(v1_20, ((sa0) v7_18), p49, 0);
+                    int v1_22 = new x2(2);
+                    int v5_19 = p49.L();
+                    if (v5_19 == v2_2) {
+                        v5_19 = new n1(28);
+                        p49.h0(v5_19);
+                    }
+                    int v1_23 = nw.C(v1_22, ((sa0) v5_19), p49, 48);
+                    int v5_23 = p49.L();
+                    if (v5_23 == v2_2) {
+                        v5_23 = d20.M(0);
+                        p49.h0(v5_23);
+                    }
+                    sq v22_3;
+                    bx0 v24_2;
+                    Object[] v7_25;
+                    bx0 v16_8;
+                    int v9_29;
+                    int v6_30;
+                    bx0 v16_6 = ((bx0) v5_23);
+                    int v5_25 = new x2(2);
+                    int v6_29 = ((p49.h(v10_8) | p49.f(v12_3)) | p49.h(v13_1));
+                    Object[] v7_24 = p49.L();
+                    if ((v6_29 != 0) || (v7_24 == v2_2)) {
+                        int v14_12 = v11_4;
+                        sq v11_5 = v13_1;
+                        int v13_3 = v12_3;
+                        bx0 v12_4 = v16_6;
+                        bx0 v16_7 = v15_10;
+                        com.viruchith.shredder.MainActivity v15_11 = v22_2;
+                        v9_29 = new lr0(v10_8, v11_5, v12_4, v13_3, v14_12, v15_11, v16_7);
+                        v6_30 = v10_8;
+                        v22_3 = v12_4;
+                        v24_2 = v13_3;
+                        v7_25 = v16_7;
+                        v13_1 = v11_5;
+                        v11_4 = v14_12;
+                        v16_8 = v15_11;
+                        p49.h0(v9_29);
+                    } else {
+                        v22_3 = v16_6;
+                        v16_8 = v22_2;
+                        v9_29 = v7_24;
+                        v6_30 = v10_8;
+                        v24_2 = v12_3;
+                        v7_25 = v15_10;
+                    }
+                    int v5_27 = nw.C(v5_25, ((sa0) v9_29), p49, 0);
+                    int v9_31 = p49.L();
+                    if (v9_31 == v2_2) {
+                        v9_31 = d20.M(c40.e);
+                        p49.h0(v9_31);
+                    }
+                    int v9_33 = ((bx0) v9_31);
+                    int v10_12 = p49.L();
+                    if (v10_12 == v2_2) {
+                        v10_12 = d20.M(Boolean.FALSE);
+                        p49.h0(v10_12);
+                    }
+                    int v14_14 = ((bx0) v10_12);
+                    int v40_1 = ((gs0) v16_8.getValue());
+                    // Both branches of the condition point to the same code.
+                    // if (v3_18 == null) {
+                        int v10_25;
+                        com.viruchith.shredder.MainActivity v3_20;
+                        bx0 v32_1;
+                        Object[] v26_1;
+                        int v27_3;
+                        ((Boolean) v17_3.getValue()).getClass();
+                        Integer.valueOf(v7_25.g());
+                        Long.valueOf(((Number) v33_0.getValue()).longValue());
+                        int v10_23 = new Object[] {v40_1, Integer.valueOf(((Number) v32_0.getValue()).intValue())});
+                        bx0 v12_6 = (p49.h(v3_18) | p49.h(v13_1));
+                        com.viruchith.shredder.MainActivity v15_13 = p49.L();
+                        if ((v12_6 != null) || (v15_13 == v2_2)) {
+                            com.viruchith.shredder.MainActivity v15_14 = v13_1;
+                            int v13_4 = v9_33;
+                            v27_3 = v17_3;
+                            int v10_24 = v3_18;
+                            v3_20 = v10_23;
+                            int v9_35 = new ls0(v10_24, v11_4, v27_3, v13_4, v14_14, v15_14, v16_8, 0);
+                            v26_1 = v10_24;
+                            v10_25 = v13_4;
+                            v32_1 = v14_14;
+                            v13_1 = v15_14;
+                            p49.h0(v9_35);
+                            v15_13 = v9_35;
+                        } else {
+                            v26_1 = v3_18;
+                            v3_20 = v10_23;
+                            v32_1 = v14_14;
+                            v27_3 = v17_3;
+                            v10_25 = v9_33;
+                        }
+                        com.viruchith.shredder.MainActivity v15_15 = ((wa0) v15_13);
+                        int v9_36 = p49.R;
+                        com.viruchith.shredder.MainActivity v3_21 = java.util.Arrays.copyOf(v3_20, 6);
+                        bx0 v12_9 = v3_21.length;
+                        int v14_1 = 0;
+                        bx0 v17_0 = 0;
+                        while(true) {
+                            int v33_2 = v8_7;
+                            if (v14_1 >= v12_9) {
+                                break;
+                            }
+                            v17_0 |= p49.f(v3_21[v14_1]);
+                            v14_1++;
+                            v8_7 = v33_2;
+                        }
+                        com.viruchith.shredder.MainActivity v3_22 = p49.L();
+                        if ((v17_0 != null) || (v3_22 == v2_2)) {
+                            p49.h0(new mj0(v9_36, v15_15));
+                        }
+                        int v40_2;
+                        com.viruchith.shredder.MainActivity v3_30 = (((p49.f(((java.util.List) v10_25.getValue())) | p49.f(((String) v25_2.getValue()))) | p49.d(((os0) v28_1.getValue()).ordinal())) | p49.d(((ns0) v29_1.getValue()).ordinal()));
+                        ha0 v8_41 = p49.L();
+                        if ((v3_30 != null) || (v8_41 == v2_2)) {
+                            com.viruchith.shredder.MainActivity v3_32 = ((java.util.List) v10_25.getValue());
+                            ha0 v8_43 = ((String) v25_2.getValue());
+                            int v10_27 = ((os0) v28_1.getValue());
+                            int v14_16 = ((ns0) v29_1.getValue());
+                            v3_32.getClass();
+                            v8_43.getClass();
+                            v10_27.getClass();
+                            v14_16.getClass();
+                            com.viruchith.shredder.MainActivity v15_17 = new java.util.ArrayList();
+                            com.viruchith.shredder.MainActivity v3_33 = v3_32.iterator();
+                            while (v3_33.hasNext()) {
+                                int v9_44 = v3_33.next();
+                                if (((vj) v9_44).f) {
+                                    v15_17.add(v9_44);
+                                }
+                            }
+                            if (v8_43.length() > 0) {
+                                com.viruchith.shredder.MainActivity v3_36 = new java.util.ArrayList();
+                                int v9_39 = v15_17.size();
+                                bx0 v12_12 = 0;
+                                while (v12_12 < v9_39) {
+                                    int v40_3 = v5_27;
+                                    int v5_37 = v15_17.get(v12_12);
+                                    v12_12++;
+                                    int v41 = v9_39;
+                                    int v42_3 = v10_27;
+                                    if (tn1.d0(((vj) v5_37).b, v8_43, 1)) {
+                                        v3_36.add(v5_37);
+                                    }
+                                    v5_27 = v40_3;
+                                    v9_39 = v41;
+                                    v10_27 = v42_3;
+                                }
+                                v15_17 = v3_36;
+                            }
+                            com.viruchith.shredder.MainActivity v3_40;
+                            v40_2 = v5_27;
+                            com.viruchith.shredder.MainActivity v3_37 = v10_27.ordinal();
+                            if (v3_37 == null) {
+                                v3_40 = qo.g0(v15_17, new l70(9));
+                            } else {
+                                if (v3_37 == 1) {
+                                    v3_40 = qo.g0(v15_17, new l70(10));
+                                } else {
+                                    if (v3_37 != 2) {
+                                        gl.k();
+                                        return;
+                                    } else {
+                                        v3_40 = qo.g0(v15_17, new l70(11));
+                                    }
+                                }
+                            }
+                            if (v14_16 == ns0.f) {
+                                if (v3_40.size() > 1) {
+                                    v3_40 = qo.m0(v3_40);
+                                    java.util.Collections.reverse(v3_40);
+                                } else {
+                                    v3_40 = qo.k0(v3_40);
+                                }
+                            }
+                            v8_41 = qo.g0(v3_40, new l70(8));
+                            p49.h0(v8_41);
+                        } else {
+                            v40_2 = v5_27;
+                        }
+                        ha0 v8_45 = ((java.util.List) v8_41);
+                        com.viruchith.shredder.MainActivity v3_45 = p49.f(v8_45);
+                        int v5_38 = p49.L();
+                        if ((v3_45 != null) || (v5_38 == v2_2)) {
+                            v5_38 = new java.util.ArrayList(ro.r(v8_45, 10));
+                            com.viruchith.shredder.MainActivity v3_48 = v8_45.iterator();
+                            while (v3_48.hasNext()) {
+                                v5_38.add(((vj) v3_48.next()).g);
+                            }
+                            p49.h0(v5_38);
+                        }
+                        com.viruchith.shredder.MainActivity v15_19 = ((java.util.List) v5_38);
+                        com.viruchith.shredder.MainActivity v3_51 = ((ds0) v0_56.getValue()).ordinal();
+                        if (v3_51 == null) {
+                            p49.W(-1639198493);
+                            ha0 v8_47 = v6_30;
+                            int v10_31 = v11_4;
+                            int v2_11 = v13_1;
+                            com.viruchith.shredder.MainActivity v3_53 = v15_19;
+                            sq v11_14 = v16_8;
+                            bx0 v16_9 = v22_3;
+                            as v4_1 = v39;
+                            com.viruchith.shredder.MainActivity v15_20 = v7_25;
+                            v15_0 = this;
+                            m00.j(0, ro.L(-1301823897, new vr0(this, v2_11, v3_53, v4_1, v36, v20_3, v40_2, v8_47, v24_2, v10_31, v11_14, v25_2, v28_1, v29_1, v15_20, v16_9, v0_56), p49), ro.L(-15341592, new ca(this, v31, v35, 4), p49), 0, 0, 0, 0, 0, 0, ro.L(1279273906, new cs0(this, v18_10, v23_3, v2_11, v21_2, v19_17, v26_1, v40_2, v8_47, v27_3, v10_31, v16_9, v15_20, v32_1, v3_53, v4_1, v11_14), p49), p49, 805306800, 505);
+                            v4_0 = p49;
+                            p49.p(0);
+                        } else {
+                            com.viruchith.shredder.MainActivity v3_0;
+                            if (v3_51 == 1) {
+                                v3_0 = this;
+                                p49.W(-1639901170);
+                                int v5_45 = p49.h(v6_30);
+                                ha0 v8_0 = p49.L();
+                                if ((v5_45 != 0) || (v8_0 == v2_2)) {
+                                    v8_0 = new eg(v0_56, v6_30, v7_25, v33_2);
+                                    p49.h0(v8_0);
+                                }
+                                a10.h(v37, v1_23, ((ha0) v8_0), p49, 70);
+                                p49.p(0);
+                            } else {
+                                if (v3_51 != 2) {
+                                    p49.W(1886767898);
+                                    p49.p(0);
+                                    gl.k();
+                                    return;
+                                } else {
+                                    p49.W(-1639542593);
+                                    int v1_3 = p49.L();
+                                    if (v1_3 == v2_2) {
+                                        v1_3 = new ba(v0_56, 11);
+                                        p49.h0(v1_3);
+                                    }
+                                    v3_0 = this;
+                                    this.l(((ha0) v1_3), p49, (((v30 << 3) & 112) | 6));
+                                    p49.p(0);
+                                }
+                            }
+                            v15_0 = v3_0;
+                        }
+                    // }
+                } else {
+                    p49.W(-1654770165);
+                    com.viruchith.shredder.MainActivity v3_2 = p49.L();
+                    if (v3_2 == v2_2) {
+                        v3_2 = new ba(v14_5, 7);
+                        p49.h0(v3_2);
+                    }
+                    this.m(v13_1, v12_2, ((ha0) v3_2), p49, (((v0_14 << 9) & 7168) | 432));
+                    p49.p(0);
+                    int v0_10 = p49.r();
+                    if (v0_10 != 0) {
+                        v0_10.d = new uq0(this, p50, 3);
+                        return;
+                    }
+                }
+            } else {
+                p49.W(-1655028612);
+                int v5_4 = p49.h(v13_1);
+                Object[] v7_0 = p49.L();
+                if ((v5_4 != 0) || (v7_0 == v2_2)) {
+                    v7_0 = new eg(v12_2, v13_1, v15_1, 5);
+                    p49.h0(v7_0);
+                }
+                this.F(((ha0) v7_0), p49, ((v0_14 << 3) & 112));
+                p49.p(0);
+                int v0_13 = p49.r();
+                if (v0_13 != 0) {
+                    v0_13.d = new uq0(this, p50, 2);
+                    return;
+                }
+            }
+        }
+        return;
+    }

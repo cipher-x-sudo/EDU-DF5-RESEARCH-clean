@@ -1,0 +1,45 @@
+// Lu90;-><init>(Lxf0; Lvg; Ljava/lang/ClassLoader; Li90; Landroid/os/Bundle;)V
+
+    public u90(xf0 p2, vg p3, ClassLoader p4, i90 p5, android.os.Bundle p6)
+    {
+        this.d = 0;
+        this.e = -1;
+        this.a = p2;
+        this.b = p3;
+        String v2_1 = ((t90) p6.getParcelable("state"));
+        a90 v3_2 = p5.a(v2_1.e);
+        v3_2.i = v2_1.f;
+        v3_2.q = v2_1.g;
+        v3_2.s = 1;
+        v3_2.z = v2_1.h;
+        v3_2.A = v2_1.i;
+        v3_2.B = v2_1.j;
+        v3_2.E = v2_1.k;
+        v3_2.p = v2_1.l;
+        v3_2.D = v2_1.m;
+        v3_2.C = v2_1.n;
+        v3_2.O = mn0.values()[v2_1.o];
+        v3_2.l = v2_1.p;
+        v3_2.m = v2_1.q;
+        v3_2.J = v2_1.r;
+        this.c = v3_2;
+        v3_2.f = p6;
+        String v1_2 = p6.getBundle("arguments");
+        if (v1_2 != null) {
+            v1_2.setClassLoader(p4);
+        }
+        String v2_3 = v3_2.v;
+        if ((v2_3 == null) || (!v2_3.M())) {
+            v3_2.j = v1_2;
+            if (n90.H(2)) {
+                String v1_5 = new StringBuilder;
+                v1_5("Instantiated fragment ");
+                v1_5.append(v3_2);
+                android.util.Log.v("FragmentManager", v1_5.toString());
+            }
+            return;
+        } else {
+            gl.h("Fragment already added and state has been saved");
+            throw 0;
+        }
+    }

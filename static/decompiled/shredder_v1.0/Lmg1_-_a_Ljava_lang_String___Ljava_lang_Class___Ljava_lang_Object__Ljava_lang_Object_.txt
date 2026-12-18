@@ -1,0 +1,15 @@
+// Lmg1;->a(Ljava/lang/String; [Ljava/lang/Class; [Ljava/lang/Object;)Ljava/lang/Object;
+
+    public final Object a(String p2, Class[] p3, Object[] p4)
+    {
+        try {
+            int v1_8 = Class.forName(p2, 0, this.E.c.getClassLoader()).getConstructor(p3);
+            v1_8.setAccessible(1);
+            return v1_8.newInstance(p4);
+        } catch (int v1_4) {
+            String v3_2 = new StringBuilder("Cannot instantiate class: ");
+            v3_2.append(p2);
+            android.util.Log.w("SupportMenuInflater", v3_2.toString(), v1_4);
+            return 0;
+        }
+    }

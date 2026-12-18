@@ -1,0 +1,17 @@
+// Lz50;->C()V
+
+    public final void C()
+    {
+        java.util.Iterator v3_2 = this.e().iterator();
+        while (v3_2.hasNext()) {
+            zu v0_0 = ((zu) v3_2.next());
+            if (v0_0.e) {
+                if (z50.H(2)) {
+                    android.util.Log.v("FragmentManager", "SpecialEffectsController: Forcing postponed operations");
+                }
+                v0_0.e = 0;
+                v0_0.b();
+            }
+        }
+        return;
+    }

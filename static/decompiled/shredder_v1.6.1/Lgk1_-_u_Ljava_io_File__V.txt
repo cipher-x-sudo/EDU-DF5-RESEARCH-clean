@@ -1,0 +1,38 @@
+// Lgk1;->u(Ljava/io/File;)V
+
+    public static void u(java.io.File p3)
+    {
+        if ((p3.exists()) && (!p3.isDirectory())) {
+            Throwable v2_0;
+            boolean v0_6 = gk1.p();
+            Throwable v1_4 = p3.getParentFile();
+            if (v1_4 == null) {
+                v2_0 = p3;
+            } else {
+                v2_0 = new java.io.File(v1_4, v0_6);
+            }
+            if (p3.renameTo(v2_0)) {
+                p3 = v2_0;
+            }
+            try {
+                boolean v0_3 = new java.io.RandomAccessFile(p3, "rw");
+                try {
+                    v0_3.setLength(0);
+                    v0_3.getFD().sync();
+                } catch (Throwable v1_3) {
+                    try {
+                        throw v1_3;
+                    } catch (Throwable v2_2) {
+                        oh0.p(v0_3, v1_3);
+                        throw v2_2;
+                    }
+                }
+                v0_3.close();
+                if (!p3.delete()) {
+                    p3.deleteOnExit();
+                }
+            } catch (java.io.IOException) {
+            }
+        }
+        return;
+    }

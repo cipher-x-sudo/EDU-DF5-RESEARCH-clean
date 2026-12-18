@@ -1,0 +1,388 @@
+// Lrh;->e(Ljava/lang/Object;)V
+
+    public final void e(Object p10)
+    {
+        int v2_0 = 0;
+        String v3 = 0;
+        ki v9_6 = this.f;
+        switch (this.e) {
+            case 0:
+                if (((di) p10) != null) {
+                    v9_6.Q(((di) p10));
+                    ki v9_2 = v9_6.X;
+                    String[] v10_15 = v9_2.p;
+                    if (v10_15 == null) {
+                        v10_15 = new gw0();
+                        v9_2.p = v10_15;
+                    }
+                    ki.f(v10_15, 0);
+                }
+                return;
+            case 1:
+                if (((oh) p10) != null) {
+                    String v0_8 = ((oh) p10).a;
+                    String[] v10_4 = ((oh) p10).b;
+                    switch (v0_8) {
+                        case 1:
+                        case 2:
+                        case 3:
+                        case 4:
+                        case 5:
+                        case 7:
+                        case 8:
+                        case 9:
+                        case 10:
+                        case 11:
+                        case 12:
+                        case 13:
+                        case 14:
+                        case 15:
+                            break;
+                        case 1:
+                        case 2:
+                        case 3:
+                        case 4:
+                        case 5:
+                        case 7:
+                        case 8:
+                        case 9:
+                        case 10:
+                        case 11:
+                        case 12:
+                        case 13:
+                        case 14:
+                        case 15:
+                            break;
+                        case 1:
+                        case 2:
+                        case 3:
+                        case 4:
+                        case 5:
+                        case 7:
+                        case 8:
+                        case 9:
+                        case 10:
+                        case 11:
+                        case 12:
+                        case 13:
+                        case 14:
+                        case 15:
+                            break;
+                        case 1:
+                        case 2:
+                        case 3:
+                        case 4:
+                        case 5:
+                        case 7:
+                        case 8:
+                        case 9:
+                        case 10:
+                        case 11:
+                        case 12:
+                        case 13:
+                        case 14:
+                        case 15:
+                            break;
+                        case 1:
+                        case 2:
+                        case 3:
+                        case 4:
+                        case 5:
+                        case 7:
+                        case 8:
+                        case 9:
+                        case 10:
+                        case 11:
+                        case 12:
+                        case 13:
+                        case 14:
+                        case 15:
+                            break;
+                        case 6:
+                        default:
+                            v0_8 = 8;
+                        case 1:
+                        case 2:
+                        case 3:
+                        case 4:
+                        case 5:
+                        case 7:
+                        case 8:
+                        case 9:
+                        case 10:
+                        case 11:
+                        case 12:
+                        case 13:
+                        case 14:
+                        case 15:
+                            break;
+                        case 1:
+                        case 2:
+                        case 3:
+                        case 4:
+                        case 5:
+                        case 7:
+                        case 8:
+                        case 9:
+                        case 10:
+                        case 11:
+                        case 12:
+                        case 13:
+                        case 14:
+                        case 15:
+                            break;
+                        case 1:
+                        case 2:
+                        case 3:
+                        case 4:
+                        case 5:
+                        case 7:
+                        case 8:
+                        case 9:
+                        case 10:
+                        case 11:
+                        case 12:
+                        case 13:
+                        case 14:
+                        case 15:
+                            break;
+                        case 1:
+                        case 2:
+                        case 3:
+                        case 4:
+                        case 5:
+                        case 7:
+                        case 8:
+                        case 9:
+                        case 10:
+                        case 11:
+                        case 12:
+                        case 13:
+                        case 14:
+                        case 15:
+                            break;
+                        case 1:
+                        case 2:
+                        case 3:
+                        case 4:
+                        case 5:
+                        case 7:
+                        case 8:
+                        case 9:
+                        case 10:
+                        case 11:
+                        case 12:
+                        case 13:
+                        case 14:
+                        case 15:
+                            break;
+                        case 1:
+                        case 2:
+                        case 3:
+                        case 4:
+                        case 5:
+                        case 7:
+                        case 8:
+                        case 9:
+                        case 10:
+                        case 11:
+                        case 12:
+                        case 13:
+                        case 14:
+                        case 15:
+                            break;
+                        case 1:
+                        case 2:
+                        case 3:
+                        case 4:
+                        case 5:
+                        case 7:
+                        case 8:
+                        case 9:
+                        case 10:
+                        case 11:
+                        case 12:
+                        case 13:
+                        case 14:
+                        case 15:
+                            break;
+                        case 1:
+                        case 2:
+                        case 3:
+                        case 4:
+                        case 5:
+                        case 7:
+                        case 8:
+                        case 9:
+                        case 10:
+                        case 11:
+                        case 12:
+                        case 13:
+                        case 14:
+                        case 15:
+                            break;
+                        case 1:
+                        case 2:
+                        case 3:
+                        case 4:
+                        case 5:
+                        case 7:
+                        case 8:
+                        case 9:
+                        case 10:
+                        case 11:
+                        case 12:
+                        case 13:
+                        case 14:
+                        case 15:
+                            break;
+                    }
+                    boolean v5_8 = v9_6.k();
+                    int v6_3 = android.os.Build$VERSION.SDK_INT;
+                    if (((v6_3 >= 29) || ((v0_8 != 7) && (v0_8 != 9))) || (!v5_8)) {
+                        if (!v9_6.M()) {
+                            if (v10_4 == null) {
+                                String[] v10_2 = new StringBuilder();
+                                v10_2.append(v9_6.n(2131623978));
+                                v10_2.append(" ");
+                                v10_2.append(v0_8);
+                                v10_4 = v10_2.toString();
+                            }
+                            v9_6.O(v0_8, v10_4);
+                        } else {
+                            if (v10_4 == null) {
+                                v10_4 = t20.v(v9_6.k(), v0_8);
+                            }
+                            android.os.Handler v1_3 = v9_6.X;
+                            if (v0_8 != 5) {
+                                if (!v1_3.u) {
+                                    v9_6.R(v10_4);
+                                    android.os.Handler v1_5 = v9_6.W;
+                                    boolean v5_7 = new ph(v9_6, v0_8, v10_4, 1);
+                                    String[] v10_6 = v9_6.k();
+                                    if (v10_6 == null) {
+                                        v2_0 = 2000;
+                                    } else {
+                                        String v0_1 = android.os.Build.MODEL;
+                                        if ((v6_3 != 28) || (v0_1 == null)) {
+                                        } else {
+                                            String[] v10_9 = v10_6.getResources().getStringArray(2130903044);
+                                            int v7_1 = 0;
+                                            while (v7_1 < v10_9.length) {
+                                                if (!v0_1.startsWith(v10_9[v7_1])) {
+                                                    v7_1++;
+                                                }
+                                            }
+                                        }
+                                    }
+                                    v1_5.postDelayed(v5_7, ((long) v2_0));
+                                } else {
+                                    v9_6.O(v0_8, v10_4);
+                                }
+                                v9_6.X.u = 1;
+                            } else {
+                                android.os.Handler v1_6 = v1_3.j;
+                                if ((v1_6 == null) || (v1_6 == 3)) {
+                                    v9_6.P(v0_8, v10_4);
+                                }
+                                v9_6.J();
+                            }
+                        }
+                    } else {
+                        boolean v5_0;
+                        boolean v5_9 = ij0.a(v5_8);
+                        if (v5_9) {
+                            v5_0 = ij0.b(v5_9);
+                        } else {
+                            v5_0 = 0;
+                        }
+                        if ((!v5_0) || (!f6.B(v9_6.X.c()))) {
+                        } else {
+                            v9_6.N();
+                        }
+                    }
+                    ki v9_1 = v9_6.X;
+                    String[] v10_12 = v9_1.q;
+                    if (v10_12 == null) {
+                        v10_12 = new gw0();
+                        v9_1.q = v10_12;
+                    }
+                    ki.f(v10_12, 0);
+                }
+                return;
+            case 2:
+                if (((CharSequence) p10) != null) {
+                    if (v9_6.M()) {
+                        v9_6.R(((CharSequence) p10));
+                    }
+                    ki v9_9 = v9_6.X;
+                    String[] v10_36 = v9_9.q;
+                    if (v10_36 == null) {
+                        v10_36 = new gw0();
+                        v9_9.q = v10_36;
+                    }
+                    ki.f(v10_36, 0);
+                }
+                return;
+            case 3:
+                if (((Boolean) p10).booleanValue()) {
+                    if (v9_6.M()) {
+                        v9_6.R(v9_6.n(2131623987));
+                    }
+                    String[] v10_28 = v9_6.X;
+                    if (v10_28.l) {
+                        String[] v10_29 = v10_28.b;
+                        if (v10_29 == null) {
+                            v10_29 = new wh(1);
+                        }
+                        v10_29.execute(new qh(v9_6, 0));
+                    } else {
+                        android.util.Log.w("BiometricFragment", "Failure not sent to client. Client is not awaiting a result.");
+                    }
+                    ki v9_7 = v9_6.X;
+                    String[] v10_32 = v9_7.s;
+                    if (v10_32 == null) {
+                        v10_32 = new gw0();
+                        v9_7.s = v10_32;
+                    }
+                    ki.f(v10_32, Boolean.FALSE);
+                }
+                return;
+            case 4:
+                if (((Boolean) p10).booleanValue()) {
+                    if (!v9_6.L()) {
+                        String[] v10_7 = v9_6.X;
+                        String v0_2 = v10_7.i;
+                        if (v0_2 == null) {
+                            if (v10_7.d != null) {
+                                v3 = "";
+                            }
+                        } else {
+                            v3 = v0_2;
+                        }
+                        if (v3 == null) {
+                            v3 = v9_6.n(2131623978);
+                        }
+                        v9_6.O(13, v3);
+                        v9_6.I(2);
+                    } else {
+                        v9_6.N();
+                    }
+                    v9_6.X.e(0);
+                }
+                return;
+            default:
+                if (((Boolean) p10).booleanValue()) {
+                    v9_6.I(1);
+                    v9_6.J();
+                    ki v9_3 = v9_6.X;
+                    String[] v10_19 = v9_3.v;
+                    if (v10_19 == null) {
+                        v10_19 = new gw0();
+                        v9_3.v = v10_19;
+                    }
+                    ki.f(v10_19, Boolean.FALSE);
+                }
+                return;
+        }
+    }

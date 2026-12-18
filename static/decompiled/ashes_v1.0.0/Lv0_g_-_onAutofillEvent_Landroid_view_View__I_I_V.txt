@@ -1,0 +1,22 @@
+// Lv0/g;->onAutofillEvent(Landroid/view/View; I I)V
+
+    public final void onAutofillEvent(android.view.View p1, int p2, int p3)
+    {
+        String v1_2;
+        super.onAutofillEvent(p1, p2, p3);
+        if (p3 == 1) {
+            v1_2 = "Autofill popup was shown.";
+        } else {
+            if (p3 == 2) {
+                v1_2 = "Autofill popup was hidden.";
+            } else {
+                if (p3 == 3) {
+                    v1_2 = "Autofill popup isn\'t shown because autofill is not available.\n\nDid you set up autofill?\n1. Go to Settings > System > Languages&input > Advanced > Autofill Service\n2. Pick a service\n\nDid you add an account?\n1. Go to Settings > System > Languages&input > Advanced\n2. Click on the settings icon next to the Autofill Service\n3. Add your account";
+                } else {
+                    v1_2 = "Unknown status event.";
+                }
+            }
+        }
+        android.util.Log.d("Autofill Status", v1_2);
+        return;
+    }

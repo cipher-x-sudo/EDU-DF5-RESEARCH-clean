@@ -1,0 +1,8 @@
+// Li5/l;->h0(I I Ljava/lang/Object; [Ljava/lang/Object;)V
+
+    public static void h0(int p1, int p2, Object p3, Object[] p4)
+    {
+        v5.j.e(p4, "<this>");
+        java.util.Arrays.fill(p4, p1, p2, p3);
+        return;
+    }

@@ -1,0 +1,47 @@
+// Lx3/d;->onCorruption(Landroid/database/sqlite/SQLiteDatabase;)V
+
+    public final void onCorruption(android.database.sqlite.SQLiteDatabase p4)
+    {
+        v5.j.e(this.a, "$callback");
+        v5.j.d(p4, "dbObj");
+        String v4_5 = x3.f.g(this.b, p4);
+        String v1_2 = new StringBuilder("Corruption reported by sqlite on database: ");
+        v1_2.append(v4_5);
+        v1_2.append(".path");
+        android.util.Log.e("SupportSQLite", v1_2.toString());
+        String v1_4 = v4_5.d;
+        if (v1_4.isOpen()) {
+            try {
+                String v2_4 = v1_4.getAttachedDbs();
+                try {
+                    v4_5.close();
+                } catch (java.io.IOException) {
+                }
+                if (v2_4 == null) {
+                    String v4_2 = v1_4.getPath();
+                    if (v4_2 != null) {
+                        b0.l.a(v4_2);
+                    }
+                } else {
+                    String v4_3 = v2_4.iterator();
+                }
+            } catch (String v4_1) {
+                if (v2_4 == null) {
+                    String v0_1 = v1_4.getPath();
+                    if (v0_1 != null) {
+                        b0.l.a(v0_1);
+                    }
+                } else {
+                    String v1_5 = v2_4.iterator();
+                }
+                throw v4_1;
+            }
+        } else {
+            String v4_4 = v1_4.getPath();
+            if (v4_4 != null) {
+                b0.l.a(v4_4);
+                return;
+            }
+        }
+        return;
+    }

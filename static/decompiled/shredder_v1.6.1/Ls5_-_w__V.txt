@@ -1,0 +1,83 @@
+// Ls5;->w()V
+
+    public final void w()
+    {
+        if (this.P) {
+            try {
+                int v0_12 = this.getSnapshotObserver().a.f;
+                Object[] v5_0 = v0_12.g;
+                Object v6_0 = 0;
+                int v7 = 0;
+            } catch (Throwable v11_1) {
+                throw v11_1;
+            }
+            while(true) {
+                Object[] v8_0 = v0_12.e;
+                if (v6_0 >= v5_0) {
+                    break;
+                }
+                Object[] v8_5;
+                Object[] v8_2 = ((sl1) v8_0[v6_0]);
+                v8_2.c();
+                if (v8_2.f.e == 0) {
+                    v8_5 = 0;
+                } else {
+                    v8_5 = 1;
+                }
+                if (v8_5 != null) {
+                    if (v7 > 0) {
+                        Object[] v8_6 = v0_12.e;
+                        v8_6[(v6_0 - v7)] = v8_6[v6_0];
+                    }
+                } else {
+                    v7++;
+                }
+                v6_0++;
+            }
+            Object v6_1 = (v5_0 - v7);
+            java.util.Arrays.fill(v8_0, v6_1, v5_0, 0);
+            v0_12.g = v6_1;
+            this.P = 0;
+        }
+        int v0_1 = this.U;
+        if (v0_1 != 0) {
+            s5.i(v0_1);
+        }
+        if (s5.h()) {
+            int v0_3 = this.O;
+            if (v0_3 != 0) {
+                ha0 v4_0 = v0_3.l;
+                if ((v4_0.d == 0) && (v0_3.m)) {
+                    uf.n(v0_3.e.a);
+                    v0_3.m = 0;
+                }
+                if (v4_0.d != 0) {
+                    v0_3.m = 1;
+                }
+            }
+        }
+        while ((this.A0.i()) && (this.A0.f(0) != null)) {
+            int v0_9 = this.A0.b;
+            int v2_1 = 0;
+            while(true) {
+                ha0 v4_2 = this.A0;
+                if (v2_1 >= v0_9) {
+                    v4_2.l(0, v0_9);
+                } else {
+                    ha0 v4_4 = ((ha0) v4_2.f(v2_1));
+                    Object[] v5_5 = this.A0;
+                    if ((v2_1 < 0) || (v2_1 >= v5_5.b)) {
+                        break;
+                    }
+                    v5_5.a[v2_1] = 0;
+                    if (v4_4 != null) {
+                        v4_4.a();
+                    }
+                    v2_1++;
+                }
+            }
+            v5_5.n(v2_1);
+            throw 0;
+        }
+        return;
+    }

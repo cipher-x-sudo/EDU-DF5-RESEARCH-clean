@@ -1,0 +1,20 @@
+// Lk50;-><init>()V
+
+    public k50()
+    {
+        this.f = -1;
+        this.j = java.util.UUID.randomUUID().toString();
+        this.m = 0;
+        this.o = 0;
+        this.y = new z50();
+        this.G = 1;
+        this.K = 1;
+        new m5(6, this);
+        this.P = ij0.j;
+        this.R = new sq0();
+        new java.util.concurrent.atomic.AtomicInteger();
+        this.U = new java.util.ArrayList();
+        this.V = new i50(this);
+        this.n();
+        return;
+    }

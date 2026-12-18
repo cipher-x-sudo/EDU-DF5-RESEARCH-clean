@@ -1,0 +1,91 @@
+// Lfy1;->o(Landroid/content/Context; [Lr80; I)Landroid/graphics/Typeface;
+
+    public final android.graphics.Typeface o(android.content.Context p13, r80[] p14, int p15)
+    {
+        try {
+            if (p14.length >= 1) {
+                if (this.w != null) {
+                    int v0_5 = new java.util.HashMap();
+                    int v3_1 = p14.length;
+                    int v5_0 = 0;
+                    while (v5_0 < v3_1) {
+                        int v6_7 = p14[v5_0];
+                        if (v6_7.e == 0) {
+                            int v6_8 = v6_7.a;
+                            if (!v0_5.containsKey(v6_8)) {
+                                v0_5.put(v6_8, t20.I(p13, v6_8));
+                            }
+                        }
+                        v5_0++;
+                    }
+                    boolean v13_2 = java.util.Collections.unmodifiableMap(v0_5);
+                    try {
+                        int v0_2 = this.v.newInstance(0);
+                    } catch (reflect.InvocationTargetException) {
+                        v0_2 = 0;
+                    }
+                    if (v0_2 != 0) {
+                        int v3_0 = p14.length;
+                        int v5_1 = 0;
+                        int v6_0 = 0;
+                        while(true) {
+                            reflect.Method v7_0 = this.z;
+                            if (v5_1 >= v3_0) {
+                                if (v6_0 != 0) {
+                                    if (this.f0(v0_2)) {
+                                        android.graphics.Typeface v12_1 = this.e0(v0_2);
+                                        if (v12_1 != null) {
+                                            return android.graphics.Typeface.create(v12_1, p15);
+                                        }
+                                    }
+                                } else {
+                                    v7_0.invoke(v0_2, 0);
+                                }
+                            } else {
+                                Integer v8_0 = p14[v5_1];
+                                java.nio.ByteBuffer v9_2 = ((java.nio.ByteBuffer) v13_2.get(v8_0.a));
+                                if (v9_2 != null) {
+                                    try {
+                                        int v6_6 = ((Boolean) this.x.invoke(v0_2, new Object[] {v9_2, Integer.valueOf(v8_0.b), 0, Integer.valueOf(v8_0.c), Integer.valueOf(v8_0.d)}))).booleanValue();
+                                    } catch (reflect.InvocationTargetException) {
+                                        v6_6 = 0;
+                                    }
+                                    if (v6_6 == 0) {
+                                        break;
+                                    }
+                                    v6_0 = 1;
+                                }
+                                v5_1++;
+                            }
+                        }
+                        v7_0.invoke(v0_2, 0);
+                    }
+                } else {
+                    android.util.Log.w("TypefaceCompatApi26Impl", "Unable to collect necessary private methods. Fallback to legacy implementation.");
+                    android.graphics.Typeface v12_4 = q20.u(p14, p15);
+                    boolean v13_5 = p13.getContentResolver().openFileDescriptor(v12_4.a, "r", 0);
+                    if (v13_5) {
+                        try {
+                            android.graphics.Typeface v12_7 = new android.graphics.Typeface$Builder(v13_5.getFileDescriptor()).setWeight(v12_4.c).setItalic(v12_4.d).build();
+                        } catch (android.graphics.Typeface v12_8) {
+                            try {
+                                v13_5.close();
+                            } catch (boolean v13_1) {
+                                v12_8.addSuppressed(v13_1);
+                            }
+                            throw v12_8;
+                        }
+                        v13_5.close();
+                        return v12_7;
+                    } else {
+                        if (v13_5) {
+                            v13_5.close();
+                            return 0;
+                        }
+                    }
+                }
+            }
+        } catch (reflect.InvocationTargetException) {
+        }
+        return 0;
+    }

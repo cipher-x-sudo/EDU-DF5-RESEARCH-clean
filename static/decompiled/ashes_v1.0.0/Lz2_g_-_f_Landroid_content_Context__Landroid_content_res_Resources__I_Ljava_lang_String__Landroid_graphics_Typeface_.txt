@@ -1,0 +1,12 @@
+// Lz2/g;->f(Landroid/content/Context; Landroid/content/res/Resources; I Ljava/lang/String;)Landroid/graphics/Typeface;
+
+    public final android.graphics.Typeface f(android.content.Context p1, android.content.res.Resources p2, int p3, String p4)
+    {
+        try {
+            int v1_7 = new android.graphics.fonts.Font$Builder(p2, p3).build();
+            return new android.graphics.Typeface$CustomFallbackBuilder(new android.graphics.fonts.FontFamily$Builder(v1_7).build()).setStyle(v1_7.getStyle()).build();
+        } catch (int v1_5) {
+            android.util.Log.w("TypefaceCompatApi29Impl", "Font load failed", v1_5);
+            return 0;
+        }
+    }

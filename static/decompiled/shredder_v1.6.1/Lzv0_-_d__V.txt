@@ -1,0 +1,12 @@
+// Lzv0;->d()V
+
+    public final void d()
+    {
+        switch (this.e) {
+            case 8:
+                break;
+            default:
+                android.util.Log.d("ProfileInstaller", "DIAGNOSTIC_PROFILE_IS_COMPRESSED");
+        }
+        return;
+    }

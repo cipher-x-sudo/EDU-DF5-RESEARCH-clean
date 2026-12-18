@@ -1,0 +1,13 @@
+// Lcom/viruchith/shredder/ShredderService;->onDestroy()V
+
+    public final void onDestroy()
+    {
+        this.e();
+        au v0_0 = this.h;
+        if (v0_0 != null) {
+            v0_0.a(0);
+        }
+        f6.l(this.g, 0);
+        super.onDestroy();
+        return;
+    }

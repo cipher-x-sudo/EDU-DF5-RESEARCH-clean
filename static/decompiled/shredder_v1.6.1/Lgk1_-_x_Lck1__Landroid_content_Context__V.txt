@@ -1,0 +1,25 @@
+// Lgk1;->x(Lck1; Landroid/content/Context;)V
+
+    public static void x(ck1 p2, android.content.Context p3)
+    {
+        p2.getClass();
+        try {
+            if ((gk1.v == null) && (p3 != null)) {
+                gk1.m(p3);
+            }
+        } catch (String v2_2) {
+            throw v2_2;
+        }
+        gk1.t = p2;
+        android.content.SharedPreferences$Editor v3_5 = gk1.l;
+        v3_5.getClass();
+        v3_5.i(0, p2);
+        android.content.SharedPreferences$Editor v3_1 = gk1.v;
+        if (v3_1 != null) {
+            android.content.SharedPreferences$Editor v3_4 = ((android.content.SharedPreferences) v3_1.f).edit();
+            v3_4.getClass();
+            v3_4.putString("selected_algorithm", p2.a);
+            v3_4.commit();
+        }
+        return;
+    }

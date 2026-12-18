@@ -1,0 +1,26 @@
+// Lzx1;->k(Ljava/io/File;)Z
+
+    public static boolean k(java.io.File p6)
+    {
+        if (!p6.isDirectory()) {
+            p6.delete();
+            return 1;
+        } else {
+            java.io.File[] v6_1 = p6.listFiles();
+            if (v6_1 != null) {
+                int v3 = 0;
+                int v4 = 1;
+                while (v3 < v6_1.length) {
+                    if ((!zx1.k(v6_1[v3])) || (v4 == 0)) {
+                        v4 = 0;
+                    } else {
+                        v4 = 1;
+                    }
+                    v3++;
+                }
+                return v4;
+            } else {
+                return 0;
+            }
+        }
+    }

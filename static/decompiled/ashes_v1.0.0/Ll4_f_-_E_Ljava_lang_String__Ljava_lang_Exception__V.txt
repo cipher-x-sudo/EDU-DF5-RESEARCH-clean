@@ -1,0 +1,19 @@
+// Ll4/f;->E(Ljava/lang/String; Ljava/lang/Exception;)V
+
+    public static void E(String p2, Exception p3)
+    {
+        if (!(p3 instanceof reflect.InvocationTargetException)) {
+            String v0_3 = new StringBuilder("Unable to call ");
+            v0_3.append(p2);
+            v0_3.append(" via reflection");
+            android.util.Log.v("Trace", v0_3.toString(), p3);
+            return;
+        } else {
+            RuntimeException v2_1 = p3.getCause();
+            if (!(v2_1 instanceof RuntimeException)) {
+                throw new RuntimeException(v2_1);
+            } else {
+                throw ((RuntimeException) v2_1);
+            }
+        }
+    }

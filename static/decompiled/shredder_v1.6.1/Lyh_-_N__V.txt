@@ -1,0 +1,66 @@
+// Lyh;->N()V
+
+    public final void N()
+    {
+        String v0_0 = this.i();
+        if (v0_0 != null) {
+            String v0_3 = ij0.a(v0_0);
+            if (v0_3 != null) {
+                int v4;
+                String v1_7 = this.X;
+                int v2_2 = v1_7.d;
+                k90 v3_0 = 0;
+                if (v2_2 == 0) {
+                    v4 = 0;
+                } else {
+                    v4 = v2_2.a;
+                }
+                int v2_0;
+                if (v2_2 == 0) {
+                    v2_0 = 0;
+                } else {
+                    v2_0 = v2_2.b;
+                }
+                v1_7.getClass();
+                if (v2_0 != 0) {
+                    v3_0 = v2_0;
+                }
+                String v0_1 = sh.a(v0_3, v4, v3_0);
+                if (v0_1 != null) {
+                    this.X.m = 1;
+                    if (this.M()) {
+                        this.K();
+                    }
+                    v0_1.setFlags(134742016);
+                    if (this.w == null) {
+                        gl.f(this, " not attached to Activity", "Fragment ");
+                        return;
+                    } else {
+                        String v1_5 = this.m();
+                        if (v1_5.z == null) {
+                            v1_5.t.getClass();
+                            gl.h("Starting activity with a requestCode requires a FragmentActivity host");
+                            return;
+                        } else {
+                            String v5_3 = this.i;
+                            k90 v3_3 = new k90();
+                            v3_3.e = v5_3;
+                            v3_3.f = 1;
+                            v1_5.C.addLast(v3_3);
+                            v1_5.z.R(v0_1);
+                            return;
+                        }
+                    }
+                } else {
+                    this.O(14, this.n(2131623988));
+                    return;
+                }
+            } else {
+                this.O(12, this.n(2131623989));
+                return;
+            }
+        } else {
+            android.util.Log.e("BiometricFragment", "Failed to check device credential. Client FragmentActivity not found.");
+            return;
+        }
+    }

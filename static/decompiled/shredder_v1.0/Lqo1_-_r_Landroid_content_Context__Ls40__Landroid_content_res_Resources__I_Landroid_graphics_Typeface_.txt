@@ -1,0 +1,50 @@
+// Lqo1;->r(Landroid/content/Context; Ls40; Landroid/content/res/Resources; I)Landroid/graphics/Typeface;
+
+    public android.graphics.Typeface r(android.content.Context p8, s40 p9, android.content.res.Resources p10, int p11)
+    {
+        qo1.Y();
+        try {
+            IllegalAccessException v7_5 = qo1.b.newInstance(0);
+            int v9_2 = p9.a;
+            int v0 = v9_2.length;
+            int v2 = 0;
+        } catch (IllegalAccessException v7_7) {
+            throw new RuntimeException(v7_7);
+        }
+        while (v2 < v0) {
+            boolean v3_0 = v9_2[v2];
+            java.io.File v4 = j90.q(p8);
+            if (v4 != null) {
+                try {
+                    if (j90.h(v4, p10, v3_0.f)) {
+                        if (qo1.X(v7_5, v4.getPath(), v3_0.b, v3_0.c)) {
+                            v4.delete();
+                            v2++;
+                        } else {
+                            v4.delete();
+                            return 0;
+                        }
+                    } else {
+                        v4.delete();
+                        return 0;
+                    }
+                } catch (RuntimeException) {
+                    v4.delete();
+                    return 0;
+                } catch (IllegalAccessException v7_6) {
+                    v4.delete();
+                    throw v7_6;
+                }
+            } else {
+                return 0;
+            }
+        }
+        qo1.Y();
+        try {
+            RuntimeException v8_4 = reflect.Array.newInstance(qo1.a, 1);
+            reflect.Array.set(v8_4, 0, v7_5);
+            return ((android.graphics.Typeface) qo1.d.invoke(0, new Object[] {v8_4})));
+        } catch (IllegalAccessException v7_4) {
+            throw new RuntimeException(v7_4);
+        }
+    }

@@ -1,0 +1,20 @@
+\begin{table}[H]
+\centering
+\scriptsize\setlength{\tabcolsep}{1.4pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{2.05cm}|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|c|c|}
+\hline
+\rowcolor{light_blue_bg}\textbf{Trace source} & \textbf{\shortstack{A\\n=3}} & \textbf{\shortstack{B\\n=3}} & \textbf{\shortstack{C\\n=3}} & \textbf{\shortstack{D\\n=3}} & \textbf{\shortstack{Extirpater\\1.6\\n=3}} & \textbf{\shortstack{Extirpater\\1.8\\upgrade\\n=3}} & \textbf{\shortstack{Extirpater\\1.8\\fresh\\n=3}} & \textbf{\shortstack{R2\\rule}} & \textbf{\shortstack{R3\\rule}} \\
+\hline
+MediaStore any record (live or deleted) & 10 & 10 & 4-10 & 10 & 10 & 10 & 10 & no & no \\ \hline
+MediaStore live row & 10 & 10 & 0 & 10 & 10 & 10 & 10 & no & no \\ \hline
+MediaStore deleted record / WAL only & 0 & 0 & 4-10 & 0 & 0 & 0 & 0 & no & no \\ \hline
+logcat & 10 & 10 & 10 & 10 & 10 & 10 & 10 & no & no \\ \hline
+app private data & 0 & 0 & 0 & 0 & 0 & 0 & 0 & no & no \\ \hline
+residue files in test folder & 0 & 0 & 0 & 0 & 0 & 0 & 0 & no & no \\ \hline
+app directory inode > 4096 B & 4096 & 4096 & 4096 & 4096 & 1089536-1163264 & 1171456-1224704 & 1097728-1138688 & yes & yes \\ \hline
+usagestats app events since push & 0 & 0 & 0 & 0 & 1 & 1-2 & 1 & yes & yes \\ \hline
+\end{tabularx}
+\caption{Extirpater: trace sources in controls A (no wipe), B (plain \texttt{rm}), C (delete with a file-manager app) and D (benign app, no delete) and in the wiper runs. Values are min--max over the n repetitions; file-level sources count test files (of 10) with the trace. Wiper-specific: R2 rule = present in a wiper run and absent in every control-B run; R3 rule = present in a wiper run and absent in every run of A, B, C and D.}
+\label{tab:f1_extirpater}
+\end{table}

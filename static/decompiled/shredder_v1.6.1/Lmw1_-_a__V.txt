@@ -1,0 +1,27 @@
+// Lmw1;->a()V
+
+    public final void a()
+    {
+        android.view.View v1 = this.e;
+        if (mw1.o == this) {
+            mw1.o = 0;
+            int v0_6 = this.l;
+            if (v0_6 == 0) {
+                android.util.Log.e("TooltipCompatHandler", "sActiveHandler.mPopup == null");
+            } else {
+                String v3_0 = v0_6.b;
+                if (v3_0.getParent() != null) {
+                    ((android.view.WindowManager) v0_6.a.getSystemService("window")).removeView(v3_0);
+                }
+                this.l = 0;
+                this.j = 2147483647;
+                this.k = 2147483647;
+                v1.removeOnAttachStateChangeListener(this);
+            }
+        }
+        if (mw1.n == this) {
+            mw1.b(0);
+        }
+        v1.removeCallbacks(this.i);
+        return;
+    }

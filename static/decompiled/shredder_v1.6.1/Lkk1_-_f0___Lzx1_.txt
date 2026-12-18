@@ -1,0 +1,47 @@
+// Lkk1;->f0()[Lzx1;
+
+    public final zx1[] f0()
+    {
+        android.content.Context v1 = this.L0;
+        kk1 v2_0 = v1.getContentResolver();
+        RuntimeException v11_2 = this.M0;
+        RuntimeException v3_2 = android.provider.DocumentsContract.buildChildDocumentsUriUsingTree(v11_2, android.provider.DocumentsContract.getDocumentId(v11_2));
+        java.util.ArrayList v8_1 = new java.util.ArrayList();
+        int v9 = 0;
+        try {
+            android.database.Cursor v10 = v2_0.query(v3_2, new String[] {"document_id"}), 0, 0, 0);
+        } catch (RuntimeException v0_2) {
+            RuntimeException v11_1 = v0_2;
+            kk1 v2_2 = new StringBuilder();
+            v2_2.append("Failed query: ");
+            v2_2.append(v11_1);
+            android.util.Log.w("DocumentFile", v2_2.toString());
+            if (v10 == null) {
+                RuntimeException v11_6 = new android.net.Uri[0];
+                RuntimeException v11_8 = ((android.net.Uri[]) v8_1.toArray(v11_6));
+                RuntimeException v0_7 = new zx1[v11_8.length];
+                while (v9 < v11_8.length) {
+                    v0_7[v9] = new kk1(v1, v11_8[v9]);
+                    v9++;
+                }
+                return v0_7;
+            } else {
+                y3.r(v10);
+            }
+        } catch (RuntimeException v0_5) {
+            throw v0_5;
+        } catch (Exception) {
+        } catch (RuntimeException v0_4) {
+            RuntimeException v11_4 = v0_4;
+            try {
+                if (v10 != null) {
+                    y3.r(v10);
+                }
+            } catch (Exception) {
+            }
+            throw v11_4;
+        }
+        while (v10.moveToNext()) {
+            v8_1.add(android.provider.DocumentsContract.buildDocumentUriUsingTree(v11_2, v10.getString(0)));
+        }
+    }

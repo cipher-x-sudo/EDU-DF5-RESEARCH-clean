@@ -1,0 +1,33 @@
+// Lhq;->c(Ljava/lang/String; Lx2; Lv2;)Lz2;
+
+    public final z2 c(String p7, x2 p8, v2 p9)
+    {
+        Object v0_0 = this.b;
+        if (((Integer) v0_0.get(p7)) == null) {
+            android.content.Intent v1_0 = m91.e.a().nextInt(2147418112);
+            while(true) {
+                android.content.Intent v1_1 = (v1_0 + 65536);
+                java.util.HashMap v5 = this.a;
+                if (!v5.containsKey(Integer.valueOf(v1_1))) {
+                    break;
+                }
+                v1_0 = m91.e.a().nextInt(2147418112);
+            }
+            v5.put(Integer.valueOf(v1_1), p7);
+            v0_0.put(p7, Integer.valueOf(v1_1));
+        }
+        this.e.put(p7, new a3(p9, p8));
+        Object v0_3 = this.f;
+        if (v0_3.containsKey(p7)) {
+            android.content.Intent v1_7 = v0_3.get(p7);
+            v0_3.remove(p7);
+            p9.a(v1_7);
+        }
+        Object v0_4 = this.g;
+        android.content.Intent v1_9 = ((u2) v0_4.getParcelable(p7));
+        if (v1_9 != null) {
+            v0_4.remove(p7);
+            p9.a(p8.E(v1_9.e, v1_9.f));
+        }
+        return new z2(this, p7, p8);
+    }

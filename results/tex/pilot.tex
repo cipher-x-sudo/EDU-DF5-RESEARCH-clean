@@ -1,0 +1,18 @@
+\begin{table}[H]
+\centering
+\scriptsize
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{|X|c|c|c|c|c|c|}
+\hline
+\rowcolor{light_blue_bg}\textbf{Pilot run (n=1)} & \textbf{Removed} & \textbf{\shortstack{In\\place}} & \textbf{\shortstack{MS\\live}} & \textbf{\shortstack{MS\\deleted}} & \textbf{Residue} & \textbf{\shortstack{Dir\\inode (B)}} \\
+\hline
+Shredder 1.0 & 8/8 & 0/8 & 8 & 0 & 0 & n/a \\ \hline
+Shredder 1.6.1 & 0/8 & 8/8 & 8 & 0 & 0 & 4096 \\ \hline
+Ashes 1.0.0 & 8/8 & 0/8 & 0 & 5 & 8 & n/a \\ \hline
+Ashes 1.1.0 & 8/8 & 0/8 & 0 & 8 & 0 & n/a \\ \hline
+Extirpater 1.6 & 8/8 & 0/8 & 8 & 0 & 0 & n/a \\ \hline
+Extirpater 1.8 & 8/8 & 0/8 & 8 & 0 & 0 & 1196032 \\ \hline
+\end{tabularx}
+\caption{Pilot runs (8 synthetic files each) in \texttt{/sdcard/Download}, which on this MuMu instance is a Windows host folder. Kept for transparency; content-level results of these runs describe the host share, not Android storage. MS = MediaStore rows; In place = overwritten but not removed.}
+\label{tab:pilot}
+\end{table}

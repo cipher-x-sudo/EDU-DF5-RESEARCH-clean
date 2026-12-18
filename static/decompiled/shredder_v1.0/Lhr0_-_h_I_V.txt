@@ -1,0 +1,39 @@
+// Lhr0;->h(I)V
+
+    public final void h(int p11)
+    {
+        int v11_1;
+        Object[] v0 = c6.k;
+        if (p11 <= 0) {
+            v11_1 = 0;
+        } else {
+            v11_1 = Math.max(7, s71.c(p11));
+        }
+        Object[] v1_2;
+        this.d = v11_1;
+        if (v11_1 != 0) {
+            int v2_2 = (((v11_1 + 15) & -8) >> 3);
+            long[] v3 = new long[v2_2];
+            java.util.Arrays.fill(v3, 0, v2_2, -9187201950435737472);
+            Object[] v1_1 = (v11_1 >> 3);
+            long v6_1 = (255 << ((v11_1 & 7) << 3));
+            v3[v1_1] = ((v3[v1_1] & (~ v6_1)) | v6_1);
+            v1_2 = v3;
+        } else {
+            v1_2 = s71.a;
+        }
+        Object[] v1_6;
+        this.a = v1_2;
+        this.f = (s71.a(this.d) - this.e);
+        if (v11_1 != 0) {
+            v1_6 = new Object[v11_1];
+        } else {
+            v1_6 = v0;
+        }
+        this.b = v1_6;
+        if (v11_1 != 0) {
+            v0 = new Object[v11_1];
+        }
+        this.c = v0;
+        return;
+    }

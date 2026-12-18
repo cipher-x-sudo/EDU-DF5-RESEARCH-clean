@@ -1,0 +1,331 @@
+// Ltn0;->f0(Landroid/content/Context; Ljava/util/concurrent/Executor; Lz11; Z)V
+
+    public static void f0(android.content.Context p18, java.util.concurrent.Executor p19, z11 p20, boolean p21)
+    {
+        Throwable v0_55 = p18.getApplicationContext();
+        Throwable v2_1 = v0_55.getPackageName();
+        int v3_11 = v0_55.getApplicationInfo();
+        Throwable v4_7 = v0_55.getAssets();
+        int v6_5 = new java.io.File(v3_11.sourceDir).getName();
+        try {
+            android.content.pm.PackageInfo v10 = p18.getPackageManager().getPackageInfo(v2_1, 0);
+            java.io.File v11 = p18.getFilesDir();
+        } catch (Throwable v0_44) {
+            p20.d(7, v0_44);
+            d21.c(p18, 0);
+            return;
+        }
+        if (p21) {
+            int v9_12;
+            int v7_0;
+            Throwable v0_72 = new StringBuilder("Installing profile for ");
+            v0_72.append(p18.getPackageName());
+            android.util.Log.d("ProfileInstaller", v0_72.toString());
+            long v13_2 = mo1.q;
+            int v7_19 = new java.io.File(new java.io.File("/data/misc/profiles/cur/0", v2_1), "primary.prof");
+            int v3_13 = v4_7;
+            Throwable v2_0 = new cw(v3_13, p19, p20, v6_5, v7_19);
+            Throwable v4_10 = ((byte[]) v2_0.d);
+            if (v4_10 != null) {
+                if (!v7_19.exists()) {
+                    try {
+                        if (!v7_19.createNewFile()) {
+                            v2_0.f(4, 0);
+                            v7_0 = 1;
+                            v9_12 = 0;
+                            if ((v9_12 == 0) || (!p21)) {
+                                int v9_13 = 0;
+                            } else {
+                                v9_13 = v7_0;
+                            }
+                            d21.c(p18, v9_13);
+                            return;
+                        }
+                    } catch (java.io.IOException) {
+                        v7_0 = 1;
+                        v2_0.f(4, 0);
+                    }
+                } else {
+                    if (!v7_19.canWrite()) {
+                        v2_0.f(4, 0);
+                    }
+                }
+                v2_0.a = 1;
+                try {
+                    int v7_1 = v2_0.e(v3_13, "dexopt/baseline.prof");
+                } catch (Throwable v0_3) {
+                    p20.d(6, v0_3);
+                    v7_1 = 0;
+                } catch (Throwable v0_2) {
+                    p20.d(7, v0_2);
+                }
+                if (v7_1 != 0) {
+                    try {
+                        if (!java.util.Arrays.equals(v13_2, nt.v(v7_1, 4))) {
+                            throw new IllegalStateException("Invalid magic");
+                        } else {
+                            int v9_2 = mo1.G(v7_1, nt.v(v7_1, 4), ((String) v2_0.g));
+                            try {
+                                v7_1.close();
+                            } catch (Throwable v0_15) {
+                                p20.d(7, v0_15);
+                            }
+                        }
+                    } catch (Throwable v0_11) {
+                        p20.d(7, v0_11);
+                        try {
+                            v7_1.close();
+                        } catch (Throwable v0_14) {
+                            p20.d(7, v0_14);
+                        }
+                        v9_2 = 0;
+                    } catch (Throwable v0_10) {
+                        p20.d(8, v0_10);
+                    } catch (Throwable v0_12) {
+                        Throwable v1_1 = v0_12;
+                        try {
+                            v7_1.close();
+                        } catch (Throwable v0_13) {
+                            p20.d(7, v0_13);
+                        }
+                        throw v1_1;
+                    }
+                    v2_0.h = v9_2;
+                }
+                Throwable v0_17 = ((dw[]) v2_0.h);
+                if (v0_17 != null) {
+                    int v7_2 = android.os.Build$VERSION.SDK_INT;
+                    if ((v7_2 >= 31) || ((v7_2 == 24) || (v7_2 == 25))) {
+                        try {
+                            Throwable v0_24;
+                            int v3_1 = v2_0.e(v3_13, "dexopt/baseline.profm");
+                        } catch (Throwable v0_27) {
+                            p20.d(9, v0_27);
+                            v0_24 = 0;
+                            if (v0_24 != null) {
+                                v2_0 = v0_24;
+                            }
+                        } catch (Throwable v0_26) {
+                            p20.d(7, v0_26);
+                        } catch (Throwable v0_25) {
+                            v2_0.h = 0;
+                            p20.d(8, v0_25);
+                        }
+                        if (v3_1 == 0) {
+                            if (v3_1 == 0) {
+                            } else {
+                                v3_1.close();
+                            }
+                        } else {
+                            try {
+                                if (!java.util.Arrays.equals(mo1.r, nt.v(v3_1, 4))) {
+                                    throw new IllegalStateException("Invalid magic");
+                                } else {
+                                    v2_0.h = mo1.D(v3_1, nt.v(v3_1, 4), v4_10, v0_17);
+                                    v3_1.close();
+                                    v0_24 = v2_0;
+                                }
+                            } catch (Throwable v0_22) {
+                                Throwable v4_0 = v0_22;
+                                try {
+                                    v3_1.close();
+                                } catch (Throwable v0_23) {
+                                    v4_0.addSuppressed(v0_23);
+                                }
+                                throw v4_0;
+                            }
+                        }
+                    }
+                }
+                int v3_4 = ((z11) v2_0.c);
+                Throwable v0_30 = ((dw[]) v2_0.h);
+                Throwable v4_2 = ((byte[]) v2_0.d);
+                if ((v0_30 != null) && (v4_2 != null)) {
+                    if (!v2_0.a) {
+                        pj.j("This device doesn\'t support aot. Did you call deviceSupportsAotProfile()?");
+                        return;
+                    } else {
+                        try {
+                            int v7_9 = new java.io.ByteArrayOutputStream();
+                            try {
+                                v7_9.write(v13_2);
+                                v7_9.write(v4_2);
+                            } catch (Throwable v0_34) {
+                                Throwable v4_3 = v0_34;
+                                try {
+                                    v7_9.close();
+                                } catch (Throwable v0_35) {
+                                    v4_3.addSuppressed(v0_35);
+                                }
+                                throw v4_3;
+                            }
+                            if (mo1.R(v7_9, v4_2, v0_30)) {
+                                v2_0.e = v7_9.toByteArray();
+                                v7_9.close();
+                                v2_0.h = 0;
+                            } else {
+                                v3_4.d(5, 0);
+                                v2_0.h = 0;
+                                v7_9.close();
+                            }
+                        } catch (Throwable v0_37) {
+                            v3_4.d(7, v0_37);
+                        } catch (Throwable v0_36) {
+                            v3_4.d(8, v0_36);
+                        }
+                    }
+                }
+                int v6_8;
+                Throwable v0_39 = ((byte[]) v2_0.e);
+                if (v0_39 != null) {
+                    if (!v2_0.a) {
+                        pj.j("This device doesn\'t support aot. Did you call deviceSupportsAotProfile()?");
+                        return;
+                    } else {
+                        try {
+                            int v3_8 = new java.io.ByteArrayInputStream(v0_39);
+                            try {
+                                Throwable v4_5 = new java.io.FileOutputStream(((java.io.File) v2_0.f));
+                                try {
+                                    Throwable v5_2 = v4_5.getChannel();
+                                    try {
+                                        int v6_6 = v5_2.tryLock();
+                                        try {
+                                            if ((v6_6 == 0) || (!v6_6.isValid())) {
+                                                v7_0 = 1;
+                                                throw new java.io.IOException("Unable to acquire a lock on the underlying file channel.");
+                                            } else {
+                                                Throwable v0_52 = new byte[512];
+                                                while(true) {
+                                                    int v7_10 = v3_8.read(v0_52);
+                                                    if (v7_10 <= 0) {
+                                                        break;
+                                                    }
+                                                    v4_5.write(v0_52, 0, v7_10);
+                                                }
+                                                v7_0 = 1;
+                                                v2_0.f(1, 0);
+                                                v6_6.close();
+                                                v5_2.close();
+                                                v4_5.close();
+                                                v3_8.close();
+                                                v2_0.e = 0;
+                                                v2_0.h = 0;
+                                                v6_8 = 1;
+                                                if (v6_8 != 0) {
+                                                    tn0.I(v10, v11);
+                                                }
+                                                v9_12 = v6_8;
+                                            }
+                                        } catch (Throwable v0_53) {
+                                            v7_0 = 1;
+                                        } catch (Throwable v0_53) {
+                                        } catch (Throwable v0_47) {
+                                            int v6_7 = v0_47;
+                                            if (v5_2 != null) {
+                                                try {
+                                                    v5_2.close();
+                                                } catch (Throwable v0_56) {
+                                                    v6_7.addSuppressed(v0_56);
+                                                }
+                                            }
+                                            throw v6_7;
+                                        }
+                                        int v9_10 = v0_53;
+                                        if (v6_6 != 0) {
+                                            try {
+                                                v6_6.close();
+                                            } catch (Throwable v0_54) {
+                                                v9_10.addSuppressed(v0_54);
+                                            }
+                                        }
+                                        throw v9_10;
+                                    } catch (Throwable v0_47) {
+                                        v7_0 = 1;
+                                    } catch (Throwable v0_46) {
+                                        Throwable v5_3 = v0_46;
+                                        try {
+                                            v4_5.close();
+                                        } catch (Throwable v0_57) {
+                                            v5_3.addSuppressed(v0_57);
+                                        }
+                                        throw v5_3;
+                                    }
+                                } catch (Throwable v0_46) {
+                                    v7_0 = 1;
+                                } catch (Throwable v0_45) {
+                                    Throwable v4_6 = v0_45;
+                                    try {
+                                        v3_8.close();
+                                    } catch (Throwable v0_59) {
+                                        v4_6.addSuppressed(v0_59);
+                                    }
+                                    throw v4_6;
+                                }
+                            } catch (Throwable v0_45) {
+                                v7_0 = 1;
+                            } catch (Throwable v0_41) {
+                                v2_0.f(6, v0_41);
+                                v2_0.e = 0;
+                                v2_0.h = 0;
+                                v6_8 = 0;
+                            } catch (Throwable v0_40) {
+                                v2_0.f(7, v0_40);
+                            }
+                        } catch (Throwable v0_41) {
+                            v7_0 = 1;
+                        } catch (Throwable v0_40) {
+                            v7_0 = 1;
+                        } catch (Throwable v0_60) {
+                            v2_0.e = 0;
+                            v2_0.h = 0;
+                            throw v0_60;
+                        }
+                    }
+                } else {
+                    v6_8 = 0;
+                    v7_0 = 1;
+                }
+            } else {
+                v2_0.f(3, Integer.valueOf(android.os.Build$VERSION.SDK_INT));
+            }
+        } else {
+            Throwable v0_67;
+            Throwable v0_61 = new java.io.File(v11, "profileinstaller_profileWrittenFor_lastUpdateTime.dat");
+            try {
+                if (v0_61.exists()) {
+                    int v7_14 = new java.io.DataInputStream(new java.io.FileInputStream(v0_61));
+                    try {
+                        long v14_2 = v7_14.readLong();
+                    } catch (Throwable v0_64) {
+                        long v13_0 = v0_64;
+                        try {
+                            v7_14.close();
+                        } catch (Throwable v0_65) {
+                            v13_0.addSuppressed(v0_65);
+                        }
+                        throw v13_0;
+                    }
+                    v7_14.close();
+                    if (v14_2 != v10.lastUpdateTime) {
+                        v0_67 = 0;
+                    } else {
+                        v0_67 = 1;
+                    }
+                    if (v0_67 != null) {
+                        p20.d(2, 0);
+                    }
+                } else {
+                    v0_67 = 0;
+                }
+            } catch (java.io.IOException) {
+            }
+            if (v0_67 != null) {
+                Throwable v0_69 = new StringBuilder("Skipping profile installation for ");
+                v0_69.append(p18.getPackageName());
+                android.util.Log.d("ProfileInstaller", v0_69.toString());
+                d21.c(p18, 0);
+            }
+        }
+        return;
+    }

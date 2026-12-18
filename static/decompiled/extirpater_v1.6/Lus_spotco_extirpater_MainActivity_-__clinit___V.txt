@@ -1,0 +1,6 @@
+// Lus/spotco/extirpater/MainActivity;-><clinit>()V
+
+    static MainActivity()
+    {
+        return;
+    }

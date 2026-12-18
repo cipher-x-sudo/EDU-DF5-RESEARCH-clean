@@ -1,0 +1,32 @@
+// Lm0/f;->o([Ljava/lang/Object; I I)[Ljava/lang/Object;
+
+    public final Object[] o(Object[] p4, int p5, int p6)
+    {
+        if (p6 < null) {
+            i0.m1.a("shift should be positive");
+        }
+        if (p6 != null) {
+            int v0_1 = a.a.C(p5, p6);
+            Object[] v1_4 = p4[v0_1];
+            v5.j.c(v1_4, "null cannot be cast to non-null type kotlin.Array<kotlin.Any?>");
+            Object[] v5_1 = this.o(((Object[]) v1_4), p5, (p6 - 5));
+            if (v0_1 < 31) {
+                Object v6_3 = (v0_1 + 1);
+                if (p4[v6_3] != null) {
+                    if (this.i(p4)) {
+                        java.util.Arrays.fill(p4, v6_3, 32, 0);
+                    }
+                    Object[] v1_3 = this.m();
+                    i5.l.d0(p4, v1_3, 0, 0, v6_3);
+                    p4 = v1_3;
+                }
+            }
+            if (v5_1 != p4[v0_1]) {
+                p4 = this.k(p4);
+                p4[v0_1] = v5_1;
+            }
+            return p4;
+        } else {
+            return p4;
+        }
+    }

@@ -1,0 +1,13 @@
+// Lcom/viruchith/shredder/MainActivity;->J(Landroid/os/Bundle;)V
+
+    public final void J(android.os.Bundle p2)
+    {
+        super.onCreate(p2);
+        this.x.d(ln0.ON_CREATE);
+        n90 v1_4 = ((c90) this.w.f).s;
+        v1_4.E = 0;
+        v1_4.F = 0;
+        v1_4.L.g = 0;
+        v1_4.t(1);
+        return;
+    }

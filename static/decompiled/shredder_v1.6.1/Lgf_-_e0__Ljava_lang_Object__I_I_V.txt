@@ -1,0 +1,8 @@
+// Lgf;->e0([Ljava/lang/Object; I I)V
+
+    public static void e0(Object[] p1, int p2, int p3)
+    {
+        p1.getClass();
+        java.util.Arrays.fill(p1, p2, p3, 0);
+        return;
+    }

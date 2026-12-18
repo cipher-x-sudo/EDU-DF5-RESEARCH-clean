@@ -1,0 +1,7 @@
+// Lcom/norypt/ashes/service/WipeService;-><init>()V
+
+    public WipeService()
+    {
+        this.e = ep.b(oo.M(zd1.a(), ns.a));
+        return;
+    }

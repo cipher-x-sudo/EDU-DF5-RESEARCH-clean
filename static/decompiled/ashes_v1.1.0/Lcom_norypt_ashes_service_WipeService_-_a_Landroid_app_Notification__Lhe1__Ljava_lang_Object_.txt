@@ -1,0 +1,11 @@
+// Lcom/norypt/ashes/service/WipeService;->a(Landroid/app/Notification; Lhe1;)Ljava/lang/Object;
+
+    public final Object a(android.app.Notification p5, he1 p6)
+    {
+        gm1 v4_2 = u4.Q(rh0.a, new ab(this, p5, 0, 4), p6);
+        if (v4_2 != fp.e) {
+            return gm1.a;
+        } else {
+            return v4_2;
+        }
+    }

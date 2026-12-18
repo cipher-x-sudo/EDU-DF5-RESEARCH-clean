@@ -1,0 +1,95 @@
+// Le5/i;->a()Ljava/lang/Object;
+
+    public final Object a()
+    {
+        h5.n v2 = h5.n.a;
+        e5.o v3_10 = this.f;
+        u4.f v4_3 = this.e;
+        switch (this.d) {
+            case 0:
+                u4.f v4_1 = ((e5.c) v4_3);
+                e5.o v3_8 = ((e5.r) v3_10);
+                Class vtmp2 = v4_1.getClass();
+                h6.l0 v1_3 = v4_1.k;
+                com.norypt.ashes.AshesApp v5_1 = ((Iterable) v1_3.getValue());
+                String v6_10 = new java.util.ArrayList();
+                com.norypt.ashes.AshesApp v5_2 = v5_1.iterator();
+                while (v5_2.hasNext()) {
+                    boolean v7_4 = v5_2.next();
+                    if (((b5.a) v7_4).b()) {
+                        v6_10.add(v7_4);
+                    }
+                }
+                if (!v6_10.isEmpty()) {
+                    String v8_8 = java.util.UUID.randomUUID();
+                    v5.j.d(v8_8, "randomUUID(...)");
+                    java.util.ArrayList v9_1 = new java.util.ArrayList(i5.o.d0(v6_10));
+                    com.norypt.ashes.AshesApp v5_6 = v6_10.size();
+                    boolean v7_3 = 0;
+                    while (v7_3 < v5_6) {
+                        int v10_0 = v6_10.get(v7_3);
+                        v7_3++;
+                        v9_1.add(((b5.a) v10_0).a);
+                    }
+                    int v10_4 = new java.util.ArrayList(i5.o.d0(v6_10));
+                    com.norypt.ashes.AshesApp v5_8 = v6_10.size();
+                    boolean v7_2 = 0;
+                    while (v7_2 < v5_8) {
+                        i5.u v11_1 = v6_10.get(v7_2);
+                        v7_2++;
+                        v10_4.add(((b5.a) v11_1).b);
+                    }
+                    com.norypt.ashes.AshesApp v5_9 = v6_10.size();
+                    i5.u v11_0 = 0;
+                    String v13_4 = 0;
+                    boolean v7_1 = 0;
+                    while (v7_1 < v5_9) {
+                        boolean v15_0 = v6_10.get(v7_1);
+                        v7_1++;
+                        long v17 = v13_4;
+                        String v13_3 = ((b5.a) v15_0).c;
+                        if (v13_3 < v17) {
+                            v13_3 = v17;
+                        }
+                        v11_0 += v13_3;
+                        v13_4 = v17;
+                    }
+                    boolean v7_7 = new d5.c(v8_8, v9_1, v10_4, v11_0, v3_8.a, v3_8.b, v4_1.f());
+                    e5.o v3_13 = ((d5.e) v4_1.b.d);
+                    com.norypt.ashes.AshesApp v5_10 = v3_13.a;
+                    if (!v3_13.b()) {
+                        e5.o v3_15 = v3_13.c;
+                        i5.u v11_4 = i5.u.d;
+                        String v6_13 = new d5.n(v7_7, 0, v11_4);
+                        v3_15.getClass();
+                        v3_15.j(0, v6_13);
+                        e5.o v3_19 = new android.content.Intent(v5_10, com.norypt.ashes.service.WipeService).setAction("com.norypt.ashes.action.SHRED").putExtra("shredJobId", v8_8.toString());
+                        String v6_18 = new java.util.ArrayList(i5.o.d0(v9_1));
+                        String v8_11 = v9_1.size();
+                        int v12 = 0;
+                        while (v12 < v8_11) {
+                            String v13_0 = v9_1.get(v12);
+                            v12++;
+                            v6_18.add(((android.net.Uri) v13_0).toString());
+                        }
+                        e5.o v3_6 = v3_19.putStringArrayListExtra("shredUris", new java.util.ArrayList(v6_18)).putStringArrayListExtra("shredNames", new java.util.ArrayList(v7_7.c)).putExtra("shredTotal", v7_7.d).putExtra("shredAlgorithm", v7_7.e).putExtra("shredVerify", v7_7.f.name()).putExtra("shredCow", v7_7.g);
+                        v5.j.d(v3_6, "putExtra(...)");
+                        v5_10.startForegroundService(v3_6);
+                        v1_3.j(0, v11_4);
+                        h6.l0 v1_1 = v4_1.g;
+                        v1_1.getClass();
+                        v1_1.j(0, e5.o.a);
+                    }
+                }
+                return v2;
+            case 1:
+                ((u5.c) v4_3).g(((c5.b) v3_10));
+                return v2;
+            case 2:
+                ((i0.y0) v3_10).setValue(((u4.f) v4_3));
+                return v2;
+            default:
+                ((u5.c) v4_3).g(((b5.a) v3_10).a);
+                return v2;
+        }
+    }

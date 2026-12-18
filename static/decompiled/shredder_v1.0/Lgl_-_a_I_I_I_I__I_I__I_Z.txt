@@ -1,0 +1,70 @@
+// Lgl;->a(I I I I [I I [I)Z
+
+    public boolean a(int p15, int p16, int p17, int p18, int[] p19, int p20, int[] p21)
+    {
+        androidx.core.widget.NestedScrollView v3_1 = ((androidx.core.widget.NestedScrollView) this.d);
+        if (this.a) {
+            ls0 v2_2 = this.b(p20);
+            if (v2_2 != null) {
+                if ((p15 == null) && ((p16 == 0) && ((p17 == 0) && (p18 == 0)))) {
+                    if (p19 != null) {
+                        p19[0] = 0;
+                        p19[1] = 0;
+                        return 0;
+                    }
+                } else {
+                    int v13;
+                    int v12;
+                    if (p19 == null) {
+                        v12 = 0;
+                        v13 = 0;
+                    } else {
+                        v3_1.getLocationInWindow(p19);
+                        v12 = p19[0];
+                        v13 = p19[1];
+                    }
+                    int[] v9;
+                    if (p21 != null) {
+                        v9 = p21;
+                    } else {
+                        if (((int[]) this.e) == null) {
+                            String v0_5 = new int[2];
+                            this.e = v0_5;
+                        }
+                        AbstractMethodError v14_2 = ((int[]) this.e);
+                        v14_2[0] = 0;
+                        v14_2[1] = 0;
+                        v9 = v14_2;
+                    }
+                    if (!(v2_2 instanceof ms0)) {
+                        v9[0] = (v9[0] + p17);
+                        v9[1] = (v9[1] + p18);
+                        if (!(v2_2 instanceof ls0)) {
+                            if (p20 == 0) {
+                                try {
+                                    v2_2.onNestedScroll(v3_1, p15, p16, p17, p18);
+                                } catch (String v0_7) {
+                                    AbstractMethodError v14_9 = v0_7;
+                                    String v15_2 = new StringBuilder("ViewParent ");
+                                    v15_2.append(v2_2);
+                                    v15_2.append(" does not implement interface method onNestedScroll");
+                                    android.util.Log.e("ViewParentCompat", v15_2.toString(), v14_9);
+                                }
+                            }
+                        } else {
+                            ((ls0) v2_2).e(v3_1, p15, p16, p17, p18, p20);
+                        }
+                    } else {
+                        ((ms0) v2_2).c(v3_1, p15, p16, p17, p18, p20, v9);
+                    }
+                    if (p19 != null) {
+                        v3_1.getLocationInWindow(p19);
+                        p19[0] = (p19[0] - v12);
+                        p19[1] = (p19[1] - v13);
+                    }
+                    return 1;
+                }
+            }
+        }
+        return 0;
+    }

@@ -1,0 +1,17 @@
+\begin{table}[H]
+\centering
+\small
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{|c|c|c|c|c|c|X|}
+\hline
+\rowcolor{light_blue_bg}\textbf{Threshold} & \textbf{TP} & \textbf{FP} & \textbf{FN} & \textbf{Precision} & \textbf{Recall} & \textbf{Renames TP/FP/FN} \\
+\hline
+0.4 & 42 & 4 & 4 & 0.913 & 0.913 & 18/0/2 \\ \hline
+0.5 & 42 & 4 & 4 & 0.913 & 0.913 & 18/0/2 \\ \hline
+0.6 & 42 & 4 & 4 & 0.913 & 0.913 & 18/0/2 \\ \hline
+0.7 & 42 & 4 & 4 & 0.913 & 0.913 & 18/0/2 \\ \hline
+0.8 & 42 & 4 & 4 & 0.913 & 0.913 & 18/0/2 \\ \hline
+\end{tabularx}
+\caption{Schema-diff accuracy on real Room schema drift (3 non-wiping apps, 14 version pairs, 46 hand-labelled changes) for rename thresholds 0.4--0.8.}
+\label{tab:f5thr}
+\end{table}

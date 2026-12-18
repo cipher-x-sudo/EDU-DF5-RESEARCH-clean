@@ -1,0 +1,94 @@
+// Lso1;->s(Landroid/content/Context; [Lc50; I)Landroid/graphics/Typeface;
+
+    public final android.graphics.Typeface s(android.content.Context p13, c50[] p14, int p15)
+    {
+        try {
+            if (p14.length >= 1) {
+                int v0_1 = this.h;
+                if (v0_1 == 0) {
+                    android.util.Log.w("TypefaceCompatApi26Impl", "Unable to collect necessary private methods. Fallback to legacy implementation.");
+                }
+                if (v0_1 == 0) {
+                    android.graphics.Typeface v12_1 = f90.y(p14, p15);
+                    boolean v13_2 = p13.getContentResolver().openFileDescriptor(v12_1.a, "r", 0);
+                    if (v13_2) {
+                        try {
+                            android.graphics.Typeface v12_4 = new android.graphics.Typeface$Builder(v13_2.getFileDescriptor()).setWeight(v12_1.c).setItalic(v12_1.d).build();
+                        } catch (android.graphics.Typeface v12_5) {
+                            try {
+                                v13_2.close();
+                            } catch (boolean v13_3) {
+                                v12_5.addSuppressed(v13_3);
+                            }
+                            throw v12_5;
+                        }
+                        v13_2.close();
+                        return v12_4;
+                    } else {
+                        if (v13_2) {
+                            v13_2.close();
+                            return 0;
+                        }
+                    }
+                } else {
+                    int v0_3 = new java.util.HashMap();
+                    int v3_0 = p14.length;
+                    int v5_0 = 0;
+                    while (v5_0 < v3_0) {
+                        int v6_8 = p14[v5_0];
+                        if (v6_8.e == 0) {
+                            int v6_0 = v6_8.a;
+                            if (!v0_3.containsKey(v6_0)) {
+                                v0_3.put(v6_0, j90.x(p13, v6_0));
+                            }
+                        }
+                        v5_0++;
+                    }
+                    boolean v13_4 = java.util.Collections.unmodifiableMap(v0_3);
+                    try {
+                        int v0_5 = this.g.newInstance(0);
+                    } catch (reflect.InvocationTargetException) {
+                        v0_5 = 0;
+                    }
+                    if (v0_5 != 0) {
+                        int v3_1 = p14.length;
+                        int v5_1 = 0;
+                        int v6_1 = 0;
+                        while(true) {
+                            reflect.Method v7_2 = this.k;
+                            if (v5_1 >= v3_1) {
+                                if (v6_1 != 0) {
+                                    if (this.b0(v0_5)) {
+                                        android.graphics.Typeface v12_6 = this.a0(v0_5);
+                                        if (v12_6 != null) {
+                                            return android.graphics.Typeface.create(v12_6, p15);
+                                        }
+                                    }
+                                } else {
+                                    v7_2.invoke(v0_5, 0);
+                                }
+                            } else {
+                                Integer v8_0 = p14[v5_1];
+                                java.nio.ByteBuffer v9_2 = ((java.nio.ByteBuffer) v13_4.get(v8_0.a));
+                                if (v9_2 != null) {
+                                    try {
+                                        int v6_7 = ((Boolean) this.i.invoke(v0_5, new Object[] {v9_2, Integer.valueOf(v8_0.b), 0, Integer.valueOf(v8_0.c), Integer.valueOf(v8_0.d)}))).booleanValue();
+                                    } catch (reflect.InvocationTargetException) {
+                                        v6_7 = 0;
+                                    }
+                                    if (v6_7 == 0) {
+                                        break;
+                                    }
+                                    v6_1 = 1;
+                                }
+                                v5_1++;
+                            }
+                        }
+                        v7_2.invoke(v0_5, 0);
+                    }
+                }
+            }
+        } catch (reflect.InvocationTargetException) {
+        }
+        return 0;
+    }

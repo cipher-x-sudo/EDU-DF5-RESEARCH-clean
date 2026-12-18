@@ -1,0 +1,120 @@
+// Llf0;->a()Ljava/lang/Object;
+
+    public final Object a()
+    {
+        int v2_2 = 0;
+        yy1 v3 = yy1.a;
+        java.io.File v4_3 = this.i;
+        String v5_5 = this.h;
+        android.content.Intent v6_5 = this.g;
+        int v13_13 = this.f;
+        switch (this.e) {
+            case 0:
+                Float v10_1 = ((Float) v13_13);
+                String v5_2 = ((if0) v5_5);
+                Float v11_1 = ((Float) v6_5);
+                java.io.File v8_1 = ((hf0) v4_3);
+                if ((!v10_1.equals(v5_2.e)) || (!v11_1.equals(v5_2.f))) {
+                    v5_2.e = v10_1;
+                    v5_2.f = v11_1;
+                    v5_2.h = new fq1(v8_1, f6.A, v10_1, v11_1, 0);
+                    v5_2.l.b.setValue(Boolean.TRUE);
+                    v5_2.i = 0;
+                    v5_2.j = 1;
+                }
+                return v3;
+            case 1:
+                int v13_1 = ((android.content.Context) v13_13);
+                android.content.Intent v6_1 = ((java.util.List) v6_5);
+                java.io.File v4_0 = ((bx0) v4_3);
+                ((bx0) v5_5).setValue(Boolean.FALSE);
+                java.io.File v0_3 = new android.content.Intent(v13_1, com.viruchith.shredder.ShredderService);
+                v0_3.putParcelableArrayListExtra("targets", new java.util.ArrayList(v6_1));
+                v0_3.putExtra("delete_after_shred", ((Boolean) v4_0.getValue()).booleanValue());
+                x2.S(v13_1, v0_3);
+                v6_1.clear();
+                return v3;
+            case 2:
+                java.io.File v0_8;
+                int v13_14 = ((android.content.Context) v13_13);
+                String v5_1 = ((gn1) v5_5);
+                java.io.File v4_1 = ((kn1) v4_3);
+                ((bx0) v6_5).setValue(Boolean.FALSE);
+                java.io.File v0_7 = java.util.UUID.randomUUID().toString();
+                v0_7.getClass();
+                android.content.Intent v6_4 = new android.content.Intent(v13_14, com.viruchith.shredder.ShredderService);
+                v6_4.setAction("com.viruchith.shredder.action.START_FREE_SPACE_WIPE");
+                v6_4.putExtra("mode", "FREE_SPACE_WIPE_ONLY");
+                v6_4.putExtra("sessionId", v0_7);
+                if (v5_1 == null) {
+                    v0_8 = "Internal Storage";
+                } else {
+                    v0_8 = v5_1.c;
+                    if (v0_8 == null) {
+                    }
+                }
+                v6_4.putExtra("targetVolumeLabel", v0_8);
+                if (v5_1 != null) {
+                    if (v5_1.k == w12.f) {
+                        java.io.File v0_10 = v5_1.j;
+                        if (v0_10 != null) {
+                            v6_4.putExtra("targetTreeUri", v0_10.toString());
+                            x2.S(v13_14, v6_4);
+                            return v3;
+                        }
+                    }
+                    java.io.File v1_13;
+                    java.io.File v0_11 = v4_1.a;
+                    if (!v5_1.g) {
+                        java.io.File v1_12 = v5_1.h;
+                        java.io.File v4_4 = 0;
+                        if (v1_12 != null) {
+                            String v5_4 = v1_12.getAbsolutePath();
+                            try {
+                                java.io.File v0_12 = v0_11.getExternalCacheDirs();
+                                v0_12.getClass();
+                                java.io.File v0_13 = gf.g0(v0_12);
+                                int v7_5 = v0_13.size();
+                            } catch (Exception) {
+                                if (v4_4 == null) {
+                                    v1_13 = new java.io.File(v1_12, ".shredder_wipe_cache");
+                                    if (v1_13 != null) {
+                                        v6_4.putExtra("targetDirPath", v1_13.getAbsolutePath());
+                                    }
+                                    x2.S(v13_14, v6_4);
+                                    return v3;
+                                }
+                            }
+                            while (v2_2 < v7_5) {
+                                java.io.File v8_4 = v0_13.get(v2_2);
+                                v2_2++;
+                                boolean v9_4 = ((java.io.File) v8_4).getAbsolutePath();
+                                v9_4.getClass();
+                                v5_4.getClass();
+                                if (v9_4.startsWith(v5_4)) {
+                                }
+                                v4_4 = ((java.io.File) v8_4);
+                            }
+                            v8_4 = 0;
+                        }
+                        v1_13 = v4_4;
+                    } else {
+                        v1_13 = v0_11.getExternalCacheDir();
+                        if (v1_13 == null) {
+                            v1_13 = new java.io.File(android.os.Environment.getExternalStorageDirectory(), y3.i("Android/data/", v0_11.getPackageName(), "/cache"));
+                        }
+                    }
+                }
+                x2.S(v13_14, v6_4);
+                return v3;
+            default:
+                int v7_3 = ((mg1) v13_13);
+                android.content.Intent v6_2 = ((android.content.Context) v6_5);
+                java.io.File v4_2 = ((bx0) v4_3);
+                ((bx0) v5_5).setValue(Boolean.FALSE);
+                v4_2.setValue("");
+                v6_2.getClass();
+                v7_3.a(((com.viruchith.shredder.MainActivity) v6_2), "Nuclear Option Authorization", "Authenticate to execute a total wipe and factory reset.", new zq0(v6_2, 3), new i8(v6_2, 13));
+                return v3;
+        }
+    }

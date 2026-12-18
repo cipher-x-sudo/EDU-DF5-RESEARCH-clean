@@ -1,0 +1,11 @@
+test_file,status,current_size,percent_original_blocks,overwrite_pattern
+DF_shr161_r1_jpg1.jpg,overwritten in place,262166,0.0,mixed/random
+DF_shr161_r1_jpg2.jpg,overwritten in place,32790,0.0,mixed/random
+DF_shr161_r1_pdf1.pdf,overwritten in place,262160,0.0,mixed/random
+DF_shr161_r1_pdf2.pdf,overwritten in place,131088,0.0,mixed/random
+DF_shr161_r1_doc1.doc,overwritten in place,131080,0.0,mixed/random
+DF_shr161_r1_doc2.doc,overwritten in place,32776,0.0,mixed/random
+DF_shr161_r1_txt1.txt,overwritten in place,32768,0.0,mixed/random
+DF_shr161_r1_txt2.txt,overwritten in place,65536,0.0,mixed/random
+DF_shr161_r1_realjpg1.jpg,overwritten in place,108245,0.0,mixed/random
+DF_shr161_r1_realpdf1.pdf,overwritten in place,456449,0.0,mixed/random

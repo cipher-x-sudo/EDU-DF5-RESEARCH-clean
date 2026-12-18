@@ -1,0 +1,302 @@
+// Ly21;->g(Ljava/lang/Object;)Ljava/lang/Object;
+
+    public final Object g(Object p28)
+    {
+        a31 v1 = this.f;
+        ir0 v7 = this.g;
+        ir0 v8 = this.h;
+        long v2_9 = this.i;
+        int v3_2 = this.j;
+        int v5_1 = this.k;
+        Object[] v4_4 = this.l;
+        ir0 v6 = this.m;
+        Throwable v0_29 = this.n;
+        java.util.Iterator v9_2 = ((Long) p28).longValue();
+        try {
+            int v13_3 = 0;
+        } catch (Throwable v0_9) {
+            throw v0_9;
+        }
+        if (v1.z()) {
+            android.os.Trace.beginSection("Recomposer:animation");
+            try {
+                ((of) v1.a.h).f(new t6(1, v9_2));
+                try {
+                    long v10_10;
+                    long v10_8 = jd1.j.h;
+                } catch (Throwable v0_18) {
+                    throw v0_18;
+                }
+                if ((v10_8 == 0) || (v10_8.h() != 1)) {
+                    v10_10 = 0;
+                } else {
+                    v10_10 = 1;
+                }
+                if (v10_10 != 0) {
+                    jd1.a();
+                }
+                android.os.Trace.endSection();
+            } catch (Throwable v0_25) {
+                android.os.Trace.endSection();
+                throw v0_25;
+            }
+        }
+        android.os.Trace.beginSection("Recomposer:recompose");
+        try {
+            v1.K();
+        } catch (Throwable v0_24) {
+            android.os.Trace.endSection();
+            throw v0_24;
+        }
+        long v10_11 = v1.i;
+        long v10_12 = v10_11.h;
+        int v14_8 = 0;
+        while (v14_8 < v10_12) {
+            v2_9.add(((qp) v10_11.f[v14_8]));
+            v14_8++;
+        }
+        v1.i.g();
+        v7.b();
+        v8.b();
+        while(true) {
+            if (!v2_9.isEmpty()) {
+                java.util.Iterator v9_3 = v2_9.size();
+                long v10_2 = 0;
+                while (v10_2 < v9_3) {
+                    int v12_14 = ((qp) v2_9.get(v10_2));
+                    int v13_7 = v1.I(v12_14, v7);
+                    if (v13_7 != 0) {
+                        v4_4.add(v13_7);
+                    }
+                    v8.a(v12_14);
+                    v10_2++;
+                }
+                v2_9.clear();
+                if ((v7.h()) || (v1.i.h != 0)) {
+                    long v10_3 = v1.D();
+                    int v12_11 = v10_3.size();
+                    int v13_4 = 0;
+                    while (v13_4 < v12_11) {
+                        int v14_6 = ((qp) v10_3.get(v13_4));
+                        if ((!v8.c(v14_6)) && (v14_6.w(v0_29))) {
+                            v2_9.add(v14_6);
+                        }
+                        v13_4++;
+                    }
+                    long v10_4 = v1.i;
+                    int v12_12 = v10_4.h;
+                    int v13_5 = 0;
+                    int v14_2 = 0;
+                    while(true) {
+                        Object[] v15_2 = v10_4.f;
+                        if (v13_5 >= v12_12) {
+                            break;
+                        }
+                        Object[] v15_4 = ((qp) v15_2[v13_5]);
+                        if ((v8.c(v15_4)) || (v2_9.contains(v15_4))) {
+                            if (v14_2 > 0) {
+                                Object[] v15_5 = v10_4.f;
+                                v15_5[(v13_5 - v14_2)] = v15_5[v13_5];
+                            }
+                        } else {
+                            v2_9.add(v15_4);
+                            v14_2++;
+                        }
+                        v13_5++;
+                    }
+                    int v13_6 = (v12_12 - v14_2);
+                    java.util.Arrays.fill(v15_2, v13_6, v12_12, 0);
+                    v10_4.h = v13_6;
+                }
+                if (v2_9.isEmpty()) {
+                    try {
+                        z21.t(v3_2, v1);
+                    } catch (Throwable v0_17) {
+                        v1.J(v0_17, 0);
+                        z21.s(v1, v2_9, v3_2, v4_4, v5_1, v6, v7, v8);
+                        android.os.Trace.endSection();
+                        return kp1.a;
+                    }
+                    while (!v3_2.isEmpty()) {
+                        java.util.Iterator v9_9 = v1.H(v3_2, v7);
+                        v5_1.getClass();
+                        java.util.Iterator v9_10 = v9_9.iterator();
+                        while (v9_10.hasNext()) {
+                            v5_1.k(v9_10.next());
+                        }
+                        z21.t(v3_2, v1);
+                    }
+                }
+                v13_3 = 0;
+            } else {
+                if (v3_2.isEmpty()) {
+                    break;
+                }
+            }
+        }
+        int v14_10;
+        Throwable v0_26 = jd1.j();
+        if (!(v0_26 instanceof mr0)) {
+            v14_10 = new xn1(v0_26, 0, 1, v13_3);
+        } else {
+            v14_10 = new wn1(((mr0) v0_26), 0, 0, 1, 0);
+        }
+        try {
+            java.util.Iterator v9_15 = v14_10.j();
+            try {
+                if (v4_4.isEmpty()) {
+                    long v20;
+                    if (!v5_1.h()) {
+                        v20 = 255;
+                    } else {
+                        try {
+                            int v23_0;
+                            int v24_0;
+                            v6.j(v5_1);
+                            int v12_0 = v5_1.a;
+                            int v13_1 = (v12_0.length - 2);
+                        } catch (Throwable v0_2) {
+                            v23_0 = v2_9;
+                            v24_0 = v3_2;
+                            try {
+                                v1.J(v0_2, 0);
+                                z21.s(v1, v23_0, v24_0, v4_4, v5_1, v6, v7, v8);
+                            } catch (Throwable v0_12) {
+                                v5_1.b();
+                                throw v0_12;
+                            }
+                            v5_1.b();
+                            ad1.q(v9_15);
+                            v14_10.c();
+                        }
+                        if (v13_1 < 0) {
+                            v23_0 = v2_9;
+                            v24_0 = v3_2;
+                            v20 = 255;
+                        } else {
+                            Object[] v15_0 = 0;
+                            v20 = 255;
+                            do {
+                                long v10_0 = v12_0[v15_0];
+                                v23_0 = v2_9;
+                                v24_0 = v3_2;
+                                if (((((~ v10_0) << 7) & v10_0) & -9187201950435737472) != -9187201950435737472) {
+                                    long v2_8 = (8 - ((~ (v15_0 - v13_1)) >> 31));
+                                    int v3_0 = 0;
+                                    while (v3_0 < v2_8) {
+                                        if ((v10_0 & 255) < 128) {
+                                            try {
+                                                ((qp) v5_1.b[((v15_0 << 3) + v3_0)]).f();
+                                            } catch (Throwable v0_2) {
+                                            }
+                                        }
+                                        v10_0 >>= 8;
+                                        v3_0++;
+                                    }
+                                    if (v2_8 != 8) {
+                                        break;
+                                    }
+                                }
+                            } while(v15_0 == v13_1);
+                        }
+                        v5_1.b();
+                        v2_9 = v23_0;
+                        v3_2 = v24_0;
+                    }
+                    if (v6.h()) {
+                        try {
+                            Throwable v0_4 = v6.b;
+                            long v10_1 = v6.a;
+                            int v11_1 = (v10_1.length - 2);
+                        } catch (Throwable v0_5) {
+                            int v23_1 = v2_9;
+                            int v24_1 = v3_2;
+                            Object[] v15_1 = v4_4;
+                            int v13_2 = v5_1;
+                            try {
+                                v1.J(v0_5, 0);
+                                z21.s(v1, v23_1, v24_1, v15_1, v13_2, v6, v7, v8);
+                            } catch (Throwable v0_10) {
+                                v6.b();
+                                throw v0_10;
+                            }
+                            v6.b();
+                            ad1.q(v9_15);
+                        }
+                        if (v11_1 >= 0) {
+                            v23_1 = v2_9;
+                            v24_1 = v3_2;
+                            int v12_1 = 0;
+                            try {
+                                do {
+                                    qp v25_0;
+                                    long v2_10 = v10_1[v12_1];
+                                    v15_1 = v4_4;
+                                    v13_2 = v5_1;
+                                    v4_4 = ((((~ v2_10) << 7) & v2_10) & -9187201950435737472) cmp -9187201950435737472;
+                                } while(v12_1 == v11_1);
+                            } catch (Throwable v0_5) {
+                            }
+                            if (v4_4 == null) {
+                                v25_0 = v0_4;
+                            } else {
+                                Object[] v4_8 = (8 - ((~ (v12_1 - v11_1)) >> 31));
+                                int v5_0 = 0;
+                                while (v5_0 < v4_8) {
+                                    if ((v2_10 & v20) < 128) {
+                                        try {
+                                            ((qp) v0_4[((v12_1 << 3) + v5_0)]).g();
+                                        } catch (Throwable v0_5) {
+                                        }
+                                    }
+                                    v2_10 >>= 8;
+                                    v5_0++;
+                                }
+                                v25_0 = v0_4;
+                                if (v4_8 != 8) {
+                                    v6.b();
+                                    ad1.q(v9_15);
+                                    v14_10.c();
+                                    try {
+                                        v1.y();
+                                    } catch (Throwable v0_7) {
+                                        throw v0_7;
+                                    }
+                                    jd1.j().m();
+                                    v8.b();
+                                    v7.b();
+                                    v1.q = 0;
+                                }
+                            }
+                            if (v12_1 != v11_1) {
+                                v12_1++;
+                                v5_1 = v13_2;
+                                v4_4 = v15_1;
+                                v0_4 = v25_0;
+                            }
+                        }
+                    }
+                } else {
+                    Throwable v0_28 = v4_4.size();
+                    int v11_4 = v13_3;
+                    while (v11_4 < v0_28) {
+                        v6.a(((qp) v4_4.get(v11_4)));
+                        v11_4++;
+                    }
+                    Throwable v0_30 = v4_4.size();
+                    int v11_3 = v13_3;
+                    while (v11_3 < v0_30) {
+                        ((qp) v4_4.get(v11_3)).d();
+                        v11_3++;
+                    }
+                    v4_4.clear();
+                }
+            } catch (Throwable v0_15) {
+                ad1.q(v9_15);
+                throw v0_15;
+            }
+        } catch (Throwable v0_16) {
+            v14_10.c();
+            throw v0_16;
+        }
+    }

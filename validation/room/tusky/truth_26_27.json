@@ -1,0 +1,16 @@
+{
+ "app": "tusky",
+ "old": 26,
+ "new": 27,
+ "db": "tuskyDB.db",
+ "changes": [
+  {
+   "kind": "column_added",
+   "table": "ConversationEntity",
+   "column": "s_muted",
+   "new_type": "INTEGER",
+   "evidence": "app/src/main/java/com/keylesspalace/tusky/db/AppDatabase.java:450 MIGRATION_26_27 ALTER TABLE `ConversationEntity` ADD COLUMN `s_muted` INTEGER NOT NULL DEFAULT 0"
+  }
+ ],
+ "index_changes": []
+}

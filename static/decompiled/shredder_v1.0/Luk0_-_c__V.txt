@@ -1,0 +1,189 @@
+// Luk0;->c()V
+
+    public final void c()
+    {
+        int v1_0 = this.f;
+        xc v3 = this.D;
+        String v4_4 = 0;
+        if (this.h != null) {
+            v3.getContentView();
+        } else {
+            android.os.Handler v0_3 = this.q(v1_0, (this.C ^ 1));
+            this.h = v0_3;
+            v0_3.setAdapter(this.g);
+            this.h.setOnItemClickListener(this.u);
+            this.h.setFocusable(1);
+            this.h.setFocusableInTouchMode(1);
+            this.h.setOnItemSelectedListener(new qk0(0, this));
+            this.h.setOnScrollListener(this.x);
+            v3.setContentView(this.h);
+        }
+        Object[] v6_2;
+        android.os.Handler v0_31 = v3.getBackground();
+        int v5_16 = this.A;
+        if (v0_31 == null) {
+            v5_16.setEmpty();
+            v6_2 = 0;
+        } else {
+            v0_31.getPadding(v5_16);
+            android.os.Handler v0_32 = v5_16.top;
+            v6_2 = (v5_16.bottom + v0_32);
+            if (!this.n) {
+                this.l = (- v0_32);
+            }
+        }
+        android.os.Handler v0_35;
+        if (v3.getInputMethodMode() != 2) {
+            v0_35 = 0;
+        } else {
+            v0_35 = 1;
+        }
+        android.os.Handler v0_2;
+        android.os.Handler v0_36 = v3.getMaxAvailableHeight(this.t, this.l, v0_35);
+        int v8_0 = this.i;
+        if (v8_0 != -1) {
+            int v1_11;
+            int v11_0 = this.j;
+            if (v11_0 == -2) {
+                v1_11 = android.view.View$MeasureSpec.makeMeasureSpec((v1_0.getResources().getDisplayMetrics().widthPixels - (v5_16.left + v5_16.right)), -2147483648);
+            } else {
+                if (v11_0 == -1) {
+                    v1_11 = android.view.View$MeasureSpec.makeMeasureSpec((v1_0.getResources().getDisplayMetrics().widthPixels - (v5_16.left + v5_16.right)), 1073741824);
+                } else {
+                    v1_11 = android.view.View$MeasureSpec.makeMeasureSpec(v11_0, 1073741824);
+                }
+            }
+            int v5_1;
+            android.os.Handler v0_39 = this.h.a(v1_11, v0_36);
+            if (v0_39 <= null) {
+                v5_1 = 0;
+            } else {
+                v5_1 = ((this.h.getPaddingBottom() + this.h.getPaddingTop()) + v6_2);
+            }
+            v0_2 = (v0_39 + v5_1);
+        } else {
+            v0_2 = (v0_36 + v6_2);
+        }
+        int v1_2;
+        if (v3.getInputMethodMode() != 2) {
+            v1_2 = 0;
+        } else {
+            v1_2 = 1;
+        }
+        v3.setWindowLayoutType(this.m);
+        if (!v3.isShowing()) {
+            int v1_3 = this.j;
+            if (v1_3 != -1) {
+                if (v1_3 == -2) {
+                    v1_3 = this.t.getWidth();
+                }
+            } else {
+                v1_3 = -1;
+            }
+            if (v8_0 != -1) {
+                if (v8_0 == -2) {
+                    v8_0 = v0_2;
+                }
+            } else {
+                v8_0 = -1;
+            }
+            v3.setWidth(v1_3);
+            v3.setHeight(v8_0);
+            if (android.os.Build$VERSION.SDK_INT > 28) {
+                hc0.j(v3);
+            } else {
+                android.os.Handler v0_5 = uk0.E;
+                if (v0_5 != null) {
+                    try {
+                        Object[] v6_0 = new Object[1];
+                        v6_0[0] = Boolean.TRUE;
+                        v0_5.invoke(v3, v6_0);
+                    } catch (Exception) {
+                        android.util.Log.i("ListPopupWindow", "Could not call setClipToScreenEnabled() on PopupWindow. Oh well.");
+                    }
+                }
+            }
+            v3.setOutsideTouchable(1);
+            v3.setTouchInterceptor(this.w);
+            if (this.p) {
+                v3.setOverlapAnchor(this.o);
+            }
+            if (android.os.Build$VERSION.SDK_INT > 28) {
+                hc0.k(v3, this.B);
+            } else {
+                android.os.Handler v0_12 = uk0.F;
+                if (v0_12 != null) {
+                    try {
+                        v0_12.invoke(v3, new Object[] {this.B}));
+                    } catch (android.os.Handler v0_13) {
+                        android.util.Log.e("ListPopupWindow", "Could not invoke setEpicenterBounds on PopupWindow", v0_13);
+                    }
+                }
+            }
+            v3.showAsDropDown(this.t, this.k, this.l, this.q);
+            this.h.setSelection(-1);
+            if ((!this.C) || (this.h.isInTouchMode())) {
+                android.os.Handler v0_20 = this.h;
+                if (v0_20 != null) {
+                    v0_20.setListSelectionHidden(1);
+                    v0_20.requestLayout();
+                }
+            }
+            if (!this.C) {
+                this.z.post(this.y);
+            }
+        } else {
+            if (this.t.isAttachedToWindow()) {
+                int v5_10 = this.j;
+                if (v5_10 != -1) {
+                    if (v5_10 == -2) {
+                        v5_10 = this.t.getWidth();
+                    }
+                } else {
+                    v5_10 = -1;
+                }
+                if (v8_0 != -1) {
+                    if (v8_0 == -2) {
+                        v8_0 = v0_2;
+                    }
+                } else {
+                    if (v1_2 == 0) {
+                        v8_0 = -1;
+                    } else {
+                        v8_0 = v0_2;
+                    }
+                    android.os.Handler v0_24 = this.j;
+                    if (v1_2 == 0) {
+                        if (v0_24 == -1) {
+                            v4_4 = -1;
+                        }
+                        v3.setWidth(v4_4);
+                        v3.setHeight(-1);
+                    } else {
+                        android.os.Handler v0_25;
+                        if (v0_24 != -1) {
+                            v0_25 = 0;
+                        } else {
+                            v0_25 = -1;
+                        }
+                        v3.setWidth(v0_25);
+                        v3.setHeight(0);
+                    }
+                }
+                Boolean v7_1;
+                v3.setOutsideTouchable(1);
+                android.os.Handler v0_27 = v5_10;
+                if (v0_27 >= null) {
+                    v7_1 = v0_27;
+                } else {
+                    v7_1 = -1;
+                }
+                if (v8_0 < 0) {
+                    v8_0 = -1;
+                }
+                v3.update(this.t, this.k, this.l, v7_1, v8_0);
+                return;
+            }
+        }
+        return;
+    }

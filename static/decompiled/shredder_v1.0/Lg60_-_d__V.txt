@@ -1,0 +1,40 @@
+// Lg60;->d()V
+
+    public final void d()
+    {
+        k50 v2 = this.c;
+        if (z50.H(3)) {
+            hj0 v1_6 = new StringBuilder("moveto CREATED: ");
+            v1_6.append(v2);
+            android.util.Log.d("FragmentManager", v1_6.toString());
+        }
+        hj0 v1_2;
+        hj0 v1_1 = v2.g;
+        if (v1_1 == null) {
+            v1_2 = 0;
+        } else {
+            v1_2 = v1_1.getBundle("savedInstanceState");
+        }
+        if (v2.N) {
+            v2.f = 1;
+            v2.G();
+            return;
+        } else {
+            String v7_1 = this.a;
+            v7_1.u(0);
+            v2.y.O();
+            v2.f = 1;
+            v2.H = 0;
+            v2.Q.a(new f31(3, v2));
+            v2.v(v1_2);
+            v2.N = 1;
+            if (!v2.H) {
+                pj.f(v2, " did not call through to super.onCreate()");
+                return;
+            } else {
+                v2.Q.d(hj0.ON_CREATE);
+                v7_1.p(0);
+                return;
+            }
+        }
+    }

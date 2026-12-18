@@ -1,0 +1,37 @@
+// Lyg;->I(I)V
+
+    public final void I(int p4)
+    {
+        if ((p4 == 3) || (!this.Y.o)) {
+            if (this.M()) {
+                this.Y.j = p4;
+                if (p4 == 1) {
+                    this.P(10, v2.v(this.j(), 10));
+                }
+            }
+            bc0 v3_1 = this.Y;
+            if (v3_1.g == null) {
+                v3_1.g = new bc0(8, 0);
+            }
+            bc0 v3_2 = v3_1.g;
+            NullPointerException v4_7 = ((android.os.CancellationSignal) v3_2.g);
+            if (v4_7 != null) {
+                try {
+                    tj.a(v4_7);
+                } catch (NullPointerException v4_8) {
+                    android.util.Log.e("CancelSignalProvider", "Got NPE while canceling biometric authentication.", v4_8);
+                }
+                v3_2.g = 0;
+            }
+            NullPointerException v4_10 = ((sj) v3_2.h);
+            if (v4_10 != null) {
+                try {
+                    v4_10.a();
+                } catch (NullPointerException v4_11) {
+                    android.util.Log.e("CancelSignalProvider", "Got NPE while canceling fingerprint authentication.", v4_11);
+                }
+                v3_2.h = 0;
+            }
+        }
+        return;
+    }

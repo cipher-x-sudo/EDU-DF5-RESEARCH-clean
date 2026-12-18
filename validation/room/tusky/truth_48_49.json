@@ -1,0 +1,16 @@
+{
+ "app": "tusky",
+ "old": 48,
+ "new": 49,
+ "db": "tuskyDB.db",
+ "changes": [
+  {
+   "kind": "column_added",
+   "table": "AccountEntity",
+   "column": "lastVisibleHomeTimelineStatusId",
+   "new_type": "TEXT",
+   "evidence": "app/src/main/java/com/keylesspalace/tusky/db/AppDatabase.java:70 @AutoMigration(from = 48, to = 49) (no spec); field present only in 49.json"
+  }
+ ],
+ "index_changes": []
+}

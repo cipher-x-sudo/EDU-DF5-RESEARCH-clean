@@ -1,0 +1,43 @@
+// Lcom/viruchith/shredder/MainActivity;->m(Landroid/content/Context; Lmg1; Lha0; Las; I)V
+
+    public final void m(android.content.Context p9, mg1 p10, ha0 p11, as p12, int p13)
+    {
+        zg v0_12;
+        p12.Y(815518070);
+        if (!p12.h(p9)) {
+            v0_12 = 2;
+        } else {
+            v0_12 = 4;
+        }
+        mg1 v3_0;
+        if (!p12.h(this)) {
+            v3_0 = 1024;
+        } else {
+            v3_0 = 2048;
+        }
+        mg1 v3_2;
+        zg v0_1 = ((v0_12 | p13) | v3_0);
+        if ((v0_1 & 1171) == 1170) {
+            v3_2 = 0;
+        } else {
+            v3_2 = 1;
+        }
+        if (!p12.O((v0_1 & 1), v3_2)) {
+            p12.R();
+        } else {
+            zg v0_6 = (p12.h(p9) | p12.h(this));
+            mg1 v3_4 = p12.L();
+            if ((v0_6 != null) || (v3_4 == ur.a)) {
+                zg v0_9 = new su(p10, p9, p11, this, 0);
+                p12.h0(v0_9);
+                v3_4 = v0_9;
+            }
+            ph0.h(p12, ((wa0) v3_4), yy1.a);
+            aj.a(ph0.o(pk1.b, ((bp) p12.j(dp.a)).n, nw.W), p12, 0);
+        }
+        r91 v7_1 = p12.r();
+        if (v7_1 != null) {
+            v7_1.d = new zg(this, p9, p10, p11, p13, 2);
+        }
+        return;
+    }

@@ -1,0 +1,6 @@
+// Lcom/norypt/ashes/AshesApp;-><init>()V
+
+    public AshesApp()
+    {
+        return;
+    }

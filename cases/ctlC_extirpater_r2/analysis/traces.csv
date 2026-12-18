@@ -1,0 +1,15 @@
+test_file,evidence_file,evidence_type,matched,encoding,count,first_offset
+DF_ctlC_extirpater_r2_jpg1.jpg,logcat.txt,log,name,utf8,13,29434817
+DF_ctlC_extirpater_r2_jpg2.jpg,logcat.txt,log,name,utf8,12,29445246
+DF_ctlC_extirpater_r2_pdf1.pdf,logcat.txt,log,name,utf8,12,29454756
+DF_ctlC_extirpater_r2_pdf2.pdf,logcat.txt,log,name,utf8,12,29459726
+DF_ctlC_extirpater_r2_doc1.doc,logcat.txt,log,name,utf8,12,29464696
+DF_ctlC_extirpater_r2_doc2.doc,logcat.txt,log,name,utf8,12,29469666
+DF_ctlC_extirpater_r2_txt1.txt,logcat.txt,log,name,utf8,12,29474636
+DF_ctlC_extirpater_r2_txt2.txt,logcat.txt,log,name,utf8,12,29480020
+DF_ctlC_extirpater_r2_realjpg1.jpg,logcat.txt,log,name,utf8,9,29496001
+DF_ctlC_extirpater_r2_realpdf1.pdf,logcat.txt,log,name,utf8,12,29501118
+DF_ctlC_extirpater_r2_txt1.txt,mediastore\data\data\com.android.providers.media.module\databases\external.db-wal,sqlite-wal,name,utf8,12,78571
+DF_ctlC_extirpater_r2_txt2.txt,mediastore\data\data\com.android.providers.media.module\databases\external.db-wal,sqlite-wal,name,utf8,16,78494
+DF_ctlC_extirpater_r2_realjpg1.jpg,mediastore\data\data\com.android.providers.media.module\databases\external.db-wal,sqlite-wal,name,utf8,2,79094
+DF_ctlC_extirpater_r2_realpdf1.pdf,mediastore\data\data\com.android.providers.media.module\databases\external.db-wal,sqlite-wal,name,utf8,6,79013

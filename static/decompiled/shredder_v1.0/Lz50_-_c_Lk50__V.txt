@@ -1,0 +1,25 @@
+// Lz50;->c(Lk50;)V
+
+    public final void c(k50 p5)
+    {
+        if (z50.H(2)) {
+            String v1_8 = new StringBuilder("attach: ");
+            v1_8.append(p5);
+            android.util.Log.v("FragmentManager", v1_8.toString());
+        }
+        if (p5.E) {
+            p5.E = 0;
+            if (!p5.p) {
+                this.c.c(p5);
+                if (z50.H(2)) {
+                    String v0_3 = new StringBuilder("add from attach: ");
+                    v0_3.append(p5);
+                    android.util.Log.v("FragmentManager", v0_3.toString());
+                }
+                if (z50.I(p5)) {
+                    this.D = 1;
+                }
+            }
+        }
+        return;
+    }

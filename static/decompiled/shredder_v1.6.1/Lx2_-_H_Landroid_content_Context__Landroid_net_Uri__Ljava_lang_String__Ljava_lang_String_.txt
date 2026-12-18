@@ -1,0 +1,36 @@
+// Lx2;->H(Landroid/content/Context; Landroid/net/Uri; Ljava/lang/String;)Ljava/lang/String;
+
+    public static String H(android.content.Context p9, android.net.Uri p10, String p11)
+    {
+        String v9_2 = 0;
+        try {
+            int v10_1 = p9.getContentResolver().query(p10, new String[] {p11}), 0, 0, 0);
+            try {
+                if ((!v10_1.moveToFirst()) || (v10_1.isNull(0))) {
+                    x2.k(v10_1);
+                    return v9_2;
+                } else {
+                    v9_2 = v10_1.getString(0);
+                    x2.k(v10_1);
+                    return v9_2;
+                }
+            } catch (boolean v0_3) {
+                int v11_1 = v0_3;
+                StringBuilder v2_2 = new StringBuilder("Failed query: ");
+                v2_2.append(v11_1);
+                android.util.Log.w("DocumentFile", v2_2.toString());
+                x2.k(v10_1);
+                return v9_2;
+            }
+        } catch (boolean v0_1) {
+            v11_1 = v0_1;
+            v10_1 = 0;
+        } catch (boolean v0_0) {
+            v10_1 = 0;
+            String v9_1 = v0_0;
+            x2.k(v10_1);
+            throw v9_1;
+        } catch (boolean v0_5) {
+            v9_1 = v0_5;
+        }
+    }

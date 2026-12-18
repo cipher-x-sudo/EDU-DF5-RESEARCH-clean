@@ -1,0 +1,6 @@
+// Lus/spotco/extirpater/Drive;->access$700(Lus/spotco/extirpater/Drive;)Lorg/uncommons/maths/random/CMWC4096RNG;
+
+    static synthetic org.uncommons.maths.random.CMWC4096RNG access$700(us.spotco.extirpater.Drive p0)
+    {
+        return p0.cmwc4096RNG;
+    }

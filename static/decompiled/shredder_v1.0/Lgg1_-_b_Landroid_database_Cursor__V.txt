@@ -1,0 +1,20 @@
+// Lgg1;->b(Landroid/database/Cursor;)V
+
+    public final void b(android.database.Cursor p2)
+    {
+        try {
+            super.b(p2);
+        } catch (Exception v1_1) {
+            android.util.Log.e("SuggestionsAdapter", "error changing cursor and caching columns", v1_1);
+            return;
+        }
+        if (p2 != 0) {
+            this.x = p2.getColumnIndex("suggest_text_1");
+            this.y = p2.getColumnIndex("suggest_text_2");
+            this.z = p2.getColumnIndex("suggest_text_2_url");
+            this.A = p2.getColumnIndex("suggest_icon_1");
+            this.B = p2.getColumnIndex("suggest_icon_2");
+            this.C = p2.getColumnIndex("suggest_flags");
+        }
+        return;
+    }

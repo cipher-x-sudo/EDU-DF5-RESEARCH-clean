@@ -1,0 +1,163 @@
+// Lc3;->a(Landroid/app/Activity;)Landroid/graphics/Rect;
+
+    public final android.graphics.Rect a(android.app.Activity p12)
+    {
+        int v3 = 0;
+        android.view.Display v4_2 = he.a;
+        android.view.DisplayCutout v9 = 0;
+        switch (this.e) {
+            case 2:
+                c3 v11_3 = new android.graphics.Rect;
+                v11_3();
+                android.view.Display v4_1 = p12.getWindowManager().getDefaultDisplay();
+                v4_1.getRectSize(v11_3);
+                if (!p12.isInMultiWindowMode()) {
+                    android.view.Display v5_2 = new android.graphics.Point();
+                    v4_1.getRealSize(v5_2);
+                    int v12_16 = p12.getResources();
+                    int v0_23 = v12_16.getIdentifier("navigation_bar_height", "dimen", "android");
+                    if (v0_23 > 0) {
+                        v3 = v12_16.getDimensionPixelSize(v0_23);
+                    }
+                    int v12_18 = (v11_3.bottom + v3);
+                    if (v12_18 != v5_2.y) {
+                        int v12_20 = (v11_3.right + v3);
+                        if (v12_20 == v5_2.x) {
+                            v11_3.right = v12_20;
+                        }
+                    } else {
+                        v11_3.bottom = v12_18;
+                    }
+                }
+                return v11_3;
+            case 3:
+                c3 v11_2 = new android.graphics.Rect;
+                v11_2();
+                android.content.res.Configuration v10_1 = p12.getResources().getConfiguration();
+                try {
+                    boolean v7_0 = android.content.res.Configuration.getDeclaredField("windowConfiguration");
+                    v7_0.setAccessible(1);
+                    boolean v7_1 = v7_0.get(v10_1);
+                } catch (android.view.Display v5_10) {
+                    if (!(v5_10 instanceof NoSuchFieldException)) {
+                        if (!(v5_10 instanceof NoSuchMethodException)) {
+                            if (!(v5_10 instanceof IllegalAccessException)) {
+                                if (!(v5_10 instanceof reflect.InvocationTargetException)) {
+                                    throw v5_10;
+                                }
+                            }
+                        }
+                    }
+                    v4_2.getClass();
+                    android.util.Log.w(ge.b, v5_10);
+                    p12.getWindowManager().getDefaultDisplay().getRectSize(v11_2);
+                    android.view.Display v5_15 = p12.getWindowManager().getDefaultDisplay();
+                    boolean v7_8 = new android.graphics.Point();
+                    v5_15.getRealSize(v7_8);
+                    if (!p12.isInMultiWindowMode()) {
+                        int v0_35;
+                        android.content.res.Resources v8_4 = p12.getResources();
+                        int v0_34 = v8_4.getIdentifier("navigation_bar_height", "dimen", "android");
+                        if (v0_34 <= 0) {
+                            v0_35 = 0;
+                        } else {
+                            v0_35 = v8_4.getDimensionPixelSize(v0_34);
+                        }
+                        int v1_8 = (v11_2.bottom + v0_35);
+                        if (v1_8 != v7_8.y) {
+                            int v1_10 = (v11_2.right + v0_35);
+                            if (v1_10 != v7_8.x) {
+                                if (v11_2.left == v0_35) {
+                                    v11_2.left = 0;
+                                }
+                            } else {
+                                v11_2.right = v1_10;
+                            }
+                        } else {
+                            v11_2.bottom = v1_8;
+                        }
+                    }
+                    if (((v11_2.width() < v7_8.x) || (v11_2.height() < v7_8.y)) && (!p12.isInMultiWindowMode())) {
+                        try {
+                            int v12_4 = Class.forName("android.view.DisplayInfo").getConstructor(0);
+                            v12_4.setAccessible(1);
+                            int v12_5 = v12_4.newInstance(0);
+                            int v0_2 = v5_15.getClass().getDeclaredMethod("getDisplayInfo", new Class[] {v12_5.getClass()}));
+                            v0_2.setAccessible(1);
+                            v0_2.invoke(v5_15, new Object[] {v12_5}));
+                            int v0_4 = v12_5.getClass().getDeclaredField("displayCutout");
+                            v0_4.setAccessible(1);
+                            int v12_6 = v0_4.get(v12_5);
+                        } catch (int v12_7) {
+                            if (!(v12_7 instanceof ClassNotFoundException)) {
+                                if (!(v12_7 instanceof NoSuchMethodException)) {
+                                    if (!(v12_7 instanceof NoSuchFieldException)) {
+                                        if (!(v12_7 instanceof IllegalAccessException)) {
+                                            if (!(v12_7 instanceof reflect.InvocationTargetException)) {
+                                                if (!(v12_7 instanceof InstantiationException)) {
+                                                    throw v12_7;
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                            v4_2.getClass();
+                            android.util.Log.w(ge.b, v12_7);
+                            if (v9 != null) {
+                                if (v11_2.left == c1.r(v9)) {
+                                    v11_2.left = 0;
+                                }
+                                if ((v7_8.x - v11_2.right) == c1.x(v9)) {
+                                    v11_2.right = (c1.x(v9) + v11_2.right);
+                                }
+                                if (v11_2.top == c1.a(v9)) {
+                                    v11_2.top = 0;
+                                }
+                                if ((v7_8.y - v11_2.bottom) == c1.w(v9)) {
+                                    v11_2.bottom = (c1.w(v9) + v11_2.bottom);
+                                }
+                            }
+                        }
+                        if (!c1.q(v12_6)) {
+                        } else {
+                            v9 = c1.d(v12_6);
+                        }
+                    }
+                    return v11_2;
+                }
+                if (!p12.isInMultiWindowMode()) {
+                    android.view.Display v5_5 = v7_1.getClass().getDeclaredMethod("getAppBounds", 0).invoke(v7_1, 0);
+                    v5_5.getClass();
+                    v11_2.set(((android.graphics.Rect) v5_5));
+                } else {
+                    android.view.Display v5_8 = v7_1.getClass().getDeclaredMethod("getBounds", 0).invoke(v7_1, 0);
+                    v5_8.getClass();
+                    v11_2.set(((android.graphics.Rect) v5_8));
+                }
+            default:
+                c3 v11_5 = p12.getResources().getConfiguration();
+                try {
+                    int v0_26 = android.content.res.Configuration.getDeclaredField("windowConfiguration");
+                    v0_26.setAccessible(1);
+                    c3 v11_6 = v0_26.get(v11_5);
+                    c3 v11_7 = v11_6.getClass().getDeclaredMethod("getBounds", v9).invoke(v11_6, 0);
+                    v11_7.getClass();
+                    int v1_6 = new android.graphics.Rect(((android.graphics.Rect) v11_7));
+                } catch (c3 v11_9) {
+                    if (!(v11_9 instanceof NoSuchFieldException)) {
+                        if (!(v11_9 instanceof NoSuchMethodException)) {
+                            if (!(v11_9 instanceof IllegalAccessException)) {
+                                if (!(v11_9 instanceof reflect.InvocationTargetException)) {
+                                    throw v11_9;
+                                }
+                            }
+                        }
+                    }
+                    v4_2.getClass();
+                    android.util.Log.w(ge.b, v11_9);
+                    v1_6 = c3.v.a(p12);
+                }
+                return v1_6;
+        }
+    }

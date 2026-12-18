@@ -1,0 +1,76 @@
+// Lt41;->y(Lsa0;)Z
+
+    public final boolean y(sa0 p16)
+    {
+        int v1_0 = p16;
+        int v8 = this.E();
+        Object[] v9 = 0;
+        int v5_2 = new w2(0);
+        int v10 = 0;
+        if (this.j != null) {
+            b0 v12 = this.j(0);
+            t41 v0_0 = 32;
+            while (v0_0 == 32) {
+                if (!v12.hasNext()) {
+                    t41 v0_7 = this.x(p16, v8, v5_2);
+                    if (v0_7 == null) {
+                        this.q(this.j, this.l, this.h);
+                    }
+                    if (v0_7 != v8) {
+                        v10 = 1;
+                    }
+                } else {
+                    v0_0 = this.w(p16, ((Object[]) v12.next()), 32, v5_2);
+                }
+            }
+            int v14_0 = ((v12.e - 1) << 5);
+            java.util.ArrayList v7_1 = new java.util.ArrayList();
+            int v6_1 = new java.util.ArrayList();
+            Object[] v4_0 = v0_0;
+            while (v12.hasNext()) {
+                v4_0 = this.v(v1_0, ((Object[]) v12.next()), 32, v4_0, v5_2, v6_1, v7_1);
+                v1_0 = p16;
+            }
+            int v1_4 = this.v(p16, this.k, v8, v4_0, v5_2, v6_1, v7_1);
+            Object[] v2_3 = v5_2.a;
+            v2_3.getClass();
+            Object[] v2_4 = ((Object[]) v2_3);
+            java.util.Arrays.fill(v2_4, v1_4, 32, 0);
+            Object[] v4_1 = this.j;
+            if (!v7_1.isEmpty()) {
+                v4_1 = this.r(v4_1, v14_0, this.h, v7_1.iterator());
+            } else {
+                v4_1.getClass();
+            }
+            int v14_1 = (v14_0 + (v7_1.size() << 5));
+            if ((v14_1 & 31) != 0) {
+                e71.a("invalid size");
+            }
+            if (v14_1 != 0) {
+                int v3_7 = (v14_1 - 1);
+                while(true) {
+                    int v5_3 = this.h;
+                    if ((v3_7 >> v5_3) != 0) {
+                        break;
+                    }
+                    this.h = (v5_3 - 5);
+                    Object[] v4_2 = v4_1[0];
+                    v4_2.getClass();
+                    v4_1 = ((Object[]) v4_2);
+                }
+                v9 = this.o(v4_1, v3_7, v5_3);
+            } else {
+                this.h = 0;
+            }
+            this.j = v9;
+            this.k = v2_4;
+            this.l = (v14_1 + v1_4);
+        } else {
+            if (this.x(p16, v8, v5_2) != v8) {
+            }
+        }
+        if (v10 != 0) {
+            this.modCount = (this.modCount + 1);
+        }
+        return v10;
+    }

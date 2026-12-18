@@ -1,0 +1,13 @@
+// Lnt;->D(Ljava/io/ByteArrayOutputStream; J I)V
+
+    public static void D(java.io.ByteArrayOutputStream p6, long p7, int p9)
+    {
+        byte[] v0 = new byte[p9];
+        int v1 = 0;
+        while (v1 < p9) {
+            v0[v1] = ((byte) ((int) ((p7 >> (v1 * 8)) & 255)));
+            v1++;
+        }
+        p6.write(v0);
+        return;
+    }

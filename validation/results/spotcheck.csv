@@ -1,0 +1,47 @@
+app,pair,kind,table,column,new_name,schema_check,evidence_check
+homeassistant,36-37,table_renamed,Authentication_List,,authentication_list,True,ok
+homeassistant,36-37,table_renamed,entityStateComplications,,entity_state_complications,True,ok
+homeassistant,36-37,table_renamed,mediaplayctrls_widgets,,media_player_controls_widgets,True,ok
+homeassistant,36-37,column_renamed,Authentication_List,Username,authentication_list,True,ok
+homeassistant,36-37,column_renamed,Authentication_List,Password,authentication_list,True,ok
+homeassistant,36-37,column_renamed,qs_tiles,tileId,tile_id,True,ok
+homeassistant,36-37,column_renamed,qs_tiles,entityId,entity_id,True,ok
+homeassistant,36-37,column_renamed,qs_tiles,shouldVibrate,should_vibrate,True,ok
+homeassistant,36-37,column_renamed,qs_tiles,authRequired,auth_required,True,ok
+homeassistant,36-37,column_renamed,settings,websocketSetting,websocket_setting,True,ok
+homeassistant,36-37,column_renamed,settings,sensorUpdateFrequency,sensor_update_frequency,True,ok
+homeassistant,36-37,column_renamed,camera_widgets,entityId,entity_id,True,ok
+homeassistant,36-37,column_renamed,entityStateComplications,entityId,entity_state_complications,True,ok
+homeassistant,36-37,column_renamed,mediaplayctrls_widgets,entityId,media_player_controls_widgets,True,ok
+homeassistant,36-37,column_renamed,mediaplayctrls_widgets,showSkip,media_player_controls_widgets,True,ok
+homeassistant,36-37,column_renamed,mediaplayctrls_widgets,showSeek,media_player_controls_widgets,True,ok
+homeassistant,36-37,column_renamed,mediaplayctrls_widgets,showVolume,media_player_controls_widgets,True,ok
+homeassistant,36-37,column_renamed,mediaplayctrls_widgets,showSource,media_player_controls_widgets,True,ok
+homeassistant,37-38,column_added,button_widgets,server_id,,True,ok
+homeassistant,37-38,column_added,camera_widgets,server_id,,True,ok
+homeassistant,37-38,column_added,media_player_controls_widgets,server_id,,True,ok
+homeassistant,37-38,column_added,static_widget,server_id,,True,ok
+homeassistant,37-38,column_added,template_widgets,server_id,,True,ok
+homeassistant,37-38,column_added,notification_history,server_id,,True,ok
+homeassistant,37-38,column_added,qs_tiles,server_id,,True,ok
+homeassistant,37-38,table_added,servers,,,True,ok
+homeassistant,37-38,column_added,sensors,server_id,,True,ok
+homeassistant,38-39,column_added,servers,user_id,,True,ok (AutoMigration declaration; the change itself is only in the schema JSONs)
+homeassistant,38-39,column_added,servers,user_name,,True,ok (AutoMigration declaration; the change itself is only in the schema JSONs)
+homeassistant,38-39,column_added,servers,user_is_owner,,True,ok (AutoMigration declaration; the change itself is only in the schema JSONs)
+homeassistant,38-39,column_added,servers,user_is_admin,,True,ok (AutoMigration declaration; the change itself is only in the schema JSONs)
+homeassistant,39-40,column_added,entity_state_complications,show_title,,True,ok (AutoMigration declaration; the change itself is only in the schema JSONs)
+homeassistant,40-41,column_renamed,button_widgets,icon_id,icon_name,True,ok
+homeassistant,40-41,type_changed,button_widgets,icon_id,icon_name,True,ok
+homeassistant,40-41,column_renamed,qs_tiles,icon_id,icon_name,True,ok
+homeassistant,40-41,type_changed,qs_tiles,icon_id,icon_name,True,ok
+newpipe,6-7,column_added,playlists,thumbnail_stream_id,,True,ok
+newpipe,6-7,column_removed,playlists,thumbnail_url,,True,ok
+newpipe,8-9,column_added,playlists,display_index,,True,ok
+newpipe,8-9,column_added,remote_playlists,display_index,,True,ok
+tusky,24-25,table_added,DraftEntity,,,True,ok
+tusky,25-26,table_removed,TootEntity,,,True,ok
+tusky,26-27,column_added,ConversationEntity,s_muted,,True,ok
+tusky,48-49,column_added,AccountEntity,lastVisibleHomeTimelineStatusId,,True,ok (AutoMigration declaration; the change itself is only in the schema JSONs)
+tusky,49-50,column_removed,AccountEntity,activeNotifications,,True,ok
+tusky,50-51,column_added,AccountEntity,notificationMarkerId,,True,ok (AutoMigration declaration; the change itself is only in the schema JSONs)

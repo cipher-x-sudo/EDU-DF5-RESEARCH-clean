@@ -1,0 +1,29 @@
+// Lus/spotco/extirpater/MainActivity;->onCreate(Landroid/os/Bundle;)V
+
+    protected void onCreate(android.os.Bundle p10)
+    {
+        us.spotco.extirpater.Drive v0_0 = android.os.Build$VERSION.SDK_INT;
+        if (v0_0 >= 29) {
+            this.setTheme(16974563);
+        }
+        if (v0_0 >= 21) {
+            this.getWindow().clearFlags(-2147483648);
+        }
+        super.onCreate(p10);
+        this.setContentView(2130968576);
+        if (v0_0 >= 31) {
+            this.findViewById(2130903042).setBackgroundColor(this.getResources().getColor(17170494));
+        }
+        this.getWindow().addFlags(524416);
+        new us.spotco.extirpater.Drive(this.getCacheDir(), 0, ((android.widget.TextView) this.findViewById(2130903053)), ((android.widget.ProgressBar) this.findViewById(2130903051)), ((android.widget.Button) this.findViewById(2130903040)), ((android.widget.TextView) this.findViewById(2130903057)));
+        if ((android.os.Environment.getExternalStorageState().equals("mounted")) && (v0_0 >= 19)) {
+            android.view.View v10_18 = this.getExternalCacheDirs().length;
+            java.io.File v1_7 = this.getExternalCacheDirs();
+            int v2_2 = 1;
+            if (v10_18 <= 1) {
+                v2_2 = 0;
+            }
+            new us.spotco.extirpater.Drive(v1_7[v2_2], 1, ((android.widget.TextView) this.findViewById(2130903054)), ((android.widget.ProgressBar) this.findViewById(2130903052)), ((android.widget.Button) this.findViewById(2130903041)), ((android.widget.TextView) this.findViewById(2130903058)));
+        }
+        return;
+    }

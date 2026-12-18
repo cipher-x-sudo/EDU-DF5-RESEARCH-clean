@@ -1,0 +1,23 @@
+// Lyh;->P(I Ljava/lang/CharSequence;)V
+
+    public final void P(int p4, CharSequence p5)
+    {
+        wh v0_0 = this.X;
+        if (!v0_0.m) {
+            if (v0_0.l) {
+                v0_0.l = 0;
+                wh v0_2 = v0_0.b;
+                if (v0_2 == null) {
+                    v0_2 = new wh(1);
+                }
+                v0_2.execute(new ph(this, p4, p5, 0));
+                return;
+            } else {
+                android.util.Log.w("BiometricFragment", "Error not sent to client. Client is not awaiting a result.");
+                return;
+            }
+        } else {
+            android.util.Log.v("BiometricFragment", "Error not sent to client. User is confirming their device credential.");
+            return;
+        }
+    }

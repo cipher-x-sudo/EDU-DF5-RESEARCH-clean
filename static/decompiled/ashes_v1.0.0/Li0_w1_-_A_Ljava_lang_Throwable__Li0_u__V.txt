@@ -1,0 +1,32 @@
+// Li0/w1;->A(Ljava/lang/Throwable; Li0/u;)V
+
+    public final void A(Throwable p4, i0.u p5)
+    {
+        if ((!((Boolean) i0.w1.y.get()).booleanValue()) || ((p4 instanceof i0.j))) {
+            try {
+                a2.m v0_1 = this.r;
+            } catch (Throwable v4_3) {
+                throw v4_3;
+            }
+            if (v0_1 != null) {
+                throw ((Throwable) v0_1.e);
+            } else {
+                this.r = new a2.m(9, p4);
+                throw p4;
+            }
+        } else {
+            android.util.Log.e("ComposeInternal", "Error was captured in composition while live edit was enabled.", p4);
+            this.i.clear();
+            this.h.g();
+            this.g = new j.j0();
+            this.j.clear();
+            this.k.a();
+            this.m.a();
+            this.r = new a2.m(9, p4);
+            if (p5 != null) {
+                this.B(p5);
+            }
+            this.u();
+            return;
+        }
+    }

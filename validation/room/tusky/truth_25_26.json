@@ -1,0 +1,14 @@
+{
+ "app": "tusky",
+ "old": 25,
+ "new": 26,
+ "db": "tuskyDB.db",
+ "changes": [
+  {
+   "kind": "table_removed",
+   "table": "TootEntity",
+   "evidence": "app/src/main/java/com/keylesspalace/tusky/db/AppDatabase.java:431 Migration25_26 DROP TABLE  `TootEntity` (old drafts; data not copied into DraftEntity)"
+  }
+ ],
+ "index_changes": []
+}

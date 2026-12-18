@@ -1,0 +1,8 @@
+// Lua0;->a()V
+
+    public final void a()
+    {
+        java.util.Arrays.fill(((byte[]) this.c), 0, 32, 0);
+        this.b = 1;
+        return;
+    }

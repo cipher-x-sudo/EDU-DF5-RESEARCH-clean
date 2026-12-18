@@ -1,0 +1,7 @@
+// Lus/spotco/extirpater/Drive;->access$002(Lus/spotco/extirpater/Drive; Z)Z
+
+    static synthetic boolean access$002(us.spotco.extirpater.Drive p0, boolean p1)
+    {
+        p0.running = p1;
+        return p1;
+    }

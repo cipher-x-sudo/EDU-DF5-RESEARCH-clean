@@ -1,0 +1,98 @@
+// Lcom/norypt/ashes/ui/MainActivity;->onCreate(Landroid/os/Bundle;)V
+
+    public final void onCreate(android.os.Bundle p8)
+    {
+        super.onCreate(p8);
+        int v2_2 = new we1(0, 0, 2, new h41(11));
+        we1 v3_1 = new we1(-419430401, -2145707237, 0, new h41(12));
+        android.view.ViewGroup v5_0 = this.getWindow().getDecorView();
+        v5_0.getClass();
+        android.view.ViewGroup$LayoutParams v8_7 = np.a;
+        if (v8_7 == null) {
+            android.view.ViewGroup$LayoutParams v8_8 = android.os.Build$VERSION.SDK_INT;
+            if (v8_8 < 35) {
+                if (v8_8 < 30) {
+                    if (v8_8 < 29) {
+                        if (v8_8 < 28) {
+                            v8_7 = new rv();
+                        } else {
+                            v8_7 = new sv();
+                        }
+                    } else {
+                        v8_7 = new tv();
+                    }
+                } else {
+                    v8_7 = new uv();
+                }
+            } else {
+                v8_7 = new vv();
+            }
+            np.a = v8_7;
+        }
+        int v1_2 = v8_7;
+        int v0_15 = new pv(v1_2, v2_2, v3_1, this, v5_0);
+        android.view.ViewGroup v5_1 = ((android.view.ViewGroup) v5_0);
+        hl v7_7 = 0;
+        while (v7_7 < v5_1.getChildCount()) {
+            android.view.ViewGroup$LayoutParams v8_18 = (v7_7 + 1);
+            hl v7_10 = v5_1.getChildAt(v7_7);
+            if (v7_10 == null) {
+                hl v7_11 = new IndexOutOfBoundsException;
+                v7_11();
+                throw v7_11;
+            } else {
+                if (!(v7_10.getTag() instanceof rv)) {
+                    v7_7 = v8_18;
+                }
+            }
+            v0_15.run();
+            hl v7_14 = this.getWindow();
+            v7_14.getClass();
+            v1_2.a(v7_14);
+            hl v7_15 = android.os.Build$VERSION.SDK_INT;
+            if (v7_15 >= 33) {
+                f1.j(this);
+            }
+            this.getWindow().addFlags(8192);
+            if ((v7_15 >= 33) && (da0.v(this, "android.permission.POST_NOTIFICATIONS") != 0)) {
+                this.z.B("android.permission.POST_NOTIFICATIONS");
+            }
+            hl v7_5;
+            hl v7_17 = new ph0;
+            v7_17(this, 0);
+            android.view.ViewGroup$LayoutParams v8_24 = new rk(2093589797, 1, v7_17);
+            hl v7_4 = ((android.view.ViewGroup) this.getWindow().getDecorView().findViewById(16908290)).getChildAt(0);
+            if (!(v7_4 instanceof hl)) {
+                v7_5 = 0;
+            } else {
+                v7_5 = ((hl) v7_4);
+            }
+            if (v7_5 == null) {
+                hl v7_6 = new hl;
+                v7_6(this);
+                v7_6.setParentCompositionContext(0);
+                v7_6.setContent(v8_24);
+                android.view.ViewGroup$LayoutParams v8_3 = this.getWindow().getDecorView();
+                if (bd1.d(v8_3) == null) {
+                    v8_3.setTag(2131099752, this);
+                }
+                if (ge1.e(v8_3) == null) {
+                    v8_3.setTag(2131099756, this);
+                }
+                if (zd1.h(v8_3) == null) {
+                    v8_3.setTag(2131099755, this);
+                }
+                this.setContentView(v7_6, nk.a);
+                return;
+            } else {
+                v7_5.setParentCompositionContext(0);
+                v7_5.setContent(v8_24);
+                return;
+            }
+        }
+        android.view.ViewGroup$LayoutParams v8_17 = new qv(v0_15, v5_1.getContext());
+        v8_17.setTag(v1_2);
+        v8_17.setVisibility(8);
+        v8_17.setWillNotDraw(1);
+        v5_1.addView(v8_17);
+    }

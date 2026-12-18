@@ -1,0 +1,14 @@
+// Lje;->h(I I)V
+
+    public final void h(int p4, int p5)
+    {
+        Object[] v0 = this.g;
+        if (p4 >= p5) {
+            java.util.Arrays.fill(v0, p4, v0.length, 0);
+            re.m0(this.g, 0, p5);
+            return;
+        } else {
+            re.m0(v0, p4, p5);
+            return;
+        }
+    }

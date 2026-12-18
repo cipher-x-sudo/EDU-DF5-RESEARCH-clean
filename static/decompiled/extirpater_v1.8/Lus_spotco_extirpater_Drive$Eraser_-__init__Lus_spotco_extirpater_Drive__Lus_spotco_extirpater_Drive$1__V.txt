@@ -1,0 +1,7 @@
+// Lus/spotco/extirpater/Drive$Eraser;-><init>(Lus/spotco/extirpater/Drive; Lus/spotco/extirpater/Drive$1;)V
+
+    synthetic Drive$Eraser(us.spotco.extirpater.Drive p1, us.spotco.extirpater.Drive$1 p2)
+    {
+        this(p1);
+        return;
+    }

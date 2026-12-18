@@ -1,0 +1,72 @@
+// Ll4/m;->d()Lc4/u;
+
+    public c4.u d()
+    {
+        String v2_8;
+        IllegalArgumentException v1_12 = new c4.u(((java.util.UUID) this.d), ((l4.n) this.e), ((java.util.Set) this.f));
+        String v2_4 = ((l4.n) this.e).j;
+        if ((!v2_4.b()) && ((!v2_4.e) && ((!v2_4.c) && (!v2_4.d)))) {
+            v2_8 = 0;
+        } else {
+            v2_8 = 1;
+        }
+        long v3_16 = ((l4.n) this.e);
+        if (v3_16.q) {
+            if (v2_8 != null) {
+                throw new IllegalArgumentException("Expedited jobs only support network and storage constraints");
+            } else {
+                if (v3_16.g > 0) {
+                    throw new IllegalArgumentException("Expedited jobs cannot be delayed");
+                }
+            }
+        }
+        if (v3_16.x == null) {
+            java.util.List v7_3;
+            String v2_14 = v3_16.c;
+            int v6_4 = new String[] {"."});
+            v5.j.e(v2_14, "<this>");
+            java.util.List v7_2 = v6_4[0];
+            if (v7_2.length() != 0) {
+                v7_3 = d6.l.g0(v2_14, v7_2);
+            } else {
+                int v6_7 = new c6.k(new c6.d(v2_14, new d6.k(0, i5.l.Y(v6_4))));
+                v7_3 = new java.util.ArrayList(i5.o.d0(v6_7));
+                int v6_8 = v6_7.iterator();
+                while(true) {
+                    String v8_13 = ((d6.b) v6_8);
+                    if (!v8_13.hasNext()) {
+                        break;
+                    }
+                    String v8_2 = ((a6.d) v8_13.next());
+                    v5.j.e(v8_2, "range");
+                    v7_3.add(v2_14.subSequence(v8_2.d, (v8_2.e + 1)).toString());
+                }
+            }
+            String v2_17;
+            if (v7_3.size() != 1) {
+                v2_17 = ((String) i5.m.p0(v7_3));
+            } else {
+                v2_17 = ((String) v7_3.get(0));
+            }
+            int v6_9 = 127;
+            if (v2_17.length() > 127) {
+                String v4_8 = v2_17.length();
+                if (127 > v4_8) {
+                    v6_9 = v4_8;
+                }
+                v2_17 = v2_17.substring(0, v6_9);
+                v5.j.d(v2_17, "substring(...)");
+            }
+            v3_16.x = v2_17;
+        }
+        String v2_20 = java.util.UUID.randomUUID();
+        v5.j.d(v2_20, "randomUUID()");
+        this.d = v2_20;
+        String v5_0 = v2_20.toString();
+        v5.j.d(v5_0, "id.toString()");
+        String v2_3 = ((l4.n) this.e);
+        v5.j.e(v2_3, "other");
+        IllegalArgumentException v37 = v1_12;
+        this.e = new l4.n(v5_0, v2_3.b, v2_3.c, v2_3.d, new c4.f(v2_3.e), new c4.f(v2_3.f), v2_3.g, v2_3.h, v2_3.i, new c4.d(v2_3.j), v2_3.k, v2_3.l, v2_3.m, v2_3.n, v2_3.o, v2_3.p, v2_3.q, v2_3.r, v2_3.s, v2_3.u, v2_3.v, v2_3.w, v2_3.x, 524288);
+        return v37;
+    }

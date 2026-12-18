@@ -1,0 +1,22 @@
+// Lcom/norypt/ashes/boot/BootCleanupReceiver;->onReceive(Landroid/content/Context; Landroid/content/Intent;)V
+
+    public final void onReceive(android.content.Context p3, android.content.Intent p4)
+    {
+        v5.j.e(p3, "context");
+        v5.j.e(p4, "intent");
+        c4.u v4_6 = p4.getAction();
+        if (v4_6 != null) {
+            Class v0_5 = v4_6.hashCode();
+            if (v0_5 == 798292259) {
+                if (!v4_6.equals("android.intent.action.BOOT_COMPLETED")) {
+                    return;
+                }
+            } else {
+                if ((v0_5 != 1737074039) || (!v4_6.equals("android.intent.action.MY_PACKAGE_REPLACED"))) {
+                    return;
+                }
+            }
+            d4.t.T(p3).F(new l4.m(com.norypt.ashes.boot.RecoveryWorker).d());
+        }
+        return;
+    }

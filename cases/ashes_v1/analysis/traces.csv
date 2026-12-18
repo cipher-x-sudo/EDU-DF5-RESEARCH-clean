@@ -1,0 +1,14 @@
+test_file,evidence_file,evidence_type,matched,encoding,count,first_offset
+DF_ashes_v1_jpg1.jpg,logcat.txt,log,name,utf8,9,3944045
+DF_ashes_v1_jpg2.jpg,logcat.txt,log,name,utf8,9,3951812
+DF_ashes_v1_pdf1.pdf,logcat.txt,log,name,utf8,6,3954917
+DF_ashes_v1_pdf2.pdf,logcat.txt,log,name,utf8,6,3958022
+DF_ashes_v1_doc1.doc,logcat.txt,log,name,utf8,6,3961127
+DF_ashes_v1_doc2.doc,logcat.txt,log,name,utf8,6,3964232
+DF_ashes_v1_txt1.txt,logcat.txt,log,name,utf8,6,3967337
+DF_ashes_v1_txt2.txt,logcat.txt,log,name,utf8,6,3970442
+DF_ashes_v1_pdf2.pdf,mediastore\data\data\com.android.providers.media.module\databases\external.db-wal,sqlite-wal,name,utf8,3,450707
+DF_ashes_v1_doc1.doc,mediastore\data\data\com.android.providers.media.module\databases\external.db-wal,sqlite-wal,name,utf8,2,481926
+DF_ashes_v1_doc2.doc,mediastore\data\data\com.android.providers.media.module\databases\external.db-wal,sqlite-wal,name,utf8,2,481634
+DF_ashes_v1_txt1.txt,mediastore\data\data\com.android.providers.media.module\databases\external.db-wal,sqlite-wal,name,utf8,10,42632
+DF_ashes_v1_txt2.txt,mediastore\data\data\com.android.providers.media.module\databases\external.db-wal,sqlite-wal,name,utf8,18,42567

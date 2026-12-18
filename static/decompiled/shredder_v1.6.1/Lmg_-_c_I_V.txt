@@ -1,0 +1,33 @@
+// Lmg;->c(I)V
+
+    public final void c(int p8)
+    {
+        if (this.g) {
+            if (n90.H(2)) {
+                int v1_4 = new StringBuilder("Bump nesting in ");
+                v1_4.append(this);
+                v1_4.append(" by ");
+                v1_4.append(p8);
+                android.util.Log.v("FragmentManager", v1_4.toString());
+            }
+            java.util.ArrayList v7_1 = this.a;
+            int v1_1 = v7_1.size();
+            int v3_1 = 0;
+            while (v3_1 < v1_1) {
+                String v4_1 = ((x90) v7_1.get(v3_1));
+                StringBuilder v5_0 = v4_1.b;
+                if (v5_0 != null) {
+                    v5_0.u = (v5_0.u + p8);
+                    if (n90.H(2)) {
+                        StringBuilder v5_3 = new StringBuilder("Bump nesting of ");
+                        v5_3.append(v4_1.b);
+                        v5_3.append(" to ");
+                        v5_3.append(v4_1.b.u);
+                        android.util.Log.v("FragmentManager", v5_3.toString());
+                    }
+                }
+                v3_1++;
+            }
+        }
+        return;
+    }

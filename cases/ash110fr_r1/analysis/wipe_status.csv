@@ -1,0 +1,11 @@
+test_file,status,current_size,percent_original_blocks,overwrite_pattern
+DF_ash110fr_r1_jpg1.jpg,removed,,,
+DF_ash110fr_r1_jpg2.jpg,removed,,,
+DF_ash110fr_r1_pdf1.pdf,removed,,,
+DF_ash110fr_r1_pdf2.pdf,removed,,,
+DF_ash110fr_r1_doc1.doc,removed,,,
+DF_ash110fr_r1_doc2.doc,removed,,,
+DF_ash110fr_r1_txt1.txt,removed,,,
+DF_ash110fr_r1_txt2.txt,removed,,,
+DF_ash110fr_r1_realjpg1.jpg,removed,,,
+DF_ash110fr_r1_realpdf1.pdf,removed,,,

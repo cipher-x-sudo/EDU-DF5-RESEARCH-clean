@@ -1,0 +1,33 @@
+// Ljb1;->i(Landroid/graphics/drawable/Drawable; Luv1; [I)V
+
+    public static void i(android.graphics.drawable.Drawable p3, uv1 p4, int[] p5)
+    {
+        if ((!k20.a(p3)) || (p3.mutate() == p3)) {
+            int v0_2;
+            android.graphics.PorterDuffColorFilter v1_1 = 0;
+            if (p4.d) {
+                v0_2 = p4.a;
+            } else {
+                if (!p4.c) {
+                    p3.clearColorFilter();
+                    return;
+                } else {
+                    v0_2 = 0;
+                }
+            }
+            android.graphics.PorterDuff$Mode v4_1;
+            if (!p4.c) {
+                v4_1 = jb1.f;
+            } else {
+                v4_1 = p4.b;
+            }
+            if ((v0_2 != 0) && (v4_1 != null)) {
+                v1_1 = jb1.f(v0_2.getColorForState(p5, 0), v4_1);
+            }
+            p3.setColorFilter(v1_1);
+            return;
+        } else {
+            android.util.Log.d("ResourceManagerInternal", "Mutated drawable is not the same instance as the input.");
+            return;
+        }
+    }

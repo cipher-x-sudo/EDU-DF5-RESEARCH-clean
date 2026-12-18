@@ -1,0 +1,27 @@
+// La5/c;->k(Ljava/nio/file/Path;)V
+
+    public static void k(java.nio.file.Path p2)
+    {
+        v5.j.e(p2, "dir");
+        try {
+            Throwable v2_1 = android.system.Os.open(p2.toString(), (android.system.OsConstants.O_RDONLY | a5.a.a()), 0);
+            try {
+                android.system.Os.fsync(v2_1);
+                try {
+                    android.system.Os.close(v2_1);
+                } catch (Throwable v2_3) {
+                    a.a.p(v2_3);
+                }
+                return;
+            } catch (Throwable v0_1) {
+                try {
+                    android.system.Os.close(v2_1);
+                } catch (Throwable v2_2) {
+                    a.a.p(v2_2);
+                }
+                throw v0_1;
+            }
+        } catch (android.system.ErrnoException) {
+            return;
+        }
+    }

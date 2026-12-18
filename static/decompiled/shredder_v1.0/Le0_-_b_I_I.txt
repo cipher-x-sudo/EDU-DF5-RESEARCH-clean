@@ -1,0 +1,6 @@
+// Le0;->b(I)I
+
+    public final int b(int p1)
+    {
+        return this.a().nextInt(p1);
+    }

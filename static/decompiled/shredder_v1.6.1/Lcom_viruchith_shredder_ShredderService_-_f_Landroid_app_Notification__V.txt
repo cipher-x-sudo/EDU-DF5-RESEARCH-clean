@@ -1,0 +1,7 @@
+// Lcom/viruchith/shredder/ShredderService;->f(Landroid/app/Notification;)V
+
+    public final void f(android.app.Notification p2)
+    {
+        ((android.app.NotificationManager) this.getSystemService(android.app.NotificationManager)).notify(this.f, p2);
+        return;
+    }

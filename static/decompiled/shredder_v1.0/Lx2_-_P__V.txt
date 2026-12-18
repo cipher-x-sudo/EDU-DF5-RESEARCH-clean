@@ -1,0 +1,38 @@
+// Lx2;->P()V
+
+    public final void P()
+    {
+        java.util.HashMap v0_0 = this.L;
+        android.os.Bundle v1 = v0_0.g;
+        String v2_0 = v0_0.f;
+        Object v8_1 = this.J;
+        if (!v0_0.d.contains(v8_1)) {
+            android.os.Parcelable v3_1 = ((Integer) v0_0.b.remove(v8_1));
+            if (v3_1 != null) {
+                v0_0.a.remove(v3_1);
+            }
+        }
+        v0_0.e.remove(v8_1);
+        if (v2_0.containsKey(v8_1)) {
+            android.os.Parcelable v3_5 = new StringBuilder("Dropping pending result for request ");
+            v3_5.append(v8_1);
+            v3_5.append(": ");
+            v3_5.append(v2_0.get(v8_1));
+            android.util.Log.w("ActivityResultRegistry", v3_5.toString());
+            v2_0.remove(v8_1);
+        }
+        if (v1.containsKey(v8_1)) {
+            String v2_3 = new StringBuilder("Dropping pending result for request ");
+            v2_3.append(v8_1);
+            v2_3.append(": ");
+            v2_3.append(v1.getParcelable(v8_1));
+            android.util.Log.w("ActivityResultRegistry", v2_3.toString());
+            v1.remove(v8_1);
+        }
+        if (v0_0.c.get(v8_1) != null) {
+            pj.e();
+            return;
+        } else {
+            return;
+        }
+    }

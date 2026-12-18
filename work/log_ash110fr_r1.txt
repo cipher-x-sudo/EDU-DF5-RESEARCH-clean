@@ -1,0 +1,27 @@
+pushed 10 test files to /sdcard/Documents/DF_Test; manifest: cases\ash110fr_r1\manifest.csv
+now wipe these files with the app, then run: acquire
+2026-12-16T13:57:32.652469+00:00  start run ash110fr_r1: action=ashes package=com.norypt.ashes (1 pkg records, 1.1.0)
+2026-12-16T13:57:32.655779+00:00  examiner: pushed test files (dfx testfiles --real)
+rawscan pre: jpg1.jpg=8, jpg2.jpg=16, pdf1.pdf=32, pdf2.pdf=16, doc1.doc=32, doc2.doc=64, txt1.txt=2621, txt2.txt=655, realjpg1.jpg=1, realpdf1.pdf=1
+2026-12-16T13:57:33.636928+00:00  rawscan pre done
+tapped 'Choose files to shred' at 450,1226
+tapped 'Show roots' at 56,96
+tapped 'More options' at 852,96
+tapped 'Select all' at 696,288
+tapped 'Select' at 741,96
+tapped 'Choose a method' at 450,1520
+tapped '1-Pass' at 228,497
+tapped 'Continue' at 450,1520
+tapped 'Shred 10 files permanently' at 450,1520
+2026-12-16T13:58:44.373449+00:00  examiner: Ashes 1.1.0 UI: picker > device root > Documents > DF_Test > select all (10) > 1-Pass > typed 10 > Shred
+2026-12-16T13:58:59.416160+00:00  files left in test folder: 0
+rawscan post: jpg1.jpg=0/0, jpg2.jpg=0/0, pdf1.pdf=0/0, pdf2.pdf=0/0, doc1.doc=0/0, doc2.doc=0/0, txt1.txt=0/0, txt2.txt=0/0, realjpg1.jpg=0/0, realpdf1.pdf=0/0
+2026-12-16T14:08:04.083991+00:00  rawscan post (whole filesystem) done
+2026-12-16T14:08:04.370015+00:00  thumbnail files created since push: 0
+acquired 21 files into cases\ash110fr_r1\acquisition; hashes: cases\ash110fr_r1\hashes.csv
+2026-12-16T14:08:06.372662+00:00  acquired (dfx acquire --sdcard Documents/DF_Test Documents/.thumbnails DCIM/.thumbnails Android/.thumbnails)
+wipe outcome: removed, removed, removed, removed, removed, removed, removed, removed, removed, removed
+20 trace hits; 10/10 test files leave a trace
+ash110fr_r1: mediastore_live_row=0/0; mediastore_deleted_or_wal_only=9/60; mediastore_any_bytes=9/60; logcat=10/88; app_private_data=0/0; other_sdcard_files=0/0; other_apps_data(--full)=0/0; residue_files_in_test_folder=/0; app_max_directory_inode_bytes=/4096; usagestats_app_events_since_push=/3; rawscan_post:markers_in_original_blocks=0/0; rawscan_post:markers_whole_filesystem=0/0; rawscan_pre:markers_in_original_blocks=10/3446
+0 databases, 0 tables -> cases\ash110fr_r1\analysis\schema.json
+2026-12-16T14:08:07.285920+00:00  traces, sources, schema done

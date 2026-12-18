@@ -1,0 +1,27 @@
+// Ln90;->a(La90;)Lu90;
+
+    public final u90 a(a90 p4)
+    {
+        u90 v0_0 = p4.N;
+        if (v0_0 != null) {
+            w90.c(p4, v0_0);
+        }
+        if (n90.H(2)) {
+            u90 v0_6 = new StringBuilder("add: ");
+            v0_6.append(p4);
+            android.util.Log.v("FragmentManager", v0_6.toString());
+        }
+        u90 v0_2 = this.f(p4);
+        p4.v = this;
+        int v1_1 = this.c;
+        v1_1.s(v0_2);
+        if (!p4.D) {
+            v1_1.c(p4);
+            p4.p = 0;
+            p4.L = 0;
+            if (n90.I(p4)) {
+                this.D = 1;
+            }
+        }
+        return v0_2;
+    }

@@ -1,0 +1,31 @@
+// Lt00;->u()Z
+
+    public static boolean u()
+    {
+        if (android.os.Build$VERSION.SDK_INT < 29) {
+            try {
+                RuntimeException v0_1 = t00.d;
+            } catch (RuntimeException v0_2) {
+                if (!(v0_2 instanceof reflect.InvocationTargetException)) {
+                    android.util.Log.v("Trace", "Unable to call isTagEnabled via reflection", v0_2);
+                    return 0;
+                } else {
+                    RuntimeException v0_4 = v0_2.getCause();
+                    if (!(v0_4 instanceof RuntimeException)) {
+                        throw new RuntimeException(v0_4);
+                    } else {
+                        throw ((RuntimeException) v0_4);
+                    }
+                }
+                return ((Boolean) v0_1.invoke(0, new Object[] {Long.valueOf(t00.c)}))).booleanValue();
+            }
+            if (v0_1 == null) {
+                t00.c = android.os.Trace.getField("TRACE_TAG_APP").getLong(0);
+                v0_1 = android.os.Trace.getMethod("isTagEnabled", new Class[] {Long.TYPE}));
+                t00.d = v0_1;
+            }
+            return ((Boolean) v0_1.invoke(0, new Object[] {Long.valueOf(t00.c)}))).booleanValue();
+        } else {
+            return tw1.a();
+        }
+    }

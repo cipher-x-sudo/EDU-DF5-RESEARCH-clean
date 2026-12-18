@@ -1,0 +1,120 @@
+// Lkl1;->a(Landroid/content/Context; Ll10; Landroid/content/res/Resources; Ljava/lang/String; I Lu4;)Landroid/graphics/Typeface;
+
+    public static android.graphics.Typeface a(android.content.Context p10, l10 p11, android.content.res.Resources p12, String p13, int p14, u4 p15)
+    {
+        android.graphics.Typeface v2_7;
+        eh0 v0 = kl1.b;
+        if (!(p11 instanceof o10)) {
+            v2_7 = kl1.a.e(p10, ((m10) p11), p12);
+        } else {
+            String v15_1;
+            String v15_17 = ((o10) p11).b;
+            if (android.text.TextUtils.isEmpty(v15_17)) {
+                String v15_13 = ((o10) p11).a;
+                if (v15_13.size() != 1) {
+                    if (android.os.Build$VERSION.SDK_INT >= 31) {
+                        int v1_1 = 0;
+                        while (v1_1 < v15_13.size()) {
+                            if (kl1.c(((e10) v15_13.get(v1_1)).e) != null) {
+                                v1_1++;
+                            }
+                        }
+                        android.graphics.Typeface$CustomFallbackBuilder v5_5 = 0;
+                        int v1_9 = 0;
+                        while (v1_9 < v15_13.size()) {
+                            android.graphics.fonts.FontFamily v6_4 = ((e10) v15_13.get(v1_9));
+                            if ((v1_9 != (v15_13.size() - 1)) || (!android.text.TextUtils.isEmpty(v6_4.f))) {
+                                String v8_8 = v6_4.f;
+                                android.graphics.fonts.FontFamily$Builder v7_7 = kl1.d(kl1.c(v6_4.e));
+                                if (v7_7 != null) {
+                                    android.graphics.fonts.FontFamily v6_8;
+                                    if (android.text.TextUtils.isEmpty(v8_8)) {
+                                        v6_8 = new android.graphics.fonts.FontFamily$Builder(v7_7).build();
+                                    } else {
+                                        try {
+                                            android.graphics.fonts.FontFamily v6 = new android.graphics.fonts.Font$Builder;
+                                            v6_8 = new android.graphics.fonts.FontFamily$Builder(y4.e(v7_7).setFontVariationSettings(v8_8).build()).build();
+                                        } catch (java.io.IOException) {
+                                            android.util.Log.e("TypefaceCompat", "Failed to clone Font instance. Fall back to provider font.");
+                                            v15_1 = 0;
+                                            if (v15_1 == null) {
+                                                String v15_6 = new android.os.Handler(android.os.Looper.getMainLooper());
+                                                int v1_4 = new gc1(7);
+                                                java.util.List v11_1 = ((o10) p11).a;
+                                                android.graphics.fonts.FontFamily v6_1 = new xx(v15_6, 1);
+                                                android.graphics.Typeface$CustomFallbackBuilder v5_2 = new m80(v1_4, v6_1, 3);
+                                                if (v11_1.size() > 1) {
+                                                    kb.o("Fallbacks with blocking fetches are not supported for performance reasons");
+                                                    return 0;
+                                                } else {
+                                                    java.util.List v11_3 = ((e10) v11_1.get(0));
+                                                    String v15_9 = new Object[] {v11_3});
+                                                    android.graphics.Typeface v2_2 = new java.util.ArrayList(1);
+                                                    String v15_10 = v15_9[0];
+                                                    java.util.Objects.requireNonNull(v15_10);
+                                                    v2_2.add(v15_10);
+                                                    String v15_11 = java.util.Collections.unmodifiableList(v2_2);
+                                                    android.graphics.Typeface v2_4 = new StringBuilder();
+                                                    android.graphics.fonts.FontFamily$Builder v7_0 = 0;
+                                                    while (v7_0 < v15_11.size()) {
+                                                        v2_4.append(((e10) v15_11.get(v7_0)).g);
+                                                        v2_4.append("-0");
+                                                        if (v7_0 < (v15_11.size() - 1)) {
+                                                            v2_4.append(";");
+                                                        }
+                                                        v7_0++;
+                                                    }
+                                                    String v15_12 = v2_4.toString();
+                                                    v2_7 = ((android.graphics.Typeface) k10.a.a(v15_12));
+                                                    if (v2_7 == null) {
+                                                        java.util.List v11_4 = new Object[] {v11_3});
+                                                        int v1_6 = new java.util.ArrayList(1);
+                                                        java.util.List v11_5 = v11_4[0];
+                                                        java.util.Objects.requireNonNull(v11_5);
+                                                        v1_6.add(v11_5);
+                                                        j10 v10_2 = k10.a(v15_12, p10, java.util.Collections.unmodifiableList(v1_6));
+                                                        v5_2.y(v10_2);
+                                                        v2_7 = v10_2.a;
+                                                    } else {
+                                                        v6_1.execute(new zf(v1_4, v2_7, 0));
+                                                    }
+                                                }
+                                            } else {
+                                                v0.b(kl1.b(p12, p13, p14), v15_1);
+                                                return v15_1;
+                                            }
+                                            if (v2_7 != null) {
+                                                v0.b(kl1.b(p12, p13, p14), v2_7);
+                                            }
+                                            return v2_7;
+                                        }
+                                    }
+                                    if (v5_5 != null) {
+                                        v5_5.addCustomFallback(v6_8);
+                                    } else {
+                                        v5_5 = new android.graphics.Typeface$CustomFallbackBuilder(v6_8);
+                                    }
+                                    v1_9++;
+                                } else {
+                                    String v15_18 = new StringBuilder("Unable identify the primary font for ");
+                                    v15_18.append(v6_4.e);
+                                    v15_18.append(". Falling back to provider font.");
+                                    android.util.Log.w("TypefaceCompat", v15_18.toString());
+                                }
+                            } else {
+                                v5_5.setSystemFallback(v6_4.e);
+                                break;
+                            }
+                        }
+                        v15_1 = v5_5.build();
+                    }
+                } else {
+                    v15_1 = kl1.c(((e10) v15_13.get(0)).e);
+                }
+            } else {
+                v15_1 = kl1.c(v15_17);
+                if (v15_1 == null) {
+                }
+            }
+        }
+    }

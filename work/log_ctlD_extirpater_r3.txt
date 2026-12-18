@@ -1,0 +1,18 @@
+pushed 10 test files to /sdcard/Documents/DF_Test; manifest: cases\ctlD_extirpater_r3\manifest.csv
+now wipe these files with the app, then run: acquire
+2026-12-18T09:34:17.431570+00:00  start run ctlD_extirpater_r3: action=benign package=us.spotco.extirpater (1 pkg records, 1.6)
+2026-12-18T09:34:17.435401+00:00  examiner: pushed test files (dfx testfiles --real)
+rawscan pre: jpg1.jpg=32, jpg2.jpg=32, pdf1.pdf=16, pdf2.pdf=32, doc1.doc=32, doc2.doc=16, txt1.txt=575, txt2.txt=4599, realjpg1.jpg=1, realpdf1.pdf=1
+2026-12-18T09:34:18.426491+00:00  rawscan pre done
+2026-12-18T09:34:28.794128+00:00  examiner: launched Fossify Clock 1.6.0 for ~10 s, then HOME and force-stop; no file deleted
+2026-12-18T09:34:28.859874+00:00  files left in test folder: 10
+rawscan post: jpg1.jpg=32, jpg2.jpg=32, pdf1.pdf=16, pdf2.pdf=32, doc1.doc=32, doc2.doc=16, txt1.txt=575, txt2.txt=4599, realjpg1.jpg=1, realpdf1.pdf=1
+2026-12-18T09:34:29.855014+00:00  rawscan post done
+2026-12-18T09:34:30.033280+00:00  thumbnail files created since push: 0
+acquired 27 files into cases\ctlD_extirpater_r3\acquisition; hashes: cases\ctlD_extirpater_r3\hashes.csv
+2026-12-18T09:34:32.869996+00:00  acquired (dfx acquire --sdcard Documents/DF_Test Documents/.thumbnails DCIM/.thumbnails Android/.thumbnails)
+wipe outcome: intact (not wiped), intact (not wiped), intact (not wiped), intact (not wiped), intact (not wiped), intact (not wiped), intact (not wiped), intact (not wiped), intact (not wiped), intact (not wiped)
+28 trace hits; 10/10 test files leave a trace
+ctlD_extirpater_r3: mediastore_live_row=10/10; mediastore_deleted_or_wal_only=0/0; mediastore_any_bytes=10/164; logcat=10/65; app_private_data=0/0; other_sdcard_files=0/0; other_apps_data(--full)=0/0; residue_files_in_test_folder=/0; app_max_directory_inode_bytes=/4096; usagestats_app_events_since_push=/0; rawscan_post:markers_in_original_blocks=10/5336; rawscan_pre:markers_in_original_blocks=10/5336
+0 databases, 0 tables -> cases\ctlD_extirpater_r3\analysis\schema.json
+2026-12-18T09:34:33.918193+00:00  traces, sources, schema done

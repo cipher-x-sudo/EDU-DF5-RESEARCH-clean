@@ -1,0 +1,45 @@
+// Lj90;->d(Ld61; Lk01; J)V
+
+    public static final void d(d61 p16, k01 p17, long p18)
+    {
+        fv v1_2 = ((fv) p16.g);
+        v1_2.getClass();
+        oq1 v4 = v1_2.b;
+        oq1 v5 = v1_2.a;
+        long v7 = p17.b;
+        if (y80.k(p17)) {
+            int v6_0 = v5.d;
+            java.util.Arrays.fill(v6_0, 0, v6_0.length, 0);
+            v5.e = 0;
+            int v6_1 = v4.d;
+            java.util.Arrays.fill(v6_1, 0, v6_1.length, 0);
+            v4.e = 0;
+            v1_2.c = 0;
+        }
+        if (!y80.m(p17)) {
+            int v6_3 = p17.k;
+            if (v6_3 == 0) {
+                v6_3 = y00.f;
+            }
+            int v13_2 = v6_3.size();
+            int v14 = 0;
+            while (v14 < v13_2) {
+                k90 v15_1 = ((k90) v6_3.get(v14));
+                v1_2.a(v15_1.a, ot0.e(v15_1.c, p18));
+                v14++;
+                int v11 = 0;
+            }
+            v1_2.a(v7, ot0.e(p17.l, p18));
+        }
+        if ((y80.m(p17)) && ((v7 - v1_2.c) > 40)) {
+            kt[] v0_3 = v5.d;
+            java.util.Arrays.fill(v0_3, 0, v0_3.length, 0);
+            v5.e = 0;
+            kt[] v0_4 = v4.d;
+            java.util.Arrays.fill(v0_4, 0, v0_4.length, 0);
+            v4.e = 0;
+            v1_2.c = 0;
+        }
+        v1_2.c = v7;
+        return;
+    }

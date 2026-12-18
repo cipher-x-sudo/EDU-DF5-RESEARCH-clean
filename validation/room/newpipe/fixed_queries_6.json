@@ -1,0 +1,89 @@
+[
+ {
+  "id": "newpipe.search_history",
+  "db": "newpipe.db",
+  "table": "search_history",
+  "columns": [
+   "creation_date",
+   "service_id",
+   "search"
+  ]
+ },
+ {
+  "id": "newpipe.streams",
+  "db": "newpipe.db",
+  "table": "streams",
+  "columns": [
+   "uid",
+   "service_id",
+   "url",
+   "title",
+   "uploader",
+   "uploader_url",
+   "thumbnail_url",
+   "upload_date"
+  ]
+ },
+ {
+  "id": "newpipe.stream_history",
+  "db": "newpipe.db",
+  "table": "stream_history",
+  "columns": [
+   "stream_id",
+   "access_date",
+   "repeat_count"
+  ]
+ },
+ {
+  "id": "newpipe.stream_state",
+  "db": "newpipe.db",
+  "table": "stream_state",
+  "columns": [
+   "stream_id",
+   "progress_time"
+  ]
+ },
+ {
+  "id": "newpipe.subscriptions",
+  "db": "newpipe.db",
+  "table": "subscriptions",
+  "columns": [
+   "uid",
+   "url",
+   "name",
+   "avatar_url"
+  ]
+ },
+ {
+  "id": "newpipe.playlist_stream_join",
+  "db": "newpipe.db",
+  "table": "playlist_stream_join",
+  "columns": [
+   "playlist_id",
+   "stream_id",
+   "join_index"
+  ]
+ },
+ {
+  "id": "newpipe.remote_playlists",
+  "db": "newpipe.db",
+  "table": "remote_playlists",
+  "columns": [
+   "uid",
+   "name",
+   "url",
+   "uploader",
+   "thumbnail_url"
+  ]
+ },
+ {
+  "id": "newpipe.playlists",
+  "db": "newpipe.db",
+  "table": "playlists",
+  "columns": [
+   "uid",
+   "name",
+   "thumbnail_url"
+  ]
+ }
+]

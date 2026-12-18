@@ -1,0 +1,116 @@
+// Lcom/viruchith/shredder/MainActivity;->C(Los0; Lns0; Lsa0; Lsa0; Las; I)V
+
+    public final void C(os0 p17, ns0 p18, sa0 p19, sa0 p20, as p21, int p22)
+    {
+        i8 v0_7;
+        as v9_1 = p21;
+        p17.getClass();
+        p18.getClass();
+        p19.getClass();
+        p20.getClass();
+        p21.Y(-1656265819);
+        if (!p21.d(p17.ordinal())) {
+            v0_7 = 2;
+        } else {
+            v0_7 = 4;
+        }
+        int v5_11;
+        if (!p21.d(p18.ordinal())) {
+            v5_11 = 16;
+        } else {
+            v5_11 = 32;
+        }
+        sq v6_5;
+        if (!p21.h(this)) {
+            v6_5 = 8192;
+        } else {
+            v6_5 = 16384;
+        }
+        sq v6_7;
+        i8 v0_12 = (((p22 | v0_7) | v5_11) | v6_5);
+        int v12_0 = 0;
+        if ((v0_12 & 9363) == 9362) {
+            v6_7 = 0;
+        } else {
+            v6_7 = 1;
+        }
+        sa0 v14_0;
+        if (!p21.O((v0_12 & 1), v6_7)) {
+            v14_0 = p20;
+            p21.R();
+        } else {
+            sq v6_10 = sc1.a(nw.b, f4.p, p21, 48);
+            as v7_8 = Long.hashCode(p21.T);
+            ha0 v8_8 = p21.l();
+            int v10_2 = f6.F(p21, tu0.a);
+            rr.c.getClass();
+            p21.a0();
+            if (!p21.S) {
+                p21.k0();
+            } else {
+                p21.k(qr.b);
+            }
+            as v7_10;
+            u00.J(p21, qr.e, v6_10);
+            u00.J(p21, qr.d, v8_8);
+            u00.y(p21, Integer.valueOf(v7_8), qr.f);
+            u00.E(p21, qr.g);
+            u00.J(p21, qr.c, v10_2);
+            if (p17 != os0.e) {
+                v7_10 = 0;
+            } else {
+                v7_10 = 1;
+            }
+            sq v6_16 = p21.L();
+            sa0 v14_4 = ur.a;
+            if (v6_16 == v14_4) {
+                v6_16 = new tr0(p19, 0);
+                p21.h0(v6_16);
+            }
+            as v7_0;
+            int v10_3 = (((v0_12 >> 3) & 7168) | 6);
+            this.D("Name", v7_10, ((ha0) v6_16), p21, v10_3);
+            if (p17 != os0.f) {
+                v7_0 = 0;
+            } else {
+                v7_0 = 1;
+            }
+            int v5_0 = p21.L();
+            if (v5_0 == v14_4) {
+                v5_0 = new tr0(p19, 1);
+                p21.h0(v5_0);
+            }
+            as v7_1;
+            this.D("Size", v7_0, ((ha0) v5_0), p21, v10_3);
+            if (p17 != os0.g) {
+                v7_1 = 0;
+            } else {
+                v7_1 = 1;
+            }
+            int v5_4 = p21.L();
+            if (v5_4 == v14_4) {
+                v5_4 = new tr0(p19, 2);
+                p21.h0(v5_4);
+            }
+            this.D("Date", v7_1, ((ha0) v5_4), p21, v10_3);
+            if ((v0_12 & 112) == 32) {
+                v12_0 = 1;
+            }
+            i8 v0_3 = p21.L();
+            if ((v12_0 != 0) || (v0_3 == v14_4)) {
+                v14_0 = p20;
+                v0_3 = new t9(p20, p18, 11);
+                p21.h0(v0_3);
+            } else {
+                v14_0 = p20;
+            }
+            m00.f(1572864, ro.L(-1677314077, new i8(p18, 8), p21), p21, ((ha0) v0_3), 0, 0, 0, 0);
+            v9_1 = p21;
+            p21.p(1);
+        }
+        ha0 v8_6 = v9_1.r();
+        if (v8_6 != null) {
+            v8_6.d = new qr0(this, p17, p18, p19, v14_0, p22, 1);
+        }
+        return;
+    }

@@ -1,0 +1,11 @@
+source,test_files_with_trace,occurrences
+mediastore_live_row,0,0
+mediastore_deleted_or_wal_only,5,35
+mediastore_any_bytes,5,35
+logcat,8,54
+app_private_data,0,0
+other_sdcard_files,0,0
+other_apps_data(--full),0,0
+residue_files_in_test_folder,,8
+app_max_directory_inode_bytes,,
+usagestats_app_events_since_push,,3

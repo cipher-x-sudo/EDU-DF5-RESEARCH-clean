@@ -1,0 +1,31 @@
+// Lcom/norypt/ashes/boot/BootCleanupReceiver;->onReceive(Landroid/content/Context; Landroid/content/Intent;)V
+
+    public final void onReceive(android.content.Context p4, android.content.Intent p5)
+    {
+        p4.getClass();
+        p5.getClass();
+        pn v5_5 = p5.getAction();
+        if (v5_5 != null) {
+            int v0_2 = v5_5.hashCode();
+            if (v0_2 == 798292259) {
+                if (!v5_5.equals("android.intent.action.BOOT_COMPLETED")) {
+                    return;
+                }
+            } else {
+                if ((v0_2 != 1737074039) || (!v5_5.equals("android.intent.action.MY_PACKAGE_REPLACED"))) {
+                    return;
+                }
+            }
+            int v4_2;
+            int v4_1 = p4.getApplicationContext();
+            if (!(v4_1 instanceof com.norypt.ashes.AshesApp)) {
+                v4_2 = 0;
+            } else {
+                v4_2 = ((com.norypt.ashes.AshesApp) v4_1);
+            }
+            if (v4_2 != 0) {
+                u4.s(ep.b(ns.a), 0, new d(this.goAsync(), v4_2, 0, 5), 3);
+            }
+        }
+        return;
+    }

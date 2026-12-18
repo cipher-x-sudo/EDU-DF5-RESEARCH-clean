@@ -1,0 +1,9 @@
+2026-12-16T13:29:38.318505+00:00  start run ctlB_shredder_r3: action=rm package=com.viruchith.shredder (1 pkg records, 1.0)
+2026-12-16T13:29:38.321956+00:00  examiner: pushed test files (dfx testfiles --real)
+2026-12-16T13:29:39.242162+00:00  rawscan pre done
+2026-12-16T13:29:39.339240+00:00  examiner: plain delete `rm -f /sdcard/Documents/DF_Test/*` (FUSE path, as a file manager would)
+2026-12-16T13:29:39.381894+00:00  files left in test folder: 0
+2026-12-16T13:29:40.362675+00:00  rawscan post done
+2026-12-16T13:29:40.520214+00:00  thumbnail files created since push: 0
+2026-12-16T13:29:42.232181+00:00  acquired (dfx acquire --sdcard Documents/DF_Test Documents/.thumbnails DCIM/.thumbnails Android/.thumbnails)
+2026-12-16T13:29:43.102188+00:00  traces, sources, schema done

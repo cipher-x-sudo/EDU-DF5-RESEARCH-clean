@@ -1,0 +1,8 @@
+// Lzb;->X(I I Ljava/lang/Object; [Ljava/lang/Object;)V
+
+    public static void X(int p0, int p1, Object p2, Object[] p3)
+    {
+        p3.getClass();
+        java.util.Arrays.fill(p3, p0, p1, p2);
+        return;
+    }

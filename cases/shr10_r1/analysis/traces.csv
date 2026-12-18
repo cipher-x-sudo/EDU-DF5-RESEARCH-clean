@@ -1,0 +1,16 @@
+test_file,evidence_file,evidence_type,matched,encoding,count,first_offset
+DF_shr10_r1_jpg1.jpg,logcat.txt,log,name,utf8,7,4442778
+DF_shr10_r1_jpg2.jpg,logcat.txt,log,name,utf8,6,4452851
+DF_shr10_r1_pdf1.pdf,logcat.txt,log,name,utf8,6,4462301
+DF_shr10_r1_pdf2.pdf,logcat.txt,log,name,utf8,6,4467211
+DF_shr10_r1_doc1.doc,logcat.txt,log,name,utf8,6,4472121
+DF_shr10_r1_doc2.doc,logcat.txt,log,name,utf8,6,4477031
+DF_shr10_r1_txt1.txt,logcat.txt,log,name,utf8,6,4481941
+DF_shr10_r1_txt2.txt,logcat.txt,log,name,utf8,6,4497650
+DF_shr10_r1_realjpg1.jpg,logcat.txt,log,name,utf8,6,4502560
+DF_shr10_r1_realpdf1.pdf,logcat.txt,log,name,utf8,6,4507617
+DF_shr10_r1_pdf1.pdf,mediastore\data\data\com.android.providers.media.module\databases\external.db,sqlite,name,utf8,4,403084
+DF_shr10_r1_realjpg1.jpg,mediastore\data\data\com.android.providers.media.module\databases\external.db,sqlite,name,utf8,4,405409
+DF_shr10_r1_jpg1.jpg,mediastore\data\data\com.android.providers.media.module\databases\external.db-wal,sqlite-wal,name,utf8,4,438586
+DF_shr10_r1_pdf1.pdf,mediastore\data\data\com.android.providers.media.module\databases\external.db-wal,sqlite-wal,name,utf8,6,410924
+DF_shr10_r1_realjpg1.jpg,mediastore\data\data\com.android.providers.media.module\databases\external.db-wal,sqlite-wal,name,utf8,14,78217

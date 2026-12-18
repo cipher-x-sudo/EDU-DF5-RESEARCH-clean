@@ -1,0 +1,8 @@
+// Lcom/norypt/ashes/service/WipeService;->onTimeout(I I)V
+
+    public final void onTimeout(int p1, int p2)
+    {
+        android.util.Log.w("Ashes", "foreground service time budget exhausted; cancelling so the space is released");
+        ((d5.e) this.a().d).a();
+        return;
+    }

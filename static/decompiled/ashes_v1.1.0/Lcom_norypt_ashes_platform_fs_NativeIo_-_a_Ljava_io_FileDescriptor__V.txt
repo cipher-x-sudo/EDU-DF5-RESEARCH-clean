@@ -1,0 +1,26 @@
+// Lcom/norypt/ashes/platform/fs/NativeIo;->a(Ljava/io/FileDescriptor;)V
+
+    public static void a(java.io.FileDescriptor p2)
+    {
+        try {
+            if (!((Boolean) com.norypt.ashes.platform.fs.NativeIo.a.getValue()).booleanValue()) {
+                return;
+            } else {
+                android.os.ParcelFileDescriptor v2_1 = android.os.ParcelFileDescriptor.dup(p2);
+                try {
+                    com.norypt.ashes.platform.fs.NativeIo.fadviseDontNeed(v2_1.getFd());
+                } catch (Throwable v0_2) {
+                    try {
+                        throw v0_2;
+                    } catch (Throwable v1) {
+                        ms1.m(v2_1, v0_2);
+                        throw v1;
+                    }
+                }
+                v2_1.close();
+                return;
+            }
+        } catch (Throwable) {
+            return;
+        }
+    }

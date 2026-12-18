@@ -1,0 +1,212 @@
+// Ldb;->p(Ljava/lang/Object;)Ljava/lang/Object;
+
+    public final Object p(Object p24)
+    {
+        dx0 v3_15 = 0;
+        vc1 v5_9 = this.k;
+        String v6_4 = this.l;
+        StringBuilder v0_40 = ((dp) this.j);
+        switch (this.i) {
+            case 0:
+                np.R(p24);
+                String v6_1 = ((java.util.List) v6_4);
+                StringBuilder v0_36 = ((fb) v5_9).b;
+                String v1_4 = new java.util.ArrayList();
+                StringBuilder v2_7 = v6_1.iterator();
+                while (v2_7.hasNext()) {
+                    dx0 v3_18 = ((android.net.Uri) v2_7.next());
+                    v0_36.a.getContentResolver().takePersistableUriPermission(v3_18, 3);
+                    dx0 v3_19 = ms1.n(v0_36.a, v3_18);
+                    if (v3_19 != null) {
+                        v1_4.add(v3_19);
+                    }
+                }
+                return v1_4;
+            case 1:
+                np.R(p24);
+                String v1_1 = ((fb) v5_9).b;
+                try {
+                    StringBuilder v0_12 = bf1.k(v1_1.a, ((String) v6_4));
+                } catch (StringBuilder v0_15) {
+                    v0_12 = new y01(v0_15);
+                }
+                if ((v0_12 instanceof y01)) {
+                    v0_12 = 0;
+                }
+                vc1 v5_5 = ((vc1) v0_12);
+                if (v5_5 != null) {
+                    int v16_2;
+                    String v6_2 = v5_5.h;
+                    StringBuilder v0_37 = v1_1.a;
+                    String v1_10 = v1_1.d.b();
+                    java.io.File v7 = v5_5.c;
+                    long v8 = v5_5.g;
+                    java.util.ArrayList v10_1 = new java.util.ArrayList();
+                    cx0 v11_6 = v0_37.registerReceiver(0, new android.content.IntentFilter("android.intent.action.BATTERY_CHANGED"));
+                    String v12_0 = -1;
+                    String v13_0 = 0;
+                    if (v11_6 == null) {
+                        v16_2 = 1;
+                    } else {
+                        String v14_3 = v11_6.getIntExtra("level", -1);
+                        int v15_3 = v11_6.getIntExtra("scale", -1);
+                        if ((v14_3 < null) || (v15_3 <= 0)) {
+                        } else {
+                            dx0 v3_22;
+                            dx0 v3_21 = v11_6.getIntExtra("status", -1);
+                            v16_2 = 1;
+                            if ((v11_6.getIntExtra("plugged", 0) != 0) || ((v3_21 == 2) || (v3_21 == 5))) {
+                                v3_22 = 1;
+                            } else {
+                                v3_22 = 0;
+                            }
+                            v3_15 = new ld(((v14_3 * 100) / v15_3), v3_22);
+                        }
+                    }
+                    cx0 v17_0;
+                    if (v3_15 != null) {
+                        int v21_4;
+                        Throwable v4_13 = v3_15.a;
+                        dx0 v3_23 = v3_15.b;
+                        if ((v3_23 != null) || (v4_13 >= 30)) {
+                            v21_4 = v16_2;
+                        } else {
+                            v21_4 = 0;
+                        }
+                        dx0 v3_25;
+                        Throwable v4_14;
+                        if (v3_23 == null) {
+                            v3_25 = new StringBuilder();
+                            v3_25.append(v4_13);
+                            v4_14 = " %, not charging (need 30 % or a charger)";
+                        } else {
+                            v3_25 = new StringBuilder();
+                            v3_25.append(v4_13);
+                            v4_14 = " %, charging";
+                        }
+                        v3_25.append(v4_14);
+                        v17_0 = new cx0("battery", "Battery", v3_25.toString(), v21_4, 1);
+                    } else {
+                        v17_0 = new cx0("battery", "Battery", "Battery level unavailable", 1, 0);
+                    }
+                    v10_1.add(v17_0);
+                    if (android.os.Build$VERSION.SDK_INT >= 29) {
+                        StringBuilder v0_2 = ((android.os.PowerManager) v0_37.getSystemService(android.os.PowerManager));
+                        if (v0_2 != null) {
+                            try {
+                                StringBuilder v0_4 = Integer.valueOf(o3.a(v0_2));
+                            } catch (StringBuilder v0_5) {
+                                v0_4 = new y01(v0_5);
+                            }
+                            dx0 v3_5 = Integer.valueOf(-1);
+                            if ((v0_4 instanceof y01)) {
+                                v0_4 = v3_5;
+                            }
+                            v12_0 = ((Number) v0_4).intValue();
+                        }
+                    }
+                    StringBuilder v0_7;
+                    switch (v12_0) {
+                        case -1:
+                            v0_7 = "not reported by this device";
+                            break;
+                        case 0:
+                            v0_7 = "normal";
+                            break;
+                        case 1:
+                            v0_7 = "light throttling";
+                            break;
+                        case 2:
+                            v0_7 = "moderate throttling";
+                            break;
+                        case 3:
+                            v0_7 = "severe throttling";
+                            break;
+                        case 4:
+                            v0_7 = "critical";
+                            break;
+                        case 5:
+                            v0_7 = "emergency";
+                            break;
+                        case 6:
+                            v0_7 = "shutdown imminent";
+                            break;
+                        default:
+                            v0_7 = l3.i("unknown (", v12_0, ")");
+                    }
+                    if ((v12_0 < null) || (v12_0 <= 2)) {
+                        int v21_0 = v16_2;
+                    } else {
+                        v21_0 = 0;
+                    }
+                    int v21_1;
+                    StringBuilder v0_13;
+                    v10_1.add(new cx0("thermal", "Temperature", v0_7, v21_0, 1));
+                    if (v8 <= 0) {
+                        v0_13 = "Nothing free to overwrite";
+                        v21_1 = 0;
+                    } else {
+                        v0_13 = l3.l(jl1.p(v8), " on ", v5_5.b);
+                        v21_1 = v16_2;
+                    }
+                    v10_1.add(new cx0("space", "Free space to overwrite", v0_13, v21_1, 1));
+                    if ((v7.isDirectory()) || (v7.mkdirs())) {
+                        StringBuilder v0_19 = java.util.UUID.randomUUID();
+                        dx0 v3_9 = new StringBuilder(".probe-");
+                        v3_9.append(v0_19);
+                        StringBuilder v2_3 = new java.io.File(v7, v3_9.toString());
+                        try {
+                            StringBuilder v0_22 = new byte[64];
+                            dx0 v3_11 = new java.io.FileOutputStream(v2_3);
+                            try {
+                                v3_11.write(v0_22);
+                            } catch (StringBuilder v0_23) {
+                                Throwable v4_3 = v0_23;
+                                try {
+                                    throw v4_3;
+                                } catch (StringBuilder v0_24) {
+                                    ms1.m(v3_11, v4_3);
+                                    throw v0_24;
+                                }
+                            }
+                            v3_11.close();
+                            v13_0 = v2_3.delete();
+                        } catch (Exception) {
+                            v2_3.delete();
+                        }
+                    }
+                    StringBuilder v2_6;
+                    int v21_2 = v13_0;
+                    StringBuilder v0_25 = v7.getPath();
+                    StringBuilder v2_5 = new StringBuilder;
+                    if (v21_2 == 0) {
+                        v2_6 = v2_5("Cannot write to ");
+                    } else {
+                        v2_6 = v2_5("Can write to ");
+                    }
+                    StringBuilder v0_28;
+                    v2_6.append(v0_25);
+                    v10_1.add(new cx0("writable", "Workspace", v2_6.toString(), v21_2, 1));
+                    if (v1_10 == null) {
+                        v0_28 = "Ready";
+                    } else {
+                        v0_28 = "Another wipe is still running";
+                    }
+                    v10_1.add(new cx0("single", "No other wipe running", v0_28, (v1_10 ^ 1), 1));
+                    v10_1.add(new cx0("full-disk", "While it runs, the phone will be full", "Android will show a storage warning, other apps cannot save, and the system may clear other apps\' caches. The space returns the moment the wipe finishes or is cancelled.", 1, 0));
+                    if ((v6_2 != null) && ((ad1.t(v6_2, "f2fs")) || (ad1.t(v6_2, "btrfs")))) {
+                        StringBuilder v0_35 = new StringBuilder("Filesystem: ");
+                        v0_35.append(v6_2);
+                        v10_1.add(new cx0("cow", v0_35.toString(), "Copy-on-write filesystem. Free-space wiping works normally; single-file shredding on this volume needs a free-space pass afterwards.", 1, 0));
+                    }
+                    v3_15 = new dx0(v10_1, v5_5);
+                }
+                return v3_15;
+            default:
+                np.R(p24);
+                String v6_3 = ((mw0) v6_4);
+                vc1 v5_8 = ((ug1) v5_9);
+                u4.s(v0_40, 0, new fo(v6_3, v5_8, 0, 1), 1);
+                return u4.s(v0_40, 0, new fo(v6_3, v5_8, 0, 2), 1);
+        }
+    }

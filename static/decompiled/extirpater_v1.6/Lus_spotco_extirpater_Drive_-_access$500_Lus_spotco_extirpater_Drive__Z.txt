@@ -1,0 +1,6 @@
+// Lus/spotco/extirpater/Drive;->access$500(Lus/spotco/extirpater/Drive;)Z
+
+    static synthetic boolean access$500(us.spotco.extirpater.Drive p0)
+    {
+        return p0.substandard;
+    }

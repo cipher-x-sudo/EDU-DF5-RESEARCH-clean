@@ -1,0 +1,11 @@
+// Lcom/viruchith/shredder/MainActivity;->u(J)Ljava/lang/String;
+
+    public static String u(long p7)
+    {
+        if (p7 > 0) {
+            int v1_2 = ((int) (Math.log10(((double) p7)) / Math.log10(4652218415073722368)));
+            return String.format(java.util.Locale.getDefault(), "%.1f %s", java.util.Arrays.copyOf(new Object[] {Double.valueOf((((double) p7) / Math.pow(4652218415073722368, ((double) v1_2)))), new String[] {"B", "KB", "MB", "GB", "TB"})[v1_2]}), 2));
+        } else {
+            return "0 B";
+        }
+    }

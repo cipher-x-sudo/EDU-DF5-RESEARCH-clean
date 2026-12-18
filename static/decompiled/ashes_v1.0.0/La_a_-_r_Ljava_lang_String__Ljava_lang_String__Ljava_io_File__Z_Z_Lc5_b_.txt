@@ -1,0 +1,143 @@
+// La/a;->r(Ljava/lang/String; Ljava/lang/String; Ljava/io/File; Z Z)Lc5/b;
+
+    public static c5.b r(String p17, String p18, java.io.File p19, boolean p20, boolean p21)
+    {
+        p19.mkdirs();
+        String v0_12 = new android.os.StatFs(p19.getPath());
+        long v8 = v0_12.getTotalBytes();
+        long v10 = v0_12.getAvailableBytes();
+        String v0_1 = 0;
+        try {
+            String v4_8 = c4.z.O(new java.io.File("/proc/self/mounts"));
+            java.io.File v5_4 = new java.util.ArrayList();
+            boolean v6_2 = v4_8.size();
+            boolean v7_5 = 0;
+        } catch (Exception) {
+            String v16 = v0_1;
+            v5_4 = i5.u.d;
+            try {
+                String v0_16 = p19.getCanonicalPath();
+            } catch (Exception) {
+                v0_16 = p19.getAbsolutePath();
+            }
+            String v3_15 = new java.util.ArrayList();
+            String v4_9 = v5_4.iterator();
+            while (v4_9.hasNext()) {
+                boolean v6_1 = v4_9.next();
+                boolean v7_3 = ((c5.a) v6_1).b;
+                if (!v5.j.a(v0_16, v7_3)) {
+                    v5.j.b(v0_16);
+                    String v12_2 = new char[1];
+                    v12_2[v16] = 47;
+                    String v12_3 = d6.l.m0(v7_3, v12_2);
+                    boolean v13_2 = new StringBuilder();
+                    v13_2.append(v12_3);
+                    v13_2.append("/");
+                    if ((d6.l.i0(v0_16, v13_2.toString())) || (v7_3.equals("/"))) {
+                    }
+                }
+                v3_15.add(v6_1);
+            }
+            String v1_0;
+            String v0_17 = v3_15.iterator();
+            if (v0_17.hasNext()) {
+                v1_0 = v0_17.next();
+                if (v0_17.hasNext()) {
+                    String v3_20 = ((c5.a) v1_0).b.length();
+                    do {
+                        String v4_10 = v0_17.next();
+                        boolean v6_7 = ((c5.a) v4_10).b.length();
+                        if (v3_20 < v6_7) {
+                            v1_0 = v4_10;
+                            v3_20 = v6_7;
+                        }
+                    } while(v0_17.hasNext());
+                }
+            } else {
+                v1_0 = 0;
+            }
+            String v3_7;
+            java.io.File v5_2;
+            String v12_0;
+            boolean v7_0;
+            String v4_7;
+            boolean v6_0;
+            String v1_1 = ((c5.a) v1_0);
+            if (v1_1 != null) {
+                String v1_2 = v1_1.c;
+                if ((v5.j.a(v1_2, "fuse")) || (v5.j.a(v1_2, "sdcardfs"))) {
+                    try {
+                        String v0_6 = p19.getCanonicalPath();
+                    } catch (String v0_7) {
+                        v0_6 = a.a.p(v0_7);
+                    }
+                    String v3_0 = p19.getPath();
+                    if ((v0_6 instanceof h5.j)) {
+                        v0_6 = v3_0;
+                    }
+                    String v0_8 = ((String) v0_6);
+                    v5.j.b(v0_8);
+                    if ((d6.l.i0(v0_8, "/storage/emulated")) || (d6.l.i0(v0_8, "/mnt/user"))) {
+                        String v0_10 = v5_4.iterator();
+                        while (v0_10.hasNext()) {
+                            String v3_5 = v0_10.next();
+                            if (v5.j.a(((c5.a) v3_5).b, "/data")) {
+                            }
+                            String v3_6 = ((c5.a) v3_5);
+                            if (v3_6 != null) {
+                                String v0_11 = v3_6.c;
+                                String v3_9 = new StringBuilder();
+                                v3_9.append(v1_2);
+                                v3_9.append(" over ");
+                                v3_9.append(v0_11);
+                                v4_7 = p18;
+                                v5_2 = p19;
+                                v6_0 = p20;
+                                v7_0 = p21;
+                                v12_0 = v3_9.toString();
+                                v3_7 = p17;
+                                return new c5.b(v3_7, v4_7, v5_2, v6_0, v7_0, v8, v10, v12_0);
+                            }
+                        }
+                        v3_5 = 0;
+                    }
+                }
+                v3_7 = p17;
+                v4_7 = p18;
+                v5_2 = p19;
+                v6_0 = p20;
+                v7_0 = p21;
+                v12_0 = v1_2;
+            } else {
+                v3_7 = p17;
+                v4_7 = p18;
+                v5_2 = p19;
+                v6_0 = p20;
+                v7_0 = p21;
+                v12_0 = 0;
+            }
+            return new c5.b(v3_7, v4_7, v5_2, v6_0, v7_0, v8, v10, v12_0);
+        } catch (Exception) {
+        }
+        while (v7_5 < v6_2) {
+            boolean v13_8;
+            String v12_5 = v4_8.get(v7_5);
+            v7_5++;
+            String v12_6 = ((String) v12_5);
+            boolean v13_5 = new char[1];
+            v13_5[v0_1] = 32;
+            String v12_7 = d6.l.h0(v12_6, v13_5);
+            if (v12_7.size() >= 4) {
+                v16 = v0_1;
+                v13_8 = new c5.a(((String) v12_7.get(v0_1)), x5.a.W(((String) v12_7.get(1))), ((String) v12_7.get(2)), ((String) v12_7.get(3)));
+            } else {
+                v16 = v0_1;
+                v13_8 = 0;
+            }
+            if (v13_8) {
+                v5_4.add(v13_8);
+            }
+            v0_1 = v16;
+        }
+        v16 = v0_1;
+    }

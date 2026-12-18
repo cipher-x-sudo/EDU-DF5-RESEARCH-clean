@@ -1,0 +1,488 @@
+// Ln90;->z(Ljava/util/ArrayList; Ljava/util/ArrayList; I I)V
+
+    public final void z(java.util.ArrayList p26, java.util.ArrayList p27, int p28, int p29)
+    {
+        String v4_5 = this.c;
+        String v6_13 = ((mg) p26.get(p28)).o;
+        java.util.ArrayList v7_0 = this.K;
+        if (v7_0 != null) {
+            v7_0.clear();
+        } else {
+            this.K = new java.util.ArrayList();
+        }
+        this.K.addAll(v4_5.p());
+        java.util.ArrayList v7_8 = this.w;
+        boolean v9_5 = p28;
+        vx v10_5 = 0;
+        while(true) {
+            int v13_3 = 1;
+            if (v9_5 >= p29) {
+                break;
+            }
+            int v22_0;
+            a90 v23_0;
+            int v20_1;
+            int v14_21 = ((mg) p26.get(v9_5));
+            z80 v12_13 = this.K;
+            if (((Boolean) p27.get(v9_5)).booleanValue()) {
+                v20_1 = v6_13;
+                v23_0 = v9_5;
+                v22_0 = v10_5;
+                String v6_8 = 1;
+                int v5_5 = v14_21.a;
+                int v8_18 = (v5_5.size() - 1);
+                while (v8_18 >= 0) {
+                    boolean v9_19 = ((x90) v5_5.get(v8_18));
+                    vx v10_34 = v9_19.a;
+                    if (v10_34 == v6_8) {
+                        v12_13.remove(v9_19.b);
+                    } else {
+                        if (v10_34 != 3) {
+                            switch (v10_34) {
+                                case 6:
+                                    break;
+                                case 8:
+                                    v7_8 = 0;
+                                    break;
+                                case 9:
+                                    v7_8 = v9_19.b;
+                                    break;
+                                case 10:
+                                    v9_19.i = v9_19.h;
+                                    break;
+                                default:
+                            }
+                            v8_18--;
+                            v6_8 = 1;
+                        }
+                        v12_13.add(v9_19.b);
+                    }
+                }
+            } else {
+                int v15_10 = v14_21.a;
+                int v8_19 = 0;
+                while (v8_19 < v15_10.size()) {
+                    int v22_1;
+                    a90 v23_1;
+                    int v20_2;
+                    String v6_14;
+                    int v11_11 = ((x90) v15_10.get(v8_19));
+                    int v5_11 = v11_11.a;
+                    if (v5_11 == v13_3) {
+                        v20_2 = v6_13;
+                        v6_14 = v13_3;
+                        v23_1 = v9_5;
+                        v22_1 = v10_5;
+                        v12_13.add(v11_11.b);
+                    } else {
+                        if (v5_11 == 2) {
+                            v20_2 = v6_13;
+                            int v5_12 = v11_11.b;
+                            String v6_15 = v5_12.A;
+                            int v13_17 = (v12_13.size() - 1);
+                            int v21 = 0;
+                            while (v13_17 >= 0) {
+                                int v19;
+                                a90 v23_2 = v9_5;
+                                boolean v9_21 = ((a90) v12_13.get(v13_17));
+                                int v22_3 = v10_5;
+                                if (v9_21.A != v6_15) {
+                                    v19 = v6_15;
+                                } else {
+                                    if (v9_21 != v5_12) {
+                                        vx v10_37;
+                                        if (v9_21 != v7_8) {
+                                            v19 = v6_15;
+                                            v10_37 = 0;
+                                        } else {
+                                            v19 = v6_15;
+                                            v10_37 = 0;
+                                            v15_10.add(v8_19, new x90(9, v9_21, 0));
+                                            v8_19++;
+                                            v7_8 = 0;
+                                        }
+                                        int v24 = v7_8;
+                                        String v6_18 = new x90(3, v9_21, v10_37);
+                                        v6_18.d = v11_11.d;
+                                        v6_18.f = v11_11.f;
+                                        v6_18.e = v11_11.e;
+                                        v6_18.g = v11_11.g;
+                                        v15_10.add(v8_19, v6_18);
+                                        v12_13.remove(v9_21);
+                                        v8_19++;
+                                        v7_8 = v24;
+                                    } else {
+                                        v19 = v6_15;
+                                        v21 = 1;
+                                    }
+                                }
+                                v13_17--;
+                                v6_15 = v19;
+                                v10_5 = v22_3;
+                                v9_5 = v23_2;
+                            }
+                            v23_1 = v9_5;
+                            v22_1 = v10_5;
+                            v6_14 = 1;
+                            if (v21 == 0) {
+                                v11_11.a = 1;
+                                v11_11.c = 1;
+                                v12_13.add(v5_12);
+                            } else {
+                                v15_10.remove(v8_19);
+                                v8_19--;
+                            }
+                        } else {
+                            if ((v5_11 == 3) || (v5_11 == 6)) {
+                                v20_2 = v6_13;
+                                v12_13.remove(v11_11.b);
+                                int v5_15 = v11_11.b;
+                                if (v5_15 == v7_8) {
+                                    v15_10.add(v8_19, new x90(9, v5_15));
+                                    v8_19++;
+                                    v23_1 = v9_5;
+                                    v22_1 = v10_5;
+                                    v6_14 = 1;
+                                    v7_8 = 0;
+                                    v8_19 += v6_14;
+                                    v13_3 = v6_14;
+                                    v6_13 = v20_2;
+                                    v10_5 = v22_1;
+                                    v9_5 = v23_1;
+                                }
+                            } else {
+                                if (v5_11 == 7) {
+                                    v20_2 = v6_13;
+                                    v6_14 = 1;
+                                } else {
+                                    if (v5_11 == 8) {
+                                        v20_2 = v6_13;
+                                        v15_10.add(v8_19, new x90(9, v7_8, 0));
+                                        v11_11.c = 1;
+                                        v8_19++;
+                                        v7_8 = v11_11.b;
+                                    } else {
+                                        v20_2 = v6_13;
+                                    }
+                                }
+                            }
+                            v23_1 = v9_5;
+                            v22_1 = v10_5;
+                            v6_14 = 1;
+                        }
+                    }
+                }
+                v20_1 = v6_13;
+                v23_0 = v9_5;
+                v22_0 = v10_5;
+            }
+            if ((v22_0 != 0) || (v14_21.g)) {
+                v10_5 = 1;
+            } else {
+                v10_5 = 0;
+            }
+            v9_5 = (v23_0 + 1);
+            v6_13 = v20_1;
+        }
+        int v20_0 = v6_13;
+        this.K.clear();
+        if ((v20_0 == 0) && (this.s >= 1)) {
+            int v5_3 = p28;
+            while (v5_3 < p29) {
+                String v6_7 = ((mg) p26.get(v5_3)).a;
+                java.util.ArrayList v7_11 = v6_7.size();
+                int v8_16 = 0;
+                while (v8_16 < v7_11) {
+                    boolean v9_14 = v6_7.get(v8_16);
+                    v8_16++;
+                    boolean v9_16 = ((x90) v9_14).b;
+                    if ((v9_16) && (v9_16.v != null)) {
+                        v4_5.s(this.f(v9_16));
+                    }
+                }
+                v5_3++;
+            }
+        }
+        int v5_4 = p28;
+        while (v5_4 < p29) {
+            java.util.ArrayList v7_10 = ((mg) p26.get(v5_4));
+            if (!((Boolean) p27.get(v5_4)).booleanValue()) {
+                v7_10.c(1);
+                String v6_1 = v7_10.p;
+                int v8_14 = v7_10.a;
+                boolean v9_11 = v8_14.size();
+                int v13_4 = 0;
+                while (v13_4 < v9_11) {
+                    vx v10_8 = ((x90) v8_14.get(v13_4));
+                    int v11_0 = v10_8.b;
+                    if (v11_0 != 0) {
+                        if (v11_0.K != null) {
+                            v11_0.f().a = 0;
+                        }
+                        if ((v11_0.K != null) || (v7_10.f != 0)) {
+                            v11_0.f();
+                            v11_0.K.getClass();
+                        }
+                        v11_0.f();
+                        v11_0.K.getClass();
+                    }
+                    switch (v10_8.a) {
+                        case 1:
+                            v11_0.H(v10_8.d, v10_8.e, v10_8.f, v10_8.g);
+                            v6_1.X(v11_0, 0);
+                            v6_1.a(v11_0);
+                            break;
+                        case 2:
+                        default:
+                            java.util.ArrayList v1_5 = v10_8.a;
+                            dm1 v2_7 = new StringBuilder("Unknown cmd: ");
+                            v2_7.append(v1_5);
+                            throw new IllegalArgumentException(v2_7.toString());
+                            break;
+                        case 3:
+                            v11_0.H(v10_8.d, v10_8.e, v10_8.f, v10_8.g);
+                            v6_1.S(v11_0);
+                            break;
+                        case 4:
+                            v11_0.H(v10_8.d, v10_8.e, v10_8.f, v10_8.g);
+                            v6_1.G(v11_0);
+                            break;
+                        case 5:
+                            v11_0.H(v10_8.d, v10_8.e, v10_8.f, v10_8.g);
+                            v6_1.X(v11_0, 0);
+                            n90.b0(v11_0);
+                            break;
+                        case 6:
+                            v11_0.H(v10_8.d, v10_8.e, v10_8.f, v10_8.g);
+                            v6_1.g(v11_0);
+                            break;
+                        case 7:
+                            v11_0.H(v10_8.d, v10_8.e, v10_8.f, v10_8.g);
+                            v6_1.X(v11_0, 0);
+                            v6_1.c(v11_0);
+                            break;
+                        case 8:
+                            v6_1.Z(v11_0);
+                            break;
+                        case 9:
+                            v6_1.Z(0);
+                            break;
+                        case 10:
+                            v6_1.Y(v11_0, v10_8.i);
+                            break;
+                    }
+                    v13_4++;
+                }
+            } else {
+                v7_10.c(-1);
+                String v6_3 = v7_10.p;
+                int v8_15 = v7_10.a;
+                vx v10_17 = 1;
+                boolean v9_13 = (v8_15.size() - 1);
+                while (v9_13) {
+                    int v11_2 = ((x90) v8_15.get(v9_13));
+                    z80 v12_12 = v11_2.b;
+                    if (v12_12 != null) {
+                        if (v12_12.K != null) {
+                            v12_12.f().a = v10_17;
+                        }
+                        vx v10_18 = v7_10.f;
+                        int v13_7 = 8194;
+                        int v14_13 = 4097;
+                        if (v10_18 != 4097) {
+                            if (v10_18 != 8194) {
+                                v13_7 = 4100;
+                                v14_13 = 8197;
+                                if (v10_18 == 8197) {
+                                    if ((v12_12.K != null) || (v13_7 != 0)) {
+                                        v12_12.f();
+                                        v12_12.K.getClass();
+                                    }
+                                    v12_12.f();
+                                    v12_12.K.getClass();
+                                    switch (v11_2.a) {
+                                        case 1:
+                                            v12_12.H(v11_2.d, v11_2.e, v11_2.f, v11_2.g);
+                                            v10_17 = 1;
+                                            v6_3.X(v12_12, 1);
+                                            v6_3.S(v12_12);
+                                            break;
+                                        case 2:
+                                        default:
+                                            java.util.ArrayList v1_7 = v11_2.a;
+                                            dm1 v2_9 = new StringBuilder("Unknown cmd: ");
+                                            v2_9.append(v1_7);
+                                            throw new IllegalArgumentException(v2_9.toString());
+                                            break;
+                                        case 3:
+                                            v12_12.H(v11_2.d, v11_2.e, v11_2.f, v11_2.g);
+                                            v6_3.a(v12_12);
+                                            v10_17 = 1;
+                                            break;
+                                        case 4:
+                                            v12_12.H(v11_2.d, v11_2.e, v11_2.f, v11_2.g);
+                                            v6_3.getClass();
+                                            n90.b0(v12_12);
+                                            break;
+                                        case 5:
+                                            v12_12.H(v11_2.d, v11_2.e, v11_2.f, v11_2.g);
+                                            v6_3.X(v12_12, 1);
+                                            v6_3.G(v12_12);
+                                            break;
+                                        case 6:
+                                            v12_12.H(v11_2.d, v11_2.e, v11_2.f, v11_2.g);
+                                            v6_3.c(v12_12);
+                                            break;
+                                        case 7:
+                                            v12_12.H(v11_2.d, v11_2.e, v11_2.f, v11_2.g);
+                                            v6_3.X(v12_12, 1);
+                                            v6_3.g(v12_12);
+                                            break;
+                                        case 8:
+                                            v6_3.Z(0);
+                                            break;
+                                        case 9:
+                                            v6_3.Z(v12_12);
+                                            break;
+                                        case 10:
+                                            v6_3.Y(v12_12, v11_2.h);
+                                            break;
+                                    }
+                                    v9_13--;
+                                } else {
+                                    if (v10_18 == 4099) {
+                                        v13_7 = 4099;
+                                    } else {
+                                        if (v10_18 != 4100) {
+                                            v13_7 = 0;
+                                        }
+                                    }
+                                }
+                            }
+                            v13_7 = v14_13;
+                        }
+                    }
+                }
+            }
+            v5_4++;
+        }
+        String v4_8 = ((Boolean) p27.get((p29 - 1))).booleanValue();
+        int v5_0 = p28;
+        while (v5_0 < p29) {
+            java.util.ArrayList v7_6 = ((mg) p26.get(v5_0));
+            if (v4_8 == null) {
+                java.util.ArrayList v7_7 = v7_6.a;
+                int v8_7 = v7_7.size();
+                int v13_2 = 0;
+                while (v13_2 < v8_7) {
+                    boolean v9_1 = v7_7.get(v13_2);
+                    v13_2++;
+                    boolean v9_3 = ((x90) v9_1).b;
+                    if (v9_3) {
+                        this.f(v9_3).j();
+                    }
+                }
+            } else {
+                int v8_10 = (v7_6.a.size() - 1);
+                while (v8_10 >= 0) {
+                    boolean v9_9 = ((x90) v7_6.a.get(v8_10)).b;
+                    if (v9_9) {
+                        this.f(v9_9).j();
+                    }
+                    v8_10--;
+                }
+            }
+            v5_0++;
+        }
+        this.N(this.s, 1);
+        int v5_10 = new java.util.HashSet();
+        java.util.ArrayList v7_4 = p28;
+        while (v7_4 < p29) {
+            int v8_5 = ((mg) p26.get(v7_4)).a;
+            boolean v9_0 = v8_5.size();
+            int v13_1 = 0;
+            while (v13_1 < v9_0) {
+                vx v10_0 = v8_5.get(v13_1);
+                v13_1++;
+                vx v10_2 = ((x90) v10_0).b;
+                if (v10_2 != null) {
+                    vx v10_3 = v10_2.H;
+                    if (v10_3 != null) {
+                        v5_10.add(vx.c(v10_3, this));
+                    }
+                }
+            }
+            v7_4++;
+        }
+        boolean v0_16 = v5_10.iterator();
+        while (v0_16.hasNext()) {
+            int v5_26 = ((vx) v0_16.next());
+            v5_26.d = v4_8;
+            try {
+                v5_26.d();
+                int v8_20 = v5_26.b;
+                int v8_21 = v8_20.listIterator(v8_20.size());
+            } catch (boolean v0_19) {
+                throw v0_19;
+            }
+            if (v8_21.hasPrevious()) {
+                v8_21.previous();
+                throw 0;
+            } else {
+                if (v5_26.a.isAttachedToWindow()) {
+                    try {
+                        if (!v5_26.b.isEmpty()) {
+                            java.util.ArrayList v1_2 = new java.util.ArrayList(v5_26.c);
+                            v5_26.c.clear();
+                            boolean v0_3 = v1_2.size();
+                            int v13_0 = 0;
+                            while (v13_0 < v0_3) {
+                                dm1 v2_3 = v1_2.get(v13_0);
+                                v13_0++;
+                                dm1 v2_4 = ((dm1) v2_3);
+                                if (n90.H(2)) {
+                                    String v4_1 = new StringBuilder();
+                                    v4_1.append("SpecialEffectsController: Cancelling operation ");
+                                    v4_1.append(v2_4);
+                                    android.util.Log.v("FragmentManager", v4_1.toString());
+                                }
+                                v2_4.a();
+                                v5_26.c.add(v2_4);
+                            }
+                            v5_26.d();
+                            java.util.ArrayList v1_4 = new java.util.ArrayList(v5_26.b);
+                            v5_26.b.clear();
+                            v5_26.c.addAll(v1_4);
+                            if (n90.H(2)) {
+                                android.util.Log.v("FragmentManager", "SpecialEffectsController: Executing pending operations");
+                            }
+                            boolean v0_9 = v1_4.size();
+                            int v8_2 = 0;
+                            while (v8_2 < v0_9) {
+                                dm1 v2_1 = v1_4.get(v8_2);
+                                v8_2++;
+                                ((dm1) v2_1).getClass();
+                            }
+                            v5_26.a(v1_4, v5_26.d);
+                            throw 0;
+                        }
+                    } catch (boolean v0_11) {
+                        throw v0_11;
+                    }
+                } else {
+                    v5_26.b();
+                    v5_26.d = 0;
+                }
+            }
+        }
+        boolean v0_17 = p28;
+        while (v0_17 < p29) {
+            String v4_10 = ((mg) p26.get(v0_17));
+            if ((((Boolean) p27.get(v0_17)).booleanValue()) && (v4_10.r >= 0)) {
+                v4_10.r = -1;
+            }
+            v4_10.getClass();
+            v0_17++;
+        }
+        return;
+    }

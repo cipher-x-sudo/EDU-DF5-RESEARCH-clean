@@ -1,0 +1,21 @@
+// Lxl1;->onMenuItemClick(Landroid/view/MenuItem;)Z
+
+    public final boolean onMenuItemClick(android.view.MenuItem p4)
+    {
+        String v3_2 = ai1.n(this.a);
+        if (android.os.Build$VERSION.SDK_INT < 34) {
+            v3_2.send();
+            return 1;
+        } else {
+            try {
+                c90.s(v3_2, c90.d(android.app.ActivityOptions.makeBasic()).toBundle());
+            } catch (String v4_3) {
+                StringBuilder v0_1 = new StringBuilder("error sending pendingIntent: ");
+                v0_1.append(v3_2);
+                v0_1.append(" error: ");
+                v0_1.append(v4_3);
+                android.util.Log.e("TextClassification", v0_1.toString());
+            }
+            return 1;
+        }
+    }

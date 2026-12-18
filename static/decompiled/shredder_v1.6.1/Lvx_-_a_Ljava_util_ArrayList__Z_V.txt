@@ -1,0 +1,24 @@
+// Lvx;->a(Ljava/util/ArrayList; Z)V
+
+    public final void a(java.util.ArrayList p2, boolean p3)
+    {
+        dm1 v1_0 = p2.iterator();
+        if (v1_0.hasNext()) {
+            v1_0.next();
+            throw 0;
+        } else {
+            dm1 v1_2 = p2.listIterator(p2.size());
+            if (v1_2.hasPrevious()) {
+                v1_2.previous();
+                throw 0;
+            } else {
+                if (n90.H(2)) {
+                    android.util.Log.v("FragmentManager", "Executing operations from null to null");
+                }
+                this = new java.util.ArrayList;
+                new java.util.ArrayList(p2);
+                qo.c0(p2);
+                throw 0;
+            }
+        }
+    }

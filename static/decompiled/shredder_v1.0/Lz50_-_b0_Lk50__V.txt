@@ -1,0 +1,15 @@
+// Lz50;->b0(Lk50;)V
+
+    public static void b0(k50 p2)
+    {
+        if (z50.H(2)) {
+            int v0_7 = new StringBuilder("show: ");
+            v0_7.append(p2);
+            android.util.Log.v("FragmentManager", v0_7.toString());
+        }
+        if (p2.D) {
+            p2.D = 0;
+            p2.M = (p2.M ^ 1);
+        }
+        return;
+    }

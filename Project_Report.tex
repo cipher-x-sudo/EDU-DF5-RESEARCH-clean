@@ -1,0 +1,481 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{graphicx}
+\usepackage{geometry}
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage{colortbl}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage[most]{tcolorbox}
+\tcbuselibrary{skins,breakable}
+\usepackage{fancyhdr}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,fit,calc,backgrounds}
+\usepackage{float}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{caption}
+\usepackage[explicit]{titlesec}
+\usepackage{needspace}
+\usepackage{etoolbox}
+\AtBeginEnvironment{tabularx}{\small}
+\setlist{itemsep=1pt,topsep=3pt,parsep=0pt}
+
+\definecolor{au_blue}{RGB}{0, 75, 135}
+\definecolor{au_gold}{RGB}{198, 156, 64}
+\definecolor{dark_blue}{RGB}{0, 43, 91}
+\definecolor{dark_gray}{RGB}{80, 80, 80}
+\definecolor{light_blue_bg}{RGB}{234, 242, 248}
+\definecolor{light_gray_bg}{RGB}{245, 245, 245}
+\definecolor{light_gold_bg}{RGB}{250, 242, 220}
+\definecolor{cmd_purple}{RGB}{203, 166, 247}
+\definecolor{cmd_bg}{RGB}{30, 30, 46}
+\definecolor{cmd_red}{RGB}{243, 139, 168}
+\definecolor{cmd_green}{RGB}{166, 227, 161}
+\definecolor{cmd_blue}{RGB}{137, 180, 250}
+\definecolor{cmd_text}{RGB}{205, 214, 244}
+\definecolor{kf_bg}{RGB}{253, 242, 242}
+\definecolor{kf_frame}{RGB}{186, 24, 24}
+\definecolor{ok_green}{RGB}{30, 120, 60}
+\definecolor{ok_green_bg}{RGB}{229, 245, 233}
+
+\captionsetup{
+  font=small,
+  labelfont={bf,color=au_blue},
+  textfont=small,
+  margin=10pt,
+  justification=centering,
+  skip=8pt
+}
+
+\geometry{margin=2.5cm, top=3cm, bottom=2.5cm, headheight=2cm}
+\hypersetup{colorlinks=true, linkcolor=au_blue, urlcolor=au_blue, citecolor=au_blue}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.5pt}
+\renewcommand{\footrule}{\hbox to\headwidth{\color{au_blue}\leaders\hrule height \footrulewidth\hfill}}
+
+\fancyhead[C]{%
+\begin{tikzpicture}[remember picture,overlay]
+    \node[anchor=north west, fill=au_blue, minimum width=0.67\paperwidth, minimum height=1.2cm, inner sep=10pt] (lefthead) at (current page.north west) {};
+    \node[anchor=north west, text=white, align=left] at ([xshift=0.8cm,yshift=-0.2cm]lefthead.north west) {\textbf{AIR UNIVERSITY, ISLAMABAD}\\[-0.1cm]\textit{\small Department of Cyber Security}};
+    \node[anchor=north east, fill=au_gold, minimum width=0.33\paperwidth, minimum height=1.2cm, inner sep=10pt] (righthead) at (current page.north east) {};
+    \node[anchor=north east, text=au_blue, align=right] at ([xshift=-0.8cm,yshift=-0.2cm]righthead.north east) {\textbf{DIGITAL FORENSICS}\\[-0.1cm]{\small Course Project}};
+\end{tikzpicture}
+}
+\fancyfoot[L]{\footnotesize\color{gray} BS Cyber Security $\cdot$ Fall 2026}
+\fancyfoot[C]{\footnotesize\color{gray} Anti-Forensic Trace Detection Project Report}
+\fancyfoot[R]{\footnotesize\color{gray} Page \thepage}
+
+\titleformat{\section}[block]{\normalfont}{}{0pt}{%
+  \clearpage
+  \vspace{1em}\begin{tcolorbox}[enhanced, sharp corners, colframe=light_blue_bg, colback=light_blue_bg, before skip=0pt, after skip=6pt, width=\textwidth, boxrule=0pt, top=1.5mm, bottom=1.5mm, left=2mm, right=2mm]%
+    \Large\color{dark_blue}\textbf{\thesection\quad #1}%
+  \end{tcolorbox}%
+}[\setcounter{subsection}{0}]
+
+\titleformat{name=\section,numberless}[block]{\normalfont}{}{0pt}{%
+  \vspace{1em}\begin{tcolorbox}[enhanced, sharp corners, colframe=light_blue_bg, colback=light_blue_bg, before skip=0pt, after skip=6pt, width=\textwidth, boxrule=0pt, top=1.5mm, bottom=1.5mm, left=2mm, right=2mm]%
+    \Large\color{dark_blue}\textbf{#1}%
+  \end{tcolorbox}%
+}
+
+\titleformat{\subsection}[block]{\normalfont}{}{0pt}{%
+  \vspace{0.5em}\begin{tcolorbox}[enhanced, sharp corners, colframe=light_gray_bg, colback=light_gray_bg, before skip=0pt, after skip=3pt, width=\textwidth, boxrule=0pt, top=1mm, bottom=1mm, left=2mm, right=2mm]%
+    \large\color{dark_blue}\textbf{\thesubsection\quad #1}%
+  \end{tcolorbox}%
+}
+
+\titleformat{name=\subsection,numberless}[block]{\normalfont}{}{0pt}{%
+  \vspace{0.5em}\begin{tcolorbox}[enhanced, sharp corners, colframe=light_gray_bg, colback=light_gray_bg, before skip=0pt, after skip=3pt, width=\textwidth, boxrule=0pt, top=1mm, bottom=1mm, left=2mm, right=2mm]%
+    \large\color{dark_blue}\textbf{#1}%
+  \end{tcolorbox}%
+}
+
+\titlespacing*{\subsection}{0pt}{0.6em}{0.2em}
+\titlespacing*{\section}{0pt}{0pt}{0.5em}
+
+\newtcolorbox{commandbox}[1][]{
+  enhanced, breakable, colback=cmd_bg,
+  boxrule=0pt, leftrule=2.5pt, bottomrule=0pt, toprule=0pt, rightrule=0pt,
+  colframe=cmd_purple,
+  arc=2.5mm, auto outer arc, top=3mm, bottom=3mm, left=4mm, right=3mm,
+  coltext=cmd_text, #1
+}
+
+\newtcolorbox{vivabox}[1][]{
+  enhanced, breakable, colback=white, colframe=dark_blue,
+  colbacktitle=dark_blue, fonttitle=\bfseries\color{white},
+  boxrule=0.5pt, arc=2mm, auto outer arc, top=2mm, bottom=2mm, left=2mm, right=2mm, #1
+}
+
+\newtcolorbox{notebox}[1][]{
+  enhanced, breakable, colback=light_blue_bg, colframe=au_blue,
+  fonttitle=\bfseries\color{dark_blue}, title=Note,
+  attach boxed title to top left={yshift=-2mm, xshift=2mm},
+  boxed title style={colback=au_blue, colframe=au_blue, coltitle=white},
+  boxrule=1pt, #1
+}
+
+\newtcolorbox{resultbox}[1]{
+  enhanced, breakable, colback=light_blue_bg, colframe=au_blue,
+  fonttitle=\bfseries\color{white}, title={#1},
+  attach boxed title to top left={yshift=-2mm, xshift=2mm},
+  boxed title style={colback=au_blue, colframe=au_blue, sharp corners},
+  boxrule=1.5pt, left=3mm, right=3mm, top=3mm, bottom=3mm
+}
+
+\newtcolorbox{imagebox}[1][]{
+  enhanced, colback=white, colframe=au_blue, sharp corners,
+  drop fuzzy shadow=dark_gray!40, boxrule=1.5pt, center upper, #1
+}
+
+\newtcolorbox{taskrefbox}[1][]{
+  enhanced, breakable, colback=light_gray_bg, colframe=au_gold,
+  fonttitle=\bfseries\color{white}, title=Diagram Explanation,
+  attach boxed title to top left={yshift=-2mm, xshift=2mm},
+  boxed title style={colback=au_gold, colframe=au_gold, sharp corners},
+  boxrule=1.5pt, left=3mm, right=3mm, top=3mm, bottom=3mm, drop fuzzy shadow=dark_gray!30, #1
+}
+
+\newtcolorbox{keyfindingbox}[1][]{
+  enhanced, breakable, colback=kf_bg, colframe=kf_frame,
+  colbacktitle=kf_frame, fonttitle=\bfseries\color{white},
+  boxrule=0.5pt, arc=2mm, auto outer arc, top=2mm, bottom=2mm, left=2mm, right=2mm, #1
+}
+
+% ---------- TikZ styles used by the diagrams ----------
+\tikzset{
+  stage/.style={draw=au_blue, fill=light_blue_bg, rounded corners=3pt, align=center,
+                minimum height=1.25cm, text width=2.7cm, font=\footnotesize, inner sep=3pt},
+  novel/.style={stage, draw=au_gold, fill=light_gold_bg, line width=1pt},
+  io/.style={stage, draw=dark_gray, fill=light_gray_bg},
+  decision/.style={draw=au_blue, fill=light_blue_bg, diamond, aspect=2.3, align=center,
+                   font=\footnotesize, inner sep=1pt, text width=2.0cm},
+  flow/.style={-{Stealth[length=2.2mm]}, thick, color=dark_blue},
+  tag/.style={font=\scriptsize\itshape, color=dark_gray}
+}
+
+\newcommand{\diagramcaption}[3]{%
+  \caption{#1}\label{#2}
+  \begin{taskrefbox}\small #3\end{taskrefbox}}
+
+\input{results/tex/numbers.tex}
+\setlength{\emergencystretch}{3em}
+\begin{document}
+
+\begin{center}
+    \vspace*{0.5cm}
+    {\Huge\color{dark_blue}\textbf{AIR UNIVERSITY, ISLAMABAD}}\\[0.3cm]
+    {\Large\color{dark_gray}Department of Cyber Security}\\[0.1cm]
+    {\large\color{gray}\textit{Digital Forensics}}\\[0.4cm]
+    \textcolor{au_gold}{\rule{\textwidth}{1pt}}\\[0.2cm]
+    {\LARGE\color{dark_blue}\textbf{PROJECT REPORT}}\\[0.1cm]
+    \textcolor{au_gold}{\rule{\textwidth}{1pt}}\\[0.3cm]
+    {\normalsize\color{gray}Digital Forensics \quad$\cdot$\quad BS Cyber Security \quad$\cdot$\quad Fall 2026}\\[0.8cm]
+\end{center}
+
+\begin{tcolorbox}[enhanced, sharp corners, colback=dark_blue, colframe=dark_blue, width=\textwidth, boxrule=0pt, top=4mm, bottom=4mm, halign=center]
+    {\normalsize\color{au_gold}DIGITAL FORENSICS PROJECT}\\[0.2cm]
+    {\LARGE\color{white}\textbf{Detecting Anti-Forensic Traces in Android File-Wiping Apps Under Database Schema Drift}}\\[0.3cm]
+    {\large\color{white}\textbf{A schema-drift-aware framework for Android wiping-artifact extraction}}\\[0.3cm]
+    {\small\color{light_gray_bg}\textit{Practical implementation and extension of published research (Oh et al., 2026)}}
+\end{tcolorbox}
+\vspace{1cm}
+
+\begin{center}
+    \renewcommand{\arraystretch}{1.5}
+    \begin{tabularx}{\textwidth}{>{\columncolor{dark_blue}\color{white}\bfseries}l X}
+        \cellcolor{dark_blue}\color{white}\textbf{Topic} & Anti-forensic trace detection in Android file-wiping apps \\
+        \cellcolor{dark_blue}\color{white}\textbf{Domain} & Digital Forensics --- Mobile / Android Forensics \\
+        \cellcolor{dark_blue}\color{white}\textbf{Submitted By} & EMAN SAJID (242353) \newline MUHAMMAD HUZAIFA (241110) \\
+        \cellcolor{dark_blue}\color{white}\textbf{Instructor} & Ms. Maila \\
+        \cellcolor{dark_blue}\color{white}\textbf{Base Paper} & Oh et al., \textit{Journal of Forensic Sciences}, 71(1), 338--352, 2026 \\
+        \cellcolor{dark_blue}\color{white}\textbf{Supporting Paper} & Azahari, Oliveri and Balzarotti, \textit{Forensic Science International: Digital Investigation}, 56, 302059, 2026 \\
+        \cellcolor{dark_blue}\color{white}\textbf{Main Tools} & MuMu Player (Android 15 emulator), ADB (root), Python \texttt{dfx.py} (stdlib only), SQLite, androguard (static analysis) \\
+    \end{tabularx}
+\end{center}
+
+\newpage
+\tableofcontents
+
+% =====================================================================
+\section{Introduction and Objectives}
+
+\subsection*{Problem Statement}
+Android users can install file-wiping applications to overwrite sensitive files so that they cannot be recovered during an investigation. Using such tools is an \textbf{anti-forensic} technique. Earlier research shows that wiping tools still leave traces, such as evidence that the tool ran and artifacts of the wiped files~\cite{oh2026}.
+
+Traces are often read with SQL queries over SQLite databases, and an app update can rename, add or remove tables and columns. A query written for one version may then fail or silently miss data~\cite{azahari2026}. This project builds a framework that detects wiping traces and keeps working when the schema changes, and it measures which traces are really caused by the wiper.
+
+\subsection*{Research Gap}
+Oh et al.\ analysed the artifacts of six Android file-wiping apps~\cite{oh2026}. Azahari et al.\ studied schema drift across many versions of popular Android apps and showed that drift can invalidate forensic SQL queries~\cite{azahari2026}. Their drift study did not cover file-wiping apps, and no work we know of combines the two.
+
+\subsection*{Objectives}
+\begin{itemize}[leftmargin=*]
+    \item Measure which traces of wiped files remain on Android, and separate wiper-caused traces from traces that any deletion leaves (controls).
+    \item Measure whether file content is still on the raw partition after wiping.
+    \item Detect database and storage changes between an old and an updated app version.
+    \item Build a schema-aware query module and validate it on real schema drift.
+    \item Generate per-run forensic reports with a verifiable chain of custody.
+\end{itemize}
+
+\enlargethispage{3\baselineskip}
+\subsection*{Research Questions}
+\begin{enumerate}[leftmargin=*]
+    \item Do file-wiping applications leave forensic traces after wiping, beyond what a plain delete leaves?
+    \item Which artifacts give information about the deleted files, and is the content recoverable?
+    \item What storage and schema changes occur after an application update?
+    \item Does schema drift affect forensic extraction?
+    \item Does a schema-aware approach extract more artifacts than fixed queries, and how accurate is its drift detection?
+\end{enumerate}
+
+% =====================================================================
+\section{Base Research Papers}
+
+\subsection*{Primary Paper (Implemented)}
+\textbf{Oh, D. B., et al. (2026). Forensic analysis and evaluation of file-wiping applications in Android OS.} \textit{Journal of Forensic Sciences, 71}(1), 338--352. DOI: 10.1111/1556-4029.70174.
+
+The authors analysed six file-wiping apps from the Google Play Store with reverse engineering and forensic tools. They report that one app only deleted files instead of wiping them, that the apps did not follow published wiping standards, that tool execution and wiped-file artifacts can be found on the device, and they propose an evaluation framework for investigators. This project applies the same questions to three different, open-source apps; it does not re-test the six apps of the paper.
+
+\subsection*{Supporting Paper (Extension)}
+\textbf{Azahari, A. M., Oliveri, A., and Balzarotti, D. (2026). Resilience of forensic evidence acquisition under database schema drift.} \textit{Forensic Science International: Digital Investigation, 56}, 302059. DOI: 10.1016/j.fsidi.2026.302059.
+
+A longitudinal study of SQLite schema drift in Android apps (320 versions of 20 apps). Drift ranges from added columns to removed tables, and the authors show that SQL-based forensic queries can break or miss new artifacts. They call for drift-aware forensic tools.
+
+\begin{keyfindingbox}[title={Novel Contribution}]
+A \textbf{schema-drift-aware anti-forensic trace detection framework} (\texttt{dfx.py}) for Android file-wiping apps, evaluated with four \textbf{controls} (no wipe, plain \texttt{rm}, file-manager delete, benign app), \textbf{raw-partition content checks}, \textbf{repeated runs}, and a \textbf{validation of the drift detector on real SQLite drift} in open-source apps.
+\end{keyfindingbox}
+
+% =====================================================================
+\section{Framework}
+
+\begin{figure}[H]
+\centering
+\begin{imagebox}[width=0.98\textwidth]
+\begin{tikzpicture}[node distance=0.75cm and 0.9cm]
+  \node[io] (a) {1. Push test files\\SHA-256, ext4 block map};
+  \node[stage, right=of a] (b) {2. Install app\\(fresh / in-place update)};
+  \node[stage, right=of b] (c) {3. Wipe, plain delete\\or no action};
+  \node[stage, right=of c] (d) {4. Raw block re-read\\+ ADB acquisition};
+  \node[stage, below=of d] (e) {5. Traces: byte search,\\MediaStore, logcat, residue};
+  \node[novel, left=of e] (f) {6. Schema extractor};
+  \node[novel, left=of f] (g) {7. Schema diff\\old vs updated};
+  \node[novel, left=of g] (h) {8. Adaptive query engine};
+  \node[io, below=of h] (i) {9. Control vs wiper\\comparison};
+  \node[io, right=of i] (j) {10. Per-run report\\and tables};
+  \draw[flow] (a)--(b); \draw[flow] (b)--(c); \draw[flow] (c)--(d);
+  \draw[flow] (d)--(e); \draw[flow] (e)--(f); \draw[flow] (f)--(g); \draw[flow] (g)--(h);
+  \draw[flow] (h)--(i); \draw[flow] (i)--(j);
+  \node[tag, below=0.05cm of j] {CSV / JSON / Markdown};
+\end{tikzpicture}
+\end{imagebox}
+\diagramcaption{The framework as implemented in \texttt{dfx.py}.}{fig:framework}{Steps 1--5 measure traces and content for one run. Steps 6--8 (gold) are the schema-drift extension. Step 9 compares each wiper with the control runs, so a trace is only called wiper-specific if a plain delete does not also leave it.}
+\end{figure}
+
+\begin{center}
+    \renewcommand{\arraystretch}{1.2}
+    \begin{tabularx}{\textwidth}{|l|X|}
+        \hline
+        \rowcolor{light_blue_bg}\textbf{Command} & \textbf{Function} \\
+        \hline
+        \texttt{testfiles} & Creates 8 synthetic files (marker \texttt{DFMARK-run-id-} at the start of every 4\,KiB block) and, with \texttt{--real}, one real camera JPEG and one real PDF (one marker each). Pushes them, verifies SHA-256 on the device, and records each file's inode and ext4 extents read from the raw partition. \\
+        \hline
+        \texttt{rawscan} & Re-reads the recorded blocks from \texttt{/dev/block/sdc3} (after \texttt{sync} and \texttt{drop\_caches}) and counts markers; \texttt{--full} streams the whole filesystem through \texttt{strings | grep}. \\
+        \hline
+        \texttt{acquire} & On-device tar of the app's data, selected \texttt{/sdcard} paths and the MediaStore databases; tar hash on device = hash on PC, files extracted and hashed; logcat, \texttt{dumpsys package/usagestats}. \\
+        \hline
+        \texttt{traces}, \texttt{sources} & Wipe outcome per file, residue files, raw byte search (UTF-8/UTF-16LE) of names and markers, live MediaStore rows, and a per-source summary. \\
+        \hline
+        \texttt{schema}, \texttt{diff}, \texttt{query} & Schema snapshot, rename-aware diff (name similarity, column overlap, type affinity, threshold 0.6), fixed vs.\ adaptive queries. \\
+        \hline
+    \end{tabularx}
+\end{center}
+
+% =====================================================================
+\section{Methodology and Lab Setup}
+
+\subsection*{Lab}
+MuMu Player (x86\_64) presenting as a Samsung SM-A5560, Android 15 (API 35), security patch 2025-05-05, user build, root via \texttt{adb root}. The userdata partition is ext4 on \texttt{/dev/block/sdc3} (128\,GiB). \texttt{ro.crypto.state} is \texttt{\CryptoState}: the partition is not encrypted, so raw reads see plaintext. This is an emulator property; a real Android 15 phone uses file-based encryption (see Limitations).
+
+\begin{notebox}
+\textbf{Shared-folder finding.} On this MuMu instance \texttt{/sdcard/Download}, \texttt{Pictures}, \texttt{Movies}, \texttt{Music} and \texttt{DCIM/Camera} are not on the Android partition: they are a share of a Windows folder on the host (filesystem device 0:33, while \texttt{/data} is device 2083). The six \emph{pilot} runs used \texttt{/sdcard/Download}, so their overwrite and delete happened on the host disk. All R2 runs use \texttt{/sdcard/Documents/DF\_Test}, which is on ext4; \texttt{dfx.py testfiles} now refuses a folder that is not on \texttt{/data}.
+\end{notebox}
+
+\subsection*{Experiment design (revision R2)}
+\begin{itemize}[leftmargin=*]
+  \item \textbf{Test set per run:} 10 files --- 8 synthetic (2 each of jpg, pdf, doc, txt; 32--256\,KiB; random bodies with per-block markers) and 2 real files (a camera JPEG with EXIF and a real PDF, one marker appended after the end of the file).
+  \item \textbf{Control A (no wipe):} files pushed, 30\,s wait, nothing else. \textbf{Control B (plain delete):} files deleted with \texttt{rm} through the \texttt{/sdcard} (FUSE) path. \textbf{Control C (file-manager delete, R3):} the files are deleted in Fossify File Manager (select all, Delete), which deletes them and asks MediaStore to rescan the paths --- the delete a user would make. \textbf{Control D (benign app, R3):} no delete; an unrelated app (Fossify Clock) runs for about 10\,s after the push. Controls are run for every app with the same version installed as in control A and not used. C and D were added in R3, after all R2 runs, on the restored device state (see Contamination register).
+  \item \textbf{Wiper runs:} the app's own UI on the whole test folder, default method (Ashes: 1-Pass). Ashes 1.1.0 and Extirpater 1.8 are run both as an \textbf{in-place upgrade} from the old version and as a \textbf{fresh install}. Shredder 1.6.1 is signed with a different key (Table~\ref{tab:prov}), so it \textbf{cannot be an update of 1.0}; it is always a fresh install, and it refuses to start without a device screen lock (a temporary test PIN was set for these runs and removed afterwards).
+  \item \textbf{Repetitions:} n=3 per condition; tables report min--max; all per-run values are in \texttt{results/\allowbreak r2\_runs.csv}.
+  \item \textbf{Content check:} each file's original blocks are re-read before and after the action; one run per condition also scans the whole filesystem (\NFullScanGiB\,GiB, about \NFullScanSeconds\,s per scan). A positive control (whole-filesystem scan before any action) found every marker.
+\end{itemize}
+
+\subsection*{Terminology: schema drift vs.\ storage-layout drift}
+\textbf{Schema drift} is a change inside an SQLite database between versions: tables or columns added, removed or renamed, or a declared type changed --- the column- and table-level changes studied by Azahari et al.~\cite{azahari2026}. \textbf{Storage-layout drift} is a change in where or whether an app stores data at all: a database or preference file appearing, disappearing or being left behind (orphaned) after an update, or a signing-key change that forces a reinstall. Azahari et al.\ study changes inside databases; storage-layout drift is our label for the larger-grained changes we observed, and it should not be read as one of their categories.
+
+\input{results/tex/custody.tex}
+
+\subsection*{Contamination register}
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.2}
+\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{4.2cm}|X|}
+\hline
+\rowcolor{light_blue_bg}\textbf{Source} & \textbf{Effect and handling} \\ \hline
+Examiner push of test files & MediaProvider logs a line per file at push time, so logcat contains every name in every condition, including control A. Logcat is therefore never counted as a wiper artifact. \\ \hline
+Examiner \texttt{rm} & Control B and the Extirpater runs delete with \texttt{rm}; traces of that delete belong to the examiner, not to the app. \\ \hline
+Earlier experiments on the same device & The pilot runs, the scenario and all R2 runs ran on one emulator. Names and markers are unique per run, so cross-run hits are impossible by construction; leftover files of earlier runs are listed separately (\texttt{leftover\_other\_runs.csv}) and the test folder is emptied before each run (logged). \\ \hline
+Device clock & The device clock is the real date (16--17 Dec 2026). The scenario story is set in Nov--Dec 2026, so scenario timestamps were planted with past dates while system logs carry the real date. \\ \hline
+Emulator shared folder & See the note above: pilot runs and the scenario files in Download/Camera/Screenshots were on the host disk. \\ \hline
+Restore of the emulator & A disk-filling attempt for Extirpater made the emulator hang; the team restored its MuMu backup. The Extirpater R2 runs therefore ran on the restored (pre-scenario-wipe) state, not on the state of the Shredder and Ashes runs. Controls C and D (R3, 18 Dec) also ran on this restored state, for all three apps, so their device state differs from the Shredder and Ashes R2 runs. \\ \hline
+File-manager app (control C) & Fossify File Manager was already installed on the scenario device and was given all-files access (\texttt{appops MANAGE\_EXTERNAL\_STORAGE}) by the examiner. Its own traces (usagestats, logcat) belong to the control. \\ \hline
+Extirpater run \texttt{ext18up\_r1} & The runner's stop failed at 61\,s (an empty UI read ended its loop); the app kept writing for about 25 minutes, through the post scan, until the examiner force-stopped it. The acquire step then tried to copy its 81\,GB of fill files and was stopped. The run is kept and flagged (Table~\ref{tab:extruns}); from then on large app caches are listed but not copied (\texttt{app\_cache\_contents\_excluded} in \texttt{device.json}). \\ \hline
+Stale block cache & One control-B run (\texttt{ctlB\_shredder\_r1}) read raw blocks through a stale cache; its raw numbers are excluded (marked \texttt{INVALID\_RAWSCAN.txt}), its trace results are kept. \\ \hline
+\end{tabularx}
+\end{center}
+
+% =====================================================================
+\section{Schema Drift and Adaptive Queries}
+
+\subsection*{How Schema Drift Breaks a Fixed Query}
+A fixed forensic query names exact tables and columns. If an update renames or removes one of them, the query fails or returns nothing. Figure~\ref{fig:drift} is an \emph{illustrative, synthetic} example written by the authors; it is also the basis of the synthetic self-test.
+
+\begin{figure}[H]
+\centering
+\begin{imagebox}[width=0.98\textwidth]
+\begin{tikzpicture}[node distance=1.2cm]
+  \node[io, text width=4.6cm, align=left] (old) {\textbf{Old version (v1)}\\[2pt]
+     table \texttt{wipe\_log}\\
+     \hspace{3mm}\texttt{id} INTEGER\\
+     \hspace{3mm}\texttt{path} TEXT\\
+     \hspace{3mm}\texttt{time} INTEGER\\
+     \hspace{3mm}\texttt{size} INTEGER};
+  \node[io, text width=4.9cm, align=left, right=2.6cm of old] (new) {\textbf{Updated version (v2)}\\[2pt]
+     table \texttt{wipe\_history}\\
+     \hspace{3mm}\texttt{id} INTEGER\\
+     \hspace{3mm}\texttt{file\_path} TEXT\\
+     \hspace{3mm}\texttt{timestamp} INTEGER\\
+     \hspace{3mm}\texttt{size\_bytes} INTEGER\\
+     \hspace{3mm}\texttt{algorithm} TEXT};
+  \draw[flow] (old) -- node[above, tag] {update} (new);
+  \node[draw=kf_frame, fill=kf_bg, rounded corners=3pt, text width=7.3cm, align=left, font=\footnotesize, below left=0.7cm and -3.2cm of old.south] (diff)
+     {\textbf{Schema diff output}\\
+      \textcolor{kf_frame}{renamed}: table \texttt{wipe\_log} $\rightarrow$ \texttt{wipe\_history}\\
+      \textcolor{kf_frame}{renamed}: \texttt{path} $\rightarrow$ \texttt{file\_path}, \texttt{time} $\rightarrow$ \texttt{timestamp}\\
+      \textcolor{kf_frame}{renamed}: \texttt{size} $\rightarrow$ \texttt{size\_bytes}\\
+      \textcolor{ok_green}{added}: column \texttt{algorithm}};
+  \node[draw=ok_green, fill=ok_green_bg, rounded corners=3pt, text width=5.6cm, align=left, font=\footnotesize, right=0.4cm of diff] (q)
+     {\textbf{Fixed query (breaks)}\\ \texttt{SELECT path, time FROM wipe\_log}\\[3pt]
+      \textbf{Adaptive query}\\ \texttt{SELECT file\_path, timestamp, algorithm FROM wipe\_history}};
+  \draw[flow] (diff) -- (q);
+  \draw[flow, dashed] (old.south) -- ++(0,-0.35) -| ([xshift=-1cm]diff.north);
+  \draw[flow, dashed] (new.south) -- ++(0,-0.35) -| ([xshift=1cm]diff.north);
+\end{tikzpicture}
+\end{imagebox}
+\diagramcaption{Illustrative (synthetic) schema drift and the resulting query change.}{fig:drift}{The diff module lists what changed; the fixed query refers to names that no longer exist, and the adaptive query is rewritten from the diff. Names are examples written by the authors.}
+\end{figure}
+
+\subsection*{Adaptive Query Logic}
+For each stored query, the engine looks up the queried table in the diff. A renamed table or column is mapped to its new name, a removed column is dropped and noted, added columns are appended, and a query whose table was removed is flagged \emph{unmappable} instead of returning an empty result. If the database file itself moved, the engine searches the other databases for the table.
+
+% =====================================================================
+\section{Results}
+
+\subsection{Applications and provenance}
+Shredder and Ashes come from the developers' GitHub releases, Extirpater from F-Droid. Table~\ref{tab:prov} is generated from the static analysis (androguard; \texttt{static/static\_analysis.json}).
+\input{results/tex/provenance.tex}
+
+\textbf{Static analysis (code, not run).} Shredder 1.0 has one fixed 3-pass overwrite (random, 0xAA/0x55, random) with a sync per pass, then rename, truncate and delete. Shredder 1.6.1 adds selectable methods labelled Fast 1-pass, Standard 3-pass (default), DoD 5220.22-M 7-pass, Schneier 7-pass and Gutmann 35-pass, and deletes only if the preference \texttt{delete\_after\_shred} is set. Ashes opens each file through the system picker (SAF), overwrites with an fsync per pass, truncates, renames twice and deletes; 1.0.0 also contains WorkManager (and its Room database), 1.1.0 removes it. Extirpater has no permissions; it first creates up to 20{,}000 empty files (``file table'' fill) and then fills free space with 20\,MB files of \texttt{java.util.Random} data in its own cache directory, single pass, without fsync; its code is identical in 1.6 and 1.8 apart from the About text. Both Shredder 1.0 and 1.6.1 also contain a ``nuclear'' path that ends in \texttt{DevicePolicyManager.wipeData(0)} (factory reset); it was not used.
+
+\textbf{Standards.} The apps name standards in their UI (Shredder 1.6.1: DoD 5220.22-M, Schneier, Gutmann; Ashes: NIST SP 800-88 Clear, DoD 5220.22-M, HMG IS5, BSI VSITR, RCMP TSSIT OPS-II, Schneier, Gutmann). Oh et al.\ report that the apps they studied did not follow published standards~\cite{oh2026}. We only ran each app's default method, did not decode Ashes' pass patterns, and did not verify any pass sequence on disk, so \textbf{no compliance claim is made} for any app.
+
+\subsection{Pilot runs (shared folder, n=1)}
+\input{results/tex/pilot.tex}
+The pilot differs from R2 for Shredder 1.0: on the host share its MediaStore rows stayed live, while on ext4 they were removed (Table~\ref{tab:f1_shredder}). Pilot content-level results are not used for any conclusion.
+
+\subsection{Controls: which traces are wiper-specific (F1)}
+\input{results/tex/f1_shredder.tex}
+\input{results/tex/f1_ashes.tex}
+\input{results/tex/f1_extirpater.tex}
+
+\begin{keyfindingbox}[title={Key Findings (from Tables \ref*{tab:f1_shredder}, \ref*{tab:f1_ashes}, \ref*{tab:f1_extirpater} and \ref*{tab:f2})}]
+\begin{itemize}[leftmargin=*]
+  \item \textbf{MediaStore is OS-level evidence that a file existed, not a wiper artifact.} Every condition, including all four controls, has a MediaStore record (live or deleted) for the test files.
+  \item \textbf{Deleted MediaStore records are not wiper-specific either (changed in R3).} R2 counted the change from live to deleted rows as a wiper trace, because a plain \texttt{rm} left the rows live. Control C shows that an ordinary delete in a file-manager app produces the same deleted records (4--10 of 10 files, live rows 0). The deleted state shows that the files were deleted through a MediaStore-aware path, not that they were wiped.
+  \item \textbf{Logcat is examiner-caused:} the push writes a MediaProvider line for every file in every condition.
+  \item \textbf{Wiper-specific traces} (present in a wiper run and absent in every run of controls A--D): usagestats events of the wiper package after the push (this shows that the app was \emph{used}, not what it did); empty residue files with random names for Ashes 1.0.0; files overwritten in place but kept for Shredder 1.6.1; and, for Extirpater, an app-directory inode of 1.1--1.2\,MB.
+  \item \textbf{Content:} after a plain or file-manager delete every marker was still in the freed blocks; after Shredder (1.0 and 1.6.1) and Ashes no marker remained in the original blocks or anywhere on the filesystem in the scanned runs (Table~\ref{tab:f2}).
+  \item \textbf{Extirpater (time-boxed, separate class):} almost all deleted content survived a partial free-space wipe.
+\end{itemize}
+\end{keyfindingbox}
+
+\subsection{Content recovery on the raw partition (F2)}
+\input{results/tex/f2_content.tex}
+The partition is not encrypted on this emulator (\texttt{ro.crypto.state=\CryptoState}), so the scan is possible here; on a phone with file-based encryption the same freed blocks would hold ciphertext. The positive control proves that the method finds markers when they are present; it does not prove that no copy exists outside the userdata partition.
+
+\subsection{Storage-layout drift and the orphaned database (F3)}
+\input{results/tex/storage_drift.tex}
+Running Ashes 1.1.0 both ways separates the two causes: after an in-place upgrade from 1.0.0 the WorkManager database \texttt{androidx.work.workdb} is still present (orphaned), after a fresh install of 1.1.0 no database exists. The orphan is a property of the \emph{upgrade path}, not of version 1.1.0. Shredder 1.6.1 is not an update of 1.0 at all (different signing key). Neither Shredder version wrote a database or preference file in our runs.
+
+\subsection{Extirpater: a free-space eraser}
+\label{sec:extirpater}
+Extirpater does not wipe chosen files; it fills free space so that already-deleted data is overwritten. It is therefore reported separately and is not counted among the file wipers. In every Extirpater run the test files were first deleted with \texttt{rm} (examiner action), then Extirpater was started. A complete run was not done: it would write the guest's whole free space (about 120\,GB), and an earlier attempt to fill the guest almost completely, with a large placeholder file, made the emulator hang (Contamination register). The R2 Extirpater runs are therefore \textbf{time-boxed}: stopped after 600\,s or when guest free space fell below 30\,GB, whichever came first (the first run used an earlier rule). Table~\ref{tab:extruns} lists each run.
+\input{results/tex/extirpater_runs.tex}
+In the runs that stopped as planned, Extirpater wrote about 29--35\,GB in about 640\,s, a quarter of the free space, and deleted its fill files after the stop. In 7 of 9 runs every marker was still in the test files' original blocks afterwards; in the other 2 runs two of the 64 blocks of one file were overwritten. A partial free-space wipe therefore destroyed almost none of the deleted content, which is expected: ext4 does not reuse the freed blocks first. The traces specific to Extirpater (Table~\ref{tab:f1_extirpater}) are its usagestats events and its app directory, whose inode grew to 1.1--1.2\,MB because the app first creates up to 20{,}000 empty files. MediaStore rows stayed live, as after a plain delete. These results describe a partial run and must not be read as Extirpater's full effect.
+
+\subsection{Extractor validation (F5)}
+\textbf{Freeze and baseline.} \texttt{dfx.py} was committed and tagged \texttt{dfx-r2-freeze} before the evaluation ran; the fixed queries and the ground-truth change lists were written from each app's migration code and schema JSONs by a \textbf{separate AI agent} (a Claude Code sub-agent), not by the team, without access to \texttt{dfx.py}'s output. They were then checked by script (\texttt{work/spotcheck\_truth.py}): all \NSpotSchema{} of \NSpotLabels{} labels are consistent with the Room schema JSONs, and the cited source lines exist and match for \NSpotEvidence{} of \NSpotLabels{} (for \NSpotAuto{} the cited line is only an \texttt{AutoMigration} declaration). The cited lines of 15 labels were also read by eye --- by the main AI session that runs this project, not by a team member (\texttt{validation/room/README.md}).
+
+\textbf{Real drift.} Three open-source, non-wiping apps with exported Room schemas: NewPipe (schema versions 6--9), Tusky (24--27 and 48--51) and Home Assistant Companion (36--41) --- \NPairs{} consecutive version pairs with \NDiffTruth{} labelled changes. Databases were built from the real schemas; rows are synthetic (one per table).
+\input{results/tex/f5_threshold.tex}
+The threshold has no effect between 0.4 and 0.8 on this data (also none from 0.1 to 0.4): every real rename was a case or naming-style rename with similarity close to 1, so the sweep shows \emph{no} false-positive effect here; it does not show robustness on harder renames. All misses come from one change in Home Assistant 40$\rightarrow$41, where \texttt{icon\_id INTEGER} became \texttt{icon\_name TEXT}: the type-affinity gate blocks the rename, so it is reported as one column removed and one added (2 false positives and 2 false negatives per table, two tables).
+\input{results/tex/f5_levels.tex}
+\input{results/tex/selftest.tex}
+\textbf{Real wiper apps.} None of the three wipers has column- or table-level drift between its versions (Table~\ref{tab:storage}); their drift is storage-layout drift, which the diff reports as databases added or removed.
+
+\subsection{Realistic case scenario}
+A fictional suspect's phone was filled with a year of planted data (contacts, SMS, calls, photos, documents, apps; \texttt{scenario/ground\_truth.json}) and six sensitive files were wiped with Ashes 1.1.0. The names of all six were recovered from MediaStore, logcat (wipe time) and, with \texttt{acquire --full}, the gallery app's database (\texttt{scenario/WIPE\_FINDINGS.md}). Those files were in host-shared folders (Camera, Screenshots, Download), so the scenario says nothing about content recovery.
+
+\begin{resultbox}{Results (supported by the tables above)}
+On ext4, Shredder (1.0, 1.6.1) and Ashes (1.0.0, 1.1.0) left no marker of the original content in the scanned runs, while a plain or file-manager delete left all of it; a time-boxed Extirpater run (about a quarter of the free space) left almost all of it. The file names stayed recoverable in every condition, but from OS-level sources (MediaStore, examiner-caused logcat) that the controls also produce; deleted MediaStore records also appear after a normal file-manager delete, so they are not wiper traces. Traces found only in wiper runs are the wiper's usagestats events, Ashes 1.0.0's residue files, Shredder 1.6.1's in-place files and Extirpater's inflated app-directory inode. Between versions the apps changed their storage layout, not their schemas; the Ashes orphan database comes from the upgrade path. On real Room drift the diff reached precision \NDiffPrecision{} and recall \NDiffRecall{} (\NDiffTP{} of \NDiffTruth{} labelled changes), and adaptive queries used the correct mapping in \NAdaptiveCorrect{} of \NQueries{} queries, recovering more fields than fixed queries at L1 and L2. The synthetic self-test is shown only as an illustration.
+\end{resultbox}
+
+% =====================================================================
+\section{Data Handling}
+\begin{itemize}[leftmargin=*]
+  \item All people, messages and files in the scenario are \textbf{fictional} and listed in\\ \texttt{scenario/ground\_truth.json}. Test files are generated or come from public sources (Lorem Picsum images, Wikipedia PDFs).
+  \item The social and Google apps on the emulator are signed in with \textbf{spare personal accounts of a team member}, not with accounts created for this project. Their contents are not part of the ground truth.
+  \item Raw acquisitions (\texttt{cases/*/acquisition}, all \texttt{*.tar}) and file listings of the scenario device may contain private data and session tokens of those accounts. They are \textbf{never published or committed}; the repository holds only code, fictional scenario data, and analysis CSV/JSON. An earlier push that contained acquisitions of pre-login runs was removed from the history; the old commit may remain retrievable from GitHub by its hash until GitHub purges it.
+  \item All wiping was done on the team's own emulator, on files the team created.
+\end{itemize}
+
+% =====================================================================
+\section{Limitations}
+\begin{itemize}[leftmargin=*]
+  \item \textbf{One emulator, one Android version.} A second AVD (Android SDK \texttt{google\_apis} image) was not set up; results may differ on real devices and other versions.
+  \item \textbf{No encryption.} The emulator's userdata is not encrypted, so the raw scan is easier than on a real phone with file-based encryption.
+  \item \textbf{n=3} per condition: enough to see whether an effect repeats, not for statistics. One control-B run's raw data is excluded (stale cache).
+  \item \textbf{Default methods only}; no pass pattern was verified on disk, so no standards compliance is claimed.
+  \item \textbf{Extirpater was time-boxed} (about a quarter of the free space written), ran on a restored device state, and one run (\texttt{ext18up\_r1}) deviated from the protocol (Section~\ref{sec:extirpater}). Whole-filesystem scans were done in one run per condition only.
+  \item \textbf{Ground truth written by an AI agent:} the F5 change lists and fixed queries were written by a separate AI agent and checked by script and by another AI session; no team member has yet re-checked them by hand.
+  \item \textbf{Drift validation} covers 3 apps and 14 pairs; the real renames were all easy (style/case), and no L3 (database file removed) case occurred in the validation data.
+  \item \textbf{Pilot runs and the scenario} used host-shared folders; their content-level results are not used.
+  \item Thumbnails: no thumbnail files were created in any R2 run (the runner counted new files in \texttt{.thumbnails} folders after each action), so thumbnail caches were not a trace source here.
+\end{itemize}
+
+% =====================================================================
+\section{Conclusion}
+The framework detects wiping traces, checks content on the raw partition, separates wiper-specific traces from those of a plain delete, and adapts queries to schema changes. With controls in place the picture is more modest than in our first draft: the most reliable source of deleted file names, MediaStore, is evidence of the files' existence that every deletion leaves, and so is the deleted state of its records, which a normal file-manager delete also produces; the wiper itself shows up only through its execution traces and its residue, in-place files or inflated directory. Shredder and Ashes destroyed the content in every scanned run on this unencrypted emulator; a time-boxed free-space wipe with Extirpater did not. Real updates of these apps changed storage layout rather than schemas, and on real Room drift of other apps the drift detector was accurate on all labelled changes except one renamed column whose type also changed.
+
+\begin{thebibliography}{9}
+\bibitem{oh2026} D. B. Oh, S. Lim, S. Lee, Y. Jo, G. Choi, B. Kim, and H. K. Kim, ``Forensic analysis and evaluation of file-wiping applications in Android OS,'' \textit{Journal of Forensic Sciences}, vol. 71, no. 1, pp. 338--352, 2026. DOI: \href{https://doi.org/10.1111/1556-4029.70174}{10.1111/1556-4029.70174}.
+\bibitem{azahari2026} A. M. Azahari, A. Oliveri, and D. Balzarotti, ``Resilience of forensic evidence acquisition under database schema drift,'' \textit{Forensic Science International: Digital Investigation}, vol. 56, art. 302059, 2026 (DFRWS EU 2026). DOI: \href{https://doi.org/10.1016/j.fsidi.2026.302059}{10.1016/j.fsidi.2026.302059}.
+\end{thebibliography}
+
+\end{document}

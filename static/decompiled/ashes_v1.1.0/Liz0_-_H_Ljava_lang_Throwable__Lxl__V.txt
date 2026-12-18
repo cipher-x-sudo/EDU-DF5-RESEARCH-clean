@@ -1,0 +1,59 @@
+// Liz0;->H(Ljava/lang/Throwable; Lxl;)V
+
+    public final void H(Throwable p5, xl p6)
+    {
+        if ((!((Boolean) iz0.z.get()).booleanValue()) || ((p5 instanceof yk))) {
+            try {
+                android.util.Log.e("ComposeInternal", "Error was captured in composition.", p5);
+                az0 v0_4 = ((az0) this.s.getValue());
+            } catch (String v4_2) {
+                throw v4_2;
+            }
+            if (v0_4 != null) {
+                throw v0_4.a;
+            } else {
+                String v4_3 = this.s;
+                az0 v0_7 = new az0(p5);
+                v4_3.getClass();
+                v4_3.j(0, v0_7);
+                throw p5;
+            }
+        } else {
+            try {
+                android.util.Log.e("ComposeInternal", "Error was captured in composition while live edit was enabled.", p5);
+                this.j.clear();
+                this.i.g();
+                this.h = new tl0();
+                this.k.clear();
+                this.l.a();
+                this.n.a();
+                mc1 v2_9 = this.s;
+                az0 v3_2 = new az0(p5);
+                v2_9.getClass();
+                v2_9.j(0, v3_2);
+            } catch (String v4_6) {
+                throw v4_6;
+            }
+            if (p6 != 0) {
+                while (p6 != 0) {
+                    xl v5_2;
+                    this.J(p6);
+                    xl v5_1 = p6.e;
+                    if (v5_1 == null) {
+                        v5_2 = 0;
+                    } else {
+                        v5_2 = v5_1.g();
+                    }
+                    if (!(v5_2 instanceof xl)) {
+                        p6 = 0;
+                    } else {
+                        p6 = ((xl) v5_2);
+                    }
+                }
+            }
+            if (this.w() != null) {
+                pl.a("expected to go to inactive state due to composition error");
+            }
+            return;
+        }
+    }

@@ -1,0 +1,9 @@
+// Lcom/norypt/ashes/ui/MainActivity;-><init>()V
+
+    public MainActivity()
+    {
+        this.y = new xb0(wz0.a(fb), new qh0(this, 0), new ck(this, 5), new qh0(this, 1));
+        this.z = this.h(new kb(17), new d2(0));
+        this.A = this.h(new oh0(this), new d2(1));
+        return;
+    }

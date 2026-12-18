@@ -1,0 +1,32 @@
+// Luo1;->r(Landroid/content/Context; Ls40; Landroid/content/res/Resources; I)Landroid/graphics/Typeface;
+
+    public final android.graphics.Typeface r(android.content.Context p6, s40 p7, android.content.res.Resources p8, int p9)
+    {
+        this = 0;
+        try {
+            android.graphics.Typeface$CustomFallbackBuilder v6_0 = p7.a;
+            android.graphics.Typeface$CustomFallbackBuilder v7_1 = v6_0.length;
+            int v0 = 0;
+            android.graphics.fonts.FontFamily$Builder v1 = 0;
+        } catch (java.io.IOException) {
+            v0++;
+        }
+        if (v0 >= v7_1) {
+            if (v1 != null) {
+                android.graphics.Typeface$CustomFallbackBuilder v6_4 = v1.build();
+                v7_1 = new android.graphics.Typeface$CustomFallbackBuilder(v6_4);
+                this = v7_1.setStyle(uo1.X(v6_4, p9).getStyle()).build();
+                return this;
+            } else {
+                return this;
+            }
+        } else {
+            android.graphics.fonts.Font v2_0 = v6_0[v0];
+            android.graphics.fonts.Font v2_3 = new android.graphics.fonts.Font$Builder(p8, v2_0.f).setWeight(v2_0.b).setSlant(v2_0.c).setTtcIndex(v2_0.e).setFontVariationSettings(v2_0.d).build();
+            if (v1 != null) {
+                v1.addFont(v2_3);
+            } else {
+                v1 = new android.graphics.fonts.FontFamily$Builder(v2_3);
+            }
+        }
+    }

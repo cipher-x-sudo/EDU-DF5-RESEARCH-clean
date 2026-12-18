@@ -1,0 +1,25 @@
+// Lcom/norypt/ashes/AshesApp;->onCreate()V
+
+    public final void onCreate()
+    {
+        super.onCreate();
+        this.e = new bb(this);
+        int v0_5 = ((android.app.NotificationManager) this.getSystemService(android.app.NotificationManager));
+        if (v0_5 != 0) {
+            pn v3_1 = new android.app.NotificationChannel("wipe_progress", this.getString(2131361805), 2);
+            v3_1.setDescription(this.getString(2131361804));
+            v3_1.setShowBadge(0);
+            v0_5.createNotificationChannel(v3_1);
+            pn v3_3 = new android.app.NotificationChannel("wipe_result", this.getString(2131361807), 3);
+            v3_3.setDescription(this.getString(2131361806));
+            v0_5.createNotificationChannel(v3_3);
+        }
+        String v7_1 = this.e;
+        if (v7_1 == null) {
+            da0.U("graph");
+            throw 0;
+        } else {
+            u4.s(v7_1.b, kq.g, new ab(v7_1, 0, 0), 2);
+            return;
+        }
+    }

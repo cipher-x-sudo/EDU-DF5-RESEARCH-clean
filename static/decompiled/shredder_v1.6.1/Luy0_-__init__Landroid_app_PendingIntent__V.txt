@@ -1,0 +1,42 @@
+// Luy0;-><init>(Landroid/app/PendingIntent;)V
+
+    public uy0(android.app.PendingIntent p11)
+    {
+        CharSequence v0_1 = androidx.core.graphics.drawable.IconCompat.a(17301560);
+        android.os.Bundle v1_1 = new android.os.Bundle();
+        this.d = 1;
+        this.b = v0_1;
+        int v3_1 = v0_1.a;
+        if (v3_1 == -1) {
+            int v3_0 = v0_1.b;
+            if (android.os.Build$VERSION.SDK_INT < 28) {
+                try {
+                    v3_1 = ((Integer) v3_0.getClass().getMethod("getType", 0).invoke(v3_0, 0)).intValue();
+                } catch (NoSuchMethodException v7_7) {
+                    StringBuilder v8_7 = new StringBuilder("Unable to get icon type ");
+                    v8_7.append(v3_1);
+                    android.util.Log.e("IconCompat", v8_7.toString(), v7_7);
+                    v3_1 = -1;
+                } catch (NoSuchMethodException v7_6) {
+                    StringBuilder v8_5 = new StringBuilder("Unable to get icon type ");
+                    v8_5.append(v3_1);
+                    android.util.Log.e("IconCompat", v8_5.toString(), v7_6);
+                } catch (NoSuchMethodException v7_5) {
+                    StringBuilder v8_3 = new StringBuilder("Unable to get icon type ");
+                    v8_3.append(v3_1);
+                    android.util.Log.e("IconCompat", v8_3.toString(), v7_5);
+                }
+            } else {
+                v3_1 = st.o(v3_0);
+            }
+        }
+        if (v3_1 == 2) {
+            this.e = v0_1.b();
+        }
+        this.f = vy0.h("Cancel");
+        this.g = p11;
+        this.a = v1_1;
+        this.c = 1;
+        this.d = 1;
+        return;
+    }

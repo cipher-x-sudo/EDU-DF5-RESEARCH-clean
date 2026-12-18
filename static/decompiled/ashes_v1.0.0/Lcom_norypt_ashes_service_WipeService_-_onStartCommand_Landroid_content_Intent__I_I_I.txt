@@ -1,0 +1,259 @@
+// Lcom/norypt/ashes/service/WipeService;->onStartCommand(Landroid/content/Intent; I I)I
+
+    public final int onStartCommand(android.content.Intent p21, int p22, int p23)
+    {
+        u4.f v0_72;
+        d5.c v2_2 = u4.f.f;
+        if (p21 == null) {
+            v0_72 = 0;
+        } else {
+            v0_72 = p21.getAction();
+        }
+        if (v0_72 == null) {
+            d5.c v2_4;
+            if (p21 == null) {
+                v2_4 = 0;
+            } else {
+                d5.a v10_9;
+                String v14_0 = p21.getStringExtra("algorithm");
+                if ((v14_0 != null) && (((q4.h) q4.a.b.get(v14_0)) != null)) {
+                    long v15_0;
+                    u4.f v0_38 = p21.getStringExtra("verify");
+                    if (v0_38 == null) {
+                        v15_0 = v2_2;
+                    } else {
+                        try {
+                            u4.f v0_39 = u4.f.valueOf(v0_38);
+                        } catch (u4.f v0_40) {
+                            v0_39 = a.a.p(v0_40);
+                        }
+                        if ((v0_39 instanceof h5.j)) {
+                            v0_39 = 0;
+                        }
+                        u4.f v0_42 = ((u4.f) v0_39);
+                        if (v0_42 != null) {
+                            v15_0 = v0_42;
+                        }
+                    }
+                    int v16;
+                    d5.a v10_7 = p21.getLongExtra("maxFill", -1);
+                    u4.f v0_44 = Long.valueOf(v10_7);
+                    if (v10_7 <= 0) {
+                        v16 = 0;
+                    } else {
+                        v16 = v0_44;
+                    }
+                    u4.f v0_49;
+                    u4.f v0_46 = p21.getStringExtra("jobId");
+                    if (v0_46 == null) {
+                        v0_49 = java.util.UUID.randomUUID();
+                    } else {
+                        try {
+                            u4.f v0_47 = java.util.UUID.fromString(v0_46);
+                        } catch (u4.f v0_48) {
+                            v0_47 = a.a.p(v0_48);
+                        }
+                        if ((v0_47 instanceof h5.j)) {
+                            v0_47 = 0;
+                        }
+                        v0_49 = ((java.util.UUID) v0_47);
+                        if (v0_49 == null) {
+                        }
+                    }
+                    d5.c v11_2 = v0_49;
+                    v5.j.b(v11_2);
+                    u4.f v0_52 = p21.getStringExtra("target");
+                    if (v0_52 == null) {
+                        v0_52 = "internal";
+                    }
+                    h5.j v12_1 = v0_52;
+                    u4.f v0_54 = p21.getStringExtra("targetLabel");
+                    if (v0_54 == null) {
+                        v0_54 = "Internal storage";
+                    }
+                    v10_9 = new d5.a(v11_2, v12_1, v0_54, v14_0, v15_0, v16, p21.getBooleanExtra("keepScreenOn", 0));
+                } else {
+                    v10_9 = 0;
+                }
+                v2_4 = v10_9;
+            }
+            if (v2_4 != null) {
+                if (this.e == null) {
+                    d5.e v1_8 = ((d5.e) this.a().d);
+                    v1_8.getClass();
+                    v1_8.f = v2_4.a;
+                    v1_8.g = 0;
+                    u4.f v0_60 = v1_8.c;
+                    int v5_6 = new d5.l(v2_4, 0, 0);
+                    v0_60.getClass();
+                    v0_60.j(0, v5_6);
+                    this.b(x5.a.Q(this, v2_4, 0, 0));
+                    this.e = e6.z.t(this.d, l6.d.f, 0, new b0.n0(v1_8, v2_4, this, 0, 4), 2);
+                } else {
+                    android.util.Log.w("Ashes", "a job is already running; ignoring second start");
+                }
+            } else {
+                android.util.Log.w("Ashes", "start without a valid job spec; stopping");
+                if (this.e == null) {
+                    this.stopSelf();
+                }
+            }
+        } else {
+            switch (v0_72.hashCode()) {
+                case -1976691834:
+                    if (v0_72.equals("com.norypt.ashes.action.RESUME")) {
+                        u4.f v0_30 = ((d5.e) this.a().d);
+                        d5.e v1_5 = v0_30.e;
+                        if (v1_5 != null) {
+                            d5.c v2_3 = v1_5.a;
+                            v2_3.lock();
+                            try {
+                                v1_5.d = 0;
+                                v1_5.b.signalAll();
+                                v2_3.unlock();
+                            } catch (u4.f v0_31) {
+                                v2_3.unlock();
+                                throw v0_31;
+                            }
+                        }
+                        v0_30.g = 0;
+                        v0_30.c(0);
+                    }
+                    break;
+                case 1884977619:
+                    if (v0_72.equals("com.norypt.ashes.action.CANCEL")) {
+                        ((d5.e) this.a().d).a();
+                    }
+                    break;
+                case 2012481373:
+                    if (v0_72.equals("com.norypt.ashes.action.PAUSE")) {
+                        u4.f v0_19 = ((d5.e) this.a().d);
+                        d5.e v1_3 = v0_19.e;
+                        if (v1_3 != null) {
+                            d5.c v2_1 = v1_3.a;
+                            v2_1.lock();
+                            try {
+                                v1_3.d = 1;
+                                v1_3.b.signalAll();
+                                v2_1.unlock();
+                            } catch (u4.f v0_21) {
+                                v2_1.unlock();
+                                throw v0_21;
+                            }
+                        }
+                        v0_19.g = 0;
+                        v0_19.c(0);
+                    }
+                    break;
+                case 2015457155:
+                    if (v0_72.equals("com.norypt.ashes.action.SHRED")) {
+                        d5.c v2_0;
+                        d5.a v10_10;
+                        v5.j.e(p21, "intent");
+                        u4.f v0_41 = p21.getStringArrayListExtra("shredUris");
+                        if (v0_41 == null) {
+                            u4.f v0_50 = p21.getData();
+                            if (v0_50 == null) {
+                                v2_0 = 0;
+                            } else {
+                                v10_10 = a.a.E(v0_50);
+                                String v13_4 = v10_10;
+                                if (!v13_4.isEmpty()) {
+                                    d5.a v10_12 = p21.getStringExtra("shredAlgorithm");
+                                    if ((v10_12 != null) && (((q4.h) q4.a.b.get(v10_12)) != null)) {
+                                        u4.f v0_77;
+                                        u4.f v0_75 = p21.getStringArrayListExtra("shredNames");
+                                        if (v0_75 == null) {
+                                            v0_77 = new java.util.ArrayList(i5.o.d0(v13_4));
+                                            d5.c v11_6 = v13_4.iterator();
+                                            while (v11_6.hasNext()) {
+                                                h5.j v12_5 = ((android.net.Uri) v11_6.next()).getLastPathSegment();
+                                                if (v12_5 == null) {
+                                                    v12_5 = "file";
+                                                }
+                                                v0_77.add(v12_5);
+                                            }
+                                        } else {
+                                            v0_77 = i5.m.u0(v0_75);
+                                        }
+                                        u4.f v0_82;
+                                        String v14_1 = v0_77;
+                                        u4.f v0_79 = p21.getStringExtra("shredJobId");
+                                        if (v0_79 == null) {
+                                            v0_82 = java.util.UUID.randomUUID();
+                                        } else {
+                                            try {
+                                                u4.f v0_80 = java.util.UUID.fromString(v0_79);
+                                            } catch (u4.f v0_81) {
+                                                v0_80 = a.a.p(v0_81);
+                                            }
+                                            if ((v0_80 instanceof h5.j)) {
+                                                v0_80 = 0;
+                                            }
+                                            v0_82 = ((java.util.UUID) v0_80);
+                                            if (v0_82 == null) {
+                                            }
+                                        }
+                                        u4.f v18;
+                                        h5.j v12_6 = v0_82;
+                                        v5.j.b(v12_6);
+                                        long v15_1 = p21.getLongExtra("shredTotal", 0);
+                                        u4.f v0_85 = p21.getStringExtra("shredVerify");
+                                        if (v0_85 == null) {
+                                            v18 = v2_2;
+                                        } else {
+                                            try {
+                                                u4.f v0_0 = u4.f.valueOf(v0_85);
+                                            } catch (u4.f v0_1) {
+                                                v0_0 = a.a.p(v0_1);
+                                            }
+                                            if ((v0_0 instanceof h5.j)) {
+                                                v0_0 = 0;
+                                            }
+                                            u4.f v0_2 = ((u4.f) v0_0);
+                                            if (v0_2 != null) {
+                                                v18 = v0_2;
+                                            }
+                                        }
+                                        v2_0 = new d5.c(v12_6, v13_4, v14_1, v15_1, v10_12, v18, p21.getBooleanExtra("shredCow", 0));
+                                    }
+                                }
+                            }
+                        } else {
+                            v10_10 = new java.util.ArrayList(i5.o.d0(v0_41));
+                            d5.c v11_4 = v0_41.size();
+                            h5.j v12_0 = 0;
+                            while (v12_0 < v11_4) {
+                                String v13_0 = v0_41.get(v12_0);
+                                v12_0++;
+                                v10_10.add(android.net.Uri.parse(((String) v13_0)));
+                            }
+                        }
+                        if (v2_0 != null) {
+                            if (this.e == null) {
+                                d5.e v1_2 = ((d5.e) this.a().d);
+                                v1_2.getClass();
+                                v1_2.f = v2_0.a;
+                                v1_2.g = 0;
+                                u4.f v0_8 = v1_2.c;
+                                int v5_2 = new d5.n(v2_0, 0, i5.u.d);
+                                v0_8.getClass();
+                                v0_8.j(0, v5_2);
+                                this.b(x5.a.U(this, v2_0, 0));
+                                this.e = e6.z.t(this.d, l6.d.f, 0, new b0.n0(v1_2, v2_0, this, 0, 5), 2);
+                            } else {
+                                android.util.Log.w("Ashes", "a job is already running; ignoring shred start");
+                            }
+                        } else {
+                            android.util.Log.w("Ashes", "shred start without a valid spec");
+                            if (this.e == null) {
+                                this.stopSelf();
+                            }
+                        }
+                    }
+                    break;
+                default:
+            }
+        }
+        return 2;
+    }

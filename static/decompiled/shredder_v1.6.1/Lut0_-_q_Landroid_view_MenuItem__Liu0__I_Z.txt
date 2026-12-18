@@ -1,0 +1,84 @@
+// Lut0;->q(Landroid/view/MenuItem; Liu0; I)Z
+
+    public final boolean q(android.view.MenuItem p7, iu0 p8, int p9)
+    {
+        boolean v0 = 0;
+        if ((((xt0) p7) == null) || (!((xt0) p7).isEnabled())) {
+            return 0;
+        } else {
+            int v1_5;
+            int v1_7 = ((xt0) p7).n;
+            ref.WeakReference v2_7 = ((xt0) p7).p;
+            if (((v2_7 != null) && (v2_7.onMenuItemClick(((xt0) p7)))) || (v1_7.e(v1_7, ((xt0) p7)))) {
+                v1_5 = 1;
+            } else {
+                ref.WeakReference v2_2 = ((xt0) p7).g;
+                if (v2_2 != null) {
+                    try {
+                        v1_7.a.startActivity(v2_2);
+                    } catch (int v1_1) {
+                        android.util.Log.e("MenuItemImpl", "Can\'t find activity to handle intent; ignoring", v1_1);
+                    }
+                }
+                int v1_2 = ((xt0) p7).A;
+                if ((v1_2 == 0) || (!v1_2.a.onPerformDefaultAction())) {
+                    v1_5 = 0;
+                }
+            }
+            iu0 v4_3;
+            ref.WeakReference v2_4 = ((xt0) p7).A;
+            if ((v2_4 == null) || (!v2_4.a.hasSubMenu())) {
+                v4_3 = 0;
+            } else {
+                v4_3 = 1;
+            }
+            if (!((xt0) p7).e()) {
+                if ((((xt0) p7).hasSubMenu()) || (v4_3 != null)) {
+                    if ((p9 & 4) == 0) {
+                        this.c(0);
+                    }
+                    if (!((xt0) p7).hasSubMenu()) {
+                        java.util.concurrent.CopyOnWriteArrayList v9_4 = new bo1(this.a, this, ((xt0) p7));
+                        ((xt0) p7).o = v9_4;
+                        v9_4.setHeaderTitle(((xt0) p7).e);
+                    }
+                    bo1 v7_2 = ((xt0) p7).o;
+                    if (v4_3 != null) {
+                        v2_4.a.onPrepareSubMenu(v7_2);
+                    }
+                    java.util.concurrent.CopyOnWriteArrayList v9_6 = this.u;
+                    if (!v9_6.isEmpty()) {
+                        if (p8 != null) {
+                            v0 = p8.j(v7_2);
+                        }
+                        java.util.Iterator v8_1 = v9_6.iterator();
+                        while (v8_1.hasNext()) {
+                            ref.WeakReference v2_9 = ((ref.WeakReference) v8_1.next());
+                            iu0 v4_5 = ((iu0) v2_9.get());
+                            if (v4_5 != null) {
+                                if (!v0) {
+                                    v0 = v4_5.j(v7_2);
+                                }
+                            } else {
+                                v9_6.remove(v2_9);
+                            }
+                        }
+                    }
+                    v1_5 |= v0;
+                    if (v1_5 == 0) {
+                        this.c(1);
+                    }
+                } else {
+                    if ((p9 & 1) == 0) {
+                        this.c(1);
+                    }
+                }
+            } else {
+                v1_5 |= ((xt0) p7).expandActionView();
+                if (v1_5 != 0) {
+                    this.c(1);
+                }
+            }
+            return v1_5;
+        }
+    }

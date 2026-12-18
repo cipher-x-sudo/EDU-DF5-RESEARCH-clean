@@ -1,0 +1,28 @@
+// Lq3/c;->r(Ljava/io/ByteArrayOutputStream; I Lq3/a;)V
+
+    public static void r(java.io.ByteArrayOutputStream p10, int p11, q3.a p12)
+    {
+        int v0 = p12.g;
+        byte[] v1_6 = new byte[((((Integer.bitCount((p11 & -2)) * v0) + 7) & -8) / 8)];
+        java.util.Iterator v12_2 = p12.i.entrySet().iterator();
+        while (v12_2.hasNext()) {
+            int v2_2 = ((java.util.Map$Entry) v12_2.next());
+            int v3_2 = ((Integer) v2_2.getKey()).intValue();
+            int v2_5 = ((Integer) v2_2.getValue()).intValue();
+            int v5 = 0;
+            int v6 = 1;
+            while (v6 <= 4) {
+                if ((v6 != 1) && ((v6 & p11) != 0)) {
+                    if ((v6 & v2_5) == v6) {
+                        byte v7_4 = ((v5 * v0) + v3_2);
+                        int v8 = (v7_4 / 8);
+                        v1_6[v8] = ((byte) ((1 << (v7_4 % 8)) | v1_6[v8]));
+                    }
+                    v5++;
+                }
+                v6 <<= 1;
+            }
+        }
+        p10.write(v1_6);
+        return;
+    }

@@ -1,0 +1,20 @@
+// Le3/g0;->z()V
+
+    private static void z()
+    {
+        try {
+            e3.g0.j = android.view.View.getDeclaredMethod("getViewRootImpl", 0);
+            ReflectiveOperationException v1_10 = Class.forName("android.view.View$AttachInfo");
+            e3.g0.k = v1_10;
+            e3.g0.l = v1_10.getDeclaredField("mVisibleInsets");
+            e3.g0.m = Class.forName("android.view.ViewRootImpl").getDeclaredField("mAttachInfo");
+            e3.g0.l.setAccessible(1);
+            e3.g0.m.setAccessible(1);
+        } catch (ReflectiveOperationException v1_7) {
+            String v2_4 = new StringBuilder("Failed to get visible insets. (Reflection error). ");
+            v2_4.append(v1_7.getMessage());
+            android.util.Log.e("WindowInsetsCompat", v2_4.toString(), v1_7);
+        }
+        e3.g0.i = 1;
+        return;
+    }

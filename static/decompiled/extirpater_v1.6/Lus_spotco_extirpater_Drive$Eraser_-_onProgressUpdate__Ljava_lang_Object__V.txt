@@ -1,0 +1,7 @@
+// Lus/spotco/extirpater/Drive$Eraser;->onProgressUpdate([Ljava/lang/Object;)V
+
+    protected bridge synthetic void onProgressUpdate(Object[] p1)
+    {
+        this.onProgressUpdate(((Integer[]) p1));
+        return;
+    }

@@ -1,0 +1,45 @@
+// Lg60;-><init>(Lbc0; Lp4; Ljava/lang/ClassLoader; Lu50; Landroid/os/Bundle;)V
+
+    public g60(bc0 p2, p4 p3, ClassLoader p4, u50 p5, android.os.Bundle p6)
+    {
+        this.d = 0;
+        this.e = -1;
+        this.a = p2;
+        this.b = p3;
+        String v2_1 = ((f60) p6.getParcelable("state"));
+        k50 v3_2 = p5.a(v2_1.f);
+        v3_2.j = v2_1.g;
+        v3_2.r = v2_1.h;
+        v3_2.t = 1;
+        v3_2.A = v2_1.i;
+        v3_2.B = v2_1.j;
+        v3_2.C = v2_1.k;
+        v3_2.F = v2_1.l;
+        v3_2.q = v2_1.m;
+        v3_2.E = v2_1.n;
+        v3_2.D = v2_1.o;
+        v3_2.P = ij0.values()[v2_1.p];
+        v3_2.m = v2_1.q;
+        v3_2.n = v2_1.r;
+        v3_2.K = v2_1.s;
+        this.c = v3_2;
+        v3_2.g = p6;
+        String v1_2 = p6.getBundle("arguments");
+        if (v1_2 != null) {
+            v1_2.setClassLoader(p4);
+        }
+        String v2_3 = v3_2.w;
+        if ((v2_3 != null) && (v2_3.M())) {
+            pj.j("Fragment already added and state has been saved");
+            throw 0;
+        } else {
+            v3_2.k = v1_2;
+            if (z50.H(2)) {
+                String v1_7 = new StringBuilder;
+                v1_7("Instantiated fragment ");
+                v1_7.append(v3_2);
+                android.util.Log.v("FragmentManager", v1_7.toString());
+            }
+            return;
+        }
+    }

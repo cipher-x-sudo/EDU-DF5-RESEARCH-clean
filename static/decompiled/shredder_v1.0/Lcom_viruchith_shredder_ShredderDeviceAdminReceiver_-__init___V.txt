@@ -1,0 +1,6 @@
+// Lcom/viruchith/shredder/ShredderDeviceAdminReceiver;-><init>()V
+
+    public ShredderDeviceAdminReceiver()
+    {
+        return;
+    }

@@ -1,0 +1,96 @@
+// Lcom/viruchith/shredder/MainActivity;->q(Lmw0; Ln60; Lhp; I)V
+
+    public final void q(mw0 p26, n60 p27, hp p28, int p29)
+    {
+        int v0_7;
+        hp v11 = p28;
+        p26.getClass();
+        p27.getClass();
+        p28.X(705829379);
+        if ((p29 & 6) != 0) {
+            v0_7 = p29;
+        } else {
+            int v0_2;
+            if (!p28.f(p26)) {
+                v0_2 = 2;
+            } else {
+                v0_2 = 4;
+            }
+            v0_7 = (p29 | v0_2);
+        }
+        com.viruchith.shredder.MainActivity v1_2;
+        if ((p29 & 48) != 0) {
+            v1_2 = p27;
+        } else {
+            com.viruchith.shredder.MainActivity v3_5;
+            v1_2 = p27;
+            if (!p28.h(p27)) {
+                v3_5 = 16;
+            } else {
+                v3_5 = 32;
+            }
+            v0_7 |= v3_5;
+        }
+        com.viruchith.shredder.MainActivity v3_7;
+        if ((v0_7 & 19) == 18) {
+            v3_7 = 0;
+        } else {
+            v3_7 = 1;
+        }
+        if (!p28.O((v0_7 & 1), v3_7)) {
+            p28.R();
+        } else {
+            com.viruchith.shredder.MainActivity v3_10 = tn0.K(rc1.b, p26);
+            int v4_4 = nh.d(d4.k, 0);
+            int v5_3 = Long.hashCode(p28.T);
+            int v7_2 = p28.l();
+            com.viruchith.shredder.MainActivity v3_11 = c6.R(p28, v3_10);
+            yo.c.getClass();
+            int v8_2 = xo.b;
+            p28.Z();
+            if (!p28.S) {
+                p28.j0();
+            } else {
+                p28.k(v8_2);
+            }
+            int v9_1 = xo.e;
+            i80.G(p28, v9_1, v4_4);
+            int v4_5 = xo.d;
+            i80.G(p28, v4_5, v7_2);
+            int v7_3 = xo.f;
+            i80.A(p28, Integer.valueOf(v5_3), v7_3);
+            int v5_5 = xo.g;
+            i80.E(p28, v5_5);
+            yn v10_2 = xo.c;
+            i80.G(p28, v10_2, v3_11);
+            com.viruchith.shredder.MainActivity v3_13 = vm.a(d4.s, p28, 48);
+            int v12_4 = Long.hashCode(p28.T);
+            int v13_1 = p28.l();
+            int v14_1 = hp0.a;
+            int v15_2 = c6.R(p28, v14_1);
+            p28.Z();
+            if (!p28.S) {
+                p28.j0();
+            } else {
+                p28.k(v8_2);
+            }
+            i80.G(p28, v9_1, v3_13);
+            i80.G(p28, v4_5, v13_1);
+            i80.A(p28, Integer.valueOf(v12_4), v7_3);
+            i80.E(p28, v5_5);
+            i80.G(p28, v10_2, v15_2);
+            c9 v24 = v0_7;
+            int v0_1 = v14_1;
+            el1.b("App needs All Files Access to shred files.", 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, p28, 6, 0, 262142);
+            v11 = p28;
+            i80.i(p28, rc1.b(v0_1, 1098907648));
+            bm.a(v1_2, 0, 0, 0, 0, 0, 0, bm.o, p28, (((v24 >> 3) & 14) | 805306368), 510);
+            p28.p(1);
+            p28.p(1);
+        }
+        int v6_1 = v11.r();
+        if (v6_1 != 0) {
+            v6_1.d = new c9(this, p26, p27, p29, 8);
+        }
+        return;
+    }

@@ -1,0 +1,22 @@
+// Lzx0;->b(Ljava/io/File;)V
+
+    public final void b(java.io.File p4)
+    {
+        p4.delete();
+        java.io.DataOutputStream v0_1 = new java.io.DataOutputStream(new java.io.FileOutputStream(p4));
+        try {
+            v0_1.writeInt(this.a);
+            v0_1.writeInt(this.b);
+            v0_1.writeLong(this.c);
+            v0_1.writeLong(this.d);
+            v0_1.close();
+            return;
+        } catch (Throwable v3_2) {
+            try {
+                v0_1.close();
+            } catch (Throwable v4_1) {
+                v3_2.addSuppressed(v4_1);
+            }
+            throw v3_2;
+        }
+    }

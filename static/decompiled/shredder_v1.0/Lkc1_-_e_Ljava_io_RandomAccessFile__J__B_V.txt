@@ -1,0 +1,25 @@
+// Lkc1;->e(Ljava/io/RandomAccessFile; J [B)V
+
+    public static void e(java.io.RandomAccessFile p8, long p9, byte[] p11)
+    {
+        long v0 = 0;
+        p8.seek(0);
+        byte[] v2_1 = new byte[1048576];
+        while (v0 < p9) {
+            long v3_1 = ((int) Math.min(1048576, (p9 - v0)));
+            if (p11 == null) {
+                kc1.a.nextBytes(v2_1);
+            } else {
+                int v5_1 = 0;
+                while (v5_1 < v3_1) {
+                    v2_1[v5_1] = p11[(((int) (((long) v5_1) + v0)) % p11.length)];
+                    v5_1++;
+                }
+            }
+            p8.write(v2_1, 0, v3_1);
+            long v3_2 = ((long) v3_1);
+            v0 += v3_2;
+            kc1.g(v3_2);
+        }
+        return;
+    }

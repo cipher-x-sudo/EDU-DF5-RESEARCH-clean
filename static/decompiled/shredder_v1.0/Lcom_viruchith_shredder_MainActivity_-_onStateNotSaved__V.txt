@@ -1,0 +1,7 @@
+// Lcom/viruchith/shredder/MainActivity;->onStateNotSaved()V
+
+    public final void onStateNotSaved()
+    {
+        this.x.x();
+        return;
+    }

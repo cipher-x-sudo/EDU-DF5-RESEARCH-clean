@@ -1,0 +1,34 @@
+// Ll4/f;->t([I [I)Lm4/e;
+
+    public static m4.e t(int[] p11, int[] p12)
+    {
+        android.net.NetworkRequest$Builder v1_1 = new android.net.NetworkRequest$Builder();
+        int v2_1 = p11.length;
+        int v3 = 0;
+        int v4 = 0;
+        while (v4 < v2_1) {
+            String v5_0 = p11[v4];
+            try {
+                v1_1.addCapability(v5_0);
+            } catch (IllegalArgumentException v6) {
+                int v7_0 = c4.t.e();
+                int v9_1 = new StringBuilder("Ignoring adding capability \'");
+                v9_1.append(v5_0);
+                v9_1.append(39);
+                String v5_2 = v9_1.toString();
+                if (v7_0.a > 5) {
+                } else {
+                    android.util.Log.w(m4.e.b, v5_2, v6);
+                }
+            }
+            v4++;
+        }
+        android.net.NetworkRequest v11_2 = p12.length;
+        while (v3 < v11_2) {
+            v1_1.addTransportType(p12[v3]);
+            v3++;
+        }
+        android.net.NetworkRequest v11_1 = v1_1.build();
+        v5.j.d(v11_1, "networkRequest.build()");
+        return new m4.e(v11_1);
+    }

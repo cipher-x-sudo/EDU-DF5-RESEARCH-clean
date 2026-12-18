@@ -1,0 +1,7 @@
+// Lcom/norypt/ashes/platform/fs/NativeIo;-><clinit>()V
+
+    static NativeIo()
+    {
+        com.norypt.ashes.platform.fs.NativeIo.a = new re1(new f2(29));
+        return;
+    }

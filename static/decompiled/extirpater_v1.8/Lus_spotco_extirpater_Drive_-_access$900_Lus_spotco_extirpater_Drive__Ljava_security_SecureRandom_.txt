@@ -1,0 +1,6 @@
+// Lus/spotco/extirpater/Drive;->access$900(Lus/spotco/extirpater/Drive;)Ljava/security/SecureRandom;
+
+    static synthetic java.security.SecureRandom access$900(us.spotco.extirpater.Drive p0)
+    {
+        return p0.secureRandom;
+    }

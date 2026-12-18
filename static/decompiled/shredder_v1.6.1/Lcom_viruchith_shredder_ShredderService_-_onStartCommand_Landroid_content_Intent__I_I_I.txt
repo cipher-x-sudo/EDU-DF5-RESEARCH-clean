@@ -1,0 +1,337 @@
+// Lcom/viruchith/shredder/ShredderService;->onStartCommand(Landroid/content/Intent; I I)I
+
+    public final int onStartCommand(android.content.Intent p23, int p24, int p25)
+    {
+        java.util.concurrent.ThreadPoolExecutor v1_28;
+        if (p23 == null) {
+            v1_28 = 0;
+        } else {
+            v1_28 = p23.getAction();
+        }
+        String v5_0 = 0;
+        if (!ph0.n(v1_28, "com.viruchith.shredder.action.CANCEL_FREE_SPACE_WIPE")) {
+            java.util.concurrent.ThreadPoolExecutor v1_2;
+            if (p23 == null) {
+                v1_2 = 0;
+            } else {
+                if (android.os.Build$VERSION.SDK_INT < 34) {
+                    v1_2 = p23.getParcelableArrayListExtra("targets");
+                } else {
+                    v1_2 = j1.b(p23);
+                }
+            }
+            if ((v1_2 != null) && (!v1_2.isEmpty())) {
+                String v8_18 = 0;
+            } else {
+                String v8_12;
+                if (p23 == null) {
+                    v8_12 = 0;
+                } else {
+                    v8_12 = p23.getSerializableExtra("files");
+                }
+                String v8_15;
+                if (!(v8_12 instanceof java.util.ArrayList)) {
+                    v8_15 = 0;
+                } else {
+                    v8_15 = ((java.util.ArrayList) v8_12);
+                }
+                if (v8_15 == null) {
+                } else {
+                    long v9_13 = new java.util.ArrayList();
+                    int v10_0 = v8_15.size();
+                    long v11_10 = 0;
+                    while (v11_10 < v10_0) {
+                        fn1 v12_7 = v8_15.get(v11_10);
+                        v11_10++;
+                        if ((v12_7 instanceof java.io.File)) {
+                            v9_13.add(v12_7);
+                        }
+                    }
+                    v8_18 = new java.util.ArrayList(ro.r(v9_13, 10));
+                    int v10_5 = v9_13.size();
+                    long v11_18 = 0;
+                    while (v11_18 < v10_5) {
+                        fn1 v12_5 = v9_13.get(v11_18);
+                        v11_18++;
+                        v8_18.add(new dn1(((java.io.File) v12_5)));
+                    }
+                }
+            }
+            if (v1_2 == null) {
+                v1_2 = v8_18;
+            }
+            if (v1_2 == null) {
+                v1_2 = c40.e;
+            }
+            String v8_23 = new java.util.ArrayList();
+            java.util.concurrent.ThreadPoolExecutor v1_41 = v1_2.iterator();
+            while(true) {
+                int v10_1 = 1;
+                if (!v1_41.hasNext()) {
+                    long v11_19;
+                    String v3_5;
+                    java.util.concurrent.ThreadPoolExecutor v1_42;
+                    long v9_16;
+                    if (p23 == null) {
+                        v9_16 = gk1.u;
+                        v3_5 = 0;
+                        v11_19 = 0;
+                        v1_42 = 0;
+                    } else {
+                        v1_42 = p23.getBooleanExtra("fullWipe", 0);
+                        v9_16 = p23.getBooleanExtra("delete_after_shred", gk1.u);
+                        v11_19 = p23.getStringExtra("mode");
+                        v3_5 = p23.getStringExtra("sessionId");
+                    }
+                    java.io.File v14_13 = v9_16;
+                    long v9_19;
+                    if (v1_42 == null) {
+                        if ((v8_23.isEmpty()) || (v14_13 != null)) {
+                            v9_19 = "Starting shredding session...";
+                        } else {
+                            v9_19 = "Shredding files in place...";
+                        }
+                    } else {
+                        v9_19 = "Executing full wipe...";
+                    }
+                    fn1 v12_8 = this.f;
+                    this.startForeground(v12_8, this.c(v9_19));
+                    long v9_21 = this.i;
+                    if ((v9_21 == 0) || (v9_21.isHeld() != 1)) {
+                        long v9_2 = this.getSystemService("power");
+                        v9_2.getClass();
+                        long v9_4 = ((android.os.PowerManager) v9_2).newWakeLock(1, "ShredderService::active_operation");
+                        p24 = 2;
+                        p25 = v8_23;
+                        v9_4.acquire(14400000);
+                        this.i = v9_4;
+                    } else {
+                        p24 = 2;
+                        p25 = v8_23;
+                    }
+                    if (!ph0.n(v11_19, "FREE_SPACE_WIPE_ONLY")) {
+                        if (v1_42 == null) {
+                            if (p25.isEmpty()) {
+                                this.e();
+                                this.stopSelf();
+                            } else {
+                                java.util.concurrent.atomic.AtomicInteger v0_2 = this.getApplicationContext();
+                                v0_2.getClass();
+                                java.util.concurrent.ThreadPoolExecutor v1_1 = new f9(this, 26);
+                                if (gk1.A("FILE_SHRED")) {
+                                    java.util.concurrent.atomic.AtomicInteger v0_3;
+                                    ek1 v15_0 = v0_2.getApplicationContext();
+                                    ek1 v13_1 = gk1.t;
+                                    if (v14_13 == null) {
+                                        v0_3 = "Shred in place";
+                                    } else {
+                                        v0_3 = "Shred & Delete";
+                                    }
+                                    v15_0.getClass();
+                                    String v6_1 = gk1.d(v15_0, p25);
+                                    gk1.o.set(v6_1);
+                                    gk1.p.set(0);
+                                    String v8_2 = gk1.c;
+                                    long v9_7 = Float.valueOf(0);
+                                    v8_2.getClass();
+                                    v8_2.i(0, v9_7);
+                                    String v8_3 = gk1.d;
+                                    v8_3.getClass();
+                                    v8_3.i(0, "Preparing...");
+                                    java.util.concurrent.ThreadPoolExecutor v4_0 = v13_1.a;
+                                    String v6_2 = gk1.l(v6_1);
+                                    be1 v7_5 = new StringBuilder("[Started Session] Algorithm: ");
+                                    v7_5.append(v4_0);
+                                    v7_5.append(" | Mode: ");
+                                    v7_5.append(v0_3);
+                                    v7_5.append(" | Total size: ");
+                                    v7_5.append(v6_2);
+                                    gk1.a(v7_5.toString());
+                                    if (!p25.isEmpty()) {
+                                        java.util.concurrent.atomic.AtomicInteger v0_8 = new java.util.concurrent.atomic.AtomicInteger(p25.size());
+                                        java.io.File v2_3 = p25.size();
+                                        while (v5_0 < v2_3) {
+                                            java.util.concurrent.ThreadPoolExecutor v4_2 = p25.get(v5_0);
+                                            v5_0++;
+                                            gk1.b.execute(new fk1(((fn1) v4_2), v13_1, v14_13, v15_0, v0_8, v1_1));
+                                        }
+                                    } else {
+                                        gk1.s("FILE_SHRED");
+                                        v1_1.a();
+                                    }
+                                } else {
+                                    gk1.a("[Blocked] Another destructive operation is already running.");
+                                    v1_1.a();
+                                }
+                            }
+                        } else {
+                            new Thread(new q2(this, 11)).start();
+                        }
+                    } else {
+                        if (v1_42 == null) {
+                            if (v3_5 == null) {
+                                v3_5 = java.util.UUID.randomUUID().toString();
+                                v3_5.getClass();
+                            }
+                            java.util.concurrent.atomic.AtomicInteger v0_12;
+                            ek1 v13_2 = v3_5;
+                            String v3_6 = p23.getStringExtra("targetVolumeLabel");
+                            be1 v7_6 = p23.getStringExtra("targetTreeUri");
+                            String v8_6 = p23.getStringExtra("targetDirPath");
+                            if (v3_6 == null) {
+                                v0_12 = "Free Space Wipe in progress";
+                            } else {
+                                v0_12 = y3.i("Free Space Wipe (", v3_6, ")");
+                            }
+                            this.startForeground(v12_8, this.b(v0_12, 0, v13_2, 1));
+                            java.util.concurrent.atomic.AtomicInteger v0_15 = this.h;
+                            if (v0_15 != null) {
+                                v0_15.a(0);
+                            }
+                            this.h = zx1.B(this.g, 0, new k(v13_2, this, v3_6, 0, 12), 3);
+                            java.util.concurrent.atomic.AtomicInteger v0_20 = new f(this, v13_2, 22);
+                            java.util.concurrent.ThreadPoolExecutor v1_15 = fa0.f;
+                            java.io.File v14_1 = fa0.j;
+                            long v9_9 = 1;
+                            if ((v7_6 == null) || (tn1.j0(v7_6))) {
+                                java.io.File v2_6;
+                                java.io.File v14_2 = v1_15;
+                                java.util.concurrent.ThreadPoolExecutor v1_16 = v14_1;
+                                if ((v8_6 == null) || (tn1.j0(v8_6))) {
+                                    be1 v7_8 = this.getExternalCacheDir();
+                                    if (v7_8 == null) {
+                                        v7_8 = new java.io.File(android.os.Environment.getExternalStorageDirectory(), y3.i("Android/data/", this.getPackageName(), "/cache"));
+                                    }
+                                    v2_6 = v7_8;
+                                } else {
+                                    v2_6 = new java.io.File(v8_6);
+                                }
+                                be1 v7_11 = new be1(8);
+                                String v5_3 = "FREE_SPACE_WIPE_ONLY:".concat(v13_2);
+                                if (gk1.A(v5_3)) {
+                                    String v8_11 = gk1.q;
+                                    v8_11.put(v13_2, Boolean.FALSE);
+                                    if ((v2_6.exists()) || (v2_6.mkdirs())) {
+                                        try {
+                                            long v11_7 = new android.os.StatFs(v2_6.getAbsolutePath()).getAvailableBytes();
+                                        } catch (Exception) {
+                                            v11_7 = v2_6.getUsableSpace();
+                                            if (v11_7 < 1) {
+                                                long v17_1 = v9_9;
+                                                gk1.B(v13_2, v14_2, 0, v17_1, 0, "Writing...");
+                                                long v9_10 = v17_1;
+                                                java.util.concurrent.ThreadPoolExecutor v1_21 = gk1.i;
+                                                v1_21.getClass();
+                                                v1_21.i(0, "Writing... 0 B");
+                                                java.util.concurrent.ThreadPoolExecutor v1_23 = new StringBuilder("[session=");
+                                                v1_23.append(v13_2);
+                                                v1_23.append("] Started. Estimated free bytes: ");
+                                                v1_23.append(v9_10);
+                                                gk1.b(v1_23.toString());
+                                                gk1.b.execute(new ek1(v2_6, v13_2, v9_10, v5_3, v0_20, v7_11));
+                                            } else {
+                                                v9_9 = v11_7;
+                                            }
+                                        }
+                                        if (v11_7 >= 1) {
+                                        }
+                                    } else {
+                                        gk1.B(v13_2, v1_16, 0, 0, 0, "Failed: Unable to create wipe directory.");
+                                        java.util.concurrent.ThreadPoolExecutor v1_26 = new ca0;
+                                        java.io.File v14_6 = v13_2;
+                                        v1_26(v14_6, 0, 0, "Unable to create wipe directory.");
+                                        ek1 v13_6 = v14_6;
+                                        v0_20.k(v1_26);
+                                        gk1.s(v5_3);
+                                        v8_11.remove(v13_6);
+                                    }
+                                } else {
+                                    gk1.B(v13_2, v1_16, 0, 0, 0, "Another destructive operation is already running.");
+                                    v0_20.k(new ca0(v13_2, 0, 0, "Another destructive operation is already running."));
+                                }
+                            } else {
+                                be1 v7_12 = android.net.Uri.parse(v7_6);
+                                java.io.File v2_8 = this.getApplicationContext();
+                                v2_8.getClass();
+                                v7_12.getClass();
+                                String v5_4 = "FREE_SPACE_WIPE_ONLY:".concat(v13_2);
+                                if (gk1.A(v5_4)) {
+                                    long v11_9;
+                                    java.io.File v2_9 = v2_8.getApplicationContext();
+                                    gk1.q.put(v13_2, Boolean.FALSE);
+                                    v2_9.getClass();
+                                    String v8_19 = ph0.L(v2_9, v7_12);
+                                    if (v8_19 == null) {
+                                        v11_9 = 1;
+                                    } else {
+                                        v11_9 = v8_19.longValue();
+                                    }
+                                    long v17_4;
+                                    if (v11_9 >= 1) {
+                                        v17_4 = v11_9;
+                                    } else {
+                                        v17_4 = 1;
+                                    }
+                                    gk1.B(v13_2, v1_15, 0, v17_4, 0, "Writing...");
+                                    java.util.concurrent.ThreadPoolExecutor v1_29 = gk1.i;
+                                    v1_29.getClass();
+                                    v1_29.i(0, "Writing... 0 B");
+                                    java.util.concurrent.ThreadPoolExecutor v1_31 = new StringBuilder("[session=");
+                                    v1_31.append(v13_2);
+                                    v1_31.append("] Started SAF free space wipe.");
+                                    gk1.b(v1_31.toString());
+                                    gk1.b.execute(new ek1(v2_9, v7_12, v13_2, v17_4, v5_4, v0_20));
+                                } else {
+                                    gk1.B(v13_2, v14_1, 0, 0, 0, "Another destructive operation is already running.");
+                                    v0_20.k(new ca0(v13_2, 0, 0, "Another destructive operation is already running."));
+                                }
+                            }
+                        } else {
+                            this.f(this.c("Rejected invalid request: Free Space Wipe cannot factory reset."));
+                            this.e();
+                            this.stopSelf();
+                            return p24;
+                        }
+                    }
+                } else {
+                    long v9_14 = v1_41.next();
+                    long v11_12 = ((fn1) v9_14);
+                    if (!(v11_12 instanceof dn1)) {
+                        if (!(v11_12 instanceof en1)) {
+                            break;
+                        }
+                        try {
+                            if (!zx1.o(this, ((en1) v11_12).e).e0()) {
+                                v10_1 = 0;
+                            }
+                        } catch (Exception) {
+                        }
+                    } else {
+                        v10_1 = ((dn1) v11_12).e.exists();
+                    }
+                    if (v10_1 != 0) {
+                        v8_23.add(v9_14);
+                    }
+                }
+            }
+            gl.k();
+            return 0;
+        } else {
+            java.util.concurrent.atomic.AtomicInteger v0_23 = p23.getStringExtra("sessionId");
+            if ((v0_23 == null) || (tn1.j0(v0_23))) {
+                p24 = 2;
+            } else {
+                java.util.concurrent.ThreadPoolExecutor v1_36 = gk1.q;
+                if (v1_36.containsKey(v0_23)) {
+                    v1_36.put(v0_23, Boolean.TRUE);
+                    java.util.concurrent.ThreadPoolExecutor v1_38 = new StringBuilder("[session=");
+                    v1_38.append(v0_23);
+                    v1_38.append("] Cancellation requested by user.");
+                    gk1.b(v1_38.toString());
+                }
+                this.f(this.b("Free Space Wipe cancellation requested", 0, v0_23, 0));
+                return 2;
+            }
+        }
+        return p24;
+    }

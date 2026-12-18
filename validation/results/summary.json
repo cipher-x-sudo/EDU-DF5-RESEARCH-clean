@@ -1,0 +1,101 @@
+{
+  "diff_by_threshold": {
+    "0.4": {
+      "tp": 42,
+      "fp": 4,
+      "fn": 4,
+      "precision": 0.913,
+      "recall": 0.913,
+      "rename_tp": 18,
+      "rename_fp": 0,
+      "rename_fn": 2
+    },
+    "0.5": {
+      "tp": 42,
+      "fp": 4,
+      "fn": 4,
+      "precision": 0.913,
+      "recall": 0.913,
+      "rename_tp": 18,
+      "rename_fp": 0,
+      "rename_fn": 2
+    },
+    "0.6": {
+      "tp": 42,
+      "fp": 4,
+      "fn": 4,
+      "precision": 0.913,
+      "recall": 0.913,
+      "rename_tp": 18,
+      "rename_fp": 0,
+      "rename_fn": 2
+    },
+    "0.7": {
+      "tp": 42,
+      "fp": 4,
+      "fn": 4,
+      "precision": 0.913,
+      "recall": 0.913,
+      "rename_tp": 18,
+      "rename_fp": 0,
+      "rename_fn": 2
+    },
+    "0.8": {
+      "tp": 42,
+      "fp": 4,
+      "fn": 4,
+      "precision": 0.913,
+      "recall": 0.913,
+      "rename_tp": 18,
+      "rename_fp": 0,
+      "rename_fn": 2
+    }
+  },
+  "queries_by_level": {
+    "L0": {
+      "queries": 90,
+      "fixed_ok": 90,
+      "adaptive_ok": 90,
+      "adaptive_correct": 90,
+      "adaptive_false_positive": 0,
+      "fixed_fields": 433,
+      "adaptive_fields": 433,
+      "fixed_s": 0.4366,
+      "adaptive_s": 1.0323
+    },
+    "L1": {
+      "queries": 20,
+      "fixed_ok": 20,
+      "adaptive_ok": 20,
+      "adaptive_correct": 20,
+      "adaptive_false_positive": 0,
+      "fixed_fields": 105,
+      "adaptive_fields": 124,
+      "fixed_s": 0.0907,
+      "adaptive_s": 0.2263
+    },
+    "L2": {
+      "queries": 3,
+      "fixed_ok": 1,
+      "adaptive_ok": 2,
+      "adaptive_correct": 3,
+      "adaptive_false_positive": 0,
+      "fixed_fields": 3,
+      "adaptive_fields": 6,
+      "fixed_s": 0.0141,
+      "adaptive_s": 0.0231
+    },
+    "L3": {
+      "queries": 0,
+      "fixed_ok": 0,
+      "adaptive_ok": 0,
+      "adaptive_correct": 0,
+      "adaptive_false_positive": 0,
+      "fixed_fields": 0,
+      "adaptive_fields": 0,
+      "fixed_s": 0,
+      "adaptive_s": 0
+    }
+  },
+  "pairs": 14
+}

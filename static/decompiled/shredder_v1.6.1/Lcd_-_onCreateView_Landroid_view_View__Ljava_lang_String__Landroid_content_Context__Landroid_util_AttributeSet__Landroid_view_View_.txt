@@ -1,0 +1,229 @@
+// Lcd;->onCreateView(Landroid/view/View; Ljava/lang/String; Landroid/content/Context; Landroid/util/AttributeSet;)Landroid/view/View;
+
+    public final android.view.View onCreateView(android.view.View p9, String p10, android.content.Context p11, android.util.AttributeSet p12)
+    {
+        String v9_0 = this.Z;
+        android.view.View v0 = 0;
+        if (v9_0 == null) {
+            String v9_11 = this.h.obtainStyledAttributes(j91.j).getString(114);
+            if (v9_11 != null) {
+                try {
+                    Throwable v1_3 = ((ke) Class.forName(v9_11).getDeclaredConstructor(0).newInstance(0));
+                    this.Z = v1_3;
+                    v9_0 = v1_3;
+                } catch (Throwable v1_4) {
+                    int v2_35 = new StringBuilder("Failed to instantiate custom view inflater ");
+                    v2_35.append(v9_0);
+                    v2_35.append(". Falling back to default.");
+                    android.util.Log.i("AppCompatDelegate", v2_35.toString(), v1_4);
+                    v9_0 = new ke();
+                    this.Z = v9_0;
+                }
+            } else {
+                v9_0 = new ke();
+                this.Z = v9_0;
+            }
+        }
+        Class vtmp3 = v9_0.getClass();
+        android.content.res.TypedArray v8_6 = p11.obtainStyledAttributes(p12, j91.y, 0, 0);
+        int v2_1 = 4;
+        android.view.View v3_8 = v8_6.getResourceId(4, 0);
+        if (v3_8 != null) {
+            android.util.Log.i("AppCompatViewInflater", "app:theme is now deprecated. Please move to using android:theme instead.");
+        }
+        android.content.res.TypedArray v8_11;
+        v8_6.recycle();
+        if ((v3_8 == null) || (((p11 instanceof bu)) && (((bu) p11).a == v3_8))) {
+            v8_11 = p11;
+        } else {
+            v8_11 = new bu;
+            v8_11(p11, v3_8);
+        }
+        p10.getClass();
+        switch (p10.hashCode()) {
+            case -1946472170:
+                if (p10.equals("RatingBar")) {
+                    v2_1 = 0;
+                } else {
+                    v2_1 = -1;
+                }
+                break;
+            case -1455429095:
+                if (!p10.equals("CheckedTextView")) {
+                } else {
+                    v2_1 = 1;
+                }
+                break;
+            case -1346021293:
+                if (!p10.equals("MultiAutoCompleteTextView")) {
+                } else {
+                    v2_1 = 2;
+                }
+                break;
+            case -938935918:
+                if (!p10.equals("TextView")) {
+                } else {
+                    v2_1 = 3;
+                }
+                break;
+            case -937446323:
+                if (p10.equals("ImageButton")) {
+                } else {
+                }
+                break;
+            case -658531749:
+                if (!p10.equals("SeekBar")) {
+                } else {
+                    v2_1 = 5;
+                }
+                break;
+            case -339785223:
+                if (!p10.equals("Spinner")) {
+                } else {
+                    v2_1 = 6;
+                }
+                break;
+            case 776382189:
+                if (!p10.equals("RadioButton")) {
+                } else {
+                    v2_1 = 7;
+                }
+                break;
+            case 799298502:
+                if (!p10.equals("ToggleButton")) {
+                } else {
+                    v2_1 = 8;
+                }
+                break;
+            case 1125864064:
+                if (!p10.equals("ImageView")) {
+                } else {
+                    v2_1 = 9;
+                }
+                break;
+            case 1413872058:
+                if (!p10.equals("AutoCompleteTextView")) {
+                } else {
+                    v2_1 = 10;
+                }
+                break;
+            case 1601505219:
+                if (!p10.equals("CheckBox")) {
+                } else {
+                    v2_1 = 11;
+                }
+                break;
+            case 1666676343:
+                if (!p10.equals("EditText")) {
+                } else {
+                    v2_1 = 12;
+                }
+                break;
+            case 2001146706:
+                if (!p10.equals("Button")) {
+                } else {
+                    v2_1 = 13;
+                }
+                break;
+            default:
+        }
+        int v2_15;
+        switch (v2_1) {
+            case 0:
+                v2_15 = new md(v8_11, p12);
+                break;
+            case 1:
+                v2_15 = new sc(v8_11, p12);
+                break;
+            case 2:
+                v2_15 = new jd(v8_11, p12);
+                break;
+            case 3:
+                v2_15 = new de(v8_11, p12);
+                break;
+            case 4:
+                v2_15 = new hd(v8_11, p12, 2130968735);
+                break;
+            case 5:
+                v2_15 = new od(v8_11, p12);
+                break;
+            case 6:
+                v2_15 = new zd(v8_11, p12);
+                break;
+            case 7:
+                v2_15 = new ld(v8_11, p12);
+                break;
+            case 8:
+                v2_15 = new ie(v8_11, p12, 16842827);
+                fv1.a(v2_15, v2_15.getContext());
+                new ce(v2_15).d(p12, 16842827);
+                break;
+            case 9:
+                v2_15 = new id(v8_11, p12, 0);
+                break;
+            case 10:
+                v2_15 = new oc(v8_11, p12);
+                break;
+            case 11:
+                v2_15 = new rc(v8_11, p12);
+                break;
+            case 12:
+                v2_15 = new gd(v8_11, p12);
+                break;
+            case 13:
+                v2_15 = new qc(v8_11, p12);
+                break;
+            default:
+                v2_15 = 0;
+        }
+        if ((v2_15 == 0) && (p11 != v8_11)) {
+            Object[] v11_1 = v9_0.a;
+            if (p10.equals("view")) {
+                p10 = p12.getAttributeValue(0, "class");
+            }
+            try {
+                v11_1[0] = v8_11;
+                v11_1[1] = p12;
+            } catch (Exception) {
+                v11_1[0] = v0;
+                v11_1[1] = v0;
+                v2_15 = v0;
+            } catch (android.content.res.TypedArray v8_2) {
+                v11_1[0] = v0;
+                v11_1[1] = v0;
+                throw v8_2;
+            }
+            if (-1 != p10.indexOf(46)) {
+                android.content.res.TypedArray v8_1 = v9_0.a(v8_11, p10, 0);
+                v11_1[0] = 0;
+                v11_1[1] = 0;
+                v0 = v8_1;
+            } else {
+                int v2_33 = 0;
+                while (v2_33 < 3) {
+                    android.view.View v3_6 = v9_0.a(v8_11, p10, ke.d[v2_33]);
+                    if (v3_6 == null) {
+                        v2_33++;
+                    } else {
+                        v11_1[0] = 0;
+                        v11_1[1] = 0;
+                        v0 = v3_6;
+                    }
+                }
+                v11_1[0] = 0;
+                v11_1[1] = 0;
+            }
+        }
+        if (v2_15 != 0) {
+            android.content.res.TypedArray v8_3 = v2_15.getContext();
+            if (((v8_3 instanceof android.content.ContextWrapper)) && (v2_15.hasOnClickListeners())) {
+                android.content.res.TypedArray v8_4 = v8_3.obtainStyledAttributes(p12, ke.c);
+                String v9_4 = v8_4.getString(0);
+                if (v9_4 != null) {
+                    v2_15.setOnClickListener(new je(v2_15, v9_4));
+                }
+                v8_4.recycle();
+            }
+        }
+        return v2_15;
+    }

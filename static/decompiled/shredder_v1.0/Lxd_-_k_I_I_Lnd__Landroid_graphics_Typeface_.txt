@@ -1,0 +1,103 @@
+// Lxd;->k(I I Lnd;)Landroid/graphics/Typeface;
+
+    public android.graphics.Typeface k(int p13, int p14, nd p15)
+    {
+        int v5 = ((android.content.res.TypedArray) this.a).getResourceId(p13, 0);
+        String v13_1 = 0;
+        if (v5 != 0) {
+            if (((android.util.TypedValue) this.b) == null) {
+                this.b = new android.util.TypedValue();
+            }
+            f90 v2_1 = ((android.content.Context) this.c);
+            android.os.Handler v12_6 = ((android.util.TypedValue) this.b);
+            if (!v2_1.isRestricted()) {
+                android.content.res.Resources v4 = v2_1.getResources();
+                v4.getValue(v5, v12_6, 1);
+                l6 v0_11 = v12_6.string;
+                if (v0_11 == null) {
+                    String v14_2 = v4.getResourceName(v5);
+                    String v15_5 = Integer.toHexString(v5);
+                    l6 v0_13 = new StringBuilder("Resource \"");
+                    v0_13.append(v14_2);
+                    v0_13.append("\" (");
+                    v0_13.append(v15_5);
+                    v0_13.append(") is not a Font: ");
+                    v0_13.append(v12_6);
+                    throw new android.content.res.Resources$NotFoundException(v0_13.toString());
+                } else {
+                    String v6 = v0_11.toString();
+                    if (v6.startsWith("res/")) {
+                        String v8_1 = po1.b;
+                        l6 v0_19 = ((android.graphics.Typeface) v8_1.a(po1.b(v4, v5, v6, v12_6.assetCookie, p14)));
+                        if (v0_19 == null) {
+                            try {
+                                if (!v6.toLowerCase().endsWith(".xml")) {
+                                    String v14_1 = p15;
+                                    try {
+                                        android.os.Handler v12_8 = v12_6.assetCookie;
+                                        String v15_6 = po1.a.u(v2_1, v4, v5, v6, p14);
+                                    } catch (l6 v0_4) {
+                                        android.os.Handler v12_2 = v0_4;
+                                        android.util.Log.e("ResourcesCompat", "Failed to parse xml resource ".concat(v6), v12_2);
+                                    } catch (l6 v0_3) {
+                                        android.os.Handler v12_1 = v0_3;
+                                        android.util.Log.e("ResourcesCompat", "Failed to read xml resource ".concat(v6), v12_1);
+                                    }
+                                    if (v15_6 != null) {
+                                        v8_1.b(po1.b(v4, v5, v6, v12_8, p14), v15_6);
+                                    }
+                                    if (v15_6 == null) {
+                                        p15.a(-3);
+                                    } else {
+                                        android.os.Handler v12_10 = new android.os.Handler;
+                                        v12_10(android.os.Looper.getMainLooper());
+                                        v12_10.post(new l6(p15, 2, v15_6));
+                                    }
+                                    v13_1 = v15_6;
+                                    return v13_1;
+                                } else {
+                                    android.content.Context v3_2 = rd0.D(v4.getXml(v5), v4);
+                                    if (v3_2 != null) {
+                                        try {
+                                            v13_1 = po1.a(v2_1, v3_2, v4, v5, v6, v12_6.assetCookie, p14, p15, 1);
+                                        } catch (l6 v0_4) {
+                                            v14_1 = p15;
+                                        } catch (l6 v0_3) {
+                                            v14_1 = p15;
+                                        }
+                                        return v13_1;
+                                    } else {
+                                        try {
+                                            android.util.Log.e("ResourcesCompat", "Failed to find font-family tag");
+                                            p15.a(-3);
+                                        } catch (l6 v0_7) {
+                                            v12_2 = v0_7;
+                                            v14_1 = p15;
+                                        } catch (l6 v0_6) {
+                                            v12_1 = v0_6;
+                                            v14_1 = p15;
+                                        }
+                                        return v13_1;
+                                    }
+                                }
+                            } catch (l6 v0_4) {
+                                v14_1 = p15;
+                            } catch (l6 v0_3) {
+                                v14_1 = p15;
+                            }
+                            v14_1.a(-3);
+                        } else {
+                            android.os.Handler v12_4 = new android.os.Handler;
+                            v12_4(android.os.Looper.getMainLooper());
+                            v12_4.post(new l6(p15, 2, v0_19));
+                            v13_1 = v0_19;
+                        }
+                    } else {
+                        p15.a(-3);
+                    }
+                    return v13_1;
+                }
+            }
+        }
+        return 0;
+    }

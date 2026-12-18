@@ -1,0 +1,30 @@
+// Lus/spotco/extirpater/Drive;->getDataArray(I I)[B
+
+    private byte[] getDataArray(int p2, int p3)
+    {
+        if (p2 == null) {
+            return us.spotco.extirpater.Drive.zeroes;
+        } else {
+            if (p2 == 1) {
+                return us.spotco.extirpater.Utils.generateRandomByteArray(this.random, p3);
+            } else {
+                if (p2 == 2) {
+                    return us.spotco.extirpater.Utils.generateRandomByteArray(this.xorShiftRNG, p3);
+                } else {
+                    if (p2 == 3) {
+                        return us.spotco.extirpater.Utils.generateRandomByteArray(this.mersenneTwisterRNG, p3);
+                    } else {
+                        if (p2 == 4) {
+                            return us.spotco.extirpater.Utils.generateRandomByteArray(this.cmwc4096RNG, p3);
+                        } else {
+                            if (p2 == 5) {
+                                return us.spotco.extirpater.Utils.generateRandomByteArray(this.secureRandom, p3);
+                            } else {
+                                return us.spotco.extirpater.Drive.zeroes;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }

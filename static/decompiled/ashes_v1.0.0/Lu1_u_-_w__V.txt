@@ -1,0 +1,73 @@
+// Lu1/u;->w()V
+
+    public final void w()
+    {
+        if (this.F) {
+            int v0_10 = this.getSnapshotObserver().a.f;
+            Object[] v5_0 = v0_10.f;
+            Object v6_0 = 0;
+            int v7_0 = 0;
+            while (v6_0 < v5_0) {
+                Object[] v8_5;
+                Object[] v8_2 = ((s0.s) v0_10.d[v6_0]);
+                v8_2.d();
+                if (v8_2.f.e == 0) {
+                    v8_5 = 0;
+                } else {
+                    v8_5 = 1;
+                }
+                if (v8_5 != null) {
+                    if (v7_0 > 0) {
+                        Object[] v8_6 = v0_10.d;
+                        v8_6[(v6_0 - v7_0)] = v8_6[v6_0];
+                    }
+                } else {
+                    v7_0++;
+                }
+                v6_0++;
+            }
+            int v7_1 = (v5_0 - v7_0);
+            java.util.Arrays.fill(v0_10.d, v7_1, v5_0, 0);
+            v0_10.f = v7_1;
+            this.F = 0;
+        }
+        int v0_1 = this.K;
+        if (v0_1 != 0) {
+            u1.u.i(v0_1);
+        }
+        int v0_2 = this.E;
+        if (v0_2 != 0) {
+            u5.a v4_0 = v0_2.h;
+            if ((v4_0.d == 0) && (v0_2.i)) {
+                ((android.view.autofill.AutofillManager) v0_2.a.e).commit();
+                v0_2.i = 0;
+            }
+            if (v4_0.d != 0) {
+                v0_2.i = 1;
+            }
+        }
+        while(true) {
+            int v0_3 = this.u0;
+            if ((v0_3.b == 0) || (v0_3.e(0) == null)) {
+                break;
+            }
+            int v0_6 = this.u0.b;
+            int v2_2 = 0;
+            while (v2_2 < v0_6) {
+                u5.a v4_4 = ((u5.a) this.u0.e(v2_2));
+                Object[] v5_6 = this.u0;
+                if ((v2_2 < 0) || (v2_2 >= v5_6.b)) {
+                    v5_6.k(v2_2);
+                    throw 0;
+                } else {
+                    v5_6.a[v2_2] = 0;
+                    if (v4_4 != null) {
+                        v4_4.a();
+                    }
+                    v2_2++;
+                }
+            }
+            this.u0.i(0, v0_6);
+        }
+        return;
+    }

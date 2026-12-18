@@ -1,0 +1,9 @@
+name,device_path,size,device_mtime,device_mtime_iso,sha256,marker,kind
+DF_shredder_v1_jpg1.jpg,/sdcard/Download/DF_Test/DF_shredder_v1_jpg1.jpg,32790,1797370533,2026-12-15T21:35:33+00:00,3c67f666cf894355c2f6ef435d9fad00f30260096c19305359dfe983cbcbc2e2,DFMARK-shredder_v1-jpg1-,jpg
+DF_shredder_v1_jpg2.jpg,/sdcard/Download/DF_Test/DF_shredder_v1_jpg2.jpg,32790,1797370533,2026-12-15T21:35:33+00:00,5c643a4c4edf71e642750afd3ff280aed0fcb028b2cb1ca331ef7fb38160a7ed,DFMARK-shredder_v1-jpg2-,jpg
+DF_shredder_v1_pdf1.pdf,/sdcard/Download/DF_Test/DF_shredder_v1_pdf1.pdf,131088,1797370533,2026-12-15T21:35:33+00:00,28a590f65b2d1f27136b43564e94b9701bc12fe1053ecf48440f489bd21b4683,DFMARK-shredder_v1-pdf1-,pdf
+DF_shredder_v1_pdf2.pdf,/sdcard/Download/DF_Test/DF_shredder_v1_pdf2.pdf,65552,1797370533,2026-12-15T21:35:33+00:00,fc1490aff2c44cccb4e3daf6e98b2fa221e7c1d9eaaa547f3cdfd32c85be7b8f,DFMARK-shredder_v1-pdf2-,pdf
+DF_shredder_v1_doc1.doc,/sdcard/Download/DF_Test/DF_shredder_v1_doc1.doc,65544,1797370533,2026-12-15T21:35:33+00:00,d489512446de7946efdc9a45a60cee72fe62f7c24c20dfac3023654c0b56e1fd,DFMARK-shredder_v1-doc1-,doc
+DF_shredder_v1_doc2.doc,/sdcard/Download/DF_Test/DF_shredder_v1_doc2.doc,65544,1797370533,2026-12-15T21:35:33+00:00,6540b94dcb6332ae0f61c25add4e2344959faf36bea9f9b95b2cec37e8e57a6a,DFMARK-shredder_v1-doc2-,doc
+DF_shredder_v1_txt1.txt,/sdcard/Download/DF_Test/DF_shredder_v1_txt1.txt,131072,1797370533,2026-12-15T21:35:33+00:00,1894ab3543263edbe72a33f26ab72232ec3f0082cb66445000abd8c6589194a1,DFMARK-shredder_v1-txt1-,txt
+DF_shredder_v1_txt2.txt,/sdcard/Download/DF_Test/DF_shredder_v1_txt2.txt,262144,1797370534,2026-12-15T21:35:34+00:00,386b286d5aece6e77868fbfadd4c3973b4800628e939b9ebbd10807b312c1fc2,DFMARK-shredder_v1-txt2-,txt

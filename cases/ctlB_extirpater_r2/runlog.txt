@@ -1,0 +1,10 @@
+2026-12-17T20:26:25.875119+00:00  examiner: emptied test folder before push (10 file(s) left by earlier runs removed with rm)
+2026-12-17T20:26:25.987600+00:00  start run ctlB_extirpater_r2: action=rm package=us.spotco.extirpater (1 pkg records, 1.6)
+2026-12-17T20:26:26.003348+00:00  examiner: pushed test files (dfx testfiles --real)
+2026-12-17T20:26:27.161888+00:00  rawscan pre done
+2026-12-17T20:26:27.260138+00:00  examiner: plain delete `rm -f /sdcard/Documents/DF_Test/*` (FUSE path, as a file manager would)
+2026-12-17T20:26:27.317382+00:00  files left in test folder: 0
+2026-12-17T20:26:28.456402+00:00  rawscan post done
+2026-12-17T20:26:28.668244+00:00  thumbnail files created since push: 0
+2026-12-17T20:26:31.449869+00:00  acquired (dfx acquire --sdcard Documents/DF_Test Documents/.thumbnails DCIM/.thumbnails Android/.thumbnails)
+2026-12-17T20:26:32.736258+00:00  traces, sources, schema done

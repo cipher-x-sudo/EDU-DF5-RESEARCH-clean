@@ -1,0 +1,16 @@
+{
+ "app": "tusky",
+ "old": 49,
+ "new": 50,
+ "db": "tuskyDB.db",
+ "changes": [
+  {
+   "kind": "column_removed",
+   "table": "AccountEntity",
+   "column": "activeNotifications",
+   "old_type": "TEXT",
+   "evidence": "app/src/main/java/com/keylesspalace/tusky/db/AppDatabase.java:71,708-709 @AutoMigration(from = 49, to = 50, spec = MIGRATION_49_50) @DeleteColumn(tableName = \"AccountEntity\", columnName = \"activeNotifications\")"
+  }
+ ],
+ "index_changes": []
+}

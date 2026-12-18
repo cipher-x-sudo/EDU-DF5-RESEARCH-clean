@@ -1,0 +1,170 @@
+// Le3;->a()Ljava/lang/Object;
+
+    public final Object a()
+    {
+        android.view.Choreographer v0_0 = 0;
+        switch (this.f) {
+            case 0:
+                return java.util.UUID.randomUUID().toString();
+            case 1:
+                androidx.compose.ui.platform.AndroidCompositionLocals_androidKt.b("LocalConfiguration");
+                throw 0;
+                break;
+            case 2:
+                androidx.compose.ui.platform.AndroidCompositionLocals_androidKt.b("LocalContext");
+                throw 0;
+                break;
+            case 3:
+                androidx.compose.ui.platform.AndroidCompositionLocals_androidKt.b("LocalImageVectorCache");
+                throw 0;
+                break;
+            case 4:
+                androidx.compose.ui.platform.AndroidCompositionLocals_androidKt.b("LocalResourceIdCache");
+                throw 0;
+                break;
+            case 5:
+                androidx.compose.ui.platform.AndroidCompositionLocals_androidKt.b("LocalView");
+                throw 0;
+                break;
+            case 6:
+                return java.util.UUID.randomUUID();
+            case 7:
+                return Boolean.FALSE;
+            case 8:
+                return "DEFAULT_TEST_TAG";
+            case 9:
+                return java.util.UUID.randomUUID();
+            case 10:
+                android.view.Choreographer v0_3;
+                Throwable v8_29 = new ja;
+                if (android.os.Looper.myLooper() != android.os.Looper.getMainLooper()) {
+                    Object v1_6;
+                    long v5_5;
+                    Object v1_5 = rs0.a;
+                    boolean v2_3 = new ga(2, 0);
+                    int v3_4 = Thread.currentThread();
+                    av v4_0 = f4.w;
+                    ox v6_0 = a40.e;
+                    if (((ev) v1_5.k(v4_0)) != null) {
+                        v5_5 = ((w40) gv1.a.get());
+                        v1_6 = ft0.z(v6_0, v1_5, 1);
+                        ox v6_1 = uz.a;
+                        if ((v1_6 != v6_1) && (v1_6.k(v4_0) == null)) {
+                            v1_6 = v1_6.i(v6_1);
+                        }
+                    } else {
+                        v5_5 = gv1.a();
+                        v1_6 = ft0.z(v6_0, ro.K(v1_5, v5_5), 1);
+                        ox v6_2 = uz.a;
+                        if ((v1_6 != v6_2) && (v1_6.k(v4_0) == null)) {
+                            v1_6 = v1_6.i(v6_2);
+                        }
+                    }
+                    av v4_4 = new pi(v1_6, v3_4, v5_5);
+                    v4_4.g0(ov.e, v4_4, v2_3);
+                    boolean v2_4 = v4_4.i;
+                    if (v2_4) {
+                        v2_4.p(0);
+                    }
+                    try {
+                        while (!Thread.interrupted()) {
+                            long v5_0;
+                            if (!v2_4) {
+                                v5_0 = 9223372036854775807;
+                            } else {
+                                v5_0 = v2_4.r();
+                            }
+                            if (!(v4_4.M() instanceof je0)) {
+                                if (v2_4) {
+                                    v2_4.j(0);
+                                }
+                                Object v1_1 = ro.R(v4_4.M());
+                                if ((v1_1 instanceof cq)) {
+                                    v0_0 = ((cq) v1_1);
+                                }
+                                if (v0_0 != null) {
+                                    throw v0_0.a;
+                                } else {
+                                    v0_3 = ((android.view.Choreographer) v1_1);
+                                }
+                            } else {
+                                java.util.concurrent.locks.LockSupport.parkNanos(v4_4, v5_0);
+                            }
+                        }
+                    } catch (Throwable v8_3) {
+                        if (v2_4) {
+                            v2_4.j(0);
+                        }
+                        throw v8_3;
+                    }
+                    Throwable v8_2 = new InterruptedException;
+                    v8_2();
+                    v4_4.A(v8_2);
+                    throw v8_2;
+                } else {
+                    v0_3 = android.view.Choreographer.getInstance();
+                }
+                v8_29(v0_3, a10.m(android.os.Looper.getMainLooper()));
+                return ro.K(v8_29, v8_29.p);
+            case 11:
+            case 12:
+                return 0;
+            case 13:
+                os.b("LocalAutofillManager");
+                throw 0;
+                break;
+            case 14:
+                os.b("LocalAutofillTree");
+                throw 0;
+                break;
+            case 15:
+                os.b("LocalClipboard");
+                throw 0;
+                break;
+            case 16:
+                os.b("LocalClipboardManager");
+                throw 0;
+                break;
+            case 17:
+                return Boolean.TRUE;
+            case 18:
+                os.b("LocalDensity");
+                throw 0;
+                break;
+            case 19:
+                os.b("LocalFocusManager");
+                throw 0;
+                break;
+            case 20:
+                os.b("LocalFontFamilyResolver");
+                throw 0;
+                break;
+            case 21:
+                os.b("LocalFontLoader");
+                throw 0;
+                break;
+            case 22:
+                os.b("LocalGraphicsContext");
+                throw 0;
+                break;
+            case 23:
+                os.b("LocalHapticFeedback");
+                throw 0;
+                break;
+            case 24:
+                os.b("LocalInputManager");
+                throw 0;
+                break;
+            case 25:
+                os.b("LocalLayoutDirection");
+                throw 0;
+                break;
+            case 26:
+                return 0;
+            case 27:
+                return Boolean.FALSE;
+            case 28:
+            default:
+                return 0;
+        }
+    }

@@ -1,0 +1,71 @@
+// Lqo1;->s(Landroid/content/Context; [Lc50; I)Landroid/graphics/Typeface;
+
+    public android.graphics.Typeface s(android.content.Context p3, c50[] p4, int p5)
+    {
+        try {
+            if (p4.length >= 1) {
+                Throwable v2_1 = p3.getContentResolver().openFileDescriptor(f90.y(p4, p5).a, "r", 0);
+                if (v2_1 != null) {
+                    try {
+                        try {
+                            android.graphics.Typeface v5_2 = new StringBuilder("/proc/self/fd/");
+                            v5_2.append(v2_1.getFd());
+                            Throwable v4_4 = android.system.Os.readlink(v5_2.toString());
+                        } catch (android.system.ErrnoException) {
+                            android.graphics.Typeface v5_6 = 0;
+                            if (v5_6 != null) {
+                                if (v5_6.canRead()) {
+                                    Throwable v3_1 = android.graphics.Typeface.createFromFile(v5_6);
+                                    v2_1.close();
+                                    return v3_1;
+                                } else {
+                                }
+                            }
+                            Throwable v4_7 = new java.io.FileInputStream(v2_1.getFileDescriptor());
+                            try {
+                                android.graphics.Typeface v5_11;
+                                Throwable v3_2 = j90.q(p3);
+                            } catch (Throwable v3_3) {
+                                try {
+                                    v4_7.close();
+                                } catch (Throwable v4_8) {
+                                    v3_3.addSuppressed(v4_8);
+                                }
+                                throw v3_3;
+                            }
+                            if (v3_2 != null) {
+                                if (j90.i(v3_2, v4_7)) {
+                                    v5_11 = android.graphics.Typeface.createFromFile(v3_2.getPath());
+                                    v3_2.delete();
+                                } else {
+                                    v3_2.delete();
+                                    v5_11 = 0;
+                                }
+                            }
+                            v4_7.close();
+                            v2_1.close();
+                            return v5_11;
+                        }
+                        if (!android.system.OsConstants.S_ISREG(android.system.Os.stat(v4_4).st_mode)) {
+                        } else {
+                            v5_6 = new java.io.File(v4_4);
+                        }
+                    } catch (Throwable v3_4) {
+                        try {
+                            v2_1.close();
+                        } catch (Throwable v2_3) {
+                            v3_4.addSuppressed(v2_3);
+                        }
+                        throw v3_4;
+                    }
+                } else {
+                    if (v2_1 != null) {
+                        v2_1.close();
+                        return 0;
+                    }
+                }
+            }
+        } catch (java.io.IOException) {
+        }
+        return 0;
+    }

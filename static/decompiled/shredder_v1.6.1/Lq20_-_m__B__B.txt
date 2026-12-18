@@ -1,0 +1,26 @@
+// Lq20;->m([B)[B
+
+    public static byte[] m(byte[] p3)
+    {
+        java.util.zip.Deflater v0_1 = new java.util.zip.Deflater(1);
+        Throwable v1_3 = new java.io.ByteArrayOutputStream();
+        try {
+            java.util.zip.DeflaterOutputStream v2_1 = new java.util.zip.DeflaterOutputStream(v1_3, v0_1);
+            try {
+                v2_1.write(p3);
+            } catch (byte[] v3_3) {
+                try {
+                    v2_1.close();
+                } catch (Throwable v1_1) {
+                    v3_3.addSuppressed(v1_1);
+                }
+                throw v3_3;
+            }
+            v2_1.close();
+            v0_1.end();
+            return v1_3.toByteArray();
+        } catch (byte[] v3_2) {
+            v0_1.end();
+            throw v3_2;
+        }
+    }

@@ -1,0 +1,109 @@
+// Li2;->run()V
+
+    public final void run()
+    {
+        String v1_0 = 0;
+        boolean v2_3 = this.g;
+        switch (this.e) {
+            case 0:
+                Throwable v5_20 = ((g2) this.f);
+                boolean v2_11 = ((k2) v2_3);
+                boolean v0_15 = v2_11.g;
+                if (v0_15) {
+                    String v3_2 = v0_15.e;
+                    if (v3_2 != null) {
+                        v3_2.e(v0_15);
+                    }
+                }
+                boolean v0_1 = ((android.view.View) v2_11.l);
+                if ((v0_1) && (v0_1.getWindowToken() != null)) {
+                    if (!v5_20.b()) {
+                        if (v5_20.e == null) {
+                            v2_11.y = 0;
+                            return;
+                        } else {
+                            v5_20.d(0, 0, 0, 0);
+                        }
+                    }
+                    v2_11.w = v5_20;
+                }
+                v2_11.y = 0;
+                return;
+            case 1:
+                ((r2) this.f).a = v2_3;
+                return;
+            case 2:
+                ((android.app.Application) this.f).unregisterActivityLifecycleCallbacks(((r2) v2_3));
+                return;
+            case 3:
+                Throwable v5_12 = this.f;
+                try {
+                    boolean v0_8 = s2.d;
+                } catch (Throwable v5_13) {
+                    android.util.Log.e("ActivityRecreator", "Exception while invoking performStopActivity", v5_13);
+                    return;
+                } catch (Throwable v5_14) {
+                    if (v5_14.getClass() != RuntimeException) {
+                        return;
+                    } else {
+                        if (v5_14.getMessage() == null) {
+                            return;
+                        } else {
+                            if (!v5_14.getMessage().startsWith("Unable to stop")) {
+                                return;
+                            } else {
+                                throw v5_14;
+                            }
+                        }
+                    }
+                }
+                if (!v0_8) {
+                    s2.e.invoke(v5_12, new Object[] {v2_3, Boolean.FALSE}));
+                    return;
+                } else {
+                    v0_8.invoke(v5_12, new Object[] {v2_3, Boolean.FALSE, "AppCompat recreation"}));
+                    return;
+                }
+            case 4:
+                boolean v0_5 = ((yh) v2_3).X;
+                String v1_1 = v0_5.c;
+                if (v1_1 == null) {
+                    v1_1 = new hi();
+                    v0_5.c = v1_1;
+                }
+                v1_1.v(((di) this.f));
+                return;
+            case 5:
+                Throwable v5_9 = ((be) ((t91) this.f).f);
+                if (v5_9 != null) {
+                    v5_9.k(((android.graphics.Typeface) v2_3));
+                }
+                return;
+            case 6:
+                ((fl) this.f).E(((pc0) v2_3));
+                return;
+            case 7:
+                boolean v0_7 = ((zn0) v2_3);
+                String v3_1 = v0_7.h;
+                try {
+                    do {
+                        ((Runnable) this.f).run();
+                    } while((v1_0 < 16) || (!v3_1.f(v0_7)));
+                    v3_1.e(v0_7, this);
+                    return;
+                } catch (boolean v2_0) {
+                    x2.y(a40.e, v2_0);
+                }
+                boolean v2_1 = v0_7.j();
+                if (v2_1) {
+                    this.f = v2_1;
+                    v1_0++;
+                    if ((v1_0 >= 16) && (v3_1.f(v0_7))) {
+                    }
+                }
+                return;
+            default:
+                ((d80) this.f).accept(v2_3);
+                return;
+        }
+    }

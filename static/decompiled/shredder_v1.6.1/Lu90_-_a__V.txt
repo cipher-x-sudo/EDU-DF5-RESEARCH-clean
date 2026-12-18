@@ -1,0 +1,37 @@
+// Lu90;->a()V
+
+    public final void a()
+    {
+        a90 v3 = this.c;
+        if (n90.H(3)) {
+            int v1_6 = new StringBuilder("moveto ACTIVITY_CREATED: ");
+            v1_6.append(v3);
+            android.util.Log.d("FragmentManager", v1_6.toString());
+        }
+        int v1_1 = v3.f;
+        if (v1_1 != 0) {
+            v1_1.getBundle("savedInstanceState");
+        }
+        v3.x.O();
+        v3.e = 3;
+        v3.G = 0;
+        v3.t();
+        if (!v3.G) {
+            gl.e(v3, " did not call through to super.onActivityCreated()");
+            return;
+        } else {
+            if (n90.H(3)) {
+                n90 v0_3 = new StringBuilder("moveto RESTORE_VIEW_STATE: ");
+                v0_3.append(v3);
+                android.util.Log.d("FragmentManager", v0_3.toString());
+            }
+            v3.f = 0;
+            n90 v0_6 = v3.x;
+            v0_6.E = 0;
+            v0_6.F = 0;
+            v0_6.L.g = 0;
+            v0_6.t(4);
+            this.a.n(0);
+            return;
+        }
+    }

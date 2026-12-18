@@ -1,0 +1,53 @@
+// Lzv0;->a(I Ljava/io/Serializable;)V
+
+    public final void a(int p3, java.io.Serializable p4)
+    {
+        switch (this.e) {
+            case 8:
+                break;
+            default:
+                String v2_2;
+                switch (p3) {
+                    case 1:
+                        v2_2 = "RESULT_INSTALL_SUCCESS";
+                        break;
+                    case 2:
+                        v2_2 = "RESULT_ALREADY_INSTALLED";
+                        break;
+                    case 3:
+                        v2_2 = "RESULT_UNSUPPORTED_ART_VERSION";
+                        break;
+                    case 4:
+                        v2_2 = "RESULT_NOT_WRITABLE";
+                        break;
+                    case 5:
+                        v2_2 = "RESULT_DESIRED_FORMAT_UNSUPPORTED";
+                        break;
+                    case 6:
+                        v2_2 = "RESULT_BASELINE_PROFILE_NOT_FOUND";
+                        break;
+                    case 7:
+                        v2_2 = "RESULT_IO_EXCEPTION";
+                        break;
+                    case 8:
+                        v2_2 = "RESULT_PARSE_EXCEPTION";
+                        break;
+                    case 9:
+                    default:
+                        v2_2 = "";
+                        break;
+                    case 10:
+                        v2_2 = "RESULT_INSTALL_SKIP_FILE_SUCCESS";
+                        break;
+                    case 11:
+                        v2_2 = "RESULT_DELETE_SKIP_FILE_SUCCESS";
+                        break;
+                }
+                if ((p3 == 6) || ((p3 == 7) || (p3 == 8))) {
+                    android.util.Log.e("ProfileInstaller", v2_2, ((Throwable) p4));
+                } else {
+                    android.util.Log.d("ProfileInstaller", v2_2);
+                }
+        }
+        return;
+    }

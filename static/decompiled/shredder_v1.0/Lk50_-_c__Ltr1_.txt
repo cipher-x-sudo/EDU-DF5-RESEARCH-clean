@@ -1,0 +1,30 @@
+// Lk50;->c()Ltr1;
+
+    public final tr1 c()
+    {
+        android.app.Application v1_0 = 0;
+        if (this.w == null) {
+            pj.j("Can\'t access ViewModels from detached fragment");
+            return 0;
+        } else {
+            if (this.S == null) {
+                String v0_1 = this.F().getApplicationContext();
+                while ((v0_1 instanceof android.content.ContextWrapper)) {
+                    if (!(v0_1 instanceof android.app.Application)) {
+                        v0_1 = ((android.content.ContextWrapper) v0_1).getBaseContext();
+                    } else {
+                        v1_0 = ((android.app.Application) v0_1);
+                        break;
+                    }
+                }
+                if ((v1_0 == null) && (z50.H(3))) {
+                    String v0_6 = new StringBuilder("Could not find Application instance from Context ");
+                    v0_6.append(this.F().getApplicationContext());
+                    v0_6.append(", you will need CreationExtras to use AndroidViewModel with the default ViewModelProvider.Factory");
+                    android.util.Log.d("FragmentManager", v0_6.toString());
+                }
+                this.S = new b71(v1_0, this, this.k);
+            }
+            return this.S;
+        }
+    }

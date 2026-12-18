@@ -1,0 +1,14 @@
+selftest OK
+sample diff:
+  [wipe.db] table renamed: wipe_log -> wipe_history
+  [wipe.db] table removed: ads_cache
+  [wipe.db.wipe_log] column renamed: time -> timestamp
+  [wipe.db.wipe_log] column renamed: size -> size_bytes
+  [wipe.db.wipe_log] column renamed: path -> file_path
+  [wipe.db.wipe_log] column added: algorithm
+| Metric | Fixed queries | Schema-aware | Difference |
+|---|---|---|---|
+| Query success rate (%) | 0.0 | 50.0 | +50.0 |
+| Artifacts recovered (rows) | 0 | 1 | +1 |
+| Artifact fields (non-null values) | 0 | 5 | +5 |
+| Execution time (s) | 0.0086 | 0.0076 | -0.001 |

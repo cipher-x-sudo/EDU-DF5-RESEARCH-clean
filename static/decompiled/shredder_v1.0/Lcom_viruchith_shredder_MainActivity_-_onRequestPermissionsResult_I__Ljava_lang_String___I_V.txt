@@ -1,0 +1,8 @@
+// Lcom/viruchith/shredder/MainActivity;->onRequestPermissionsResult(I [Ljava/lang/String; [I)V
+
+    public final void onRequestPermissionsResult(int p2, String[] p3, int[] p4)
+    {
+        this.x.x();
+        super.onRequestPermissionsResult(p2, p3, p4);
+        return;
+    }

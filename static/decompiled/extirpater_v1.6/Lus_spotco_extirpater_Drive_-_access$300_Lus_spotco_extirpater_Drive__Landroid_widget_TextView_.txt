@@ -1,0 +1,6 @@
+// Lus/spotco/extirpater/Drive;->access$300(Lus/spotco/extirpater/Drive;)Landroid/widget/TextView;
+
+    static synthetic android.widget.TextView access$300(us.spotco.extirpater.Drive p0)
+    {
+        return p0.txtStatus;
+    }

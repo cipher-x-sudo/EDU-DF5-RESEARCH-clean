@@ -1,0 +1,74 @@
+// Le2;->e(Lre0; Lie0;)V
+
+    public final void e(re0 p8, ie0 p9)
+    {
+        int v0_0 = this.e;
+        String v1 = this.f;
+        if (ie0.ON_START != p9) {
+            if (ie0.ON_STOP != p9) {
+                if (ie0.ON_DESTROY == p9) {
+                    java.util.LinkedHashMap v7_6 = v0_0.c;
+                    h2 v8_1 = v0_0.g;
+                    java.util.ArrayList v9_1 = v0_0.f;
+                    if (!v0_0.d.contains(v1)) {
+                        pe0 v3_4 = ((Integer) v0_0.b.remove(v1));
+                        if (v3_4 != null) {
+                            v0_0.a.remove(v3_4);
+                        }
+                    }
+                    v0_0.e.remove(v1);
+                    if (v9_1.containsKey(v1)) {
+                        int v0_4 = new StringBuilder("Dropping pending result for request ");
+                        v0_4.append(v1);
+                        v0_4.append(": ");
+                        v0_4.append(v9_1.get(v1));
+                        android.util.Log.w("ActivityResultRegistry", v0_4.toString());
+                        v9_1.remove(v1);
+                    }
+                    if (v8_1.containsKey(v1)) {
+                        java.util.ArrayList v9_4 = ((b2) ca0.x(v8_1, v1, b2));
+                        int v0_7 = new StringBuilder("Dropping pending result for request ");
+                        v0_7.append(v1);
+                        v0_7.append(": ");
+                        v0_7.append(v9_4);
+                        android.util.Log.w("ActivityResultRegistry", v0_7.toString());
+                        v8_1.remove(v1);
+                    }
+                    h2 v8_3 = ((h2) v7_6.get(v1));
+                    if (v8_3 != null) {
+                        java.util.ArrayList v9_6 = v8_3.b;
+                        int v0_8 = v9_6.size();
+                        int v2_1 = 0;
+                        while (v2_1 < v0_8) {
+                            pe0 v3_6 = v9_6.get(v2_1);
+                            v2_1++;
+                            v8_3.a.f(((pe0) v3_6));
+                        }
+                        v9_6.clear();
+                        v7_6.remove(v1);
+                    }
+                }
+            } else {
+                v0_0.e.remove(v1);
+                return;
+            }
+        } else {
+            java.util.ArrayList v9_7 = v0_0.g;
+            int v0_9 = v0_0.f;
+            ue0 v4_3 = this.g;
+            java.util.LinkedHashMap v7_5 = this.h;
+            v0_0.e.put(v1, new g2(v4_3, v7_5));
+            if (v0_9.containsKey(v1)) {
+                h2 v8_6 = v0_9.get(v1);
+                v0_9.remove(v1);
+                v4_3.a(v8_6);
+            }
+            h2 v8_8 = ((b2) ca0.x(v9_7, v1, b2));
+            if (v8_8 != null) {
+                v9_7.remove(v1);
+                v4_3.a(v7_5.G(v8_8.f, v8_8.e));
+                return;
+            }
+        }
+        return;
+    }

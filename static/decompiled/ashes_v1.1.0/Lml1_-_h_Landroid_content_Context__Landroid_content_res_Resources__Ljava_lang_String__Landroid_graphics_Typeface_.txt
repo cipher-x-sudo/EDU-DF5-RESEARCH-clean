@@ -1,0 +1,65 @@
+// Lml1;->h(Landroid/content/Context; Landroid/content/res/Resources; Ljava/lang/String;)Landroid/graphics/Typeface;
+
+    public final android.graphics.Typeface h(android.content.Context p11, android.content.res.Resources p12, String p13)
+    {
+        try {
+            if (this.e != null) {
+                try {
+                    int v4 = this.d.newInstance(0);
+                } catch (reflect.InvocationTargetException) {
+                    v4 = 0;
+                }
+                if (v4 != 0) {
+                    if (this.q(p11, v4, p13, 0, -1, -1, 0)) {
+                        if (this.t(v4)) {
+                            return this.s(v4);
+                        }
+                    } else {
+                        this.h.invoke(v4, 0);
+                    }
+                }
+            } else {
+                android.util.Log.w("TypefaceCompatApi26Impl", "Unable to collect necessary private methods. Fallback to legacy implementation.");
+                android.graphics.Typeface v10_6 = tc1.e(p11);
+                if (v10_6 != null) {
+                    try {
+                        android.graphics.Typeface v11_2 = p12.openRawResource(2131034112);
+                        try {
+                            Throwable v12_2 = tc1.b(v10_6, v11_2);
+                            try {
+                                if (v11_2 != null) {
+                                    v11_2.close();
+                                }
+                            } catch (java.io.IOException) {
+                            }
+                            if (v12_2 == null) {
+                                v10_6.delete();
+                                return 0;
+                            } else {
+                                android.graphics.Typeface v11_4 = android.graphics.Typeface.createFromFile(v10_6.getPath());
+                                v10_6.delete();
+                                return v11_4;
+                            }
+                        } catch (Throwable v0_1) {
+                            Throwable v12_3 = v0_1;
+                            if (v11_2 != null) {
+                                v11_2.close();
+                            }
+                            throw v12_3;
+                        }
+                    } catch (Throwable v0_1) {
+                        v11_2 = 0;
+                    } catch (RuntimeException) {
+                        v10_6.delete();
+                        return 0;
+                    } catch (Throwable v0_2) {
+                        android.graphics.Typeface v11_5 = v0_2;
+                        v10_6.delete();
+                        throw v11_5;
+                    }
+                }
+            }
+        } catch (reflect.InvocationTargetException) {
+        }
+        return 0;
+    }

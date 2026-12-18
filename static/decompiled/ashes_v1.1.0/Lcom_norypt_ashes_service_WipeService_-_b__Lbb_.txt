@@ -1,0 +1,14 @@
+// Lcom/norypt/ashes/service/WipeService;->b()Lbb;
+
+    public final bb b()
+    {
+        int v0_1 = this.getApplication();
+        v0_1.getClass();
+        int v0_3 = ((com.norypt.ashes.AshesApp) v0_1).e;
+        if (v0_3 == 0) {
+            da0.U("graph");
+            throw 0;
+        } else {
+            return v0_3;
+        }
+    }

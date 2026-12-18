@@ -1,0 +1,18 @@
+// Lqa1;->J(I I I)V
+
+    public final void J(int p3, int p4, int p5)
+    {
+        if (p4 > 0) {
+            int v0_0 = this.l;
+            int v1 = (p3 + p4);
+            this.C(v1, p5);
+            this.k = p3;
+            this.l = (v0_0 + p4);
+            java.util.Arrays.fill(this.c, p3, v1, 0);
+            int v5_1 = this.j;
+            if (v5_1 >= p3) {
+                this.j = (v5_1 - p4);
+            }
+        }
+        return;
+    }

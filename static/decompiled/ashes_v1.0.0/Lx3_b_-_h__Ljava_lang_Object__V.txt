@@ -1,0 +1,8 @@
+// Lx3/b;->h([Ljava/lang/Object;)V
+
+    public final void h(Object[] p3)
+    {
+        v5.j.e(p3, "bindArgs");
+        this.d.execSQL("INSERT OR REPLACE INTO `Preference` (`key`, `long_value`) VALUES (@key, @long_value)", p3);
+        return;
+    }

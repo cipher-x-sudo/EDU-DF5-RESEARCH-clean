@@ -1,0 +1,11 @@
+// Ljw;->J()Landroid/app/Dialog;
+
+    public android.app.Dialog J()
+    {
+        if (z50.H(3)) {
+            un v0_5 = new StringBuilder("onCreateDialog called for DialogFragment ");
+            v0_5.append(this);
+            android.util.Log.d("FragmentManager", v0_5.toString());
+        }
+        return new un(this.F(), this.c0);
+    }

@@ -1,0 +1,32 @@
+// Lkl;->b()V
+
+    public final void b()
+    {
+        int v0_1 = (this.z - 1);
+        this.z = v0_1;
+        if (v0_1 < 0) {
+            android.util.Log.e("ComposeViewContext", "View count has dropped below 0");
+            this.z = 0;
+            v0_1 = 0;
+        }
+        if (v0_1 == 0) {
+            int v0_2 = this.a;
+            jl v3 = this.E;
+            v0_2.getContext().unregisterComponentCallbacks(v3);
+            v0_2.getViewTreeObserver().removeOnWindowFocusChangeListener(v3);
+            v0_2.getViewTreeObserver().removeOnGlobalLayoutListener(v3);
+            this.A = 0;
+            android.os.Handler v1_0 = this.B;
+            if (!this.C) {
+                if (v1_0 != null) {
+                    v1_0.removeCallbacks(v3);
+                }
+            } else {
+                if (v1_0 != null) {
+                    v1_0.post(v3);
+                }
+            }
+            this.B = 0;
+        }
+        return;
+    }

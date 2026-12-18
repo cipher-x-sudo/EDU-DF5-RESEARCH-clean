@@ -1,0 +1,19 @@
+// La90;-><init>()V
+
+    public a90()
+    {
+        this.e = -1;
+        this.i = java.util.UUID.randomUUID().toString();
+        this.l = 0;
+        this.n = 0;
+        this.x = new n90();
+        this.F = 1;
+        this.J = 1;
+        new o5(this, 6);
+        this.O = mn0.i;
+        this.Q = new gw0();
+        this.T = new java.util.ArrayList();
+        this.U = new x80(this);
+        this.o();
+        return;
+    }

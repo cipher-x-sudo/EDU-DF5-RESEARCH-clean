@@ -1,0 +1,233 @@
+// Lih0;->b(I I Ljava/util/ArrayList; Lr7; Lgi0; Z Z I I)V
+
+    public final void b(int p29, int p30, java.util.ArrayList p31, r7 p32, gi0 p33, boolean p34, boolean p35, int p36, int p37)
+    {
+        int v5_9 = this.b;
+        this.b = p32;
+        hr0 v6_0 = p31.size();
+        ji0 v8_11 = 0;
+        while (v8_11 < v6_0) {
+            int v9_16 = ((ji0) p31.get(v8_11));
+            int v10_11 = v9_16.b.size();
+            java.util.ArrayList v11_2 = 0;
+            while (v11_2 < v10_11) {
+                ((cz0) v9_16.b.get(v11_2)).j();
+                v11_2++;
+            }
+            v8_11++;
+        }
+        hr0 v6_1 = this.a;
+        if (!v6_1.i()) {
+            int v9_2;
+            am.X(p31);
+            if ((!p34) && (p35 != 0)) {
+                v9_2 = 0;
+            } else {
+                v9_2 = 1;
+            }
+            java.util.ArrayList v11_0 = v6_1.a;
+            int v12_9 = (v11_0.length - 2);
+            java.util.ArrayList v14_0 = this.c;
+            int v15_1 = 8;
+            int v21 = v9_2;
+            if (v12_9 >= 0) {
+                int v7_0 = 0;
+                while(true) {
+                    ji0 v8_12 = v11_0[v7_0];
+                    java.util.ArrayList v23_1 = v14_0;
+                    if (((((~ v8_12) << 7) & v8_12) & -9187201950435737472) == -9187201950435737472) {
+                        v14_0 = v23_1;
+                    } else {
+                        int v13_18 = (8 - ((~ (v7_0 - v12_9)) >> 31));
+                        int v24_4 = v8_12;
+                        ji0 v8_10 = 0;
+                        while (v8_10 < v13_18) {
+                            java.util.ArrayList v14_1;
+                            if ((v24_4 & 255) >= 128) {
+                                v14_1 = v23_1;
+                            } else {
+                                v14_1 = v23_1;
+                                v14_1.a(v6_1.b[((v7_0 << 3) + v8_10)]);
+                            }
+                            v24_4 >>= 8;
+                            v8_10++;
+                            v23_1 = v14_1;
+                        }
+                        v14_0 = v23_1;
+                        if (v13_18 != 8) {
+                            break;
+                        }
+                    }
+                    if (v7_0 == v12_9) {
+                        break;
+                    }
+                    v7_0++;
+                }
+            }
+            int v7_1 = p31.size();
+            ji0 v8_9 = 0;
+            while (v8_9 < v7_1) {
+                int v9_8 = ((ji0) p31.get(v8_9));
+                java.util.ArrayList v11_1 = v9_8.b;
+                v14_0.l(v9_8.h);
+                int v10_9 = v11_1.size();
+                int v12_10 = 0;
+                while (v12_10 < v10_9) {
+                    ((cz0) v11_1.get(v12_10)).j();
+                    v12_10++;
+                }
+                fe1.q(v6_1.k(v9_8.h));
+                v8_9++;
+            }
+            int v7_2 = new int[1];
+            int v10_12 = this.e;
+            java.util.ArrayList v11_3 = this.d;
+            if ((v21 != 0) && (v5_9 != 0)) {
+                int v12_15;
+                if (v11_3.isEmpty()) {
+                    v12_15 = 0;
+                } else {
+                    if (v11_3.size() > 1) {
+                        em.S(v11_3, new hh0(v5_9, 2));
+                    }
+                    if (v11_3.size() > 0) {
+                        ji0 v0_4 = ((ji0) v11_3.get(0));
+                        ih0.e(v7_2, v0_4);
+                        Object v1_13 = v6_1.g(v0_4.h);
+                        v1_13.getClass();
+                        fe1.q(v1_13);
+                        v0_4.a(0);
+                        throw 0;
+                    } else {
+                        v12_15 = 0;
+                        java.util.Arrays.fill(v7_2, 0, 1, 0);
+                    }
+                }
+                if (!v10_12.isEmpty()) {
+                    if (v10_12.size() > 1) {
+                        em.S(v10_12, new hh0(v5_9, v12_15));
+                    }
+                    if (v10_12.size() > 0) {
+                        ji0 v0_2 = ((ji0) v10_12.get(v12_15));
+                        ih0.e(v7_2, v0_2);
+                        Object v1_1 = v6_1.g(v0_2.h);
+                        v1_1.getClass();
+                        fe1.q(v1_1);
+                        v0_2.a(v12_15);
+                        throw 0;
+                    } else {
+                        java.util.Arrays.fill(v7_2, v12_15, 1, v12_15);
+                    }
+                }
+            }
+            ji0 v8_2 = v14_0.a;
+            int v12_1 = (v8_2.length - 2);
+            java.util.ArrayList v23_0 = v10_12;
+            if (v12_1 >= 0) {
+                int v13_0 = 0;
+                while(true) {
+                    int v2_0;
+                    int v9_0 = v8_2[v13_0];
+                    if (((((~ v9_0) << 7) & v9_0) & -9187201950435737472) == -9187201950435737472) {
+                        v2_0 = v15_1;
+                    } else {
+                        Object v1_10 = (8 - ((~ (v13_0 - v12_1)) >> 31));
+                        int v2_1 = 0;
+                        while (v2_1 < v1_10) {
+                            Object v25;
+                            if ((v9_0 & 255) >= 128) {
+                                v25 = v15_1;
+                            } else {
+                                v25 = v15_1;
+                                fe1.q(v6_1.g(v14_0.b[((v13_0 << 3) + v2_1)]));
+                            }
+                            v9_0 >>= v25;
+                            v2_1++;
+                            v15_1 = v25;
+                        }
+                        v2_0 = v15_1;
+                        if (v1_10 != v2_0) {
+                            break;
+                        }
+                    }
+                    if (v13_0 == v12_1) {
+                        break;
+                    }
+                    v13_0++;
+                    v15_1 = v2_0;
+                }
+            }
+            int v9_1;
+            int v13_1;
+            int v12_2;
+            Object v1_11 = this.f;
+            if (v1_11.isEmpty()) {
+                v9_1 = p29;
+                v12_2 = p30;
+                v13_1 = 1;
+            } else {
+                if (v1_11.size() > 1) {
+                    em.S(v1_11, new hh0(p32, 3));
+                }
+                int v2_6 = v1_11.size();
+                int v5_3 = 0;
+                while (v5_3 < v2_6) {
+                    int v10_4;
+                    ji0 v8_8 = ((ji0) v1_11.get(v5_3));
+                    int v9_4 = v6_1.g(v8_8.h);
+                    v9_4.getClass();
+                    fe1.q(v9_4);
+                    int v9_5 = ih0.e(v7_2, v8_8);
+                    if (!p34) {
+                        v10_4 = 0;
+                    } else {
+                        v10_4 = ((int) (4294967295 & ((ji0) am.W(p31)).a(0)));
+                    }
+                    v8_8.c((v10_4 - v9_5), p29, p30);
+                    if (v21 != 0) {
+                        this.d(v8_8, 1);
+                        throw 0;
+                    } else {
+                        v5_3++;
+                    }
+                }
+                v9_1 = p29;
+                v12_2 = p30;
+                v13_1 = 1;
+                java.util.Arrays.fill(v7_2, 0, 1, 0);
+            }
+            int v2_8 = this.g;
+            if (!v2_8.isEmpty()) {
+                if (v2_8.size() > v13_1) {
+                    em.S(v2_8, new hh0(p32, v13_1));
+                }
+                int v4_0 = v2_8.size();
+                int v5_8 = 0;
+                while (v5_8 < v4_0) {
+                    ji0 v8_6 = ((ji0) v2_8.get(v5_8));
+                    int v10_1 = v6_1.g(v8_6.h);
+                    v10_1.getClass();
+                    fe1.q(v10_1);
+                    v8_6.c(((0 - v8_6.m) + ih0.e(v7_2, v8_6)), v9_1, v12_2);
+                    if (v21 != 0) {
+                        this.d(v8_6, 1);
+                        throw 0;
+                    } else {
+                        v5_8++;
+                    }
+                }
+            }
+            java.util.Collections.reverse(v1_11);
+            p31.addAll(0, v1_11);
+            p31.addAll(v2_8);
+            v11_3.clear();
+            v23_0.clear();
+            v1_11.clear();
+            v2_8.clear();
+            v14_0.b();
+            return;
+        } else {
+            this.c();
+            return;
+        }
+    }

@@ -1,0 +1,20 @@
+// Lp2;->onActivityPaused(Landroid/app/Activity;)V
+
+    public final void onActivityPaused(android.app.Activity p6)
+    {
+        if ((this.e) && ((!this.f) && (!this.d))) {
+            android.os.Handler v0_7 = this.a;
+            try {
+                Object v1_1 = q2.c.get(p6);
+            } catch (Throwable v5_1) {
+                android.util.Log.e("ActivityRecreator", "Exception while fetching field values", v5_1);
+            }
+            if ((v1_1 == v0_7) && (p6.hashCode() == this.c)) {
+                q2.g.postAtFrontOfQueue(new g2(3, q2.b.get(p6), v1_1, 0));
+                this.f = 1;
+                this.a = 0;
+                return;
+            }
+        }
+        return;
+    }

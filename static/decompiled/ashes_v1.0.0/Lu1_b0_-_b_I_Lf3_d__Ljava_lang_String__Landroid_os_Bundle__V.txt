@@ -1,0 +1,135 @@
+// Lu1/b0;->b(I Lf3/d; Ljava/lang/String; Landroid/os/Bundle;)V
+
+    public final void b(int p22, f3.d p23, String p24, android.os.Bundle p25)
+    {
+        android.os.Parcelable[] v3_3 = p23.a;
+        b2.l v5_0 = ((u1.b2) this.k().b(p22));
+        if (v5_0 != null) {
+            b2.l v5_1 = v5_0.a;
+            if (v5_1 != null) {
+                e2.j0 v6_0 = v5_1.d;
+                java.util.ArrayList v7_0 = v6_0.d;
+                float v8_4 = u1.b0.l(v5_1);
+                if (!v5.j.a(p24, this.G)) {
+                    if (!v5.j.a(p24, this.H)) {
+                        long v9_2 = 0;
+                        if ((!v7_0.c(b2.g.a)) || ((p25 == null) || (!v5.j.a(p24, "android.view.accessibility.extra.DATA_TEXT_CHARACTER_LOCATION_KEY")))) {
+                            android.os.Bundle v1_10 = b2.o.x;
+                            if ((!v7_0.c(v1_10)) || ((p25 == null) || (!v5.j.a(p24, "androidx.compose.ui.semantics.testTag")))) {
+                                if (v5.j.a(p24, "androidx.compose.ui.semantics.id")) {
+                                    v3_3.getExtras().putInt(p24, v5_1.g);
+                                }
+                            } else {
+                                long v9_6;
+                                android.os.Bundle v1_14 = v7_0.g(v1_10);
+                                if (v1_14 != null) {
+                                    v9_6 = v1_14;
+                                } else {
+                                    v9_6 = 0;
+                                }
+                                long v9_7 = ((String) v9_6);
+                                if (v9_7 != 0) {
+                                    v3_3.getExtras().putCharSequence(p24, v9_7);
+                                    return;
+                                }
+                            }
+                        } else {
+                            android.os.Bundle v1_17 = p25.getInt("android.view.accessibility.extra.DATA_TEXT_CHARACTER_LOCATION_ARG_START_INDEX", -1);
+                            boolean v4_7 = p25.getInt("android.view.accessibility.extra.DATA_TEXT_CHARACTER_LOCATION_ARG_LENGTH", -1);
+                            if ((v4_7) && (v1_17 >= null)) {
+                                java.util.ArrayList v7_2;
+                                if (v8_4 == 0) {
+                                    v7_2 = 2147483647;
+                                } else {
+                                    v7_2 = v8_4.length();
+                                }
+                                if (v1_17 < v7_2) {
+                                    e2.j0 v6_2 = u1.l0.g(v6_0);
+                                    if (v6_2 != null) {
+                                        java.util.ArrayList v7_4 = new java.util.ArrayList();
+                                        int v10_3 = 0;
+                                        while (v10_3 < v4_7) {
+                                            android.graphics.RectF v23_1;
+                                            float v11_7 = (v1_17 + v10_3);
+                                            if (v11_7 < v6_2.a.a.e.length()) {
+                                                float v11_0 = v6_2.b(v11_7);
+                                                float v12_0 = v5_1.c();
+                                                float v13_0 = 0;
+                                                if (v12_0 != 0) {
+                                                    if (!v12_0.N0().q) {
+                                                        v12_0 = v9_2;
+                                                    }
+                                                    if (v12_0 != 0) {
+                                                        v13_0 = v12_0.V(0);
+                                                    }
+                                                }
+                                                float v11_2;
+                                                float v11_1 = v11_0.g(v13_0);
+                                                float v12_1 = v5_1.e();
+                                                if (!v11_1.e(v12_1)) {
+                                                    v11_2 = v9_2;
+                                                } else {
+                                                    v11_2 = v11_1.c(v12_1);
+                                                }
+                                                int v10_0;
+                                                if (v11_2 == 0) {
+                                                    v23_1 = v10_3;
+                                                    v10_0 = 0;
+                                                } else {
+                                                    long v14_2 = this.d;
+                                                    float v12_8 = v14_2.t(((((long) Float.floatToRawIntBits(v11_2.b)) & 4294967295) | (((long) Float.floatToRawIntBits(v11_2.a)) << 32)));
+                                                    v23_1 = v10_3;
+                                                    float v8_3 = v14_2.t(((((long) Float.floatToRawIntBits(v11_2.d)) & 4294967295) | (((long) Float.floatToRawIntBits(v11_2.c)) << 32)));
+                                                    v10_0 = new android.graphics.RectF(Float.intBitsToFloat(((int) (v12_8 >> 32))), Float.intBitsToFloat(((int) (v12_8 & 4294967295))), Float.intBitsToFloat(((int) (v8_3 >> 32))), Float.intBitsToFloat(((int) (v8_3 & 4294967295))));
+                                                }
+                                                v7_4.add(v10_0);
+                                            } else {
+                                                v7_4.add(v9_2);
+                                                v23_1 = v10_3;
+                                            }
+                                            v10_3 = (v23_1 + 1);
+                                            v9_2 = 0;
+                                        }
+                                        android.os.Parcelable[] v3_6 = new android.graphics.RectF[0];
+                                        v3_3.getExtras().putParcelableArray(p24, ((android.os.Parcelable[]) v7_4.toArray(v3_6)));
+                                        return;
+                                    } else {
+                                        return;
+                                    }
+                                }
+                            }
+                            android.util.Log.e("AccessibilityDelegate", "Invalid arguments for accessibility character locations");
+                            return;
+                        }
+                    } else {
+                        android.os.Bundle v1_3;
+                        boolean v4_0 = this.F;
+                        android.os.Bundle v1_2 = v4_0.c(p22);
+                        if (v1_2 < null) {
+                            v1_3 = -1;
+                        } else {
+                            v1_3 = v4_0.c[v1_2];
+                        }
+                        if (v1_3 != -1) {
+                            v3_3.getExtras().putInt(p24, v1_3);
+                            return;
+                        }
+                    }
+                } else {
+                    android.os.Bundle v1_5;
+                    boolean v4_2 = this.E;
+                    android.os.Bundle v1_4 = v4_2.c(p22);
+                    if (v1_4 < null) {
+                        v1_5 = -1;
+                    } else {
+                        v1_5 = v4_2.c[v1_4];
+                    }
+                    if (v1_5 != -1) {
+                        v3_3.getExtras().putInt(p24, v1_5);
+                        return;
+                    }
+                }
+            }
+        }
+        return;
+    }

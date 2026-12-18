@@ -1,0 +1,113 @@
+// Lzu;->a(Ljava/util/ArrayList; Z)V
+
+    public final void a(java.util.ArrayList p13, boolean p14)
+    {
+        int v14_0 = p13.iterator();
+        if (v14_0.hasNext()) {
+            ((ge1) v14_0.next()).getClass();
+            throw 0;
+        } else {
+            int v14_2 = p13.listIterator(p13.size());
+            if (v14_2.hasPrevious()) {
+                ((ge1) v14_2.previous()).getClass();
+                throw 0;
+            } else {
+                if (z50.H(2)) {
+                    int v0_5 = new StringBuilder("Executing operations from ");
+                    v0_5.append(0);
+                    v0_5.append(" to ");
+                    v0_5.append(0);
+                    android.util.Log.v("FragmentManager", v0_5.toString());
+                }
+                int v0_8 = new java.util.ArrayList();
+                int v4_3 = new java.util.ArrayList();
+                java.util.ArrayList v5_1 = new java.util.ArrayList(p13);
+                ((ge1) am.b0(p13)).getClass();
+                if (p13.size() > 0) {
+                    ((ge1) p13.get(0)).getClass();
+                    throw 0;
+                } else {
+                    if (p13.size() > 0) {
+                        ((ge1) p13.get(0)).c();
+                        throw 0;
+                    } else {
+                        String v13_3 = new java.util.LinkedHashMap();
+                        wu v6_7 = new java.util.ArrayList();
+                        if (v4_3.size() > 0) {
+                            ((xu) v4_3.get(0)).d();
+                            throw 0;
+                        } else {
+                            String v8_7 = new java.util.ArrayList();
+                            String v9_5 = v6_7.size();
+                            Boolean v10_3 = 0;
+                            while (v10_3 < v9_5) {
+                                xu v11_0 = v6_7.get(v10_3);
+                                v10_3++;
+                                ((xu) v11_0).getClass();
+                            }
+                            wu v6_8 = v8_7.size();
+                            String v9_4 = 0;
+                            while (v9_4 < v6_8) {
+                                Boolean v10_1 = v8_7.get(v9_4);
+                                v9_4++;
+                                ((xu) v10_1).getClass();
+                            }
+                            wu v6_9 = v4_3.size();
+                            String v8_4 = 0;
+                            while (v8_4 < v6_9) {
+                                String v9_2 = v4_3.get(v8_4);
+                                v8_4++;
+                                String v9_3 = ((xu) v9_2);
+                                v9_3.getClass();
+                                v13_3.put(0, Boolean.FALSE);
+                                v9_3.c();
+                            }
+                            String v13_4 = v13_3.containsValue(Boolean.TRUE);
+                            this.a.getContext();
+                            String v12_20 = new java.util.ArrayList;
+                            v12_20();
+                            if (v0_8.size() > 0) {
+                                ((wu) v0_8.get(0)).d();
+                                throw 0;
+                            } else {
+                                int v0_0 = v12_20.size();
+                                int v4_0 = 0;
+                                while (v4_0 < v0_0) {
+                                    wu v6_0 = v12_20.get(v4_0);
+                                    v4_0++;
+                                    wu v6_1 = ((wu) v6_0);
+                                    v6_1.getClass();
+                                    if (v13_4 == null) {
+                                        throw 0;
+                                    } else {
+                                        if (z50.H(2)) {
+                                            String v8_2 = new StringBuilder("Ignoring Animation set on ");
+                                            v8_2.append(0);
+                                            v8_2.append(" as Animations cannot run alongside Transitions.");
+                                            android.util.Log.v("FragmentManager", v8_2.toString());
+                                        }
+                                        v6_1.c();
+                                    }
+                                }
+                                if (v5_1.size() > 0) {
+                                    ((ge1) v5_1.get(0)).getClass();
+                                    throw 0;
+                                } else {
+                                    v5_1.clear();
+                                    if (z50.H(2)) {
+                                        String v12_7 = new StringBuilder;
+                                        v12_7("Completed executing operations from ");
+                                        v12_7.append(0);
+                                        v12_7.append(" to ");
+                                        v12_7.append(0);
+                                        android.util.Log.v("FragmentManager", v12_7.toString());
+                                    }
+                                    return;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }

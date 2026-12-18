@@ -1,0 +1,28 @@
+// Lz2/e;->l()V
+
+    public static void l()
+    {
+        if (!z2.e.l) {
+            z2.e.l = 1;
+            try {
+                reflect.Constructor v2_2 = Class.forName("android.graphics.FontFamily");
+                String v3_1 = v2_2.getConstructor(0);
+                reflect.Constructor v4_1 = v2_2.getMethod("addFontWeightStyle", new Class[] {String, Integer.TYPE, Boolean.TYPE}));
+                reflect.Constructor v0_5 = android.graphics.Typeface.getMethod("createFromFamiliesWithDefault", new Class[] {reflect.Array.newInstance(v2_2, 1).getClass()}));
+                reflect.Constructor v1_1 = v3_1;
+            } catch (reflect.Constructor v0_6) {
+                android.util.Log.e("TypefaceCompatApi21Impl", v0_6.getClass().getName(), v0_6);
+                v0_5 = v1_1;
+                v2_2 = v0_5;
+                v4_1 = v2_2;
+            } catch (reflect.Constructor v0_6) {
+            }
+            z2.e.i = v1_1;
+            z2.e.h = v2_2;
+            z2.e.j = v4_1;
+            z2.e.k = v0_5;
+            return;
+        } else {
+            return;
+        }
+    }

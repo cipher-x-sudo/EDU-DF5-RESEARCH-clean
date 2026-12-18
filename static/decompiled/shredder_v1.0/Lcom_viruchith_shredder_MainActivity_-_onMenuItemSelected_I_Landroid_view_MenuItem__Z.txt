@@ -1,0 +1,14 @@
+// Lcom/viruchith/shredder/MainActivity;->onMenuItemSelected(I Landroid/view/MenuItem;)Z
+
+    public final boolean onMenuItemSelected(int p1, android.view.MenuItem p2)
+    {
+        if (!super.onMenuItemSelected(p1, p2)) {
+            if (p1 != 6) {
+                return 0;
+            } else {
+                return ((m50) this.x.g).y.i();
+            }
+        } else {
+            return 1;
+        }
+    }

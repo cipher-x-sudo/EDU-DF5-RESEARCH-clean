@@ -1,0 +1,73 @@
+{
+  "androidx.work.workdb": {
+    "path": "data\\data\\com.norypt.ashes\\no_backup\\androidx.work.workdb",
+    "tables": {
+      "Dependency": {
+        "work_spec_id": "TEXT",
+        "prerequisite_id": "TEXT"
+      },
+      "Preference": {
+        "key": "TEXT",
+        "long_value": "INTEGER"
+      },
+      "SystemIdInfo": {
+        "work_spec_id": "TEXT",
+        "generation": "INTEGER",
+        "system_id": "INTEGER"
+      },
+      "WorkName": {
+        "name": "TEXT",
+        "work_spec_id": "TEXT"
+      },
+      "WorkProgress": {
+        "work_spec_id": "TEXT",
+        "progress": "BLOB"
+      },
+      "WorkSpec": {
+        "id": "TEXT",
+        "state": "INTEGER",
+        "worker_class_name": "TEXT",
+        "input_merger_class_name": "TEXT",
+        "input": "BLOB",
+        "output": "BLOB",
+        "initial_delay": "INTEGER",
+        "interval_duration": "INTEGER",
+        "flex_duration": "INTEGER",
+        "run_attempt_count": "INTEGER",
+        "backoff_policy": "INTEGER",
+        "backoff_delay_duration": "INTEGER",
+        "last_enqueue_time": "INTEGER",
+        "minimum_retention_duration": "INTEGER",
+        "schedule_requested_at": "INTEGER",
+        "run_in_foreground": "INTEGER",
+        "out_of_quota_policy": "INTEGER",
+        "period_count": "INTEGER",
+        "generation": "INTEGER",
+        "next_schedule_time_override": "INTEGER",
+        "next_schedule_time_override_generation": "INTEGER",
+        "stop_reason": "INTEGER",
+        "trace_tag": "TEXT",
+        "required_network_type": "INTEGER",
+        "required_network_request": "BLOB",
+        "requires_charging": "INTEGER",
+        "requires_device_idle": "INTEGER",
+        "requires_battery_not_low": "INTEGER",
+        "requires_storage_not_low": "INTEGER",
+        "trigger_content_update_delay": "INTEGER",
+        "trigger_max_content_delay": "INTEGER",
+        "content_uri_triggers": "BLOB"
+      },
+      "WorkTag": {
+        "tag": "TEXT",
+        "work_spec_id": "TEXT"
+      },
+      "android_metadata": {
+        "locale": "TEXT"
+      },
+      "room_master_table": {
+        "id": "INTEGER",
+        "identity_hash": "TEXT"
+      }
+    }
+  }
+}

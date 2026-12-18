@@ -1,0 +1,31 @@
+// Lgk1;->p()Ljava/lang/String;
+
+    public static String p()
+    {
+        String v0_1;
+        String v0_4 = new nm(97, 122);
+        java.util.Iterator v1_7 = new nm(65, 90);
+        if (!(v0_4 instanceof java.util.Collection)) {
+            Character v2_1 = new java.util.ArrayList();
+            vo.T(v2_1, v0_4);
+            vo.T(v2_1, v1_7);
+            v0_1 = v2_1;
+        } else {
+            v0_1 = qo.e0(((java.util.Collection) v0_4), v1_7);
+        }
+        String v0_3 = qo.e0(v0_1, new nm(48, 57));
+        java.util.Iterator v1_4 = new wg0(1, 16, 1);
+        java.util.ArrayList v4_1 = new java.util.ArrayList(ro.r(v1_4, 10));
+        java.util.Iterator v1_5 = v1_4.iterator();
+        while(true) {
+            Character v2_8 = ((vg0) v1_5);
+            if (!v2_8.g) {
+                break;
+            }
+            v2_8.nextInt();
+            Character v2_13 = ((Character) v0_3.get(gk1.a.nextInt(v0_3.size())));
+            v2_13.getClass();
+            v4_1.add(v2_13);
+        }
+        return qo.b0(v4_1, "", 0, 0, 0, 62);
+    }

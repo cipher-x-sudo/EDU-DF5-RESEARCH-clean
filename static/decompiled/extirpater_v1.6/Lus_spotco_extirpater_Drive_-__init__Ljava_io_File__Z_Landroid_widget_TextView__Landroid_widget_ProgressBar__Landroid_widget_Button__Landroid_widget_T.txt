@@ -1,0 +1,47 @@
+// Lus/spotco/extirpater/Drive;-><init>(Ljava/io/File; Z Landroid/widget/TextView; Landroid/widget/ProgressBar; Landroid/widget/Button; Landroid/widget/TextView;)V
+
+    public Drive(java.io.File p5, boolean p6, android.widget.TextView p7, android.widget.ProgressBar p8, android.widget.Button p9, android.widget.TextView p10)
+    {
+        this.random = 0;
+        this.xorShiftRNG = 0;
+        this.mersenneTwisterRNG = 0;
+        this.cmwc4096RNG = 0;
+        this.secureRandom = new java.security.SecureRandom();
+        this.actionListener = new us.spotco.extirpater.Drive$1(this);
+        this.path = p5;
+        this.substandard = p6;
+        this.txtInfo = p7;
+        this.prg = p8;
+        this.btnControl = p9;
+        this.txtStatus = p10;
+        us.spotco.extirpater.Utils.deleteFilesByPrefix(p5, "/Extirpater_Temp-");
+        this.spaceFreeOrig = p5.getFreeSpace();
+        this.spaceTotal = p5.getTotalSpace();
+        try {
+            int v6_5 = new org.uncommons.maths.random.SecureRandomSeedGenerator();
+            this.random = new java.util.Random(java.nio.ByteBuffer.wrap(v6_5.generateSeed(16)).getLong());
+            this.xorShiftRNG = new org.uncommons.maths.random.XORShiftRNG(v6_5);
+            this.mersenneTwisterRNG = new org.uncommons.maths.random.MersenneTwisterRNG(v6_5);
+            this.cmwc4096RNG = new org.uncommons.maths.random.CMWC4096RNG(v6_5);
+        } catch (int v6_6) {
+            v6_6.printStackTrace();
+        }
+        int v6_7 = this.txtInfo;
+        long v7_10 = new StringBuilder();
+        v7_10.append(((this.spaceTotal - this.spaceFreeOrig) / 1000000));
+        v7_10.append("MB  used of ");
+        v7_10.append((this.spaceTotal / 1000000));
+        v7_10.append("MB");
+        v6_7.setText(v7_10.toString());
+        p9.setOnClickListener(this.actionListener);
+        this.txtStatus.setText(2131165191);
+        int v6_11 = new StringBuilder();
+        v6_11.append("CREATED DRIVE: Path = ");
+        v6_11.append(p5);
+        v6_11.append(", Size = ");
+        v6_11.append(this.spaceTotal);
+        android.util.Log.d("Extirpater", v6_11.toString());
+        us.spotco.extirpater.Drive.zeroes = us.spotco.extirpater.Utils.generateByteArray(255, 20000000);
+        p9.setEnabled(1);
+        return;
+    }

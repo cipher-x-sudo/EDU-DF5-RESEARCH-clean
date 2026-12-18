@@ -1,0 +1,120 @@
+// Lg60;->j()V
+
+    public final void j()
+    {
+        String v0_0 = this.b;
+        k50 v4 = this.c;
+        if (!this.d) {
+            this.d = 1;
+            String v6_0 = 0;
+            while(true) {
+                String v7_0 = this.c();
+                int v8_0 = v4.f;
+                if (v7_0 == v8_0) {
+                    break;
+                }
+                if (v7_0 <= v8_0) {
+                    switch ((v8_0 - 1)) {
+                        case -1:
+                            this.h();
+                            break;
+                        case 0:
+                            this.f();
+                            break;
+                        case 1:
+                            this.g();
+                            v4.f = 1;
+                            break;
+                        case 2:
+                            v4.s = 0;
+                            v4.f = 2;
+                            break;
+                        case 3:
+                            if (z50.H(3)) {
+                                String v6_5 = new StringBuilder();
+                                v6_5.append("movefrom ACTIVITY_CREATED: ");
+                                v6_5.append(v4);
+                                android.util.Log.d("FragmentManager", v6_5.toString());
+                            }
+                            v4.f = 3;
+                            break;
+                        case 4:
+                            this.o();
+                            break;
+                        case 5:
+                            v4.f = 5;
+                            break;
+                        case 6:
+                            this.k();
+                            break;
+                        default:
+                    }
+                } else {
+                    switch ((v8_0 + 1)) {
+                        case 0:
+                            this.b();
+                            break;
+                        case 1:
+                            this.d();
+                            break;
+                        case 2:
+                            this.i();
+                            this.e();
+                            break;
+                        case 3:
+                            this.a();
+                            break;
+                        case 4:
+                            v4.f = 4;
+                            break;
+                        case 5:
+                            this.n();
+                            break;
+                        case 6:
+                            v4.f = 6;
+                            break;
+                        case 7:
+                            this.m();
+                            break;
+                        default:
+                    }
+                }
+                v6_0 = 1;
+            }
+            if ((v6_0 == null) && ((v8_0 == -1) && ((v4.q) && (!v4.r())))) {
+                if (z50.H(3)) {
+                    String v2_6 = new StringBuilder();
+                    v2_6.append("Cleaning up state of never attached fragment: ");
+                    v2_6.append(v4);
+                    android.util.Log.d("FragmentManager", v2_6.toString());
+                }
+                ((c60) v0_0.i).c(v4, 1);
+                v0_0.t(this);
+                if (z50.H(3)) {
+                    String v0_5 = new StringBuilder();
+                    v0_5.append("initState called for fragment: ");
+                    v0_5.append(v4);
+                    android.util.Log.d("FragmentManager", v0_5.toString());
+                }
+                v4.o();
+            }
+            if (v4.M) {
+                String v0_8 = v4.w;
+                if ((v0_8 != null) && ((v4.p) && (z50.I(v4)))) {
+                    v0_8.D = 1;
+                }
+                v4.M = 0;
+                v4.y.n();
+            }
+            this.d = 0;
+            return;
+        } else {
+            if (z50.H(2)) {
+                String v10_2 = new StringBuilder;
+                v10_2("Ignoring re-entrant call to moveToExpectedState() for ");
+                v10_2.append(v4);
+                android.util.Log.v("FragmentManager", v10_2.toString());
+            }
+            return;
+        }
+    }

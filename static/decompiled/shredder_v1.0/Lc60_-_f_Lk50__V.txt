@@ -1,0 +1,19 @@
+// Lc60;->f(Lk50;)V
+
+    public final void f(k50 p4)
+    {
+        if (!this.g) {
+            if ((this.b.remove(p4.j) != null) && (z50.H(2))) {
+                String v3_2 = new StringBuilder;
+                v3_2("Updating retained Fragments: Removed ");
+                v3_2.append(p4);
+                android.util.Log.v("FragmentManager", v3_2.toString());
+            }
+        } else {
+            if (z50.H(2)) {
+                android.util.Log.v("FragmentManager", "Ignoring removeRetainedFragment as the state is already saved");
+                return;
+            }
+        }
+        return;
+    }

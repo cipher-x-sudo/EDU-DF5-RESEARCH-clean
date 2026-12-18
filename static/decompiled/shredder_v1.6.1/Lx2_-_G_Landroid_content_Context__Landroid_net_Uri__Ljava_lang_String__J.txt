@@ -1,0 +1,27 @@
+// Lx2;->G(Landroid/content/Context; Landroid/net/Uri; Ljava/lang/String;)J
+
+    public static long G(android.content.Context p10, android.net.Uri p11, String p12)
+    {
+        try {
+            android.database.Cursor v10_1 = p10.getContentResolver().query(p11, new String[] {p12}), 0, 0, 0);
+        } catch (StringBuilder v0_0) {
+            long v11_3 = v0_0;
+            StringBuilder v0_2 = new StringBuilder("Failed query: ");
+            v0_2.append(v11_3);
+            android.util.Log.w("DocumentFile", v0_2.toString());
+            x2.k(v10_1);
+            return 0;
+        } catch (StringBuilder v0_3) {
+            long v11_5 = v0_3;
+            x2.k(v10_1);
+            throw v11_5;
+        }
+        if ((!v10_1.moveToFirst()) || (v10_1.isNull(0))) {
+            x2.k(v10_1);
+            return 0;
+        } else {
+            long v11_6 = v10_1.getLong(0);
+            x2.k(v10_1);
+            return v11_6;
+        }
+    }

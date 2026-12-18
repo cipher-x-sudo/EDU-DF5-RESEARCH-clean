@@ -1,0 +1,21 @@
+// Lcom/viruchith/shredder/ShredderService;->a(Ljava/lang/String; Lda0; Ljava/lang/String;)Landroid/app/Notification;
+
+    public final android.app.Notification a(String p3, da0 p4, String p5)
+    {
+        String v4_1;
+        if (!(p4 instanceof ba0)) {
+            if (!(p4 instanceof aa0)) {
+                if (!(p4 instanceof ca0)) {
+                    gl.k();
+                    return 0;
+                } else {
+                    v4_1 = ((ca0) p4).d;
+                }
+            } else {
+                v4_1 = "Written ".concat(com.viruchith.shredder.ShredderService.d(((aa0) p4).b));
+            }
+        } else {
+            v4_1 = "100% \u2022 Written ".concat(com.viruchith.shredder.ShredderService.d(((ba0) p4).b));
+        }
+        return this.b(p3, v4_1, p5, 0);
+    }

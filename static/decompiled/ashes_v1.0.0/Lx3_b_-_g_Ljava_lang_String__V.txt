@@ -1,0 +1,8 @@
+// Lx3/b;->g(Ljava/lang/String;)V
+
+    public final void g(String p2)
+    {
+        v5.j.e(p2, "sql");
+        this.d.execSQL(p2);
+        return;
+    }

@@ -1,0 +1,25 @@
+// Lz50;->S(Lk50;)V
+
+    public final void S(k50 p4)
+    {
+        if (z50.H(2)) {
+            int v1_5 = new StringBuilder("remove: ");
+            v1_5.append(p4);
+            v1_5.append(" nesting=");
+            v1_5.append(p4.v);
+            android.util.Log.v("FragmentManager", v1_5.toString());
+        }
+        boolean v0_1 = p4.r();
+        if ((p4.E) && (v0_1)) {
+            return;
+        } else {
+            ((java.util.ArrayList) this.c.f).remove(p4);
+            p4.p = 0;
+            if (z50.I(p4)) {
+                this.D = 1;
+            }
+            p4.q = 1;
+            this.a0(p4);
+            return;
+        }
+    }

@@ -1,0 +1,37 @@
+// Lp9;->onMenuItemClick(Landroid/view/MenuItem;)Z
+
+    public final boolean onMenuItemClick(android.view.MenuItem p4)
+    {
+        StringBuilder v1_1 = this.c;
+        String v3_3 = this.b;
+        switch (this.a) {
+            case 0:
+                ((li1) v3_3).d.g(((q9) v1_1).a);
+                return 1;
+            default:
+                String v4_2;
+                String v3_1 = ((android.content.Context) v3_3);
+                StringBuilder v1_0 = ((android.view.textclassifier.TextClassification) v1_1);
+                String v4_1 = ai1.j(v1_0);
+                if (v4_1 == null) {
+                    v4_2 = 0;
+                } else {
+                    v4_2 = v4_1.hashCode();
+                }
+                String v3_2 = android.app.PendingIntent.getActivity(v3_1, v4_2, ai1.d(v1_0), 201326592);
+                if (android.os.Build$VERSION.SDK_INT < 34) {
+                    v3_2.send();
+                } else {
+                    try {
+                        c90.s(v3_2, c90.d(android.app.ActivityOptions.makeBasic()).toBundle());
+                    } catch (String v4_7) {
+                        StringBuilder v1_5 = new StringBuilder("error sending pendingIntent: ");
+                        v1_5.append(v3_2);
+                        v1_5.append(" error: ");
+                        v1_5.append(v4_7);
+                        android.util.Log.e("TextClassification", v1_5.toString());
+                    }
+                }
+                return 1;
+        }
+    }

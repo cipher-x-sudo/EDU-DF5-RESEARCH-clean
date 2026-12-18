@@ -1,0 +1,7 @@
+// Lus/spotco/extirpater/Drive$Eraser;->onPostExecute(Ljava/lang/Object;)V
+
+    protected bridge synthetic void onPostExecute(Object p1)
+    {
+        this.onPostExecute(((String) p1));
+        return;
+    }

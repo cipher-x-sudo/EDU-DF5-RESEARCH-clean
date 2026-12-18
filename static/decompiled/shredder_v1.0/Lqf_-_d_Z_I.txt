@@ -1,0 +1,27 @@
+// Lqf;->d(Z)I
+
+    public final int d(boolean p4)
+    {
+        if (this.q) {
+            pj.j("commit already called");
+            return 0;
+        } else {
+            if (z50.H(2)) {
+                int v0_2 = new StringBuilder("Commit: ");
+                v0_2.append(this);
+                android.util.Log.v("FragmentManager", v0_2.toString());
+                java.io.PrintWriter v2_3 = new java.io.PrintWriter(new ml0());
+                this.f("  ", v2_3, 1);
+                v2_3.close();
+            }
+            this.q = 1;
+            z50 v1_0 = this.p;
+            if (!this.g) {
+                this.r = -1;
+            } else {
+                this.r = v1_0.i.getAndIncrement();
+            }
+            v1_0.w(this, p4);
+            return this.r;
+        }
+    }

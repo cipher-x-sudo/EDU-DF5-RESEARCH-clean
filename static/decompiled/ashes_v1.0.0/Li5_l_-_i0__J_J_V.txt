@@ -1,0 +1,9 @@
+// Li5/l;->i0([J J)V
+
+    public static void i0(long[] p2, long p3)
+    {
+        int v0 = p2.length;
+        v5.j.e(p2, "<this>");
+        java.util.Arrays.fill(p2, 0, v0, p3);
+        return;
+    }

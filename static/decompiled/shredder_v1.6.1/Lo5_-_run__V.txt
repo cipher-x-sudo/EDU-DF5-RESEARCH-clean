@@ -1,0 +1,134 @@
+// Lo5;->run()V
+
+    public final void run()
+    {
+        int v2_8 = 0;
+        switch (this.e) {
+            case 0:
+                Object v4_2 = ((s5) this.f);
+                v4_2.removeCallbacks(this);
+                float v5_11 = v4_2.x0;
+                if (v5_11 != 0) {
+                    if (v5_11.getToolType(0) == 3) {
+                        v2_8 = 1;
+                    }
+                    RuntimeException v0_6 = v5_11.getActionMasked();
+                    if (v2_8 == 0) {
+                        if (v0_6 == 1) {
+                            return;
+                        }
+                    } else {
+                        if ((v0_6 == 10) || (v0_6 == 1)) {
+                            return;
+                        }
+                    }
+                    String v1_6 = 7;
+                    if ((v0_6 != 7) && (v0_6 != 9)) {
+                        v1_6 = 2;
+                    }
+                    v4_2.H(v5_11, v1_6, v4_2.y0, 0);
+                }
+                return;
+            case 1:
+                String v1_20 = ((cp0) this.f);
+                gw0 v3_3 = v1_20.g;
+                Object v4_3 = v1_20.e;
+                if (v1_20.r) {
+                    if (v1_20.p) {
+                        v1_20.p = 0;
+                        float v5_14 = android.view.animation.AnimationUtils.currentAnimationTimeMillis();
+                        v4_3.d = v5_14;
+                        v4_3.f = -1;
+                        v4_3.e = v5_14;
+                        v4_3.g = 1056964608;
+                    }
+                    if (((v4_3.f <= 0) || (android.view.animation.AnimationUtils.currentAnimationTimeMillis() <= (v4_3.f + ((long) v4_3.h)))) && (v1_20.e())) {
+                        if (v1_20.q) {
+                            v1_20.q = 0;
+                            long v9_2 = android.os.SystemClock.uptimeMillis();
+                            int v2_1 = android.view.MotionEvent.obtain(v9_2, v9_2, 3, 0, 0, 0);
+                            v3_3.onTouchEvent(v2_1);
+                            v2_1.recycle();
+                        }
+                        if (v4_3.e == 0) {
+                            throw new RuntimeException("Cannot compute scroll delta before calling start()");
+                        } else {
+                            float v5_7 = android.view.animation.AnimationUtils.currentAnimationTimeMillis();
+                            int v2_3 = v4_3.a(v5_7);
+                            int v2_5 = ((v2_3 * 1082130432) + ((-1065353216 * v2_3) * v2_3));
+                            long v7_5 = (v5_7 - v4_3.e);
+                            v4_3.e = v5_7;
+                            v1_20.t.scrollListBy(((int) ((((float) v7_5) * v2_5) * v4_3.c)));
+                            v3_3.postOnAnimation(this);
+                        }
+                    } else {
+                        v1_20.r = 0;
+                    }
+                }
+                return;
+            case 2:
+                try {
+                    nq.i(((nq) this.f));
+                } catch (RuntimeException v0_28) {
+                    if (!android.text.TextUtils.equals(v0_28.getMessage(), "Can not perform this action after onSaveInstanceState")) {
+                        throw v0_28;
+                    } else {
+                    }
+                } catch (RuntimeException v0_27) {
+                    if (android.text.TextUtils.equals(v0_27.getMessage(), "Attempt to invoke virtual method \'android.os.Handler android.app.FragmentHostCallback.getHandler()\' on a null object reference")) {
+                    } else {
+                        throw v0_27;
+                    }
+                }
+                return;
+            case 3:
+                RuntimeException v0_23 = ((hz) this.f);
+                v0_23.Z.onDismiss(v0_23.h0);
+                return;
+            case 4:
+                RuntimeException v0_21 = ((m20) this.f);
+                v0_21.q = 0;
+                v0_21.drawableStateChanged();
+                return;
+            case 5:
+                RuntimeException v0_17 = ((s50) this.f);
+                String v1_8 = v0_17.k();
+                if (v1_8 != null) {
+                    v0_17.o0.d(1);
+                    RuntimeException v0_18 = v0_17.o0;
+                    String v1_9 = v1_8.getString(2131623981);
+                    int v2_12 = v0_18.y;
+                    if (v2_12 == 0) {
+                        v2_12 = new gw0();
+                        v0_18.y = v2_12;
+                    }
+                    ki.f(v2_12, v1_9);
+                } else {
+                    android.util.Log.w("FingerprintFragment", "Not resetting the dialog. Context is null.");
+                }
+                return;
+            case 6:
+                RuntimeException v0_15 = ((a90) this.f);
+                if (v0_15.K != null) {
+                    v0_15.f();
+                }
+                return;
+            case 7:
+                ((n90) this.f).y(1);
+                return;
+            case 8:
+                int v2_0 = ((gw0) this.f).f;
+                ((gw0) this.f).f = gw0.k;
+                ((gw0) this.f).e(v2_0);
+                return;
+            default:
+                RuntimeException v0_10 = ((androidx.appcompat.widget.Toolbar) this.f).e;
+                if (v0_10 != null) {
+                    RuntimeException v0_11 = v0_10.x;
+                    if (v0_11 != null) {
+                        v0_11.l();
+                    }
+                }
+                return;
+        }
+    }

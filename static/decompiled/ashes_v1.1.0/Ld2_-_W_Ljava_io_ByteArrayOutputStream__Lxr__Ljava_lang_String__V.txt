@@ -1,0 +1,13 @@
+// Ld2;->W(Ljava/io/ByteArrayOutputStream; Lxr; Ljava/lang/String;)V
+
+    public static void W(java.io.ByteArrayOutputStream p4, xr p5, String p6)
+    {
+        java.nio.charset.Charset v0 = java.nio.charset.StandardCharsets.UTF_8;
+        yo.c0(p4, p6.getBytes(v0).length);
+        yo.c0(p4, p5.e);
+        yo.b0(p4, ((long) p5.f), 4);
+        yo.b0(p4, p5.c, 4);
+        yo.b0(p4, ((long) p5.g), 4);
+        p4.write(p6.getBytes(v0));
+        return;
+    }

@@ -1,0 +1,37 @@
+{
+ "app": "homeassistant",
+ "old": 38,
+ "new": 39,
+ "db": "HomeAssistantDB.db",
+ "changes": [
+  {
+   "kind": "column_added",
+   "table": "servers",
+   "column": "user_id",
+   "new_type": "TEXT",
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/AppDatabase.kt:101 AutoMigration(from = 38, to = 39) (no spec); field present only in 39.json"
+  },
+  {
+   "kind": "column_added",
+   "table": "servers",
+   "column": "user_name",
+   "new_type": "TEXT",
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/AppDatabase.kt:101 AutoMigration(from = 38, to = 39) (no spec); field present only in 39.json"
+  },
+  {
+   "kind": "column_added",
+   "table": "servers",
+   "column": "user_is_owner",
+   "new_type": "INTEGER",
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/AppDatabase.kt:101 AutoMigration(from = 38, to = 39) (no spec); field present only in 39.json"
+  },
+  {
+   "kind": "column_added",
+   "table": "servers",
+   "column": "user_is_admin",
+   "new_type": "INTEGER",
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/AppDatabase.kt:101 AutoMigration(from = 38, to = 39) (no spec); field present only in 39.json"
+  }
+ ],
+ "index_changes": []
+}

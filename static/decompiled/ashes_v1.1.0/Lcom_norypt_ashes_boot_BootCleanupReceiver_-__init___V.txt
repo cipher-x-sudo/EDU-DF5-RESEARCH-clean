@@ -1,0 +1,6 @@
+// Lcom/norypt/ashes/boot/BootCleanupReceiver;-><init>()V
+
+    public BootCleanupReceiver()
+    {
+        return;
+    }

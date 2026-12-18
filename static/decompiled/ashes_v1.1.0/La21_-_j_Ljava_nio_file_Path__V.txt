@@ -1,0 +1,21 @@
+// La21;->j(Ljava/nio/file/Path;)V
+
+    public static void j(java.nio.file.Path p2)
+    {
+        try {
+            java.io.FileDescriptor v2_2 = android.system.Os.open(p2.toString(), (android.system.OsConstants.O_RDONLY | a6.a()), 0);
+            try {
+                android.system.Os.fsync(v2_2);
+            } catch (Throwable v0_0) {
+                try {
+                    android.system.Os.close(v2_2);
+                } catch (Throwable) {
+                }
+                throw v0_0;
+            }
+            android.system.Os.close(v2_2);
+            return;
+        } catch (Throwable) {
+            return;
+        }
+    }

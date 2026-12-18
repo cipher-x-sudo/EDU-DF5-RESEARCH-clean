@@ -1,0 +1,23 @@
+// Ley1;-><clinit>()V
+
+    static ey1()
+    {
+        try {
+            reflect.Constructor v1_2 = Class.forName("android.graphics.FontFamily");
+            reflect.Constructor v2_3 = v1_2.getConstructor(0);
+            reflect.Constructor v3_0 = v1_2.getMethod("addFontWeightStyle", new Class[] {java.nio.ByteBuffer, Integer.TYPE, java.util.List, Integer.TYPE, Boolean.TYPE}));
+            reflect.Constructor v2_0 = android.graphics.Typeface.getMethod("createFromFamiliesWithDefault", new Class[] {reflect.Array.newInstance(v1_2, 1).getClass()}));
+            reflect.Constructor v0_2 = v2_3;
+        } catch (reflect.Constructor v1_1) {
+            android.util.Log.e("TypefaceCompatApi24Impl", v1_1.getClass().getName(), v1_1);
+            v1_2 = v0_2;
+            v2_0 = v1_2;
+            v3_0 = v2_0;
+        } catch (reflect.Constructor v1_1) {
+        }
+        ey1.q = v0_2;
+        ey1.p = v1_2;
+        ey1.r = v3_0;
+        ey1.s = v2_0;
+        return;
+    }

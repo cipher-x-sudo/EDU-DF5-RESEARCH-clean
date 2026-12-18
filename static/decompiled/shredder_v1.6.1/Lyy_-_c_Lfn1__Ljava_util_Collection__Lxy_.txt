@@ -1,0 +1,43 @@
+// Lyy;->c(Lfn1; Ljava/util/Collection;)Lxy;
+
+    public static xy c(fn1 p7, java.util.Collection p8)
+    {
+        p7.getClass();
+        p8.getClass();
+        boolean v1_4 = xy.g;
+        String v2 = 0;
+        try {
+            if (!(p7 instanceof dn1)) {
+                if (!(p7 instanceof en1)) {
+                    gl.k();
+                    return 0;
+                } else {
+                    xy v7_5 = ((en1) p7).j;
+                    xy v8_3 = android.provider.DocumentsContract.getDocumentId(((en1) p7).e);
+                }
+            } else {
+                xy v7_3 = ((dn1) p7).e;
+                v7_3.getClass();
+                xy v7_4 = v7_3.getCanonicalPath();
+                v7_4.getClass();
+                java.util.Iterator v0_0 = java.util.Locale.ROOT;
+                v0_0.getClass();
+                xy v7_6 = v7_4.toLowerCase(v0_0);
+                v7_6.getClass();
+                boolean v3_1 = android.os.Environment.getExternalStorageDirectory();
+                if (!v3_1) {
+                    v1_4 = yy.b(v7_6, yy.a(v2, p8), v2);
+                } else {
+                    boolean v3_2 = v3_1.getCanonicalPath();
+                    if (!v3_2) {
+                    } else {
+                        java.util.Iterator v0_1 = v3_2.toLowerCase(v0_0);
+                        v0_1.getClass();
+                        v2 = v0_1;
+                    }
+                }
+            }
+        } catch (Exception) {
+        }
+        return v1_4;
+    }

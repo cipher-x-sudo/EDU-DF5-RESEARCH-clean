@@ -1,0 +1,144 @@
+// Lro1;->b(Landroid/view/MenuItem;)V
+
+    public final void b(android.view.MenuItem p9)
+    {
+        int v3_8;
+        int v0_0 = this.E;
+        String v1_0 = v0_0.c;
+        android.view.MenuItem vtmp3 = p9.setChecked(this.s).setVisible(this.t).setEnabled(this.u);
+        int v4_0 = 0;
+        if (this.r < 1) {
+            v3_8 = 0;
+        } else {
+            v3_8 = 1;
+        }
+        vtmp3.setCheckable(v3_8).setTitleCondensed(this.l).setIcon(this.m);
+        String v2_7 = this.v;
+        if (v2_7 >= null) {
+            p9.setShowAsAction(v2_7);
+        }
+        if (this.y != null) {
+            if (v1_0.isRestricted()) {
+                gl.h("The android:onClick attribute cannot be used within a restricted context");
+                return;
+            } else {
+                int v3_15 = v0_0.d;
+                if (v3_15 == 0) {
+                    v3_15 = so1.a(v1_0);
+                    v0_0.d = v3_15;
+                }
+                String v1_8 = this.y;
+                String v2_12 = new qo1();
+                v2_12.b = v3_15;
+                int v3_16 = v3_15.getClass();
+                try {
+                    v2_12.c = v3_16.getMethod(v1_8, qo1.d);
+                    p9.setOnMenuItemClickListener(v2_12);
+                } catch (android.content.res.ColorStateList v8_3) {
+                    int v0_15 = new StringBuilder("Couldn\'t resolve menu item onClick handler ");
+                    v0_15.append(v1_8);
+                    v0_15.append(" in class ");
+                    v0_15.append(v3_16.getName());
+                    to1 v9_3 = new android.view.InflateException(v0_15.toString());
+                    v9_3.initCause(v8_3);
+                    throw v9_3;
+                }
+            }
+        }
+        if (this.r >= 2) {
+            if (!(p9 instanceof xt0)) {
+                if ((p9 instanceof bu0)) {
+                    String v2_16 = ((bu0) p9).c;
+                    try {
+                        int v3_18 = ((bu0) p9).d;
+                    } catch (String v1_16) {
+                        android.util.Log.w("MenuItemWrapper", "Error while calling setExclusiveCheckable", v1_16);
+                    }
+                    if (v3_18 == 0) {
+                        v3_18 = v2_16.getClass().getDeclaredMethod("setExclusiveCheckable", new Class[] {Boolean.TYPE}));
+                        ((bu0) p9).d = v3_18;
+                    }
+                    v3_18.invoke(v2_16, new Object[] {Boolean.TRUE}));
+                }
+            } else {
+                ((xt0) p9).x = ((((xt0) p9).x & -5) | 4);
+            }
+        }
+        String v1_1 = this.x;
+        if (v1_1 != null) {
+            p9.setActionView(((android.view.View) this.a(v1_1, so1.e, v0_0.a)));
+            v4_0 = 1;
+        }
+        int v0_4 = this.w;
+        if (v0_4 > 0) {
+            if (v4_0 != 0) {
+                android.util.Log.w("SupportMenuInflater", "Ignoring attribute \'itemActionViewLayout\'. Action view already specified.");
+            } else {
+                p9.setActionView(v0_4);
+            }
+        }
+        int v0_6 = this.z;
+        if (v0_6 != 0) {
+            if (!(p9 instanceof to1)) {
+                android.util.Log.w("MenuItemCompat", "setActionProvider: item does not implement SupportMenuItem; ignoring");
+            } else {
+                ((to1) p9).a(v0_6);
+            }
+        }
+        int v0_8 = this.A;
+        String v1_7 = (p9 instanceof to1);
+        if (v1_7 == null) {
+            if (android.os.Build$VERSION.SDK_INT >= 26) {
+                gp.m(p9, v0_8);
+            }
+        } else {
+            ((to1) p9).setContentDescription(v0_8);
+        }
+        int v0_9 = this.B;
+        if (v1_7 == null) {
+            if (android.os.Build$VERSION.SDK_INT >= 26) {
+                gp.u(p9, v0_9);
+            }
+        } else {
+            ((to1) p9).setTooltipText(v0_9);
+        }
+        int v0_10 = this.n;
+        int v3_7 = this.o;
+        if (v1_7 == null) {
+            if (android.os.Build$VERSION.SDK_INT >= 26) {
+                gp.k(p9, v0_10, v3_7);
+            }
+        } else {
+            ((to1) p9).setAlphabeticShortcut(v0_10, v3_7);
+        }
+        int v0_11 = this.p;
+        int v3_9 = this.q;
+        if (v1_7 == null) {
+            if (android.os.Build$VERSION.SDK_INT >= 26) {
+                gp.q(p9, v0_11, v3_9);
+            }
+        } else {
+            ((to1) p9).setNumericShortcut(v0_11, v3_9);
+        }
+        int v0_12 = this.D;
+        if (v0_12 != 0) {
+            if (v1_7 == null) {
+                if (android.os.Build$VERSION.SDK_INT >= 26) {
+                    gp.p(p9, v0_12);
+                }
+            } else {
+                ((to1) p9).setIconTintMode(v0_12);
+            }
+        }
+        android.content.res.ColorStateList v8_1 = this.C;
+        if (v8_1 != null) {
+            if (v1_7 == null) {
+                if (android.os.Build$VERSION.SDK_INT >= 26) {
+                    gp.o(p9, v8_1);
+                }
+            } else {
+                ((to1) p9).setIconTintList(v8_1);
+            }
+        }
+        return;
+    }

@@ -1,0 +1,360 @@
+// Lv81;->D(Lr7; Le01;)V
+
+    public final void D(r7 p27, e01 p28)
+    {
+        ey v3_7 = p27.a;
+        long v1_25 = ((java.util.ArrayList) p27.b);
+        if (this.x) {
+            if (this.L == null) {
+                this.L = new lb0(this);
+            }
+            lb0 v5 = this.L;
+            if (v5 != null) {
+                int v0_2 = v5.a;
+                boolean v11_3 = 0;
+                if (v5.f == null) {
+                    oq1 v4_6 = v5.b;
+                    if (v4_6 == null) {
+                        v4_6 = new gb0();
+                        v4_6.f = fb0.h;
+                        v4_6.g = 0;
+                        v5.b = v4_6;
+                    }
+                    v5.f = v4_6;
+                }
+                oq1 v4_9 = v5.f;
+                if (v4_9 == null) {
+                    pj.r("currentDragState should not be null");
+                } else {
+                    int v7_12 = e01.f;
+                    long v8_0 = 1;
+                    long v14_9 = 0;
+                    int v9_16 = e01.g;
+                    if (!(v4_9 instanceof gb0)) {
+                        boolean v12_0 = e01.h;
+                        if (!(v4_9 instanceof ib0)) {
+                            if (!(v4_9 instanceof hb0)) {
+                                if (!(v4_9 instanceof jb0)) {
+                                    pj.q();
+                                    return;
+                                } else {
+                                    oq1 v4_11 = ((jb0) v4_9);
+                                    if (p28 == v9_16) {
+                                        kt[] v6_33 = v4_11.f;
+                                        d61 v2_10 = v1_25.size();
+                                        int v9_19 = 0;
+                                        while (v9_19 < v2_10) {
+                                            int v10_9 = v1_25.get(v9_19);
+                                            if (!d90.n(((eb0) v10_9).a, v6_33)) {
+                                                v9_19++;
+                                            }
+                                            int v10_10 = ((eb0) v10_9);
+                                            if (v10_10 != 0) {
+                                                kt[] v6_34 = ay.a;
+                                                if (!y80.d(v10_10)) {
+                                                    if (!v10_10.i) {
+                                                        long v1_27 = v0_2.v;
+                                                        d61 v2_13 = new db0(v3_7);
+                                                        if (ot0.c(ot0.d(y80.J(v10_10, v1_27, v2_13), y80.K(v10_10, v1_27, v2_13))) != 0) {
+                                                            int v0_33 = v0_2.v;
+                                                            long v1_33 = new db0(v3_7);
+                                                            int v0_35 = ot0.d(y80.J(v10_10, v0_33, v1_33), y80.K(v10_10, v0_33, v1_33));
+                                                            if (!v10_10.i) {
+                                                                v14_9 = v0_35;
+                                                            }
+                                                            v5.e(v10_10, new db0(v3_7), v14_9);
+                                                            v10_10.i = 1;
+                                                            return;
+                                                        }
+                                                    } else {
+                                                        v0_2.N0(v6_34);
+                                                        return;
+                                                    }
+                                                } else {
+                                                    d61 v2_0 = v1_25.size();
+                                                    int v7_0 = 0;
+                                                    while (v7_0 < v2_0) {
+                                                        int v9_0 = v1_25.get(v7_0);
+                                                        if (!((eb0) v9_0).d) {
+                                                            v7_0++;
+                                                        }
+                                                        int v9_1 = ((eb0) v9_0);
+                                                        if (v9_1 != 0) {
+                                                            v4_11.f = v9_1.a;
+                                                            return;
+                                                        } else {
+                                                            if ((v10_10.i) || (!y80.d(v10_10))) {
+                                                                v0_2.N0(v6_34);
+                                                            } else {
+                                                                y80.c(v5.d(), v10_10, v0_2.v, new db0(v3_7), v5.j, v5.l);
+                                                                long v1_9 = v5.d().j(f90.b(((jr1) nt.l(v0_2, vp.s)).a(), ((jr1) nt.l(v0_2, vp.s)).a()));
+                                                                ey v3_4 = ((fv) v5.d().g);
+                                                                oq1 v4_2 = v3_4.a;
+                                                                kt[] v6_1 = v4_2.d;
+                                                                java.util.Arrays.fill(v6_1, 0, v6_1.length, 0);
+                                                                v4_2.e = 0;
+                                                                oq1 v4_4 = v3_4.b;
+                                                                kt[] v6_2 = v4_4.d;
+                                                                java.util.Arrays.fill(v6_2, 0, v6_2.length, 0);
+                                                                v4_4.e = 0;
+                                                                v3_4.c = 0;
+                                                                v0_2.N0(new ey(wy.a(v1_9), 1));
+                                                            }
+                                                            v5.a();
+                                                            return;
+                                                        }
+                                                    }
+                                                    v9_0 = 0;
+                                                }
+                                            }
+                                        }
+                                        v10_9 = 0;
+                                    }
+                                }
+                            } else {
+                                oq1 v4_5 = ((hb0) v4_9);
+                                if (p28 == v12_0) {
+                                    d61 v2_3 = v1_25.size();
+                                    kt[] v6_3 = 0;
+                                    while (v6_3 < v2_3) {
+                                        if (!((eb0) v1_25.get(v6_3)).i) {
+                                            v6_3++;
+                                        } else {
+                                            v8_0 = 0;
+                                            break;
+                                        }
+                                    }
+                                    d61 v2_4 = v1_25.size();
+                                    boolean v11_4 = 0;
+                                    while (v11_4 < v2_4) {
+                                        if (!((eb0) v1_25.get(v11_4)).d) {
+                                            v11_4++;
+                                        } else {
+                                            if (v1_25.isEmpty()) {
+                                                break;
+                                            }
+                                            if (v8_0 != 0) {
+                                                long v1_13 = y80.J(((eb0) am.W(v1_25)), v0_2.v, new db0(v3_7));
+                                                kt[] v6_9 = v4_5.f;
+                                                v6_9.getClass();
+                                                int v9_3 = ot0.d(v1_13, y80.J(v6_9, v0_2.v, new db0(v3_7)));
+                                                kt[] v6_11 = v4_5.f;
+                                                if (v6_11 == null) {
+                                                    pj.r("AwaitGesturePickup.initialDown was not initialized.");
+                                                    return;
+                                                } else {
+                                                    lb0.c(v5, v6_11, v4_5.g, v9_3, 8);
+                                                    return;
+                                                }
+                                            }
+                                            return;
+                                        }
+                                    }
+                                    v5.a();
+                                    return;
+                                }
+                            }
+                        } else {
+                            oq1 v4_8 = ((ib0) v4_9);
+                            if (p28 != v7_12) {
+                                kt[] v6_13 = v1_25.size();
+                                int v7_9 = 0;
+                                while (v7_9 < v6_13) {
+                                    long v14_1 = v1_25.get(v7_9);
+                                    int v18_0 = 0;
+                                    if (!d90.n(((eb0) v14_1).a, v4_8.g)) {
+                                        v7_9++;
+                                    } else {
+                                        long v14_0 = v14_1;
+                                    }
+                                    long v14_2 = ((eb0) v14_0);
+                                    if (v14_2 == 0) {
+                                        kt[] v6_14 = v1_25.size();
+                                        int v7_10 = 0;
+                                        while (v7_10 < v6_14) {
+                                            int v10_3 = v1_25.get(v7_10);
+                                            if (!((eb0) v10_3).d) {
+                                                v7_10++;
+                                            }
+                                            v14_2 = ((eb0) v10_3);
+                                            if (v14_2 != 0) {
+                                                v4_8.g = v14_2.a;
+                                            } else {
+                                                v5.a();
+                                                return;
+                                            }
+                                        }
+                                        v10_3 = 0;
+                                    }
+                                    int v7_11 = v14_2;
+                                    if (p28 == v9_16) {
+                                        if (v7_11.i) {
+                                            int v0_5 = v4_8.f;
+                                            if (v0_5 == 0) {
+                                                pj.r("AwaitTouchSlop.initialDown was not initialized");
+                                                return;
+                                            } else {
+                                                long v1_14 = v5.i;
+                                                if (v1_14 == 0) {
+                                                    pj.r("AwaitTouchSlop.touchSlopDetector was not initialized");
+                                                    return;
+                                                } else {
+                                                    v5.b(v0_5, v4_8.g, v1_14);
+                                                }
+                                            }
+                                        } else {
+                                            if (!y80.d(v7_11)) {
+                                                int v20_1 = ((jr1) nt.l(v0_2, vp.s)).d();
+                                                long v1_18 = v5.i;
+                                                if (v1_18 == 0) {
+                                                    pj.r("Touch slop detector not initialized.");
+                                                    return;
+                                                } else {
+                                                    vv0 v21_1 = y80.J(v7_11, v0_2.v, new db0(v3_7));
+                                                    int v0_8 = v0_2.v;
+                                                    int v9_6 = v7_11.g;
+                                                    if (v0_8 != 0) {
+                                                        int v9_8;
+                                                        long v16_0;
+                                                        if (v3_7 != 1) {
+                                                            v16_0 = 32;
+                                                            if (v3_7 != 2) {
+                                                                int v9_15 = v1_18.a(v20_1, v21_1, v9_6);
+                                                                if ((9223372034707292159 & v9_15) == 9205357640488583168) {
+                                                                    v4_8.h = 1;
+                                                                } else {
+                                                                    v7_11.i = 1;
+                                                                    kt[] v6_24 = v4_8.f;
+                                                                    v6_24.getClass();
+                                                                    v5.f(v6_24, v7_11, new db0(v3_7), v9_15);
+                                                                    v5.e(v7_11, new db0(v3_7), v9_15);
+                                                                    int v0_18 = v7_11.a;
+                                                                    ey v3_8 = v5.c;
+                                                                    if (v3_8 == null) {
+                                                                        v3_8 = new jb0();
+                                                                        v3_8.f = 9223372036854775807;
+                                                                        v5.c = v3_8;
+                                                                    }
+                                                                    v3_8.f = v0_18;
+                                                                    v5.f = v3_8;
+                                                                }
+                                                                if ((p28 == v12_0) && (v4_8.h)) {
+                                                                    if (!v7_11.i) {
+                                                                        v4_8.h = 0;
+                                                                        return;
+                                                                    } else {
+                                                                        int v0_26 = v4_8.f;
+                                                                        if (v0_26 == 0) {
+                                                                            pj.r("AwaitTouchSlop.initialDown was not initialized");
+                                                                            return;
+                                                                        } else {
+                                                                            ey v3_11 = v5.i;
+                                                                            if (v3_11 == null) {
+                                                                                pj.r("AwaitTouchSlop.touchSlopDetector was not initialized");
+                                                                                return;
+                                                                            } else {
+                                                                                v5.b(v0_26, v4_8.g, v3_11);
+                                                                                return;
+                                                                            }
+                                                                        }
+                                                                    }
+                                                                }
+                                                                return;
+                                                            } else {
+                                                                v9_8 = Float.intBitsToFloat(((int) (v9_6 & 4294967295)));
+                                                            }
+                                                        } else {
+                                                            v9_8 = Float.intBitsToFloat(((int) (v9_6 >> 32)));
+                                                            v16_0 = 32;
+                                                        }
+                                                        if (v0_8 != vv0.g) {
+                                                            v9_6 = ((((long) Float.floatToRawIntBits(v9_8)) & 4294967295) | (((long) Float.floatToRawIntBits(v18_0)) << v16_0));
+                                                        } else {
+                                                            v9_6 = ((((long) Float.floatToRawIntBits(v9_8)) << v16_0) | (((long) Float.floatToRawIntBits(v18_0)) & 4294967295));
+                                                        }
+                                                    }
+                                                }
+                                            } else {
+                                                int v0_19 = v1_25.size();
+                                                ey v3_10 = 0;
+                                                while (v3_10 < v0_19) {
+                                                    kt[] v6_26 = v1_25.get(v3_10);
+                                                    if (!((eb0) v6_26).d) {
+                                                        v3_10++;
+                                                    } else {
+                                                        long v16_1 = v6_26;
+                                                    }
+                                                    int v0_21 = ((eb0) v16_1);
+                                                    if (v0_21 != 0) {
+                                                        v4_8.g = v0_21.a;
+                                                    } else {
+                                                        v5.a();
+                                                    }
+                                                }
+                                                v16_1 = 0;
+                                            }
+                                        }
+                                    }
+                                }
+                                v18_0 = 0;
+                                v14_0 = 0;
+                            }
+                        }
+                    } else {
+                        oq1 v4_10 = ((gb0) v4_9);
+                        if (!v1_25.isEmpty()) {
+                            kt[] v6_29 = v1_25.size();
+                            while (v11_3 < v6_29) {
+                                int v10_7 = ((eb0) v1_25.get(v11_3));
+                                if ((v10_7.h) || (!v10_7.d)) {
+                                    return;
+                                } else {
+                                    v11_3++;
+                                }
+                            }
+                            int v0_27;
+                            kt[] v6_31 = ((eb0) am.W(v1_25));
+                            int v10_5 = fb0.g;
+                            boolean v11_10 = fb0.f;
+                            if (kb0.a[v4_10.f.ordinal()] != 1) {
+                                v0_27 = v4_10.f;
+                            } else {
+                                if (v0_2.U0()) {
+                                    v0_27 = v10_5;
+                                } else {
+                                    v0_27 = v11_10;
+                                }
+                            }
+                            v4_10.f = v0_27;
+                            if ((p28 == v7_12) && (v0_27 == v10_5)) {
+                                v6_31.i = 1;
+                                v4_10.g = 1;
+                            }
+                            if (p28 == v9_16) {
+                                if (v0_27 != v11_10) {
+                                    if (v4_10.g) {
+                                        v5.f(v6_31, v6_31, new db0(v3_7), 0);
+                                        v5.e(v6_31, new db0(v3_7), 0);
+                                        int v0_32 = v6_31.a;
+                                        d61 v2_8 = v5.c;
+                                        if (v2_8 == null) {
+                                            v2_8 = new jb0();
+                                            v2_8.f = 9223372036854775807;
+                                            v5.c = v2_8;
+                                        }
+                                        v2_8.f = v0_32;
+                                        v5.f = v2_8;
+                                        return;
+                                    }
+                                } else {
+                                    lb0.c(v5, v6_31, v6_31.a, 0, 12);
+                                    return;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        return;
+    }

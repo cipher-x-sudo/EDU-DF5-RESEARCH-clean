@@ -1,0 +1,14 @@
+// Lus/spotco/extirpater/Drive$Eraser;->onPostExecute(Ljava/lang/String;)V
+
+    protected void onPostExecute(String p4)
+    {
+        android.util.Log.d("Extirpater", "ENDED");
+        us.spotco.extirpater.Utils.deleteFilesByPrefix(us.spotco.extirpater.Drive.access$600(this.this$0), "/Extirpater_Temp-");
+        us.spotco.extirpater.Drive.access$400(this.this$0).setProgress(0);
+        us.spotco.extirpater.Drive.access$400(this.this$0).setVisibility(4);
+        us.spotco.extirpater.Drive.access$100(this.this$0).setText(2131165196);
+        us.spotco.extirpater.Drive.access$300(this.this$0).setText(p4);
+        us.spotco.extirpater.Drive.access$002(this.this$0, 0);
+        us.spotco.extirpater.Drive.access$100(this.this$0).setEnabled(1);
+        return;
+    }

@@ -1,0 +1,10 @@
+run,seconds_to_stop,guest_gb_written_min,markers_written,markers_in_original_blocks_post,markers_whole_fs_post,note
+ext16_r1,688,n/a,7230,7230,7193,old stop rule; GB not measured
+ext16_r2,638,35,2982,2982,n/a,
+ext16_r3,647,30,4393,4393,n/a,
+ext18fr_r1,634,35,2201,2201,2201,
+ext18fr_r2,643,30,4143,4141,n/a,
+ext18fr_r3,639,30,6165,6163,n/a,
+ext18up_r1,61,10,4159,4159,1388,runner stop at 61 s failed: app kept writing about 25 min until force-stopped (guest free fell to 40 GB)
+ext18up_r2,639,33,8275,8275,n/a,
+ext18up_r3,637,29,6874,6874,n/a,

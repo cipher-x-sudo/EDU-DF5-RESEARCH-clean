@@ -1,0 +1,12 @@
+// Lus/spotco/extirpater/Utils;->generateByteArray(I I)[B
+
+    public static byte[] generateByteArray(int p3, int p4)
+    {
+        byte[] v0 = new byte[p4];
+        int v1 = 0;
+        while (v1 < p4) {
+            v0[v1] = ((byte) p3);
+            v1++;
+        }
+        return v0;
+    }

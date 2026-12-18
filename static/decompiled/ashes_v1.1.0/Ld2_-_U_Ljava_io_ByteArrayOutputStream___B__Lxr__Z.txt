@@ -1,0 +1,309 @@
+// Ld2;->U(Ljava/io/ByteArrayOutputStream; [B [Lxr;)Z
+
+    public static boolean U(java.io.ByteArrayOutputStream p20, byte[] p21, xr[] p22)
+    {
+        int v3_10 = jl1.x;
+        int[] v4_4 = jl1.w;
+        long v5_13 = jl1.t;
+        int v9_10 = 0;
+        if (!java.util.Arrays.equals(p21, v5_13)) {
+            long v5_0 = jl1.u;
+            if (!java.util.Arrays.equals(p21, v5_0)) {
+                if (!java.util.Arrays.equals(p21, v4_4)) {
+                    int[] v4_2 = jl1.v;
+                    if (!java.util.Arrays.equals(p21, v4_2)) {
+                        if (!java.util.Arrays.equals(p21, v3_10)) {
+                            return 0;
+                        } else {
+                            yo.c0(p20, p22.length);
+                            Throwable v1_19 = p22.length;
+                            int v7_14 = 0;
+                            while (v7_14 < v1_19) {
+                                int[] v4_3 = p22[v7_14];
+                                int v6_12 = v4_3.i;
+                                long v5_12 = d2.y(v4_3.a, v4_3.b, v3_10);
+                                int v9_9 = java.nio.charset.StandardCharsets.UTF_8;
+                                yo.c0(p20, v5_12.getBytes(v9_9).length);
+                                yo.c0(p20, v6_12.size());
+                                yo.c0(p20, v4_3.h.length);
+                                yo.b0(p20, v4_3.c, 4);
+                                p20.write(v5_12.getBytes(v9_9));
+                                long v5_16 = v6_12.keySet().iterator();
+                                while (v5_16.hasNext()) {
+                                    yo.c0(p20, ((Integer) v5_16.next()).intValue());
+                                }
+                                int[] v4_5 = v4_3.h;
+                                long v5_17 = v4_5.length;
+                                int v6_15 = 0;
+                                while (v6_15 < v5_17) {
+                                    yo.c0(p20, v4_5[v6_15]);
+                                    v6_15++;
+                                }
+                                v7_14++;
+                            }
+                        }
+                    } else {
+                        Throwable v1_25 = d2.v(p22, v4_2);
+                        yo.b0(p20, ((long) p22.length), 1);
+                        yo.b0(p20, ((long) v1_25.length), 4);
+                        Throwable v1_26 = yo.q(v1_25);
+                        yo.b0(p20, ((long) v1_26.length), 4);
+                        p20.write(v1_26);
+                        return 1;
+                    }
+                } else {
+                    yo.b0(p20, ((long) p22.length), 1);
+                    Throwable v1_28 = p22.length;
+                    int v3_0 = 0;
+                    while (v3_0 < v1_28) {
+                        long v5_19 = p22[v3_0];
+                        int v6_1 = (v5_19.i.size() << 2);
+                        int v7_1 = d2.y(v5_19.a, v5_19.b, v4_4);
+                        int v9_1 = java.nio.charset.StandardCharsets.UTF_8;
+                        yo.c0(p20, v7_1.getBytes(v9_1).length);
+                        yo.c0(p20, v5_19.h.length);
+                        yo.b0(p20, ((long) v6_1), 4);
+                        yo.b0(p20, v5_19.c, 4);
+                        p20.write(v7_1.getBytes(v9_1));
+                        int v6_5 = v5_19.i.keySet().iterator();
+                        while (v6_5.hasNext()) {
+                            yo.c0(p20, ((Integer) v6_5.next()).intValue());
+                            yo.c0(p20, 0);
+                        }
+                        long v5_1 = v5_19.h;
+                        int v6_6 = v5_1.length;
+                        int v7_3 = 0;
+                        while (v7_3 < v6_6) {
+                            yo.c0(p20, v5_1[v7_3]);
+                            v7_3++;
+                        }
+                        v3_0++;
+                    }
+                }
+            } else {
+                Throwable v1_1 = d2.v(p22, v5_0);
+                yo.b0(p20, ((long) p22.length), 1);
+                yo.b0(p20, ((long) v1_1.length), 4);
+                Throwable v1_2 = yo.q(v1_1);
+                yo.b0(p20, ((long) v1_2.length), 4);
+                p20.write(v1_2);
+                return 1;
+            }
+        } else {
+            Throwable v1_4 = new java.util.ArrayList(3);
+            int[] v4_1 = new java.util.ArrayList(3);
+            int v6_9 = new java.io.ByteArrayOutputStream();
+            try {
+                yo.c0(v6_9, p22.length);
+                int v11_7 = 0;
+                long v12_0 = 2;
+            } catch (int v0_19) {
+                Throwable v1_24 = v0_19;
+                try {
+                    v6_9.close();
+                } catch (int v0_20) {
+                    v1_24.addSuppressed(v0_20);
+                }
+                throw v1_24;
+            }
+            while (v11_7 < p22.length) {
+                String v13_2 = p22[v11_7];
+                yo.b0(v6_9, v13_2.c, 4);
+                yo.b0(v6_9, v13_2.d, 4);
+                yo.b0(v6_9, ((long) v13_2.g), 4);
+                String v13_4 = d2.y(v13_2.a, v13_2.b, v5_13);
+                long v12_11 = (v12_0 + 14);
+                long v14_7 = java.nio.charset.StandardCharsets.UTF_8;
+                byte[] v15_12 = v13_4.getBytes(v14_7).length;
+                yo.c0(v6_9, v15_12);
+                v12_0 = (v12_11 + v15_12);
+                v6_9.write(v13_4.getBytes(v14_7));
+                v11_7++;
+            }
+            long v5_3 = v6_9.toByteArray();
+            if (v12_0 != v5_3.length) {
+                int v0_2 = new StringBuilder();
+                v0_2.append("Expected size ");
+                v0_2.append(v12_0);
+                v0_2.append(", does not match actual size ");
+                v0_2.append(v5_3.length);
+                throw new IllegalStateException(v0_2.toString());
+            } else {
+                int v11_10 = new ks1(1, v5_3, 0);
+                v6_9.close();
+                v1_4.add(v11_10);
+                long v5_5 = new java.io.ByteArrayOutputStream();
+                v6_9 = 0;
+                int v11_11 = 0;
+                try {
+                    while (v6_9 < p22.length) {
+                        long v12_9 = p22[v6_9];
+                        yo.c0(v5_5, v6_9);
+                        int v11_24 = (v11_11 + 4);
+                        yo.c0(v5_5, v12_9.e);
+                        v11_11 = (v11_24 + (v12_9.e << 1));
+                        long v12_10 = v12_9.h;
+                        byte[] v15_10 = v12_10.length;
+                        int v17_1 = v9_10;
+                        while (v9_10 < v15_10) {
+                            int v18 = v12_10[v9_10];
+                            yo.c0(v5_5, (v18 - v17_1));
+                            v9_10++;
+                            v17_1 = v18;
+                        }
+                        v6_9++;
+                        v9_10 = 0;
+                    }
+                } catch (int v0_17) {
+                    Throwable v1_23 = v0_17;
+                    try {
+                        v5_5.close();
+                    } catch (int v0_18) {
+                        v1_23.addSuppressed(v0_18);
+                    }
+                    throw v1_23;
+                }
+                int v19 = 2;
+                int v6_10 = v5_5.toByteArray();
+                if (v11_11 != v6_10.length) {
+                    int v0_5 = new StringBuilder();
+                    v0_5.append("Expected size ");
+                    v0_5.append(v11_11);
+                    v0_5.append(", does not match actual size ");
+                    v0_5.append(v6_10.length);
+                    throw new IllegalStateException(v0_5.toString());
+                } else {
+                    int v7_10 = new ks1(3, v6_10, 1);
+                    v5_5.close();
+                    v1_4.add(v7_10);
+                    long v5_8 = new java.io.ByteArrayOutputStream();
+                    int v6_11 = 0;
+                    int v7_11 = 0;
+                    try {
+                        while (v6_11 < p22.length) {
+                            int v9_6 = p22[v6_11];
+                            int v11_16 = v9_6.i.entrySet().iterator();
+                            long v12_8 = 0;
+                            while (v11_16.hasNext()) {
+                                v12_8 |= ((Integer) ((java.util.Map$Entry) v11_16.next()).getValue()).intValue();
+                            }
+                            int v11_18 = new java.io.ByteArrayOutputStream();
+                            try {
+                                d2.X(v11_18, v12_8, v9_6);
+                                byte[] v15_1 = v11_18.toByteArray();
+                            } catch (int v0_11) {
+                                Throwable v1_20 = v0_11;
+                                try {
+                                    v11_18.close();
+                                } catch (int v0_12) {
+                                    v1_20.addSuppressed(v0_12);
+                                }
+                                throw v1_20;
+                            }
+                            v11_18.close();
+                            int v11_20 = new java.io.ByteArrayOutputStream();
+                            try {
+                                d2.Y(v11_20, v9_6);
+                                int v9_7 = v11_20.toByteArray();
+                            } catch (int v0_13) {
+                                Throwable v1_21 = v0_13;
+                                try {
+                                    v11_20.close();
+                                } catch (int v0_14) {
+                                    v1_21.addSuppressed(v0_14);
+                                }
+                                throw v1_21;
+                            }
+                            v11_20.close();
+                            yo.c0(v5_8, v6_11);
+                            int v11_23 = ((v15_1.length + 2) + v9_7.length);
+                            int v3_15 = v6_11;
+                            int v17_0 = (v7_11 + 6);
+                            yo.b0(v5_8, ((long) v11_23), 4);
+                            yo.c0(v5_8, v12_8);
+                            v5_8.write(v15_1);
+                            v5_8.write(v9_7);
+                            v7_11 = (v17_0 + v11_23);
+                            v6_11 = (v3_15 + 1);
+                        }
+                    } catch (int v0_15) {
+                        Throwable v1_22 = v0_15;
+                        try {
+                            v5_8.close();
+                        } catch (int v0_16) {
+                            v1_22.addSuppressed(v0_16);
+                        }
+                        throw v1_22;
+                    }
+                    int v2_7 = v5_8.toByteArray();
+                    if (v7_11 != v2_7.length) {
+                        int v0_8 = new StringBuilder();
+                        v0_8.append("Expected size ");
+                        v0_8.append(v7_11);
+                        v0_8.append(", does not match actual size ");
+                        v0_8.append(v2_7.length);
+                        throw new IllegalStateException(v0_8.toString());
+                    } else {
+                        int v3_4 = new ks1(4, v2_7, 1);
+                        v5_8.close();
+                        v1_4.add(v3_4);
+                        long v5_10 = (12 + ((long) (v1_4.size() << 4)));
+                        yo.b0(p20, ((long) v1_4.size()), 4);
+                        int v2_13 = 0;
+                        while (v2_13 < v1_4.size()) {
+                            int v7_13;
+                            int v3_7 = ((ks1) v1_4.get(v2_13));
+                            int v7_12 = v3_7.a;
+                            int v9_5 = v3_7.b;
+                            if (v7_12 == 1) {
+                                v7_13 = 0;
+                            } else {
+                                if (v7_12 == v19) {
+                                    v7_13 = 1;
+                                } else {
+                                    if (v7_12 == 3) {
+                                        v7_13 = 2;
+                                    } else {
+                                        if (v7_12 == 4) {
+                                            v7_13 = 3;
+                                        } else {
+                                            if (v7_12 != 5) {
+                                                throw 0;
+                                            } else {
+                                                v7_13 = 4;
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                            int v3_11;
+                            yo.b0(p20, ((long) v7_13), 4);
+                            yo.b0(p20, v5_10, 4);
+                            if (!v3_7.c) {
+                                v4_1.add(v9_5);
+                                yo.b0(p20, ((long) v9_5.length), 4);
+                                yo.b0(p20, 0, 4);
+                                v3_11 = v9_5.length;
+                            } else {
+                                long v12_6 = ((long) v9_5.length);
+                                int v3_13 = yo.q(v9_5);
+                                v4_1.add(v3_13);
+                                yo.b0(p20, ((long) v3_13.length), 4);
+                                yo.b0(p20, v12_6, 4);
+                                v3_11 = v3_13.length;
+                            }
+                            v5_10 += ((long) v3_11);
+                            v2_13++;
+                            v19 = 2;
+                        }
+                        int v9_4 = 0;
+                        while (v9_4 < v4_1.size()) {
+                            p20.write(((byte[]) v4_1.get(v9_4)));
+                            v9_4++;
+                        }
+                    }
+                }
+            }
+        }
+        return 1;
+    }

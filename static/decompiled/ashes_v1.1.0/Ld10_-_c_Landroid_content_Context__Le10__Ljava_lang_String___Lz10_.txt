@@ -1,0 +1,111 @@
+// Ld10;->c(Landroid/content/Context; Le10; Ljava/lang/String;)[Lz10;
+
+    public static z10[] c(android.content.Context p20, e10 p21, String p22)
+    {
+        bf1.c("FontProvider.query");
+        try {
+            java.util.ArrayList v3_2 = new java.util.ArrayList();
+            android.net.Uri v6 = new android.net.Uri$Builder().scheme("content").authority(p22).build();
+            android.net.Uri v2_3 = new android.net.Uri$Builder().scheme("content").authority(p22).appendPath("file").build();
+            android.content.ContentProviderClient v5 = p20.getContentResolver().acquireUnstableContentProviderClient(v6);
+            android.database.Cursor v4_4 = 0;
+            try {
+                int v9 = "font_ttc_index";
+                int v11 = "font_weight";
+                bf1.c("ContentQueryWrapper.query");
+            } catch (z10[] v0_4) {
+                if (v4_4 != null) {
+                    v4_4.close();
+                }
+                if (v5 != null) {
+                    v5.close();
+                }
+                throw v0_4;
+            }
+            try {
+                z10[] v0_11;
+                z10[] v0_10 = p21.f;
+                int v9_0 = p21.c;
+            } catch (z10[] v0_14) {
+                android.os.Trace.endSection();
+                throw v0_14;
+            }
+            if (v0_10 == null) {
+                v0_11 = new String[] {v9_0});
+            } else {
+                int v10_0 = v0_10.length();
+                int v11_1 = 0;
+                while (v11_1 < v10_0) {
+                    z10 v13_7 = v0_10.codePointAt(v11_1);
+                    if (Character.isWhitespace(v13_7)) {
+                        v11_1 += Character.charCount(v13_7);
+                    } else {
+                        v0_11 = new String[] {v9_0, "VF"});
+                    }
+                }
+            }
+            if (v5 != null) {
+                try {
+                    v4_4 = v5.query(v6, new String[] {"_id", "result_code"}), "query = ?", v0_11, 0, 0);
+                } catch (z10[] v0_13) {
+                    android.util.Log.w("FontsProvider", "Unable to query the content provider", v0_13);
+                }
+            }
+            android.os.Trace.endSection();
+            if ((v4_4 != null) && (v4_4.getCount() > 0)) {
+                z10[] v0_17 = v4_4.getColumnIndex("result_code");
+                v3_2 = new java.util.ArrayList();
+                String v7_4 = v4_4.getColumnIndex("_id");
+                String v8_3 = v4_4.getColumnIndex("file_id");
+                int v9_3 = v4_4.getColumnIndex("font_ttc_index");
+                int v10_3 = v4_4.getColumnIndex("font_weight");
+                int v11_0 = v4_4.getColumnIndex("font_italic");
+                while (v4_4.moveToNext()) {
+                    int v19;
+                    if (v0_17 == -1) {
+                        v19 = 0;
+                    } else {
+                        v19 = v4_4.getInt(v0_17);
+                    }
+                    int v15;
+                    if (v9_3 == -1) {
+                        v15 = 0;
+                    } else {
+                        v15 = v4_4.getInt(v9_3);
+                    }
+                    String v12_1;
+                    if (v8_3 != -1) {
+                        v12_1 = android.content.ContentUris.withAppendedId(v2_3, v4_4.getLong(v8_3));
+                    } else {
+                        v12_1 = android.content.ContentUris.withAppendedId(v6, v4_4.getLong(v7_4));
+                    }
+                    z10 v13_2;
+                    android.net.Uri v14_2 = v12_1;
+                    if (v10_3 == -1) {
+                        v13_2 = 400;
+                    } else {
+                        v13_2 = v4_4.getInt(v10_3);
+                    }
+                    if ((v11_0 == -1) || (v4_4.getInt(v11_0) != 1)) {
+                        int v17 = 0;
+                    } else {
+                        v17 = 1;
+                    }
+                    v3_2.add(new z10(v14_2, v15, v13_2, v17, p21.f, v19));
+                }
+            }
+            if (v4_4 != null) {
+                v4_4.close();
+            }
+            if (v5 != null) {
+                v5.close();
+            }
+            z10[] v0_1 = new z10[0];
+            z10[] v0_3 = ((z10[]) v3_2.toArray(v0_1));
+            android.os.Trace.endSection();
+            return v0_3;
+        } catch (z10[] v0_5) {
+            android.os.Trace.endSection();
+            throw v0_5;
+        }
+    }

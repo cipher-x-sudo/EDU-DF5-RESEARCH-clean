@@ -1,0 +1,9 @@
+2026-12-17T20:25:43.095092+00:00  start run ctlA_extirpater_r2: action=none package=us.spotco.extirpater (1 pkg records, 1.6)
+2026-12-17T20:25:43.097170+00:00  examiner: pushed test files (dfx testfiles --real)
+2026-12-17T20:25:44.403492+00:00  rawscan pre done
+2026-12-17T20:26:14.465068+00:00  examiner: no action, waited 30 s
+2026-12-17T20:26:14.555230+00:00  files left in test folder: 10
+2026-12-17T20:26:15.867559+00:00  rawscan post done
+2026-12-17T20:26:16.109036+00:00  thumbnail files created since push: 0
+2026-12-17T20:26:19.068503+00:00  acquired (dfx acquire --sdcard Documents/DF_Test Documents/.thumbnails DCIM/.thumbnails Android/.thumbnails)
+2026-12-17T20:26:20.215605+00:00  traces, sources, schema done

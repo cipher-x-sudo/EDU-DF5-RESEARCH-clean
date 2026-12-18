@@ -1,0 +1,3 @@
+// Lcom/norypt/ashes/platform/fs/NativeIo;->fadviseDontNeed(I)I
+
+    private static final native int fadviseDontNeed(int p0);

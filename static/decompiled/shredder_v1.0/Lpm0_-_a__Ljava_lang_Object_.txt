@@ -1,0 +1,23 @@
+// Lpm0;->a()Ljava/lang/Object;
+
+    public final Object a()
+    {
+        kp1 v1 = kp1.a;
+        y60 v2_1 = this.g;
+        switch (this.f) {
+            case 0:
+                v2_1.g(cn0.f);
+                return v1;
+            case 1:
+                v2_1.g(cn0.g);
+                return v1;
+            case 2:
+                v2_1.g(cn0.h);
+                return v1;
+            default:
+                cn0 v0_2 = android.os.Environment.getExternalStorageDirectory();
+                v0_2.getClass();
+                v2_1.g(v0_2);
+                return v1;
+        }
+    }

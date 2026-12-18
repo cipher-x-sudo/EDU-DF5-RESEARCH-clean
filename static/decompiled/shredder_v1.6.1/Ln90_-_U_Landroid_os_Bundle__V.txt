@@ -1,0 +1,250 @@
+// Ln90;->U(Landroid/os/Bundle;)V
+
+    public final void U(android.os.Bundle p22)
+    {
+        int v2_7 = p22.keySet().iterator();
+        while (v2_7.hasNext()) {
+            String v3_4 = ((String) v2_7.next());
+            if (v3_4.startsWith("result_")) {
+                java.util.ArrayList v4_23 = p22.getBundle(v3_4);
+                if (v4_23 != null) {
+                    v4_23.setClassLoader(this.t.q.getClassLoader());
+                    this.k.put(v3_4.substring(7), v4_23);
+                }
+            }
+        }
+        int v2_0 = new java.util.HashMap();
+        String v3_1 = p22.keySet().iterator();
+        while (v3_1.hasNext()) {
+            java.util.ArrayList v4_19 = ((String) v3_1.next());
+            if (v4_19.startsWith("fragment_")) {
+                java.io.PrintWriter v5_11 = p22.getBundle(v4_19);
+                if (v5_11 != null) {
+                    v5_11.setClassLoader(this.t.q.getClassLoader());
+                    v2_0.put(v4_19.substring(9), v5_11);
+                }
+            }
+        }
+        String v3_2 = this.c;
+        java.util.ArrayList v4_16 = ((java.util.HashMap) v3_2.g);
+        java.io.PrintWriter v5_7 = ((java.util.HashMap) v3_2.f);
+        v4_16.clear();
+        v4_16.putAll(v2_0);
+        java.util.ArrayList v1_3 = ((o90) p22.getParcelable("state"));
+        if (v1_3 != null) {
+            v5_7.clear();
+            java.util.ArrayList v4_17 = v1_3.e;
+            String v6_6 = v4_17.size();
+            int v8_16 = 0;
+            do {
+                int[] v9_7 = this.l;
+                if (v8_16 >= v6_6) {
+                    int v2_4 = this.L;
+                    v2_4.getClass();
+                    java.util.ArrayList v4_25 = new java.util.ArrayList(v2_4.b.values());
+                    int v2_8 = v4_25.size();
+                    String v6_5 = 0;
+                    while (v6_5 < v2_8) {
+                        int v12_4 = v4_25.get(v6_5);
+                        v6_5++;
+                        int v12_5 = ((a90) v12_4);
+                        if (v5_7.get(v12_5.i) == null) {
+                            if (n90.H(2)) {
+                                x90 v14_8 = new StringBuilder("Discarding retained Fragment ");
+                                v14_8.append(v12_5);
+                                v14_8.append(" that was not found in the set of active Fragments ");
+                                v14_8.append(v1_3.e);
+                                android.util.Log.v("FragmentManager", v14_8.toString());
+                            }
+                            this.L.f(v12_5);
+                            v12_5.v = this;
+                            x90 v14_12 = new u90(v9_7, v3_2, v12_5);
+                            v14_12.e = 1;
+                            v14_12.j();
+                            v12_5.p = 1;
+                            v14_12.j();
+                        }
+                    }
+                    int v2_9 = v1_3.f;
+                    ((java.util.ArrayList) v3_2.e).clear();
+                    if (v2_9 != 0) {
+                        java.util.ArrayList v4_28 = v2_9.size();
+                        java.io.PrintWriter v5_8 = 0;
+                        while (v5_8 < v4_28) {
+                            String v6_2 = v2_9.get(v5_8);
+                            v5_8++;
+                            String v6_3 = ((String) v6_2);
+                            int[] v9_2 = v3_2.k(v6_3);
+                            if (v9_2 == null) {
+                                gl.h(y3.i("No instantiated fragment for (", v6_3, ")"));
+                                return;
+                            } else {
+                                if (n90.H(2)) {
+                                    int v12_3 = new StringBuilder("restoreSaveState: added (");
+                                    v12_3.append(v6_3);
+                                    v12_3.append("): ");
+                                    v12_3.append(v9_2);
+                                    android.util.Log.v("FragmentManager", v12_3.toString());
+                                }
+                                v3_2.c(v9_2);
+                            }
+                        }
+                    }
+                    int v8_18;
+                    if (v1_3.g == null) {
+                        v8_18 = 0;
+                        this.d = 0;
+                    } else {
+                        this.d = new java.util.ArrayList(v1_3.g.length);
+                        int v2_1 = 0;
+                        while(true) {
+                            java.util.ArrayList v4_31 = v1_3.g;
+                            if (v2_1 >= v4_31.length) {
+                                break;
+                            }
+                            java.util.ArrayList v4_3 = v4_31[v2_1];
+                            java.io.PrintWriter v5_1 = v4_3.f;
+                            String v6_1 = new mg(this);
+                            int[] v9_0 = v4_3.e;
+                            int v10_0 = 0;
+                            int v12_0 = 0;
+                            while (v10_0 < v9_0.length) {
+                                x90 v14_2 = new x90();
+                                int v15_0 = (v10_0 + 1);
+                                v14_2.a = v9_0[v10_0];
+                                if (n90.H(2)) {
+                                    a90 v7_19 = new StringBuilder("Instantiate ");
+                                    v7_19.append(v6_1);
+                                    v7_19.append(" op #");
+                                    v7_19.append(v12_0);
+                                    v7_19.append(" base fragment #");
+                                    v7_19.append(v9_0[v15_0]);
+                                    android.util.Log.v("FragmentManager", v7_19.toString());
+                                }
+                                int v8_13;
+                                v14_2.h = mn0.values()[v4_3.g[v12_0]];
+                                v14_2.i = mn0.values()[v4_3.h[v12_0]];
+                                a90 v7_25 = (v10_0 + 2);
+                                if (v9_0[v15_0] == 0) {
+                                    v8_13 = 0;
+                                } else {
+                                    v8_13 = 1;
+                                }
+                                v14_2.c = v8_13;
+                                int v8_14 = (v10_0 + 3);
+                                a90 v7_26 = v9_0[v7_25];
+                                v14_2.d = v7_26;
+                                int v15_1 = (v10_0 + 4);
+                                int v8_15 = v9_0[v8_14];
+                                v14_2.e = v8_15;
+                                int v18_0 = (v10_0 + 5);
+                                int v15_2 = v9_0[v15_1];
+                                v14_2.f = v15_2;
+                                v10_0 += 6;
+                                int[] v19_0 = v9_0;
+                                int[] v9_1 = v19_0[v18_0];
+                                v14_2.g = v9_1;
+                                v6_1.b = v7_26;
+                                v6_1.c = v8_15;
+                                v6_1.d = v15_2;
+                                v6_1.e = v9_1;
+                                v6_1.b(v14_2);
+                                v12_0++;
+                                v9_0 = v19_0;
+                            }
+                            v6_1.f = v4_3.i;
+                            v6_1.h = v4_3.j;
+                            v6_1.g = 1;
+                            v6_1.i = v4_3.l;
+                            v6_1.j = v4_3.m;
+                            v6_1.k = v4_3.n;
+                            v6_1.l = v4_3.o;
+                            v6_1.m = v4_3.p;
+                            v6_1.n = v4_3.q;
+                            v6_1.o = v4_3.r;
+                            v6_1.r = v4_3.k;
+                            java.util.ArrayList v4_5 = 0;
+                            while (v4_5 < v5_1.size()) {
+                                a90 v7_14 = ((String) v5_1.get(v4_5));
+                                if (v7_14 != null) {
+                                    ((x90) v6_1.a.get(v4_5)).b = v3_2.k(v7_14);
+                                }
+                                v4_5++;
+                            }
+                            v6_1.c(1);
+                            if (n90.H(2)) {
+                                java.util.ArrayList v4_8 = y3.l("restoreAllState: back stack #", v2_1, " (index ");
+                                v4_8.append(v6_1.r);
+                                v4_8.append("): ");
+                                v4_8.append(v6_1);
+                                android.util.Log.v("FragmentManager", v4_8.toString());
+                                java.io.PrintWriter v5_5 = new java.io.PrintWriter(new tp0());
+                                v6_1.f("  ", v5_5, 0);
+                                v5_5.close();
+                            }
+                            this.d.add(v6_1);
+                            v2_1++;
+                        }
+                        v8_18 = 0;
+                    }
+                    this.i.set(v1_3.h);
+                    int v2_14 = v1_3.i;
+                    if (v2_14 != 0) {
+                        int v2_15 = v3_2.k(v2_14);
+                        this.w = v2_15;
+                        this.q(v2_15);
+                    }
+                    int v2_16 = v1_3.j;
+                    if (v2_16 != 0) {
+                        a90 v7_0 = v8_18;
+                        while (v7_0 < v2_16.size()) {
+                            this.j.put(((String) v2_16.get(v7_0)), ((og) v1_3.k.get(v7_0)));
+                            v7_0++;
+                        }
+                    }
+                    this.C = new java.util.ArrayDeque(v1_3.l);
+                    return;
+                } else {
+                    x90 v14_13 = v4_17.get(v8_16);
+                    v8_16++;
+                    int v10_1 = v3_2.w(((String) v14_13), 0);
+                }
+            } while(v10_1 == 0);
+            int[] v9_6;
+            int v12_7;
+            String v22_1;
+            x90 v14_19 = ((a90) this.L.b.get(((t90) v10_1.getParcelable("state")).f));
+            if (v14_19 == null) {
+                v22_1 = 2;
+                android.os.Bundle v20 = v10_1;
+                v9_6 = v20;
+                v12_7 = new u90(this.l, this.c, this.t.q.getClassLoader(), this.E(), v20);
+            } else {
+                if (!n90.H(2)) {
+                    v22_1 = 2;
+                } else {
+                    v22_1 = 2;
+                    int v15_12 = new StringBuilder("restoreSaveState: re-attaching retained ");
+                    v15_12.append(v14_19);
+                    android.util.Log.v("FragmentManager", v15_12.toString());
+                }
+                v12_7 = new u90(v9_7, v3_2, v14_19, v10_1);
+                v9_6 = v10_1;
+            }
+            int v10_2 = v12_7.c;
+            v10_2.f = v9_6;
+            v10_2.v = this;
+            if (n90.H(v22_1)) {
+                int[] v9_10 = new StringBuilder("restoreSaveState: active (");
+                v9_10.append(v10_2.i);
+                v9_10.append("): ");
+                v9_10.append(v10_2);
+                android.util.Log.v("FragmentManager", v9_10.toString());
+            }
+            v12_7.l(this.t.q.getClassLoader());
+            v3_2.s(v12_7);
+            v12_7.e = this.s;
+        } else {
+            return;
+        }
+    }

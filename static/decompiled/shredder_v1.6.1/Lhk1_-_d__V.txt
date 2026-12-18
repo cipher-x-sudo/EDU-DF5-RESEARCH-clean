@@ -1,0 +1,7 @@
+// Lhk1;->d()V
+
+    public final void d()
+    {
+        android.util.Log.d("ProfileInstaller", "DIAGNOSTIC_PROFILE_IS_COMPRESSED");
+        return;
+    }

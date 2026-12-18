@@ -1,0 +1,53 @@
+// Ld4/f;->a(Lx3/b;)V
+
+    public final void a(x3.b p11)
+    {
+        switch (this.c) {
+            case 0:
+                if (this.b < 10) {
+                    this.d.getSharedPreferences("androidx.work.util.preferences", 0).edit().putBoolean("reschedule_needed", 1).apply();
+                } else {
+                    p11.h(new Object[] {"reschedule_needed", Integer.valueOf(1)}));
+                }
+                return;
+            default:
+                p11.g("CREATE TABLE IF NOT EXISTS `Preference` (`key` TEXT NOT NULL, `long_value` INTEGER, PRIMARY KEY(`key`))");
+                Throwable v0_5 = this.d;
+                Object[] v1_1 = v0_5.getSharedPreferences("androidx.work.util.preferences", 0);
+                if ((v1_1.contains("reschedule_needed")) || (v1_1.contains("last_cancel_all_time_ms"))) {
+                    long v6 = 0;
+                    long v8 = v1_1.getLong("last_cancel_all_time_ms", 0);
+                    if (v1_1.getBoolean("reschedule_needed", 0)) {
+                        v6 = 1;
+                    }
+                    p11.a();
+                    try {
+                        p11.h(new Object[] {"last_cancel_all_time_ms", Long.valueOf(v8)}));
+                        p11.h(new Object[] {"reschedule_needed", Long.valueOf(v6)}));
+                        v1_1.edit().clear().apply();
+                        p11.p();
+                        p11.f();
+                    } catch (Throwable v0_6) {
+                        p11.f();
+                        throw v0_6;
+                    }
+                }
+                Throwable v0_7 = v0_5.getSharedPreferences("androidx.work.util.id", 0);
+                if ((v0_7.contains("next_job_scheduler_id")) || (v0_7.contains("next_job_scheduler_id"))) {
+                    Integer v3_5 = v0_7.getInt("next_job_scheduler_id", 0);
+                    int v2_2 = v0_7.getInt("next_alarm_manager_id", 0);
+                    p11.a();
+                    try {
+                        p11.h(new Object[] {"next_job_scheduler_id", Integer.valueOf(v3_5)}));
+                        p11.h(new Object[] {"next_alarm_manager_id", Integer.valueOf(v2_2)}));
+                        v0_7.edit().clear().apply();
+                        p11.p();
+                        p11.f();
+                    } catch (Throwable v0_11) {
+                        p11.f();
+                        throw v0_11;
+                    }
+                }
+                return;
+        }
+    }

@@ -1,0 +1,261 @@
+// Lcom/viruchith/shredder/MainActivity;->n(Lgs0; Lsa0; Las; I)V
+
+    public final void n(gs0 p42, sa0 p43, as p44, int p45)
+    {
+        long v1_0;
+        p42.getClass();
+        p43.getClass();
+        p44.Y(1817224533);
+        if (!p44.f(p42)) {
+            v1_0 = 2;
+        } else {
+            v1_0 = 4;
+        }
+        long v6_3;
+        long v1_1 = (p45 | v1_0);
+        if ((v1_1 & 19) == 18) {
+            v6_3 = 0;
+        } else {
+            v6_3 = 1;
+        }
+        as v4_2;
+        if (!p44.O((v1_1 & 1), v6_3)) {
+            v4_2 = p44;
+            p44.R();
+        } else {
+            as v4_18 = x2.Q(ft0.M(pk1.a, 1090519040, 0, 2), x2.J(p44), 0);
+            long v6_28 = sc1.a(nw.b, f4.p, p44, 48);
+            int v7_13 = Long.hashCode(p44.T);
+            int v10_15 = p44.l();
+            as v4_21 = f6.F(p44, v4_18);
+            rr.c.getClass();
+            p44.a0();
+            if (!p44.S) {
+                p44.k0();
+            } else {
+                p44.k(qr.b);
+            }
+            u00.J(p44, qr.e, v6_28);
+            u00.J(p44, qr.d, v10_15);
+            u00.y(p44, Integer.valueOf(v7_13), qr.f);
+            u00.E(p44, qr.g);
+            u00.J(p44, qr.c, v4_21);
+            long v6_40 = tu0.a;
+            long v12_14 = ur.a;
+            if (!(p42 instanceof es0)) {
+                wu0 v5_22 = v1_1;
+                fs0 v36_1 = v6_40;
+                int v2_4 = v12_14;
+                if (!(p42 instanceof fs0)) {
+                    p44.W(-318469546);
+                    p44.p(0);
+                    gl.k();
+                    return;
+                } else {
+                    int v8_0;
+                    p44.W(-1281187954);
+                    int v7_26 = ((fs0) p42).d;
+                    wu0 v5_23 = (v5_22 & 14);
+                    if (v5_23 != 4) {
+                        v8_0 = 0;
+                    } else {
+                        v8_0 = 1;
+                    }
+                    int v9_0 = p44.L();
+                    if ((v8_0 != 0) || (v9_0 == v2_4)) {
+                        v9_0 = new rr0(p43, p42, 1);
+                        p44.h0(v9_0);
+                    }
+                    String v0_0 = v5_23;
+                    fs0 v40 = v36_1;
+                    cu1.b(v7_26, ft0.K(oh0.o(v36_1, 0, 0, ((ha0) v9_0), 15), 1082130432), 0, 0, p80.h, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, p44, 1572864, 0, 262076);
+                    long v1_4 = ((fs0) p42).e.iterator();
+                    int v9_5 = 0;
+                    while (v1_4.hasNext()) {
+                        as v4_3 = v1_4.next();
+                        int v27_1 = (v9_5 + 1);
+                        if (v9_5 < 0) {
+                            ro.Q();
+                            throw 0;
+                        } else {
+                            int v8_7;
+                            as v4_4 = ((n21) v4_3);
+                            wu0 v28_1 = ((String) v4_4.e);
+                            String v32_0 = v1_4;
+                            sa0 v3_1 = ((android.net.Uri) v4_4.f);
+                            long v1_5 = v9_5;
+                            cu1.b(" > ", 0, wo.d, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, p44, 390, 0, 262138);
+                            if (v0_0 != 4) {
+                                v8_7 = 0;
+                            } else {
+                                v8_7 = 1;
+                            }
+                            int v8_9 = ((v8_7 | p44.h(v3_1)) | p44.d(v1_5));
+                            long v6_6 = p44.L();
+                            if ((v8_9 != 0) || (v6_6 == v2_4)) {
+                                v6_6 = new sr0(p43, p42, v3_1, v1_5);
+                                p44.h0(v6_6);
+                            }
+                            cu1.b(v28_1, ft0.K(oh0.o(v40, 0, 0, ((ha0) v6_6), 15), 1082130432), 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, p44, 0, 0, 262140);
+                            v9_5 = v27_1;
+                            v1_4 = v32_0;
+                        }
+                    }
+                    v4_2 = p44;
+                    p44.p(0);
+                }
+            } else {
+                int v15_5;
+                p44.W(-1282603507);
+                as v4_13 = ((es0) p42).d;
+                long v1_7 = (v1_1 & 14);
+                if (v1_7 != 4) {
+                    v15_5 = 0;
+                } else {
+                    v15_5 = 1;
+                }
+                wu0 v5_7 = p44.L();
+                if ((v15_5 != 0) || (v5_7 == v12_14)) {
+                    v5_7 = new rr0(p43, p42, 0);
+                    p44.h0(v5_7);
+                }
+                String v0_6;
+                int v2_1 = v12_14;
+                fs0 v36_0 = v6_40;
+                cu1.b(v4_13, ft0.K(oh0.o(v6_40, 0, 0, ((ha0) v5_7), 15), 1082130432), 0, 0, p80.h, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, p44, 1572864, 0, 262076);
+                as v4_15 = ((es0) p42).c.getAbsolutePath();
+                v4_15.getClass();
+                long v6_15 = new char[1];
+                int v8_13 = 0;
+                v6_15[0] = 47;
+                as v4_16 = tn1.q0(v4_15, v6_15);
+                String v0_4 = ((es0) p42).b.getAbsolutePath();
+                v0_4.getClass();
+                long v6_16 = new char[1];
+                v6_16[0] = 47;
+                String v0_5 = tn1.q0(v0_4, v6_16);
+                if (!tn1.o0(v0_5, v4_16)) {
+                    long v6_18 = new char[1];
+                    v6_18[0] = 47;
+                    v0_6 = tn1.r0(v0_5, v6_18);
+                } else {
+                    String v0_7 = tn1.m0(v0_5, v4_16);
+                    long v6_19 = new char[1];
+                    v6_19[0] = 47;
+                    v0_6 = tn1.r0(v0_7, v6_19);
+                }
+                int v7_6;
+                wu0 v5_13 = "/";
+                long v6_20 = new String[] {"/"});
+                v0_6.getClass();
+                int v7_5 = v6_20[0];
+                if (v7_5.length() != 0) {
+                    long v6_21 = tn1.g0(v0_6, v7_5, 0, 0);
+                    if (v6_21 == -1) {
+                        v7_6 = ro.E(v0_6.toString());
+                    } else {
+                        int v11_10 = new java.util.ArrayList(10);
+                        int v10_6 = 0;
+                        do {
+                            v11_10.add(v0_6.subSequence(v10_6, v6_21).toString());
+                            v10_6 = (v7_5.length() + v6_21);
+                            v6_21 = tn1.g0(v0_6, v7_5, v10_6, 0);
+                        } while(v6_21 != -1);
+                        v11_10.add(v0_6.subSequence(v10_6, v0_6.length()).toString());
+                        v7_6 = v11_10;
+                    }
+                } else {
+                    long v6_24 = java.util.Arrays.asList(v6_20);
+                    v6_24.getClass();
+                    long v6_26 = new pi1(new py(v0_6, new i8(v6_24, 16), 0));
+                    v7_6 = new java.util.ArrayList(ro.r(v6_26, 10));
+                    long v6_27 = v6_26.iterator();
+                    while(true) {
+                        int v9_14 = ((oy) v6_27);
+                        if (!v9_14.hasNext()) {
+                            break;
+                        }
+                        int v9_24 = ((wg0) v9_14.next());
+                        v9_24.getClass();
+                        v7_6.add(v0_6.subSequence(v9_24.e, (v9_24.f + 1)).toString());
+                    }
+                }
+                String v0_12 = new java.util.ArrayList();
+                long v6_29 = v7_6.iterator();
+                while (v6_29.hasNext()) {
+                    int v7_23 = v6_29.next();
+                    if (((String) v7_23).length() > 0) {
+                        v0_12.add(v7_23);
+                    }
+                }
+                long v6_30 = v0_12.size();
+                int v7_12 = 0;
+                int v9_15 = 0;
+                while (v7_12 < v6_30) {
+                    int v10_13 = v0_12.get(v7_12);
+                    int v27_2 = (v7_12 + 1);
+                    if (v9_15 < 0) {
+                        ro.Q();
+                        throw 0;
+                    } else {
+                        int v8_16;
+                        wu0 v28_3 = ((String) v10_13);
+                        long v33_1 = v6_30;
+                        long v31_2 = v1_7;
+                        long v1_10 = v5_13;
+                        as v30_0 = v2_1;
+                        sa0 v3_5 = v4_16;
+                        int v2_3 = (v9_15 + 1);
+                        cu1.b(" > ", 0, wo.d, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, p44, 390, 0, 262138);
+                        wu0 v5_19 = y3.i(v3_5, v1_10, qo.b0(qo.h0(v0_12, v2_3), "/", 0, 0, 0, 62));
+                        long v6_34 = v31_2;
+                        if (v6_34 != 4) {
+                            v8_16 = 0;
+                        } else {
+                            v8_16 = 1;
+                        }
+                        as v30_1;
+                        int v8_18;
+                        int v8_17 = (v8_16 | p44.f(v5_19));
+                        int v7_18 = p44.L();
+                        if (v8_17 != 0) {
+                            v8_18 = v30_0;
+                            v30_1 = v3_5;
+                            v7_18 = new eg(p43, p42, v5_19, 7);
+                            p44.h0(v7_18);
+                        } else {
+                            v8_18 = v30_0;
+                            if (v7_18 == v8_18) {
+                            } else {
+                                v30_1 = v3_5;
+                            }
+                        }
+                        wu0 v5_20 = v36_0;
+                        long v31_3 = v6_34;
+                        v36_0 = v5_20;
+                        wu0 v28_4 = v1_10;
+                        int v35_1 = v2_3;
+                        v2_1 = v8_18;
+                        String v32_4 = v0_12;
+                        cu1.b(v28_3, ft0.K(oh0.o(v5_20, 0, 0, ((ha0) v7_18), 15), 1082130432), 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, p44, 0, 0, 262140);
+                        v8_13 = 0;
+                        v7_12 = v27_2;
+                        v5_13 = v28_4;
+                        v4_16 = v30_1;
+                        v1_7 = v31_3;
+                        v0_12 = v32_4;
+                        v6_30 = v33_1;
+                        v9_15 = v35_1;
+                    }
+                }
+                v4_2 = p44;
+                p44.p(v8_13);
+            }
+            v4_2.p(1);
+        }
+        long v6_31 = v4_2.r();
+        if (v6_31 != 0) {
+            v6_31.d = new ca(this, p42, p43, p45, 2);
+        }
+        return;
+    }

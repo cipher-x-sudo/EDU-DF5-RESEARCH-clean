@@ -1,0 +1,11 @@
+// Lml0;->a()V
+
+    public final void a()
+    {
+        StringBuilder v0 = this.g;
+        if (v0.length() > 0) {
+            android.util.Log.d(this.f, v0.toString());
+            v0.delete(0, v0.length());
+        }
+        return;
+    }

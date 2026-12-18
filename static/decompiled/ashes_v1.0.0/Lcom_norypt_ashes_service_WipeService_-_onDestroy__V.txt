@@ -1,0 +1,15 @@
+// Lcom/norypt/ashes/service/WipeService;->onDestroy()V
+
+    public final void onDestroy()
+    {
+        if (this.e != null) {
+            ((d5.e) this.a().d).a();
+        }
+        int v0_5 = this.f;
+        if ((v0_5 != 0) && (v0_5.isHeld())) {
+            v0_5.release();
+        }
+        this.f = 0;
+        super.onDestroy();
+        return;
+    }

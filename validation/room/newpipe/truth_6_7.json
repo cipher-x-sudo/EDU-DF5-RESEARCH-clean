@@ -1,0 +1,24 @@
+{
+ "app": "newpipe",
+ "old": 6,
+ "new": 7,
+ "db": "newpipe.db",
+ "changes": [
+  {
+   "kind": "column_added",
+   "table": "playlists",
+   "column": "thumbnail_stream_id",
+   "new_type": "INTEGER",
+   "evidence": "app/src/main/java/org/schabi/newpipe/database/Migrations.kt:243 MIGRATION_6_7 ALTER TABLE `playlists` ADD COLUMN `thumbnail_stream_id` INTEGER NOT NULL DEFAULT -1"
+  },
+  {
+   "kind": "column_removed",
+   "table": "playlists",
+   "column": "thumbnail_url",
+   "old_type": "TEXT",
+   "evidence": "app/src/main/java/org/schabi/newpipe/database/Migrations.kt:262-276 MIGRATION_6_7 playlists_new created without thumbnail_url; INSERT INTO playlists_new SELECT uid, name, is_thumbnail_permanent, thumbnail_stream_id; DROP TABLE playlists; ALTER TABLE playlists_new RENAME TO playlists. Not a rename: thumbnail_stream_id is a new INTEGER computed by UPDATE (lines 247-258), thumbnail_url is discarded"
+  }
+ ],
+ "index_changes": [],
+ "notes": "Table rebuild (create-new/copy/drop/rename-back) of playlists; table name unchanged so no table rename."
+}

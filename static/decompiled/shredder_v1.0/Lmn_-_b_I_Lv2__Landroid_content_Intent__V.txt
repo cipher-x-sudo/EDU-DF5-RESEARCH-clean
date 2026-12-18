@@ -1,0 +1,148 @@
+// Lmn;->b(I Lv2; Landroid/content/Intent;)V
+
+    public final void b(int p13, v2 p14, android.content.Intent p15)
+    {
+        Integer v0_13;
+        int v1_0 = 0;
+        int v2 = 0;
+        com.viruchith.shredder.MainActivity v3 = this.h;
+        switch (p14.a) {
+            case 0:
+                if (((String[]) p15).length != 0) {
+                    int v5_0 = 0;
+                    while (v5_0 < ((String[]) p15).length) {
+                        if (qu1.g(v3, ((String[]) p15)[v5_0]) != 0) {
+                            v0_13 = 0;
+                        } else {
+                            v5_0++;
+                        }
+                    }
+                    String v4_2 = qn0.T(((String[]) p15).length);
+                    if (v4_2 < 16) {
+                        v4_2 = 16;
+                    }
+                    int v5_5 = new java.util.LinkedHashMap(v4_2);
+                    String v4_4 = ((String[]) p15).length;
+                    android.content.Intent v6_1 = 0;
+                    while (v6_1 < v4_4) {
+                        v5_5.put(((String[]) p15)[v6_1], Boolean.TRUE);
+                        v6_1++;
+                    }
+                    v0_13 = new u2(v5_5);
+                } else {
+                    v0_13 = new u2(z00.f);
+                }
+                break;
+            default:
+        }
+        if (v0_13 == null) {
+            switch (p14.a) {
+                case 0:
+                    p15 = new android.content.Intent("androidx.activity.result.contract.action.REQUEST_PERMISSIONS").putExtra("androidx.activity.result.contract.extra.PERMISSIONS", ((String[]) p15));
+                    p15.getClass();
+                case 1:
+                    break;
+                default:
+                    int v15_12 = ((fd0) p15);
+                    android.os.Handler v14_19 = new android.content.Intent("androidx.activity.result.contract.action.INTENT_SENDER_REQUEST");
+                    int v8_2 = ((fd0) p15).g;
+                    if (v8_2 != 0) {
+                        int v9_1 = v8_2.getBundleExtra("androidx.activity.result.contract.extra.ACTIVITY_OPTIONS_BUNDLE");
+                        if (v9_1 != 0) {
+                            v14_19.putExtra("androidx.activity.result.contract.extra.ACTIVITY_OPTIONS_BUNDLE", v9_1);
+                            v8_2.removeExtra("androidx.activity.result.contract.extra.ACTIVITY_OPTIONS_BUNDLE");
+                            if (v8_2.getBooleanExtra("androidx.fragment.extra.ACTIVITY_OPTIONS_BUNDLE", 0)) {
+                                v15_12 = new fd0(((fd0) p15).f, 0, ((fd0) p15).h, ((fd0) p15).i);
+                            }
+                        }
+                    }
+                    v14_19.putExtra("androidx.activity.result.contract.extra.INTENT_SENDER_REQUEST", v15_12);
+                    if (z50.H(2)) {
+                        int v15_16 = new StringBuilder("CreateIntent created the following intent: ");
+                        v15_16.append(v14_19);
+                        android.util.Log.v("FragmentManager", v15_16.toString());
+                    }
+                    p15 = v14_19;
+            }
+            if ((p15.getExtras() != null) && (p15.getExtras().getClassLoader() == null)) {
+                p15.setExtrasClassLoader(v3.getClassLoader());
+            }
+            if (p15.hasExtra("androidx.activity.result.contract.extra.ACTIVITY_OPTIONS_BUNDLE")) {
+                v1_0 = p15.getBundleExtra("androidx.activity.result.contract.extra.ACTIVITY_OPTIONS_BUNDLE");
+                p15.removeExtra("androidx.activity.result.contract.extra.ACTIVITY_OPTIONS_BUNDLE");
+            }
+            fd0 v10_0 = v1_0;
+            if (!"androidx.activity.result.contract.action.REQUEST_PERMISSIONS".equals(p15.getAction())) {
+                if (!"androidx.activity.result.contract.action.INTENT_SENDER_REQUEST".equals(p15.getAction())) {
+                    v3.startActivityForResult(p15, p13, v10_0);
+                    return;
+                } else {
+                    android.os.Handler v14_6 = ((fd0) p15.getParcelableExtra("androidx.activity.result.contract.extra.INTENT_SENDER_REQUEST"));
+                    try {
+                        int v5_2 = p13;
+                        try {
+                            v3.startIntentSenderForResult(v14_6.f, p13, v14_6.g, v14_6.h, v14_6.i, 0, v10_0);
+                            return;
+                        } catch (Integer v0_1) {
+                            new android.os.Handler(android.os.Looper.getMainLooper()).post(new rg(v5_2, 2, this, v0_1));
+                            return;
+                        }
+                    } catch (Integer v0_1) {
+                        v5_2 = p13;
+                        new android.os.Handler(android.os.Looper.getMainLooper()).post(new rg(v5_2, 2, this, v0_1));
+                        return;
+                    }
+                    v3.startIntentSenderForResult(v14_6.f, p13, v14_6.g, v14_6.h, v14_6.i, 0, v10_0);
+                    return;
+                }
+            } else {
+                String v12_1 = p15.getStringArrayExtra("androidx.activity.result.contract.extra.PERMISSIONS");
+                if (v12_1 == null) {
+                    v12_1 = new String[0];
+                }
+                android.os.Handler v14_10 = new java.util.HashSet();
+                int v15_4 = 0;
+                while (v15_4 < v12_1.length) {
+                    if (android.text.TextUtils.isEmpty(v12_1[v15_4])) {
+                        String v12_2 = java.util.Arrays.toString(v12_1);
+                        android.os.Handler v14_12 = new StringBuilder("Permission request for permissions ");
+                        v14_12.append(v12_2);
+                        v14_12.append(" must not contain null or empty values");
+                        throw new IllegalArgumentException(v14_12.toString());
+                    } else {
+                        if ((android.os.Build$VERSION.SDK_INT < 33) && (android.text.TextUtils.equals(v12_1[v15_4], "android.permission.POST_NOTIFICATIONS"))) {
+                            v14_10.add(Integer.valueOf(v15_4));
+                        }
+                        v15_4++;
+                    }
+                }
+                Integer v0_3;
+                int v15_5 = v14_10.size();
+                if (v15_5 <= 0) {
+                    v0_3 = v12_1;
+                } else {
+                    v0_3 = new String[(v12_1.length - v15_5)];
+                }
+                if (v15_5 > 0) {
+                    if (v15_5 != v12_1.length) {
+                        int v15_6 = 0;
+                        while (v2 < v12_1.length) {
+                            if (!v14_10.contains(Integer.valueOf(v2))) {
+                                int v1_5 = (v15_6 + 1);
+                                v0_3[v15_6] = v12_1[v2];
+                                v15_6 = v1_5;
+                            }
+                            v2++;
+                        }
+                    } else {
+                        return;
+                    }
+                }
+                v3.requestPermissions(v12_1, p13);
+                return;
+            }
+        } else {
+            new android.os.Handler(android.os.Looper.getMainLooper()).post(new rg(p13, 1, this, v0_13));
+            return;
+        }
+    }

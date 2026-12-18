@@ -1,0 +1,16 @@
+// Llo1;->getView(I Landroid/view/View; Landroid/view/ViewGroup;)Landroid/view/View;
+
+    public final android.view.View getView(int p3, android.view.View p4, android.view.ViewGroup p5)
+    {
+        try {
+            android.widget.TextView v2_0 = super.getView(p3, p4, p5);
+            return v2_0;
+        } catch (String v3_2) {
+            android.util.Log.w("SuggestionsAdapter", "Search suggestions cursor threw exception.", v3_2);
+            android.view.View v4_1 = v2_0.o.inflate(v2_0.m, p5, 0);
+            v4_1.setTag(new ko1(v4_1));
+            ((android.widget.ImageView) v4_1.findViewById(2131296346)).setImageResource(v2_0.t);
+            ((ko1) v4_1.getTag()).a.setText(v3_2.toString());
+            return v4_1;
+        }
+    }

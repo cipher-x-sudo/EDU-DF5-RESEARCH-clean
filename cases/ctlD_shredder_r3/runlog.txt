@@ -1,0 +1,9 @@
+2026-12-18T09:26:56.430937+00:00  start run ctlD_shredder_r3: action=benign package=com.viruchith.shredder (1 pkg records, 1.0)
+2026-12-18T09:26:56.434712+00:00  examiner: pushed test files (dfx testfiles --real)
+2026-12-18T09:26:57.426282+00:00  rawscan pre done
+2026-12-18T09:27:07.843856+00:00  examiner: launched Fossify Clock 1.6.0 for ~10 s, then HOME and force-stop; no file deleted
+2026-12-18T09:27:07.922133+00:00  files left in test folder: 10
+2026-12-18T09:27:09.102558+00:00  rawscan post done
+2026-12-18T09:27:09.307448+00:00  thumbnail files created since push: 0
+2026-12-18T09:27:12.187268+00:00  acquired (dfx acquire --sdcard Documents/DF_Test Documents/.thumbnails DCIM/.thumbnails Android/.thumbnails)
+2026-12-18T09:27:13.229545+00:00  traces, sources, schema done

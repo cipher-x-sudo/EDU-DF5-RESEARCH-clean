@@ -1,0 +1,11 @@
+test_file,status,current_size,percent_original_blocks,overwrite_pattern
+DF_ctlA_ashes_r3_jpg1.jpg,intact (not wiped),131094,100,
+DF_ctlA_ashes_r3_jpg2.jpg,intact (not wiped),262166,100,
+DF_ctlA_ashes_r3_pdf1.pdf,intact (not wiped),32784,100,
+DF_ctlA_ashes_r3_pdf2.pdf,intact (not wiped),65552,100,
+DF_ctlA_ashes_r3_doc1.doc,intact (not wiped),32776,100,
+DF_ctlA_ashes_r3_doc2.doc,intact (not wiped),131080,100,
+DF_ctlA_ashes_r3_txt1.txt,intact (not wiped),65536,100,
+DF_ctlA_ashes_r3_txt2.txt,intact (not wiped),131072,100,
+DF_ctlA_ashes_r3_realjpg1.jpg,intact (not wiped),71935,100,
+DF_ctlA_ashes_r3_realpdf1.pdf,intact (not wiped),95644,100,

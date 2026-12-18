@@ -1,0 +1,10 @@
+// Lcom/viruchith/shredder/ShredderDeviceAdminReceiver;->onEnabled(Landroid/content/Context; Landroid/content/Intent;)V
+
+    public final void onEnabled(android.content.Context p1, android.content.Intent p2)
+    {
+        p1.getClass();
+        p2.getClass();
+        super.onEnabled(p1, p2);
+        android.widget.Toast.makeText(p1, "Device Admin: Enabled", 0).show();
+        return;
+    }

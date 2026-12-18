@@ -1,0 +1,57 @@
+// Ley1;->n(Landroid/content/Context; Lh80; Landroid/content/res/Resources; I)Landroid/graphics/Typeface;
+
+    public final android.graphics.Typeface n(android.content.Context p17, h80 p18, android.content.res.Resources p19, int p20)
+    {
+        try {
+            int v2 = ey1.q.newInstance(0);
+        } catch (reflect.InvocationTargetException) {
+            v2 = 0;
+        }
+        if (v2 != 0) {
+            i80[] v3 = p18.a;
+            int v4 = v3.length;
+            int v5 = 0;
+            while (v5 < v4) {
+                Throwable v0_6;
+                boolean v6_0 = v3[v5];
+                Throwable v0_3 = v6_0.f;
+                int v7_0 = t20.A(p17);
+                if (v7_0 != 0) {
+                    try {
+                        if (t20.h(v7_0, p19, v0_3)) {
+                            try {
+                                java.io.FileInputStream v9_1 = new java.io.FileInputStream(v7_0);
+                                try {
+                                    Throwable v10_0 = v9_1.getChannel();
+                                    v0_6 = v10_0.map(java.nio.channels.FileChannel$MapMode.READ_ONLY, 0, v10_0.size());
+                                } catch (Throwable v0_7) {
+                                    Throwable v10_1 = v0_7;
+                                    try {
+                                        v9_1.close();
+                                    } catch (Throwable v0_8) {
+                                        v10_1.addSuppressed(v0_8);
+                                    }
+                                    throw v10_1;
+                                }
+                                v9_1.close();
+                                v7_0.delete();
+                            } catch (java.io.IOException) {
+                                v0_6 = 0;
+                            }
+                        } else {
+                            v7_0.delete();
+                            v0_6 = 0;
+                        }
+                    } catch (Throwable v0_9) {
+                        v7_0.delete();
+                        throw v0_9;
+                    }
+                }
+                if ((v0_6 != null) && (ey1.b0(v2, v0_6, v6_0.e, v6_0.b, v6_0.c))) {
+                    v5++;
+                }
+            }
+            return ey1.c0(v2);
+        }
+        return 0;
+    }

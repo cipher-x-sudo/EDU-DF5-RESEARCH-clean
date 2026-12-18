@@ -1,0 +1,119 @@
+// Lus/spotco/extirpater/Drive$Eraser;->doInBackground([Ljava/lang/String;)Ljava/lang/String;
+
+    protected varargs String doInBackground(String[] p17)
+    {
+        Integer v2_3 = 16;
+        int v6_5 = 1;
+        if (us.spotco.extirpater.MainActivity.fillFileTable) {
+            try {
+                android.util.Log.d("Extirpater", "FILLING FILE TABLE");
+                String v0_1 = 0;
+            } catch (String v0_9) {
+                v0_9.printStackTrace();
+                return "Failed @ Erase File Table";
+            }
+            while(true) {
+                long v8_6;
+                if (!us.spotco.extirpater.Drive.access$500(this.this$0)) {
+                    v8_6 = 20000;
+                } else {
+                    v8_6 = 2000;
+                }
+                if (v0_1 >= v8_6) {
+                    break;
+                }
+                if (us.spotco.extirpater.Drive.access$000(this.this$0)) {
+                    Integer v9_1 = new StringBuilder();
+                    v9_1.append(us.spotco.extirpater.Drive.access$600(this.this$0));
+                    v9_1.append("/Extirpater_Temp-");
+                    v9_1.append(us.spotco.extirpater.Utils.getRandomString(us.spotco.extirpater.Drive.access$700(this.this$0), 16));
+                    new java.io.File(v9_1.toString()).createNewFile();
+                    if ((v0_1 % 100) == 0) {
+                        Integer v9_5;
+                        long v8_9 = new Integer[1];
+                        if (!us.spotco.extirpater.Drive.access$500(this.this$0)) {
+                            v9_5 = 200;
+                        } else {
+                            v9_5 = 20;
+                        }
+                        v8_9[0] = Integer.valueOf((v0_1 / v9_5));
+                        this.publishProgress(v8_9);
+                    }
+                    v0_1++;
+                } else {
+                    android.util.Log.d("Extirpater", "STOPPING @ FILL FILE TABLE");
+                    return "Stopped";
+                }
+            }
+            us.spotco.extirpater.Utils.deleteFilesByPrefix(us.spotco.extirpater.Drive.access$600(this.this$0), "/Extirpater_Temp-");
+            android.util.Log.d("Extirpater", "FILLED FILE TABLE");
+        }
+        String v0_14 = new Integer[1];
+        v0_14[0] = Integer.valueOf(0);
+        this.publishProgress(v0_14);
+        long v8_1 = us.spotco.extirpater.Drive.access$600(this.this$0).getFreeSpace();
+        double v12_3 = 20000000;
+        int v11 = ((int) (us.spotco.extirpater.Drive.access$800(this.this$0) / 20000000));
+        int v10_10 = new StringBuilder();
+        v10_10.append("ERASING FREE SPACE! GOING TO CREATE ");
+        v10_10.append(v11);
+        v10_10.append("x 20MB FILES");
+        android.util.Log.d("Extirpater", v10_10.toString());
+        int v10_0 = 0;
+        while (v10_0 < v11) {
+            if (us.spotco.extirpater.Drive.access$000(this.this$0)) {
+                if (v8_1 >= v12_3) {
+                    Integer v9_9 = new StringBuilder();
+                    v9_9.append(us.spotco.extirpater.Drive.access$600(this.this$0));
+                    v9_9.append("/Extirpater_Temp-");
+                    v9_9.append(us.spotco.extirpater.Utils.getRandomString(us.spotco.extirpater.Drive.access$900(this.this$0), v2_3));
+                    long v8_14 = new java.io.File(v9_9.toString());
+                    try {
+                        v8_14.createNewFile();
+                        try {
+                            Integer v9_12 = new java.io.FileOutputStream(v8_14);
+                            try {
+                                v9_12.write(us.spotco.extirpater.Drive.access$1000(this.this$0, us.spotco.extirpater.MainActivity.dataOutput, 20000000));
+                                long v8_17 = new Integer[v6_5];
+                                long v14_0 = us.spotco.extirpater.Drive.access$600(this.this$0).getFreeSpace();
+                                double v12_0 = ((double) v14_0);
+                                int v6_1 = ((double) us.spotco.extirpater.Drive.access$800(this.this$0));
+                                Double.isNaN(v12_0);
+                                Double.isNaN(v6_1);
+                                v8_17[0] = Integer.valueOf(((int) (4636737291354636288 - ((v12_0 / v6_1) * 4636737291354636288))));
+                                this.publishProgress(v8_17);
+                                try {
+                                    v9_12.flush();
+                                    v9_12.close();
+                                    v8_1 = v14_0;
+                                } catch (String v0_2) {
+                                    v0_2.printStackTrace();
+                                    return "Failed @ Close File";
+                                }
+                            } catch (java.io.IOException) {
+                                break;
+                            }
+                        } catch (String v0_18) {
+                            v0_18.printStackTrace();
+                            return "Failed @ Open Temp File";
+                        }
+                    } catch (String v0_16) {
+                        v0_16.printStackTrace();
+                        return "Failed @ Create Temp File";
+                    }
+                }
+                v10_0++;
+                v2_3 = 16;
+                v6_5 = 1;
+                v12_3 = 20000000;
+            } else {
+                android.util.Log.d("Extirpater", "STOPPING @ NEW FILE");
+                break;
+            }
+        }
+        if (!us.spotco.extirpater.Drive.access$000(this.this$0)) {
+            return "Stopped";
+        } else {
+            return "Finished";
+        }
+    }

@@ -1,0 +1,27 @@
+// Lia;->a(Landroid/content/res/TypedArray; Landroid/content/res/Resources$Theme; Ljava/lang/String; I)Lq3;
+
+    public final q3 a(android.content.res.TypedArray p5, android.content.res.Resources$Theme p6, String p7, int p8)
+    {
+        int v7_3;
+        if (!d90.z(this.a, p7)) {
+            v7_3 = new q3(0, 0);
+        } else {
+            int v7_8 = new android.util.TypedValue();
+            p5.getValue(p8, v7_8);
+            int v2 = v7_8.type;
+            if ((v2 < 28) || (v2 > 31)) {
+                try {
+                    v7_3 = q3.k(p5.getResources(), p5.getResourceId(p8, 0), p6);
+                } catch (Exception v6_2) {
+                    android.util.Log.e("ComplexColorCompat", "Failed to inflate ComplexColor.", v6_2);
+                    v7_3 = 0;
+                }
+                if (v7_3 == 0) {
+                }
+            } else {
+                v7_3 = new q3(v7_8.data, 0);
+            }
+        }
+        this.c(p5.getChangingConfigurations());
+        return v7_3;
+    }

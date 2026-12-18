@@ -1,0 +1,9 @@
+2026-12-18T09:31:52.514003+00:00  start run ctlD_extirpater_r1: action=benign package=us.spotco.extirpater (1 pkg records, 1.6)
+2026-12-18T09:31:52.517872+00:00  examiner: pushed test files (dfx testfiles --real)
+2026-12-18T09:31:53.501490+00:00  rawscan pre done
+2026-12-18T09:32:03.906962+00:00  examiner: launched Fossify Clock 1.6.0 for ~10 s, then HOME and force-stop; no file deleted
+2026-12-18T09:32:04.013083+00:00  files left in test folder: 10
+2026-12-18T09:32:05.108077+00:00  rawscan post done
+2026-12-18T09:32:05.322470+00:00  thumbnail files created since push: 0
+2026-12-18T09:32:08.293489+00:00  acquired (dfx acquire --sdcard Documents/DF_Test Documents/.thumbnails DCIM/.thumbnails Android/.thumbnails)
+2026-12-18T09:32:09.566097+00:00  traces, sources, schema done

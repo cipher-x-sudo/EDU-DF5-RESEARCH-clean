@@ -1,0 +1,32 @@
+\begin{table}[H]
+\centering
+\scriptsize\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{|l|>{\raggedright\arraybackslash}X|c|c|c|c|c|c|c|}
+\hline
+\rowcolor{light_blue_bg}\textbf{App} & \textbf{Condition} & \textbf{n} & \textbf{Written} & \textbf{\shortstack{Pre\\orig.}} & \textbf{\shortstack{Post\\orig.}} & \textbf{\shortstack{Post\\whole fs}} & \textbf{\shortstack{Re-\\moved}} & \textbf{\shortstack{In\\place}} \\
+\hline
+shredder & A & 3 & 5000-6024 & 5000-6024 & 5000-6024 & n/a & 0 & 0 \\ \hline
+ashes & A & 3 & 3393-7812 & 3393-7812 & 3393-7812 & n/a & 0 & 0 \\ \hline
+extirpater & A & 3 & 3587-7084 & 3587-7084 & 3587-7084 & n/a & 0 & 0 \\ \hline
+shredder & B & 4 & 2046-3809 & 3165-3809 & 3165-3809 & 3809 (1 run) & 10 & 0 \\ \hline
+ashes & B & 3 & 2084-5865 & 2084-5865 & 2084-5865 & n/a & 10 & 0 \\ \hline
+extirpater & B & 3 & 2438-7044 & 2438-7044 & 2438-7044 & n/a & 10 & 0 \\ \hline
+shredder & C & 3 & 3221-7287 & 3221-7287 & 3221-7287 & n/a & 10 & 0 \\ \hline
+ashes & C & 3 & 3361-5817 & 3361-5817 & 3361-5817 & n/a & 10 & 0 \\ \hline
+extirpater & C & 3 & 4816-7052 & 4816-7052 & 4816-7052 & n/a & 10 & 0 \\ \hline
+shredder & D & 3 & 1402-5580 & 1402-5580 & 1402-5580 & n/a & 0 & 0 \\ \hline
+ashes & D & 3 & 2722-6479 & 2722-6479 & 2722-6479 & n/a & 0 & 0 \\ \hline
+extirpater & D & 3 & 2478-5336 & 2478-5336 & 2478-5336 & n/a & 0 & 0 \\ \hline
+shredder & Shredder 1.0 & 3 & 3584-8593 & 3584-8593 & 0 & 0 (1 run) & 10 & 0 \\ \hline
+shredder & Shredder 1.6.1 (fresh) & 3 & 2234-8410 & 2234-8410 & 0 & 0 (1 run) & 0 & 10 \\ \hline
+ashes & Ashes 1.0.0 & 3 & 3568-8418 & 3568-8418 & 0 & 0 (1 run) & 10 & 0 \\ \hline
+ashes & Ashes 1.1.0 upgrade & 3 & 4206-6732 & 4206-6732 & 0 & 0 (1 run) & 10 & 0 \\ \hline
+ashes & Ashes 1.1.0 fresh & 3 & 3446-3478 & 3446-3478 & 0 & 0 (1 run) & 10 & 0 \\ \hline
+extirpater & Extirpater 1.6 & 3 & 2982-7230 & 2982-7230 & 2982-7230 & 7193 (1 run) & 10 & 0 \\ \hline
+extirpater & Extirpater 1.8 upgrade & 3 & 4159-8275 & 4159-8275 & 4159-8275 & 1388 (1 run) & 10 & 0 \\ \hline
+extirpater & Extirpater 1.8 fresh & 3 & 2201-6165 & 2201-6165 & 2201-6163 & 2201 (1 run) & 10 & 0 \\ \hline
+\end{tabularx}
+\caption{Content recovery on the raw ext4 userdata partition (\texttt{/dev/block/sdc3}, 128\,GiB, not encrypted). Marker counts (DFMARK per 4\,KiB block; one marker in each real JPEG/PDF), min--max over runs. Written = markers in the test files; orig.\ = the files' original ext4 blocks, read before (Pre) and after (Post) the action; whole fs = scan of the entire partition; Removed / In place = test files (of 10) removed or overwritten without removal.}
+\label{tab:f2}
+\end{table}

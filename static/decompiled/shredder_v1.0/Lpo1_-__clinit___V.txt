@@ -1,0 +1,31 @@
+// Lpo1;-><clinit>()V
+
+    static po1()
+    {
+        b80.p("TypefaceCompat static init");
+        qo1 v0_5 = android.os.Build$VERSION.SDK_INT;
+        if (v0_5 < 29) {
+            if (v0_5 < 28) {
+                if (v0_5 < 26) {
+                    qo1 v0_14 = ro1.c;
+                    if (v0_14 == null) {
+                        android.util.Log.w("TypefaceCompatApi24Impl", "Unable to collect necessary private methods.Fallback to legacy implementation.");
+                    }
+                    if (v0_14 == null) {
+                        po1.a = new qo1();
+                    } else {
+                        po1.a = new ro1();
+                    }
+                } else {
+                    po1.a = new so1();
+                }
+            } else {
+                po1.a = new to1();
+            }
+        } else {
+            po1.a = new uo1();
+        }
+        po1.b = new hm0(16);
+        android.os.Trace.endSection();
+        return;
+    }

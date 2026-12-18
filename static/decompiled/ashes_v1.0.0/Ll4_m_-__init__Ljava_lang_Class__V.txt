@@ -1,0 +1,17 @@
+// Ll4/m;-><init>(Ljava/lang/Class;)V
+
+    public m(Class p37)
+    {
+        l4.m v0_1 = ;
+String v1_1 = java.util.UUID.randomUUID();
+        v5.j.d(v1_1, "randomUUID()");
+        v0_1.d = v1_1;
+        String v4 = ((java.util.UUID) v0_1.d).toString();
+        v5.j.d(v4, "id.toString()");
+        v0_1.e = new l4.n(v4, 0, p37.getName(), 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 16777210);
+        String v1_3 = new String[] {p37.getName()});
+        java.util.LinkedHashSet v2_2 = new java.util.LinkedHashSet(i5.y.U(1));
+        v2_2.add(v1_3[0]);
+        v0_1.f = v2_2;
+        return;
+    }

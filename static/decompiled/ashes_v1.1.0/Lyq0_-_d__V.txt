@@ -1,0 +1,30 @@
+// Lyq0;->d()V
+
+    public final void d()
+    {
+        try {
+            android.system.Os.ftruncate(this.e, 0);
+            return;
+        } catch (String v4_3) {
+            String v0_5 = v4_3.errno;
+            if (v0_5 == android.system.OsConstants.ENOSPC) {
+                in0 v1_0 = new in0(0);
+            } else {
+                if (v0_5 == android.system.OsConstants.EDQUOT) {
+                    v1_0 = new in0("Disk quota exceeded");
+                } else {
+                    String v0_1 = android.system.OsConstants.errnoName(v0_5);
+                    if (v0_1 == null) {
+                        v0_1 = Integer.valueOf(v4_3.errno);
+                    }
+                    String v2 = v4_3.getMessage();
+                    StringBuilder v3_1 = new StringBuilder();
+                    v3_1.append(v0_1);
+                    v3_1.append(": ");
+                    v3_1.append(v2);
+                    v1_0 = new java.io.IOException(v3_1.toString(), v4_3);
+                }
+            }
+            throw v1_0;
+        }
+    }

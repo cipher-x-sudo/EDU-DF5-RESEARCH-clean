@@ -1,0 +1,32 @@
+// Lz2/e;-><init>()V
+
+    public e()
+    {
+        try {
+            Class v1_3 = Class.forName("android.graphics.FontFamily");
+            Class v2_3 = v1_3.getConstructor(0);
+            Class v3_2 = z2.e.m(v1_3);
+            Class v4_0 = v1_3.getMethod("addFontFromBuffer", new Class[] {java.nio.ByteBuffer, Integer.TYPE, android.graphics.fonts.FontVariationAxis[], Integer.TYPE, Integer.TYPE}));
+            Class v5_3 = v1_3.getMethod("freeze", 0);
+            Class v6_2 = v1_3.getMethod("abortCreation", 0);
+            Class v1_1 = this.n(v1_3);
+            Class v0_2 = v1_3;
+        } catch (Class v1_2) {
+            android.util.Log.e("TypefaceCompatApi26Impl", "Unable to collect necessary methods for class ".concat(v1_2.getClass().getName()), v1_2);
+            v1_1 = v0_2;
+            v2_3 = v1_1;
+            v3_2 = v2_3;
+            v4_0 = v3_2;
+            v5_3 = v4_0;
+            v6_2 = v5_3;
+        } catch (Class v1_2) {
+        }
+        this.a = v0_2;
+        this.b = v2_3;
+        this.c = v3_2;
+        this.d = v4_0;
+        this.e = v5_3;
+        this.f = v6_2;
+        this.g = v1_1;
+        return;
+    }

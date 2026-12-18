@@ -1,0 +1,33 @@
+// Lqa1;->f(Z)V
+
+    public final void f(boolean p8)
+    {
+        this.w = 1;
+        if ((p8 != 0) && (this.p.b == 0)) {
+            this.B(this.p());
+            this.C((this.c.length - this.l), this.g);
+            int v8_3 = this.k;
+            java.util.Arrays.fill(this.c, v8_3, (this.l + v8_3), 0);
+            this.G();
+        }
+        int v8_4 = this.b;
+        int v0_5 = this.g;
+        Object[] v1_1 = this.c;
+        int v2_1 = this.k;
+        java.util.ArrayList v3 = this.d;
+        java.util.HashMap v4 = this.e;
+        al0 v5 = this.f;
+        na1 v7_1 = this.a;
+        if (!v7_1.k) {
+            zw0.a("Unexpected writer close()");
+        }
+        v7_1.k = 0;
+        v7_1.e = v8_4;
+        v7_1.f = v0_5;
+        v7_1.g = v1_1;
+        v7_1.h = v2_1;
+        v7_1.m = v3;
+        v7_1.n = v4;
+        v7_1.o = v5;
+        return;
+    }

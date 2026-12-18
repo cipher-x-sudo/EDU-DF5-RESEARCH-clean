@@ -1,0 +1,29 @@
+// Lcom/viruchith/shredder/ShredderService;->e()V
+
+    public final void e()
+    {
+        try {
+            android.os.PowerManager$WakeLock v1_0 = this.i;
+        } catch (android.os.PowerManager$WakeLock v1_4) {
+            android.util.Log.w("ShredderService", "WakeLock release failed", v1_4);
+            this.i = 0;
+            return;
+        } catch (android.os.PowerManager$WakeLock v1_1) {
+            this.i = 0;
+            throw v1_1;
+        }
+        if ((v1_0 == null) || (v1_0.isHeld() != 1)) {
+            this.i = 0;
+            return;
+        } else {
+            android.os.PowerManager$WakeLock v1_3 = this.i;
+            if (v1_3 == null) {
+                this.i = 0;
+                return;
+            } else {
+                v1_3.release();
+                this.i = 0;
+                return;
+            }
+        }
+    }

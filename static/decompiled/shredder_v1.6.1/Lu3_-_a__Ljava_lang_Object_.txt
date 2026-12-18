@@ -1,0 +1,99 @@
+// Lu3;->a()Ljava/lang/Object;
+
+    public final Object a()
+    {
+        switch (this.e) {
+            case 0:
+                return uw.a;
+            case 1:
+                return ux.a;
+            case 2:
+                return f4.y;
+            case 3:
+                return new xl1(ft0.d(1308617531));
+            case 4:
+                return 0;
+            case 5:
+                return dp.f(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, 65535);
+            case 6:
+                return 0;
+            case 7:
+                bs.b("Unexpected call to default provider");
+                throw new dq();
+                break;
+            case 8:
+                return Float.valueOf(1065353216);
+            case 9:
+                nj1 v0_41 = new java.util.LinkedHashSet();
+                try {
+                    String v1_17 = android.os.Environment.getExternalStorageDirectory().getCanonicalPath();
+                    v1_17.getClass();
+                    java.util.Locale v2_2 = java.util.Locale.ROOT;
+                    v2_2.getClass();
+                    String v1_18 = v1_17.toLowerCase(v2_2);
+                    v1_18.getClass();
+                    v0_41.add(v1_18);
+                    String v1_20 = android.os.Environment.getExternalStorageDirectory().getAbsolutePath();
+                    v1_20.getClass();
+                    String v1_21 = v1_20.toLowerCase(v2_2);
+                    v1_21.getClass();
+                    v0_41.add(v1_21);
+                } catch (Exception) {
+                }
+                v0_41.add("/");
+                v0_41.add("/system");
+                v0_41.add("/vendor");
+                v0_41.add("/data");
+                v0_41.add("/data/system");
+                v0_41.add("/proc");
+                v0_41.add("/dev");
+                v0_41.add("/sys");
+                v0_41.add("/mnt");
+                v0_41.add("/mnt/media_rw");
+                v0_41.add("/storage");
+                v0_41.add("/storage/emulated");
+                return v0_41;
+            case 10:
+                return Boolean.TRUE;
+            case 11:
+                return xw.a;
+            case 12:
+                return 0;
+            case 13:
+                return new k00(1111490560);
+            case 14:
+                return new rm0(0, 0);
+            case 15:
+                throw new IllegalStateException("CompositionLocal LocalLifecycleOwner not present");
+                break;
+            case 16:
+                return f4.H;
+            case 17:
+                throw new IllegalStateException("CompositionLocal LocalSavedStateRegistryOwner not present");
+                break;
+            case 18:
+                return Boolean.FALSE;
+            case 19:
+                return jv0.a;
+            case 20:
+                return new u11();
+            case 21:
+                return ix.g;
+            case 22:
+                return new g91(new va(Float.valueOf(0), f6.A, 0, 12));
+            case 23:
+                return new dc1();
+            case 24:
+                return new hd1(new java.util.LinkedHashMap());
+            case 25:
+                return 0;
+            case 26:
+                return new cf1(0);
+            case 27:
+                return 0;
+            case 28:
+                return new nj1();
+            default:
+                return new k00(0);
+        }
+    }

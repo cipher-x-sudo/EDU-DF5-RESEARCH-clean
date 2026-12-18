@@ -1,0 +1,22 @@
+pushed 10 test files to /sdcard/Documents/DF_Test; manifest: cases\ext16_r3\manifest.csv
+now wipe these files with the app, then run: acquire
+2026-12-17T21:00:46.876894+00:00  start run ext16_r3: action=extirpater package=us.spotco.extirpater (1 pkg records, 1.6)
+2026-12-17T21:00:47.384823+00:00  examiner: pushed test files (dfx testfiles --real)
+rawscan pre: jpg1.jpg=64, jpg2.jpg=16, pdf1.pdf=16, pdf2.pdf=32, doc1.doc=16, doc2.doc=64, txt1.txt=2789, txt2.txt=1394, realjpg1.jpg=1, realpdf1.pdf=1
+2026-12-17T21:00:48.732172+00:00  rawscan pre done
+2026-12-17T21:00:48.911571+00:00  examiner: plain delete `rm -f /sdcard/Documents/DF_Test/*` (FUSE path, as a file manager would)
+tapped 'START' at 450,778
+2026-12-17T21:00:57.675024+00:00  examiner: Extirpater 1.6 START on primary storage (time-boxed: stop at 600 s or < 30 GB free; free at start 120 GB)
+2026-12-17T21:11:44.400097+00:00  Extirpater 1.6: ran 647 s; guest free 120 GB at start, minimum 90 GB (~30 GB written); status before stop 'Erasing', after 'Stopped'; cache entries now 1
+2026-12-17T21:11:44.642702+00:00  guest free after cleanup wait: 120 GB; app cache now 1.0M
+2026-12-17T21:11:44.728558+00:00  files left in test folder: 0
+rawscan post: jpg1.jpg=64, jpg2.jpg=16, pdf1.pdf=16, pdf2.pdf=32, doc1.doc=16, doc2.doc=64, txt1.txt=2789, txt2.txt=1394, realjpg1.jpg=1, realpdf1.pdf=1
+2026-12-17T21:11:46.585201+00:00  rawscan post done
+2026-12-17T21:11:47.013602+00:00  thumbnail files created since push: 0
+acquired 19 files into cases\ext16_r3\acquisition; hashes: cases\ext16_r3\hashes.csv
+2026-12-17T21:11:50.171779+00:00  acquired (dfx acquire --sdcard Documents/DF_Test Documents/.thumbnails DCIM/.thumbnails Android/.thumbnails)
+wipe outcome: removed, removed, removed, removed, removed, removed, removed, removed, removed, removed
+28 trace hits; 10/10 test files leave a trace
+ext16_r3: mediastore_live_row=10/10; mediastore_deleted_or_wal_only=0/0; mediastore_any_bytes=10/212; logcat=10/61; app_private_data=0/0; other_sdcard_files=0/0; other_apps_data(--full)=0/0; residue_files_in_test_folder=/0; app_max_directory_inode_bytes=/1089536; usagestats_app_events_since_push=/1; rawscan_post:markers_in_original_blocks=10/4393; rawscan_pre:markers_in_original_blocks=10/4393
+0 databases, 0 tables -> cases\ext16_r3\analysis\schema.json
+2026-12-17T21:11:51.516614+00:00  traces, sources, schema done

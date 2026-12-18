@@ -1,0 +1,22 @@
+// Luk0;-><clinit>()V
+
+    static uk0()
+    {
+        if (android.os.Build$VERSION.SDK_INT <= 28) {
+            try {
+                Class v5_1 = new Class[1];
+                v5_1[0] = Boolean.TYPE;
+                uk0.E = android.widget.PopupWindow.getDeclaredMethod("setClipToScreenEnabled", v5_1);
+                try {
+                    Class[] v3_0 = new Class[1];
+                    v3_0[0] = android.graphics.Rect;
+                    uk0.F = android.widget.PopupWindow.getDeclaredMethod("setEpicenterBounds", v3_0);
+                } catch (NoSuchMethodException) {
+                    android.util.Log.i("ListPopupWindow", "Could not find method setEpicenterBounds(Rect) on PopupWindow. Oh well.");
+                }
+            } catch (NoSuchMethodException) {
+                android.util.Log.i("ListPopupWindow", "Could not find method setClipToScreenEnabled() on PopupWindow. Oh well.");
+            }
+        }
+        return;
+    }

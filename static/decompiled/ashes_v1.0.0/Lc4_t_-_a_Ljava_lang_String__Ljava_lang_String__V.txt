@@ -1,0 +1,9 @@
+// Lc4/t;->a(Ljava/lang/String; Ljava/lang/String;)V
+
+    public final void a(String p3, String p4)
+    {
+        if (this.a <= 3) {
+            android.util.Log.d(p3, p4);
+        }
+        return;
+    }

@@ -1,0 +1,18 @@
+pushed 10 test files to /sdcard/Documents/DF_Test; manifest: cases\ctlD_ashes_r3\manifest.csv
+now wipe these files with the app, then run: acquire
+2026-12-18T09:30:39.527216+00:00  start run ctlD_ashes_r3: action=benign package=com.norypt.ashes (1 pkg records, 1.0.0)
+2026-12-18T09:30:39.531912+00:00  examiner: pushed test files (dfx testfiles --real)
+rawscan pre: jpg1.jpg=16, jpg2.jpg=8, pdf1.pdf=8, pdf2.pdf=64, doc1.doc=16, doc2.doc=64, txt1.txt=5041, txt2.txt=1260, realjpg1.jpg=1, realpdf1.pdf=1
+2026-12-18T09:30:40.621107+00:00  rawscan pre done
+2026-12-18T09:30:51.041365+00:00  examiner: launched Fossify Clock 1.6.0 for ~10 s, then HOME and force-stop; no file deleted
+2026-12-18T09:30:51.104526+00:00  files left in test folder: 10
+rawscan post: jpg1.jpg=16, jpg2.jpg=8, pdf1.pdf=8, pdf2.pdf=64, doc1.doc=16, doc2.doc=64, txt1.txt=5041, txt2.txt=1260, realjpg1.jpg=1, realpdf1.pdf=1
+2026-12-18T09:30:52.098086+00:00  rawscan post done
+2026-12-18T09:30:52.294576+00:00  thumbnail files created since push: 0
+acquired 27 files into cases\ctlD_ashes_r3\acquisition; hashes: cases\ctlD_ashes_r3\hashes.csv
+2026-12-18T09:30:55.075863+00:00  acquired (dfx acquire --sdcard Documents/DF_Test Documents/.thumbnails DCIM/.thumbnails Android/.thumbnails)
+wipe outcome: intact (not wiped), intact (not wiped), intact (not wiped), intact (not wiped), intact (not wiped), intact (not wiped), intact (not wiped), intact (not wiped), intact (not wiped), intact (not wiped)
+29 trace hits; 10/10 test files leave a trace
+ctlD_ashes_r3: mediastore_live_row=10/10; mediastore_deleted_or_wal_only=0/0; mediastore_any_bytes=10/168; logcat=10/65; app_private_data=0/0; other_sdcard_files=0/0; other_apps_data(--full)=0/0; residue_files_in_test_folder=/0; app_max_directory_inode_bytes=/4096; usagestats_app_events_since_push=/0; rawscan_post:markers_in_original_blocks=10/6479; rawscan_pre:markers_in_original_blocks=10/6479
+0 databases, 0 tables -> cases\ctlD_ashes_r3\analysis\schema.json
+2026-12-18T09:30:56.165480+00:00  traces, sources, schema done

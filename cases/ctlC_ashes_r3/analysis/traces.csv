@@ -1,0 +1,17 @@
+test_file,evidence_file,evidence_type,matched,encoding,count,first_offset
+DF_ctlC_ashes_r3_jpg1.jpg,logcat.txt,log,name,utf8,12,27194275
+DF_ctlC_ashes_r3_jpg2.jpg,logcat.txt,log,name,utf8,12,27206694
+DF_ctlC_ashes_r3_pdf1.pdf,logcat.txt,log,name,utf8,12,27216536
+DF_ctlC_ashes_r3_pdf2.pdf,logcat.txt,log,name,utf8,13,27221476
+DF_ctlC_ashes_r3_doc1.doc,logcat.txt,log,name,utf8,12,27226416
+DF_ctlC_ashes_r3_doc2.doc,logcat.txt,log,name,utf8,12,27231356
+DF_ctlC_ashes_r3_txt1.txt,logcat.txt,log,name,utf8,12,27236577
+DF_ctlC_ashes_r3_txt2.txt,logcat.txt,log,name,utf8,12,27241869
+DF_ctlC_ashes_r3_realjpg1.jpg,logcat.txt,log,name,utf8,9,27257703
+DF_ctlC_ashes_r3_realpdf1.pdf,logcat.txt,log,name,utf8,12,27262790
+DF_ctlC_ashes_r3_txt1.txt,mediastore\data\data\com.android.providers.media.module\databases\external.db,sqlite,name,utf8,4,488566
+DF_ctlC_ashes_r3_txt2.txt,mediastore\data\data\com.android.providers.media.module\databases\external.db,sqlite,name,utf8,4,488494
+DF_ctlC_ashes_r3_txt1.txt,mediastore\data\data\com.android.providers.media.module\databases\external.db-wal,sqlite-wal,name,utf8,12,260758
+DF_ctlC_ashes_r3_txt2.txt,mediastore\data\data\com.android.providers.media.module\databases\external.db-wal,sqlite-wal,name,utf8,16,79406
+DF_ctlC_ashes_r3_realjpg1.jpg,mediastore\data\data\com.android.providers.media.module\databases\external.db-wal,sqlite-wal,name,utf8,4,261411
+DF_ctlC_ashes_r3_realpdf1.pdf,mediastore\data\data\com.android.providers.media.module\databases\external.db-wal,sqlite-wal,name,utf8,4,261335

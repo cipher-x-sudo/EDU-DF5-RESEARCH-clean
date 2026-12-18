@@ -1,0 +1,122 @@
+// Lcom/viruchith/shredder/MainActivity;->E(Lf21; Lgn1; Lha0; Lha0; Las; I)V
+
+    public final void E(f21 p29, gn1 p30, ha0 p31, ha0 p32, as p33, int p34)
+    {
+        int v1_2;
+        as v9_1 = p33;
+        p30.getClass();
+        p31.getClass();
+        p32.getClass();
+        p33.Y(1496602303);
+        if ((p34 & 6) != 0) {
+            v1_2 = p34;
+        } else {
+            int v1_11;
+            if (!p33.f(p29)) {
+                v1_11 = 2;
+            } else {
+                v1_11 = 4;
+            }
+            v1_2 = (v1_11 | p34);
+        }
+        if ((p34 & 48) == 0) {
+            ha0 v4_10;
+            if (!p33.h(p30)) {
+                v4_10 = 16;
+            } else {
+                v4_10 = 32;
+            }
+            v1_2 |= v4_10;
+        }
+        if ((p34 & 384) == 0) {
+            ha0 v4_13;
+            if (!p33.h(p31)) {
+                v4_13 = 128;
+            } else {
+                v4_13 = 256;
+            }
+            v1_2 |= v4_13;
+        }
+        if ((p34 & 3072) == 0) {
+            ha0 v4_16;
+            if (!p33.h(p32)) {
+                v4_16 = 1024;
+            } else {
+                v4_16 = 2048;
+            }
+            v1_2 |= v4_16;
+        }
+        ha0 v4_18;
+        if ((v1_2 & 1171) == 1170) {
+            v4_18 = 0;
+        } else {
+            v4_18 = 1;
+        }
+        if (!p33.O((v1_2 & 1), v4_18)) {
+            p33.R();
+        } else {
+            ha0 v4_22 = ft0.K(ft0.J(pk1.b, p29), 1103101952);
+            int v5_11 = aj.c(f4.j, 0);
+            int v7_4 = Long.hashCode(p33.T);
+            int v8_4 = p33.l();
+            ha0 v4_23 = f6.F(p33, v4_22);
+            rr.c.getClass();
+            int v10_3 = qr.b;
+            p33.a0();
+            if (!p33.S) {
+                p33.k0();
+            } else {
+                p33.k(v10_3);
+            }
+            sq v11_4 = qr.e;
+            u00.J(p33, v11_4, v5_11);
+            int v5_12 = qr.d;
+            u00.J(p33, v5_12, v8_4);
+            int v8_5 = qr.f;
+            u00.y(p33, Integer.valueOf(v7_4), v8_5);
+            int v7_6 = qr.g;
+            u00.E(p33, v7_6);
+            int v15_5 = qr.c;
+            u00.J(p33, v15_5, v4_23);
+            int v0_18 = lp.a(new ve(1094713344, new re(0)), f4.r, p33, 54);
+            int v27 = v1_2;
+            int v1_1 = Long.hashCode(p33.T);
+            int v2_1 = p33.l();
+            ha0 v4_0 = tu0.a;
+            int v6_0 = f6.F(p33, v4_0);
+            p33.a0();
+            if (!p33.S) {
+                p33.k0();
+            } else {
+                p33.k(v10_3);
+            }
+            int v0_1;
+            u00.J(p33, v11_4, v0_18);
+            u00.J(p33, v5_12, v2_1);
+            y3.o(v1_1, p33, v8_5, p33, v7_6);
+            u00.J(p33, v15_5, v6_0);
+            if (p30.d != x12.g) {
+                v0_1 = d20.B();
+            } else {
+                v0_1 = a10.x();
+            }
+            wd0.a(v0_1, 0, pk1.f(v4_0, 1113587712), wo.d, p33, 3504, 0);
+            int v0_2 = p30.c;
+            int v1_7 = new StringBuilder();
+            v1_7.append(v0_2);
+            v1_7.append(" Unavailable");
+            int v0_4 = py1.a;
+            cu1.b(v1_7.toString(), 0, 0, 0, 0, 0, 0, 0, new jq1(3), 0, 0, 0, 0, 0, ((ny1) p33.j(v0_4)).h, p33, 0, 0, 130046);
+            cu1.b(y3.i("State: ", p30.e, ". If your USB OTG drive uses an external document provider or was just inserted, tap Reload or link it manually."), 0, ((bp) p33.j(dp.a)).s, 0, 0, 0, 0, 0, new jq1(3), 0, 0, 0, 0, 0, ((ny1) p33.j(v0_4)).k, p33, 0, 0, 130042);
+            f6.a(p32, 0, 0, 0, 0, 0, 0, 0, zx1.E, p33, (((v27 >> 9) & 14) | 805306368), 510);
+            f6.d(p31, 0, 0, 0, 0, 0, 0, zx1.F, p33, (((v27 >> 6) & 14) | 805306368), 510);
+            v9_1 = p33;
+            p33.p(1);
+            p33.p(1);
+        }
+        int v8_3 = v9_1.r();
+        if (v8_3 != 0) {
+            v8_3.d = new kr0(this, p29, p30, p31, p32, p34, 0);
+        }
+        return;
+    }

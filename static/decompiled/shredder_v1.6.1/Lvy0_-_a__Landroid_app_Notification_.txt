@@ -1,0 +1,403 @@
+// Lvy0;->a()Landroid/app/Notification;
+
+    public final android.app.Notification a()
+    {
+        android.app.Notification v0_19;
+        android.app.Notification$Builder v7_2;
+        boolean v2_2 = new android.os.Bundle();
+        android.app.Notification v0_55 = ((com.viruchith.shredder.ShredderService) this.b);
+        android.graphics.PorterDuff$Mode v3_25 = ((java.util.ArrayList) this.e);
+        int v4_23 = ((java.util.ArrayList) this.c);
+        android.os.Bundle v5_1 = ((String) this.j);
+        int v6_1 = ((java.util.ArrayList) this.d);
+        if (android.os.Build$VERSION.SDK_INT < 26) {
+            v7_2 = new android.app.Notification$Builder(v0_55);
+            v0_19 = v7_2;
+        } else {
+            v0_19 = gp.b(v0_55, v5_1);
+            v7_2 = v0_19;
+        }
+        android.os.Bundle v11_13;
+        String v9_2 = ((android.app.Notification) this.k);
+        int v12_12 = 0;
+        android.app.Notification$Builder vtmp7 = v0_19.setWhen(v9_2.when).setSmallIcon(v9_2.icon, v9_2.iconLevel).setContent(v9_2.contentView).setTicker(v9_2.tickerText, 0).setVibrate(v9_2.vibrate).setLights(v9_2.ledARGB, v9_2.ledOnMS, v9_2.ledOffMS);
+        android.app.PendingIntent v15_5 = 0;
+        if ((v9_2.flags & 2) == 0) {
+            v11_13 = 0;
+        } else {
+            v11_13 = 1;
+        }
+        android.os.Bundle v11_16;
+        String v10_14 = vtmp7.setOngoing(v11_13);
+        if ((v9_2.flags & 8) == 0) {
+            v11_16 = 0;
+        } else {
+            v11_16 = 1;
+        }
+        android.os.Bundle v11_19;
+        String v10_15 = v10_14.setOnlyAlertOnce(v11_16);
+        if ((v9_2.flags & 16) == 0) {
+            v11_19 = 0;
+        } else {
+            v11_19 = 1;
+        }
+        android.os.Bundle v11_30;
+        android.app.Notification$Builder vtmp16 = v10_15.setAutoCancel(v11_19).setDefaults(v9_2.defaults).setContentTitle(((CharSequence) this.f)).setContentText(((CharSequence) this.g)).setContentInfo(0).setContentIntent(((android.app.PendingIntent) this.h)).setDeleteIntent(v9_2.deleteIntent);
+        if ((v9_2.flags & 128) == 0) {
+            v11_30 = 0;
+        } else {
+            v11_30 = 1;
+        }
+        vtmp16.setFullScreenIntent(0, v11_30).setNumber(0).setProgress(0, 0, 0);
+        v0_19.setLargeIcon(0);
+        v0_19.setSubText(0).setUsesChronometer(0).setPriority(0);
+        String v10_0 = this.a;
+        android.os.Bundle v11_0 = v10_0.size();
+        android.app.Notification v0_2 = 0;
+        while(true) {
+            int v16 = v15_5;
+            if (v0_2 >= v11_0) {
+                break;
+            }
+            int v18 = (v0_2 + 1);
+            int v13_6 = ((uy0) v10_0.get(v0_2));
+            android.app.Notification v0_27 = v13_6.b;
+            if (v0_27 == null) {
+                android.app.PendingIntent v15_3 = v13_6.e;
+                if (v15_3 != null) {
+                    v0_27 = androidx.core.graphics.drawable.IconCompat.a(v15_3);
+                    v13_6.b = v0_27;
+                }
+            }
+            android.graphics.Canvas v22;
+            reflect.Method v21_1;
+            android.app.Notification v0_28;
+            String v20_1;
+            android.graphics.PorterDuff$Mode v27_1;
+            int v30_1;
+            float v24;
+            String v25_1;
+            android.app.PendingIntent v15_4 = v0_27;
+            int v19_2 = v12_12;
+            int v12_11 = v13_6.c;
+            String v8_3 = v13_6.a;
+            if (v15_4 == null) {
+                v27_1 = v3_25;
+                v20_1 = v4_23;
+                v21_1 = v5_1;
+                v25_1 = v6_1;
+                v30_1 = v9_2;
+                v22 = v10_0;
+                v24 = v11_0;
+                v0_28 = 0;
+            } else {
+                v20_1 = v4_23;
+                android.app.Notification v0_29 = v15_4.a;
+                switch (v0_29) {
+                    case -1:
+                        v27_1 = v3_25;
+                        v21_1 = v5_1;
+                        v25_1 = v6_1;
+                        v30_1 = v9_2;
+                        v22 = v10_0;
+                        v24 = v11_0;
+                        v0_28 = ((android.graphics.drawable.Icon) v15_4.b);
+                        break;
+                    case 0:
+                    default:
+                        gl.q("Unknown type");
+                        return v19_2;
+                    case 1:
+                        v27_1 = v3_25;
+                        v21_1 = v5_1;
+                        v25_1 = v6_1;
+                        v30_1 = v9_2;
+                        v22 = v10_0;
+                        v24 = v11_0;
+                        v0_28 = android.graphics.drawable.Icon.createWithBitmap(((android.graphics.Bitmap) v15_4.b));
+                        break;
+                    case 2:
+                        android.app.Notification v0_52;
+                        v27_1 = v3_25;
+                        v21_1 = v5_1;
+                        v25_1 = v6_1;
+                        v30_1 = v9_2;
+                        v22 = v10_0;
+                        v24 = v11_0;
+                        if (v0_29 != -1) {
+                            if (v0_29 != 2) {
+                                gl.g(v15_4, "called getResPackage() on ");
+                                return 0;
+                            } else {
+                                android.app.Notification v0_47 = v15_4.j;
+                                if ((v0_47 == null) || (android.text.TextUtils.isEmpty(v0_47))) {
+                                    v0_52 = ((String) v15_4.b).split(":", -1)[v16];
+                                } else {
+                                    v0_52 = v15_4.j;
+                                }
+                            }
+                        } else {
+                            android.app.Notification v0_53 = v15_4.b;
+                            if (android.os.Build$VERSION.SDK_INT < 28) {
+                                try {
+                                    v0_52 = ((String) v0_53.getClass().getMethod("getResPackage", 0).invoke(v0_53, 0));
+                                } catch (android.app.Notification v0_58) {
+                                    android.util.Log.e("IconCompat", "Unable to get icon package", v0_58);
+                                    v0_52 = 0;
+                                } catch (android.app.Notification v0_57) {
+                                    android.util.Log.e("IconCompat", "Unable to get icon package", v0_57);
+                                } catch (android.app.Notification v0_56) {
+                                    android.util.Log.e("IconCompat", "Unable to get icon package", v0_56);
+                                }
+                            } else {
+                                v0_52 = st.h(v0_53);
+                            }
+                        }
+                        v0_28 = android.graphics.drawable.Icon.createWithResource(v0_52, v15_4.e);
+                    case 3:
+                        v27_1 = v3_25;
+                        v21_1 = v5_1;
+                        v25_1 = v6_1;
+                        v30_1 = v9_2;
+                        v22 = v10_0;
+                        v24 = v11_0;
+                        v0_28 = android.graphics.drawable.Icon.createWithData(((byte[]) v15_4.b), v15_4.e, v15_4.f);
+                        break;
+                    case 4:
+                        v27_1 = v3_25;
+                        v21_1 = v5_1;
+                        v25_1 = v6_1;
+                        v30_1 = v9_2;
+                        v22 = v10_0;
+                        v24 = v11_0;
+                        v0_28 = android.graphics.drawable.Icon.createWithContentUri(((String) v15_4.b));
+                        break;
+                    case 5:
+                        reflect.Method v21_2 = v15_4.b;
+                        if (android.os.Build$VERSION.SDK_INT < 26) {
+                            int v4_14 = ((android.graphics.Bitmap) v21_2);
+                            v21_1 = v5_1;
+                            android.app.Notification v0_39 = ((int) (((float) Math.min(v4_14.getWidth(), v4_14.getHeight())) * 1059760811));
+                            android.os.Bundle v5_19 = android.graphics.Bitmap.createBitmap(v0_39, v0_39, android.graphics.Bitmap$Config.ARGB_8888);
+                            v22 = v10_0;
+                            String v10_11 = new android.graphics.Canvas(v5_19);
+                            android.graphics.Bitmap v23 = v5_19;
+                            v24 = v11_0;
+                            android.os.Bundle v5_21 = new android.graphics.Paint(3);
+                            android.os.Bundle v11_9 = (((float) v0_39) * 1056964608);
+                            int v26 = v0_39;
+                            android.app.Notification v0_40 = (v11_9 * 1063955115);
+                            v25_1 = v6_1;
+                            v5_21.setColor(-16777216);
+                            v27_1 = v3_25;
+                            int v6_6 = new android.graphics.BitmapShader(v4_14, android.graphics.Shader$TileMode.CLAMP, android.graphics.Shader$TileMode.CLAMP);
+                            android.graphics.PorterDuff$Mode v3_13 = new android.graphics.Matrix();
+                            v30_1 = v9_2;
+                            v3_13.setTranslate((((float) (- (v4_14.getWidth() - v26))) / 1073741824), (((float) (- (v4_14.getHeight() - v26))) / 1073741824));
+                            v6_6.setLocalMatrix(v3_13);
+                            v5_21.setShader(v6_6);
+                            v10_11.drawCircle(v11_9, v11_9, v0_40, v5_21);
+                            v10_11.setBitmap(v19_2);
+                            v0_28 = android.graphics.drawable.Icon.createWithBitmap(v23);
+                        } else {
+                            v0_28 = gp.c(((android.graphics.Bitmap) v21_2));
+                            v27_1 = v3_25;
+                            v21_1 = v5_1;
+                            v25_1 = v6_1;
+                            v30_1 = v9_2;
+                            v22 = v10_0;
+                            v24 = v11_0;
+                        }
+                        break;
+                    case 6:
+                        if (android.os.Build$VERSION.SDK_INT < 30) {
+                            java.util.Iterator v1_6 = v15_4.c();
+                            boolean v2_4 = new StringBuilder("Context is required to resolve the file uri of the icon: ");
+                            v2_4.append(v1_6);
+                            throw new IllegalArgumentException(v2_4.toString());
+                        } else {
+                            v0_28 = i1.a(v15_4.c());
+                        }
+                        break;
+                }
+                android.graphics.PorterDuff$Mode v3_19 = v15_4.g;
+                if (v3_19 != null) {
+                    v0_28.setTintList(v3_19);
+                }
+                android.graphics.PorterDuff$Mode v3_20 = v15_4.h;
+                if (v3_20 != androidx.core.graphics.drawable.IconCompat.k) {
+                    v0_28.setTintMode(v3_20);
+                }
+            }
+            android.app.Notification v0_63;
+            int v6_10 = new android.app.Notification$Action$Builder(v0_28, v13_6.f, v13_6.g);
+            if (v8_3 == null) {
+                v0_63 = new android.os.Bundle();
+            } else {
+                v0_63 = new android.os.Bundle(v8_3);
+            }
+            v0_63.putBoolean("android.support.allowGeneratedReplies", v12_11);
+            v6_10.setAllowGeneratedReplies(v12_11);
+            v0_63.putInt("android.support.action.semanticAction", v16);
+            android.graphics.PorterDuff$Mode v3_23 = android.os.Build$VERSION.SDK_INT;
+            if (v3_23 >= 28) {
+                st.r(v6_10);
+            }
+            if (v3_23 >= 29) {
+                me.m(v6_10);
+            }
+            if (v3_23 >= 31) {
+                o6.g(v6_10);
+            }
+            v0_63.putBoolean("android.support.action.showsUserInterface", v13_6.d);
+            v6_10.addExtras(v0_63);
+            v7_2.addAction(v6_10.build());
+            v0_2 = v18;
+            v4_23 = v20_1;
+            v5_1 = v21_1;
+            v10_0 = v22;
+            v11_0 = v24;
+            v6_1 = v25_1;
+            v3_25 = v27_1;
+            v9_2 = v30_1;
+            v12_12 = 0;
+            v15_5 = 0;
+        }
+        android.graphics.PorterDuff$Mode v27_0 = v3_25;
+        String v20_0 = v4_23;
+        reflect.Method v21_0 = v5_1;
+        String v25_0 = v6_1;
+        int v30_0 = v9_2;
+        android.app.Notification v0_4 = ((android.os.Bundle) this.i);
+        if (v0_4 != null) {
+            v2_2.putAll(v0_4);
+        }
+        android.graphics.PorterDuff$Mode v3_3;
+        v7_2.setShowWhen(1);
+        v7_2.setLocalOnly(0);
+        v7_2.setGroup(0);
+        v7_2.setSortKey(0);
+        v7_2.setGroupSummary(0);
+        v7_2.setCategory(0);
+        v7_2.setColor(0);
+        v7_2.setVisibility(0);
+        v7_2.setPublicVersion(0);
+        String v9_0 = v30_0;
+        v7_2.setSound(v9_0.sound, v9_0.audioAttributes);
+        if (android.os.Build$VERSION.SDK_INT >= 28) {
+            v3_3 = v27_0;
+        } else {
+            android.app.Notification v0_8 = new java.util.ArrayList(v20_0.size());
+            android.graphics.PorterDuff$Mode v3_5 = v20_0.iterator();
+            if (v3_5.hasNext()) {
+                v3_5.next().getClass();
+                nn1.a();
+                return 0;
+            } else {
+                android.graphics.PorterDuff$Mode v3_7 = new ff((v27_0.size() + v0_8.size()));
+                v3_7.addAll(v0_8);
+                v3_7.addAll(v27_0);
+                v3_3 = new java.util.ArrayList(v3_7);
+            }
+        }
+        if (!v3_3.isEmpty()) {
+            android.app.Notification v0_13 = v3_3.size();
+            int v4_4 = 0;
+            while (v4_4 < v0_13) {
+                android.os.Bundle v5_14 = v3_3.get(v4_4);
+                v4_4++;
+                v7_2.addPerson(((String) v5_14));
+            }
+        }
+        if (v25_0.size() > 0) {
+            android.app.Notification v0_16 = ((android.os.Bundle) this.i);
+            if (v0_16 == null) {
+                v0_16 = new android.os.Bundle();
+                this.i = v0_16;
+            }
+            android.app.Notification v0_18 = v0_16.getBundle("android.car.EXTENSIONS");
+            if (v0_18 == null) {
+                v0_18 = new android.os.Bundle();
+            }
+            int v4_6 = new android.os.Bundle(v0_18);
+            android.os.Bundle v5_7 = new android.os.Bundle();
+            int v6_2 = 0;
+            while (v6_2 < v25_0.size()) {
+                String v8_2 = Integer.toString(v6_2);
+                String v9_3 = v25_0;
+                String v10_3 = ((uy0) v9_3.get(v6_2));
+                android.os.Bundle v11_2 = new android.os.Bundle();
+                int v12_0 = v10_3.b;
+                if (v12_0 == 0) {
+                    int v13_0 = v10_3.e;
+                    if (v13_0 != 0) {
+                        v12_0 = androidx.core.graphics.drawable.IconCompat.a(v13_0);
+                        v10_3.b = v12_0;
+                    }
+                }
+                int v12_1;
+                int v13_1 = v10_3.a;
+                if (v12_0 == 0) {
+                    v12_1 = 0;
+                } else {
+                    v12_1 = v12_0.b();
+                }
+                int v12_6;
+                v11_2.putInt("icon", v12_1);
+                v11_2.putCharSequence("title", v10_3.f);
+                v11_2.putParcelable("actionIntent", v10_3.g);
+                if (v13_1 == 0) {
+                    v12_6 = new android.os.Bundle();
+                } else {
+                    v12_6 = new android.os.Bundle(v13_1);
+                }
+                v12_6.putBoolean("android.support.allowGeneratedReplies", v10_3.c);
+                v11_2.putBundle("extras", v12_6);
+                v11_2.putParcelableArray("remoteInputs", 0);
+                v11_2.putBoolean("showsUserInterface", v10_3.d);
+                v11_2.putInt("semanticAction", 0);
+                v5_7.putBundle(v8_2, v11_2);
+                v6_2++;
+                v25_0 = v9_3;
+            }
+            v0_18.putBundle("invisible_actions", v5_7);
+            v4_6.putBundle("invisible_actions", v5_7);
+            android.os.Bundle v5_9 = ((android.os.Bundle) this.i);
+            if (v5_9 == null) {
+                v5_9 = new android.os.Bundle();
+                this.i = v5_9;
+            }
+            v5_9.putBundle("android.car.EXTENSIONS", v0_18);
+            v2_2.putBundle("android.car.EXTENSIONS", v4_6);
+        }
+        v7_2.setExtras(((android.os.Bundle) this.i));
+        v7_2.setRemoteInputHistory(0);
+        android.app.Notification v0_23 = android.os.Build$VERSION.SDK_INT;
+        if (v0_23 >= 26) {
+            gp.l(v7_2);
+            gp.r(v7_2);
+            gp.s(v7_2);
+            gp.t(v7_2);
+            gp.n(v7_2);
+            if (!android.text.TextUtils.isEmpty(v21_0)) {
+                v7_2.setSound(0).setDefaults(0).setLights(0, 0, 0).setVibrate(0);
+            }
+        }
+        if (v0_23 >= 28) {
+            java.util.Iterator v1_5 = v20_0.iterator();
+            if (v1_5.hasNext()) {
+                v1_5.next().getClass();
+                nn1.a();
+                return 0;
+            }
+        }
+        if (v0_23 >= 29) {
+            me.k(v7_2);
+            me.l(v7_2);
+        }
+        if (v0_23 < 26) {
+            return v7_2.build();
+        } else {
+            return v7_2.build();
+        }
+    }

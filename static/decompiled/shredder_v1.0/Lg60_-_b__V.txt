@@ -1,0 +1,96 @@
+// Lg60;->b()V
+
+    public final void b()
+    {
+        z50 v1_1 = this.c;
+        if (z50.H(3)) {
+            int v0_18 = new StringBuilder("moveto ATTACHED: ");
+            v0_18.append(v1_1);
+            android.util.Log.d("FragmentManager", v0_18.toString());
+        }
+        int v0_5;
+        int v0_2 = v1_1.l;
+        int v5_1 = this.b;
+        if (v0_2 == 0) {
+            int v0_4 = v1_1.m;
+            if (v0_4 == 0) {
+                v0_5 = 0;
+            } else {
+                v0_5 = ((g60) ((java.util.HashMap) v5_1.g).get(v0_4));
+                if (v0_5 == 0) {
+                    String v9_1 = new IllegalStateException;
+                    int v0_8 = new StringBuilder("Fragment ");
+                    v0_8.append(v1_1);
+                    z50 v1_2 = v1_1.m;
+                    v0_8.append(" declared target fragment ");
+                    v0_8.append(v1_2);
+                    v0_8.append(" that does not belong to this FragmentManager!");
+                    v9_1(v0_8.toString());
+                    throw v9_1;
+                }
+            }
+        } else {
+            v0_5 = ((g60) ((java.util.HashMap) v5_1.g).get(v0_2.j));
+            if (v0_5 == 0) {
+                String v9_2 = new IllegalStateException;
+                int v0_14 = new StringBuilder("Fragment ");
+                v0_14.append(v1_1);
+                z50 v1_3 = v1_1.l;
+                v0_14.append(" declared target fragment ");
+                v0_14.append(v1_3);
+                v0_14.append(" that does not belong to this FragmentManager!");
+                v9_2(v0_14.toString());
+                throw v9_2;
+            } else {
+                v1_1.m = v1_1.l.j;
+                v1_1.l = 0;
+            }
+        }
+        if (v0_5 != 0) {
+            v0_5.j();
+        }
+        int v0_16 = v1_1.w;
+        v1_1.x = v0_16.t;
+        v1_1.z = v0_16.v;
+        String v9_3 = this.a;
+        v9_3.t(0);
+        d60 v3_7 = v1_1.U;
+        mo1 v4_1 = v3_7.size();
+        int v5_0 = 0;
+        while (v5_0 < v4_1) {
+            boolean v7_4;
+            x61 v6_0 = v3_7.get(v5_0);
+            v5_0++;
+            x61 v6_2 = ((i50) v6_0).a;
+            ((z61) v6_2.T.b).a();
+            v2.s(v6_2);
+            boolean v7_3 = v6_2.g;
+            if (!v7_3) {
+                v7_4 = 0;
+            } else {
+                v7_4 = v7_3.getBundle("registryState");
+            }
+            v6_2.T.g(v7_4);
+        }
+        v3_7.clear();
+        v1_1.y.b(v1_1.x, v1_1.a(), v1_1);
+        v1_1.f = 0;
+        v1_1.H = 0;
+        v1_1.u(v1_1.x.w);
+        if (!v1_1.H) {
+            pj.f(v1_1, " did not call through to super.onAttach()");
+            return;
+        } else {
+            c60 v2_10 = v1_1.w.m.iterator();
+            while (v2_10.hasNext()) {
+                ((d60) v2_10.next()).a();
+            }
+            z50 v1_0 = v1_1.y;
+            v1_0.E = 0;
+            v1_0.F = 0;
+            v1_0.L.g = 0;
+            v1_0.t(0);
+            v9_3.o(0);
+            return;
+        }
+    }

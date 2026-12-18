@@ -1,0 +1,6 @@
+// Lus/spotco/extirpater/Drive;->access$800(Lus/spotco/extirpater/Drive;)J
+
+    static synthetic long access$800(us.spotco.extirpater.Drive p2)
+    {
+        return p2.spaceFreeOrig;
+    }

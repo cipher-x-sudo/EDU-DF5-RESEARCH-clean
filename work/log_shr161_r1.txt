@@ -1,0 +1,22 @@
+pushed 10 test files to /sdcard/Documents/DF_Test; manifest: cases\shr161_r1\manifest.csv
+now wipe these files with the app, then run: acquire
+2026-12-16T13:17:22.795051+00:00  start run shr161_r1: action=shredder package=com.viruchith.shredder (1 pkg records, 1.6.1)
+2026-12-16T13:17:22.798785+00:00  examiner: pushed test files (dfx testfiles --real)
+rawscan pre: jpg1.jpg=64, jpg2.jpg=8, pdf1.pdf=64, pdf2.pdf=32, doc1.doc=32, doc2.doc=8, txt1.txt=683, txt2.txt=1365, realjpg1.jpg=1, realpdf1.pdf=1
+2026-12-16T13:17:23.723800+00:00  rawscan pre done
+tapped 'Documents' at 182,1352
+tapped 'DF_Test' at 157,632
+tapped 'Shred' at 556,112
+tapped 'SHRED' at 652,1028
+2026-12-16T13:17:51.193008+00:00  examiner: Shredder 1.6.1 UI: Documents > DF_Test > select all (10 files) > Shred > SHRED (default method)
+2026-12-16T13:18:06.235565+00:00  files left in test folder: 10
+rawscan post: jpg1.jpg=0/0, jpg2.jpg=0/0, pdf1.pdf=0/0, pdf2.pdf=0/0, doc1.doc=0/0, doc2.doc=0/0, txt1.txt=0/0, txt2.txt=0/0, realjpg1.jpg=0/0, realpdf1.pdf=0/0
+2026-12-16T13:27:01.938628+00:00  rawscan post (whole filesystem) done
+2026-12-16T13:27:02.202045+00:00  thumbnail files created since push: 0
+acquired 31 files into cases\shr161_r1\acquisition; hashes: cases\shr161_r1\hashes.csv
+2026-12-16T13:27:04.296317+00:00  acquired (dfx acquire --sdcard Documents/DF_Test Documents/.thumbnails DCIM/.thumbnails Android/.thumbnails)
+wipe outcome: overwritten in place, overwritten in place, overwritten in place, overwritten in place, overwritten in place, overwritten in place, overwritten in place, overwritten in place, overwritten in place, overwritten in place
+27 trace hits; 10/10 test files leave a trace
+shr161_r1: mediastore_live_row=10/10; mediastore_deleted_or_wal_only=0/0; mediastore_any_bytes=10/148; logcat=10/63; app_private_data=0/0; other_sdcard_files=0/0; other_apps_data(--full)=0/0; residue_files_in_test_folder=/0; app_max_directory_inode_bytes=/4096; usagestats_app_events_since_push=/2; rawscan_post:markers_in_original_blocks=0/0; rawscan_post:markers_whole_filesystem=0/0; rawscan_pre:markers_in_original_blocks=10/2258
+0 databases, 0 tables -> cases\shr161_r1\analysis\schema.json
+2026-12-16T13:27:05.189461+00:00  traces, sources, schema done

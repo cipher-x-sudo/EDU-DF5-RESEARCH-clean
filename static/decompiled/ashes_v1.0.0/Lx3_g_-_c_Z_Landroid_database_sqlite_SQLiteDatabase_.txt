@@ -1,0 +1,64 @@
+// Lx3/g;->c(Z)Landroid/database/sqlite/SQLiteDatabase;
+
+    public final android.database.sqlite.SQLiteDatabase c(boolean p6)
+    {
+        String v0 = this.getDatabaseName();
+        android.content.Context v2 = this.d;
+        if ((v0 != null) && (!this.j)) {
+            Throwable v1_6 = v2.getDatabasePath(v0).getParentFile();
+            if (v1_6 != null) {
+                v1_6.mkdirs();
+                if (!v1_6.isDirectory()) {
+                    boolean v3_2 = new StringBuilder("Invalid database parent file, not a directory: ");
+                    v3_2.append(v1_6);
+                    android.util.Log.w("SupportSQLite", v3_2.toString());
+                }
+            }
+        }
+        try {
+            Throwable v6_1 = this.b(p6);
+            return v6_1;
+        } catch (Throwable) {
+            super.close();
+            Thread.sleep(500);
+            try {
+                Throwable v6_2 = this.b(v6_1);
+                return v6_2;
+            } catch (Throwable v1_2) {
+                super.close();
+                if (!(v1_2 instanceof x3.e)) {
+                    if (!(v1_2 instanceof android.database.sqlite.SQLiteException)) {
+                        throw v1_2;
+                    } else {
+                        if (v0 != null) {
+                            if (this.g) {
+                                v2.deleteDatabase(v0);
+                                try {
+                                    return this.b(v6_2);
+                                } catch (Throwable v6_4) {
+                                    throw v6_4.e;
+                                }
+                            }
+                        }
+                        throw v1_2;
+                    }
+                } else {
+                    Throwable v1_3 = ((x3.e) v1_2);
+                    boolean v3_9 = h0.d.a(v1_3.d);
+                    Throwable v1_4 = v1_3.e;
+                    if (v3_9) {
+                        if (v3_9 != 1) {
+                            if (v3_9 != 2) {
+                                if (v3_9 != 3) {
+                                    if (!(v1_4 instanceof android.database.sqlite.SQLiteException)) {
+                                        throw v1_4;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    throw v1_4;
+                }
+            }
+        }
+    }

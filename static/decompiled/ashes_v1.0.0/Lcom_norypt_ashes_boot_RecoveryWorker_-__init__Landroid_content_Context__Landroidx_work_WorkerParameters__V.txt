@@ -1,0 +1,9 @@
+// Lcom/norypt/ashes/boot/RecoveryWorker;-><init>(Landroid/content/Context; Landroidx/work/WorkerParameters;)V
+
+    public RecoveryWorker(android.content.Context p2, androidx.work.WorkerParameters p3)
+    {
+        v5.j.e(p2, "context");
+        v5.j.e(p3, "params");
+        super(p2, p3);
+        return;
+    }

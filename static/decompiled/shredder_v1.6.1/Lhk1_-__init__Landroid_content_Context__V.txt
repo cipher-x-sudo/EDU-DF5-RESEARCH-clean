@@ -1,0 +1,10 @@
+// Lhk1;-><init>(Landroid/content/Context;)V
+
+    public hk1(android.content.Context p3)
+    {
+        this.e = 0;
+        android.content.SharedPreferences v3_1 = p3.getSharedPreferences("shredder_prefs", 0);
+        v3_1.getClass();
+        this.f = v3_1;
+        return;
+    }

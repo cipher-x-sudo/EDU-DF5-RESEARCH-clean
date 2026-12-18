@@ -1,0 +1,41 @@
+// Le3/b0;->i()Landroid/view/WindowInsets;
+
+    private static android.view.WindowInsets i()
+    {
+        if (!e3.b0.f) {
+            try {
+                e3.b0.e = android.view.WindowInsets.getDeclaredField("CONSUMED");
+            } catch (ReflectiveOperationException v0_16) {
+                android.util.Log.i("WindowInsetsCompat", "Could not retrieve WindowInsets.CONSUMED field", v0_16);
+            }
+            e3.b0.f = 1;
+        }
+        ReflectiveOperationException v0_1 = e3.b0.e;
+        if (v0_1 != null) {
+            try {
+                ReflectiveOperationException v0_3 = ((android.view.WindowInsets) v0_1.get(0));
+            } catch (ReflectiveOperationException v0_4) {
+                android.util.Log.i("WindowInsetsCompat", "Could not get value from WindowInsets.CONSUMED field", v0_4);
+            }
+            if (v0_3 != null) {
+                return new android.view.WindowInsets(v0_3);
+            }
+        }
+        if (!e3.b0.h) {
+            try {
+                e3.b0.g = android.view.WindowInsets.getConstructor(new Class[] {android.graphics.Rect}));
+            } catch (ReflectiveOperationException v0_9) {
+                android.util.Log.i("WindowInsetsCompat", "Could not retrieve WindowInsets(Rect) constructor", v0_9);
+            }
+            e3.b0.h = 1;
+        }
+        ReflectiveOperationException v0_10 = e3.b0.g;
+        if (v0_10 != null) {
+            try {
+                return ((android.view.WindowInsets) v0_10.newInstance(new Object[] {new android.graphics.Rect()})));
+            } catch (ReflectiveOperationException v0_13) {
+                android.util.Log.i("WindowInsetsCompat", "Could not invoke WindowInsets(Rect) constructor", v0_13);
+            }
+        }
+        return 0;
+    }

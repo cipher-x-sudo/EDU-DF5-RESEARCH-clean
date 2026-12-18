@@ -1,0 +1,11 @@
+test_file,kind,blocks,markers_in_original,markers_in_original_blocks,percent_original_blocks_intact
+DF_ctlB_shredder_r3_jpg1.jpg,jpg,33,32,32,100.0
+DF_ctlB_shredder_r3_jpg2.jpg,jpg,33,32,32,100.0
+DF_ctlB_shredder_r3_pdf1.pdf,pdf,65,64,64,100.0
+DF_ctlB_shredder_r3_pdf2.pdf,pdf,9,8,8,100.0
+DF_ctlB_shredder_r3_doc1.doc,doc,33,32,32,100.0
+DF_ctlB_shredder_r3_doc2.doc,doc,33,32,32,100.0
+DF_ctlB_shredder_r3_txt1.txt,txt,16,1192,1192,100.0
+DF_ctlB_shredder_r3_txt2.txt,txt,32,2383,2383,100.0
+DF_ctlB_shredder_r3_realjpg1.jpg,realjpg,103,1,1,100.0
+DF_ctlB_shredder_r3_realpdf1.pdf,realpdf,112,1,1,100.0

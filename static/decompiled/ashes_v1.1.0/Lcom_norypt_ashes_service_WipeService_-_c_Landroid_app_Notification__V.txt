@@ -1,0 +1,31 @@
+// Lcom/norypt/ashes/service/WipeService;->c(Landroid/app/Notification;)V
+
+    public final void c(android.app.Notification p7)
+    {
+        int v4;
+        long v0_0 = android.os.Build$VERSION.SDK_INT;
+        if (v0_0 < 29) {
+            v4 = 0;
+        } else {
+            v4 = 1;
+        }
+        if (v0_0 < 34) {
+            if (v0_0 < 29) {
+                this.startForeground(1001, p7);
+            } else {
+                vm.j(this, p7, v4);
+            }
+        } else {
+            vm.k(this, p7, v4);
+        }
+        android.os.PowerManager$WakeLock v7_3 = ((android.os.PowerManager) this.getSystemService(android.os.PowerManager));
+        if (v7_3 != null) {
+            android.os.PowerManager$WakeLock v7_4 = v7_3.newWakeLock(1, "ashes:wipe");
+            v7_4.setReferenceCounted(0);
+            v7_4.acquire(43200000);
+            this.g = v7_4;
+            return;
+        } else {
+            return;
+        }
+    }

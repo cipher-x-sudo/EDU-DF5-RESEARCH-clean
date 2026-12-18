@@ -1,0 +1,563 @@
+// Lq30;->p(Z)V
+
+    public final void p(boolean p43)
+    {
+        int v1_0 = this.n;
+        int v2_13 = (v1_0.a[(v1_0.b - 2)] - 1);
+        int v5_56 = nl.a;
+        if (!this.T) {
+            w40 v4_31;
+            w40 v4_4 = this.H;
+            int v8_3 = v4_4.i;
+            w40 v4_5 = v4_4.i(v8_3);
+            int v9_1 = this.H;
+            int v9_2 = v9_1.p(v9_1.b, v8_3);
+            vq0 v10_3 = this.H;
+            int v8_14 = v10_3.b(v10_3.b, v8_3);
+            if (v9_2 != 0) {
+                int v2_5;
+                if (!(v9_2 instanceof Enum)) {
+                    v2_5 = v9_2.hashCode();
+                } else {
+                    v2_5 = ((Enum) v9_2).ordinal();
+                }
+                v4_31 = Long.rotateRight((Long.rotateRight(this.U, 3) ^ ((long) v2_5)), 3);
+            } else {
+                if ((v8_14 == 0) || ((v4_5 != 207) || (v8_14.equals(v5_56)))) {
+                    v4_31 = Long.rotateRight((Long.rotateRight((this.U ^ ((long) v2_13)), 3) ^ ((long) v4_5)), 3);
+                } else {
+                    this.U = Long.rotateRight((Long.rotateRight((this.U ^ ((long) v2_13)), 3) ^ ((long) v8_14.hashCode())), 3);
+                    long[] v37_0;
+                    w40 v21_0;
+                    int v17;
+                    int v2_0 = this.l;
+                    w40 v4_3 = this.j;
+                    int v5_6 = this.s;
+                    int v9_0 = this.N;
+                    if (v4_3 == null) {
+                        v21_0 = v1_0;
+                        v37_0 = v5_6;
+                        v17 = -1;
+                    } else {
+                        vq0 v10_0 = v4_3.e;
+                        long v11_0 = v4_3.b;
+                        int v12_0 = v4_3.a;
+                        if (v12_0.size() <= 0) {
+                        } else {
+                            long v13_1 = v4_3.d;
+                            int v14_1 = new java.util.HashSet(v13_1.size());
+                            int v15_1 = v13_1.size();
+                            int v7_1 = 0;
+                            while (v7_1 < v15_1) {
+                                v14_1.add(v13_1.get(v7_1));
+                                v7_1++;
+                            }
+                            v17 = -1;
+                            int v6_2 = new tl0();
+                            int v7_2 = v13_1.size();
+                            int v15_2 = v12_0.size();
+                            int v3_0 = 0;
+                            int v19_0 = 0;
+                            int v20_0 = 0;
+                            while (v3_0 < v15_2) {
+                                int v23;
+                                w40 v21_3;
+                                int v8_28 = ((qb0) v12_0.get(v3_0));
+                                if (v14_1.contains(v8_28)) {
+                                    v21_3 = v1_0;
+                                    v23 = v3_0;
+                                    if (v6_2.c(v8_28)) {
+                                        v3_0 = (v23 + 1);
+                                    } else {
+                                        int v1_12 = v19_0;
+                                        if (v1_12 >= v7_2) {
+                                            v19_0 = v1_12;
+                                            v1_0 = v21_3;
+                                            v3_0 = v23;
+                                        } else {
+                                            int v27_1;
+                                            w40 v4_32;
+                                            aq0 v25;
+                                            int v20_1;
+                                            int v19_1;
+                                            java.util.HashSet v36;
+                                            int v1_13;
+                                            int v35;
+                                            int v22_0;
+                                            na1 v24;
+                                            long[] v37_1;
+                                            int v3_44 = ((qb0) v13_1.get(v1_12));
+                                            if (v3_44 == v8_28) {
+                                                v19_1 = v1_12;
+                                                v37_1 = v5_6;
+                                                v22_0 = v6_2;
+                                                v24 = v7_2;
+                                                v25 = v11_0;
+                                                v27_1 = v12_0;
+                                                v35 = v13_1;
+                                                v36 = v14_1;
+                                                v1_13 = v20_0;
+                                                v20_1 = v4_3;
+                                                v4_32 = (v23 + 1);
+                                            } else {
+                                                int v8_33;
+                                                int v8_32 = ((w40) v10_0.b(v3_44.c));
+                                                if (v8_32 == 0) {
+                                                    v8_33 = -1;
+                                                } else {
+                                                    v8_33 = v8_32.b;
+                                                }
+                                                v6_2.a(v3_44);
+                                                v19_1 = v1_12;
+                                                v1_13 = v20_0;
+                                                v20_1 = v4_3;
+                                                if (v8_33 == v1_13) {
+                                                    v37_1 = v5_6;
+                                                    v22_0 = v6_2;
+                                                    v24 = v7_2;
+                                                    v25 = v11_0;
+                                                    v27_1 = v12_0;
+                                                    v35 = v13_1;
+                                                    v36 = v14_1;
+                                                } else {
+                                                    w40 v4_36;
+                                                    w40 v4_35 = ((w40) v10_0.b(v3_44.c));
+                                                    if (v4_35 == null) {
+                                                        v4_36 = v3_44.d;
+                                                    } else {
+                                                        v4_36 = v4_35.c;
+                                                    }
+                                                    v22_0 = v6_2;
+                                                    int v6_32 = (v8_33 + v11_0);
+                                                    v24 = v7_2;
+                                                    int v7_16 = (v1_13 + v11_0);
+                                                    v25 = v11_0;
+                                                    if (v4_36 <= null) {
+                                                        v27_1 = v12_0;
+                                                        v9_0.getClass();
+                                                    } else {
+                                                        long v11_7 = v9_0.l;
+                                                        if (v11_7 <= 0) {
+                                                            v27_1 = v12_0;
+                                                        } else {
+                                                            int v26_0 = v11_7;
+                                                            v27_1 = v12_0;
+                                                            if ((v9_0.j == (v6_32 - v26_0)) && (v9_0.k == (v7_16 - v26_0))) {
+                                                                v9_0.l = (v26_0 + v4_36);
+                                                                if (v8_33 <= v1_13) {
+                                                                    Object[] v38_0 = v4_36;
+                                                                    v37_1 = v5_6;
+                                                                    v35 = v13_1;
+                                                                    v36 = v14_1;
+                                                                    if (v1_13 > v8_33) {
+                                                                        w40 v4_38 = v10_0.c;
+                                                                        int v5_39 = v10_0.a;
+                                                                        int v6_34 = (v5_39.length - 2);
+                                                                        if (v6_34 >= 0) {
+                                                                            int v7_17 = 0;
+                                                                            while(true) {
+                                                                                int v39_0;
+                                                                                w40 v40_0;
+                                                                                int v41_0;
+                                                                                long v11_11 = v5_39[v7_17];
+                                                                                if (((((~ v11_11) << 7) & v11_11) & -9187201950435737472) == -9187201950435737472) {
+                                                                                    v40_0 = v4_38;
+                                                                                    v39_0 = v5_39;
+                                                                                    v41_0 = v8_33;
+                                                                                } else {
+                                                                                    long v13_11 = (8 - ((~ (v7_17 - v6_34)) >> 31));
+                                                                                    int v14_2 = 0;
+                                                                                    while (v14_2 < v13_11) {
+                                                                                        int v39_3;
+                                                                                        int v41_1;
+                                                                                        w40 v40_1;
+                                                                                        if ((v11_11 & 255) >= 128) {
+                                                                                            v40_1 = v4_38;
+                                                                                            v39_3 = v5_39;
+                                                                                            v41_1 = v8_33;
+                                                                                        } else {
+                                                                                            v40_1 = v4_38;
+                                                                                            w40 v4_40 = ((w40) v4_38[((v7_17 << 3) + v14_2)]);
+                                                                                            v39_3 = v5_39;
+                                                                                            int v5_43 = v4_40.b;
+                                                                                            v41_1 = v8_33;
+                                                                                            if ((v8_33 > v5_43) || (v5_43 >= (v41_1 + v38_0))) {
+                                                                                                if (((v41_1 + 1) <= v5_43) && (v5_43 < v1_13)) {
+                                                                                                    v4_40.b = (v5_43 - v38_0);
+                                                                                                }
+                                                                                            } else {
+                                                                                                v4_40.b = ((v5_43 - v41_1) + v1_13);
+                                                                                            }
+                                                                                        }
+                                                                                        v11_11 >>= 8;
+                                                                                        v14_2++;
+                                                                                        v5_39 = v39_3;
+                                                                                        v4_38 = v40_1;
+                                                                                        v8_33 = v41_1;
+                                                                                    }
+                                                                                    v40_0 = v4_38;
+                                                                                    v39_0 = v5_39;
+                                                                                    v41_0 = v8_33;
+                                                                                    if (v13_11 != 8) {
+                                                                                        v4_32 = v23;
+                                                                                        int v3_46;
+                                                                                        v19_0 = (v19_1 + 1);
+                                                                                        int v5_53 = ((w40) v10_0.b(v3_44.c));
+                                                                                        if (v5_53 == 0) {
+                                                                                            v3_46 = v3_44.d;
+                                                                                        } else {
+                                                                                            v3_46 = v5_53.c;
+                                                                                        }
+                                                                                        v3_0 = v4_32;
+                                                                                        v4_3 = v20_1;
+                                                                                        v6_2 = v22_0;
+                                                                                        v7_2 = v24;
+                                                                                        v11_0 = v25;
+                                                                                        v12_0 = v27_1;
+                                                                                        v13_1 = v35;
+                                                                                        v14_1 = v36;
+                                                                                        v5_6 = v37_1;
+                                                                                        v20_0 = (v1_13 + v3_46);
+                                                                                        v1_0 = v21_3;
+                                                                                    }
+                                                                                }
+                                                                                if (v7_17 != v6_34) {
+                                                                                    v7_17++;
+                                                                                    v5_39 = v39_0;
+                                                                                    v4_38 = v40_0;
+                                                                                    v8_33 = v41_0;
+                                                                                }
+                                                                            }
+                                                                        }
+                                                                    }
+                                                                } else {
+                                                                    int v7_18 = v10_0.c;
+                                                                    long v11_12 = v10_0.a;
+                                                                    int v12_7 = (v11_12.length - 2);
+                                                                    if (v12_7 < 0) {
+                                                                        v37_1 = v5_6;
+                                                                    } else {
+                                                                        v35 = v13_1;
+                                                                        v36 = v14_1;
+                                                                        int v6_35 = 0;
+                                                                        do {
+                                                                            int v41_2;
+                                                                            int v39_7;
+                                                                            long v13_12 = v11_12[v6_35];
+                                                                            Object[] v38_1 = v4_36;
+                                                                            v37_1 = v5_6;
+                                                                            if (((((~ v13_12) << 7) & v13_12) & -9187201950435737472) == -9187201950435737472) {
+                                                                                v39_7 = v7_18;
+                                                                                v41_2 = v11_12;
+                                                                            } else {
+                                                                                w40 v4_51 = (8 - ((~ (v6_35 - v12_7)) >> 31));
+                                                                                int v5_49 = 0;
+                                                                                while (v5_49 < v4_51) {
+                                                                                    int v41_3;
+                                                                                    int v39_10;
+                                                                                    w40 v40_2;
+                                                                                    if ((v13_12 & 255) >= 128) {
+                                                                                        v40_2 = v5_49;
+                                                                                        v39_10 = v7_18;
+                                                                                        v41_3 = v11_12;
+                                                                                    } else {
+                                                                                        v40_2 = v5_49;
+                                                                                        int v5_55 = ((w40) v7_18[((v6_35 << 3) + v5_49)]);
+                                                                                        v39_10 = v7_18;
+                                                                                        int v7_19 = v5_55.b;
+                                                                                        v41_3 = v11_12;
+                                                                                        if ((v8_33 > v7_19) || (v7_19 >= (v8_33 + v38_1))) {
+                                                                                            if ((v1_13 <= v7_19) && (v7_19 < v8_33)) {
+                                                                                                v5_55.b = (v7_19 + v38_1);
+                                                                                            }
+                                                                                        } else {
+                                                                                            v5_55.b = ((v7_19 - v8_33) + v1_13);
+                                                                                        }
+                                                                                    }
+                                                                                    v13_12 >>= 8;
+                                                                                    v5_49 = (v40_2 + 1);
+                                                                                    v7_18 = v39_10;
+                                                                                    v11_12 = v41_3;
+                                                                                }
+                                                                                v39_7 = v7_18;
+                                                                                v41_2 = v11_12;
+                                                                                if (v4_51 != 8) {
+                                                                                    break;
+                                                                                }
+                                                                            }
+                                                                        } while(v6_35 == v12_7);
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                        v9_0.c();
+                                                        v9_0.j = v6_32;
+                                                        v9_0.k = v7_16;
+                                                        v9_0.l = v4_36;
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                } else {
+                                    int v22_1;
+                                    v21_3 = v1_0;
+                                    int v1_17 = ((w40) v10_0.b(v8_28.c));
+                                    if (v1_17 == 0) {
+                                        v22_1 = -1;
+                                    } else {
+                                        v22_1 = v1_17.b;
+                                    }
+                                    int v1_19 = v8_28.c;
+                                    v23 = v3_0;
+                                    v9_0.e((v22_1 + v11_0), v8_28.d);
+                                    v4_3.a(v1_19, 0);
+                                    v9_0.f = ((v1_19 - v9_0.a.H.g) + v9_0.f);
+                                    this.H.r(v1_19);
+                                    this.I();
+                                    this.H.s();
+                                    da0.Q(v5_6, v1_19, (this.H.b[((v1_19 * 5) + 3)] + v1_19));
+                                }
+                            }
+                            v21_0 = v1_0;
+                            v37_0 = v5_6;
+                            int v27_0 = v12_0;
+                            v9_0.c();
+                            if (v27_0.size() > 0) {
+                                int v1_2 = this.H;
+                                v9_0.f = ((v1_2.h - v9_0.a.H.g) + v9_0.f);
+                                v1_2.t();
+                            }
+                        }
+                    }
+                    int v1_3 = this.T;
+                    if (v1_3 == 0) {
+                        w40 v4_7 = this.H;
+                        int v5_11 = (v4_7.m - v4_7.l);
+                        if (v5_11 > 0) {
+                            if (v5_11 <= 0) {
+                                v9_0.getClass();
+                            } else {
+                                v9_0.d(0);
+                                w40 v4_10 = v9_0.d;
+                                int v6_4 = v9_0.a.H;
+                                if (v6_4.c > 0) {
+                                    int v7_4 = v6_4.i;
+                                    if (v4_10.a(-2) != v7_4) {
+                                        if ((!v9_0.c) && (v9_0.e)) {
+                                            v9_0.d(0);
+                                            v9_0.b.a.W(bq0.c);
+                                            v9_0.c = 1;
+                                        }
+                                        if (v7_4 > 0) {
+                                            int v6_5 = v6_4.a(v7_4);
+                                            v4_10.c(v7_4);
+                                            v9_0.d(0);
+                                            int v7_6 = v9_0.b.a;
+                                            v7_6.W(aq0.c);
+                                            np.P(v7_6, 0, v6_5);
+                                            v9_0.c = 1;
+                                        }
+                                    }
+                                }
+                                w40 v4_13 = v9_0.b.a;
+                                v4_13.W(oq0.c);
+                                v4_13.e[(v4_13.f - v4_13.c[(v4_13.d - 1)].a)] = v5_11;
+                            }
+                        }
+                    }
+                    w40 v4_18 = this.k;
+                    while(true) {
+                        int v5_12 = this.H;
+                        if (v5_12.k > 0) {
+                            break;
+                        }
+                        int v6_9 = v5_12.g;
+                        if (v6_9 == v5_12.h) {
+                            break;
+                        }
+                        this.I();
+                        v9_0.e(v4_18, this.H.s());
+                        da0.Q(v37_0, v6_9, this.H.g);
+                    }
+                    if (v1_3 == 0) {
+                        if (p43) {
+                            v9_0.a();
+                        }
+                        int v3_7 = v9_0.a.H.i;
+                        w40 v4_19 = v9_0.d;
+                        int v5_14 = v17;
+                        if (v4_19.a(v5_14) > v3_7) {
+                            pl.a("Missed recording an endGroup");
+                        }
+                        if (v4_19.a(v5_14) == v3_7) {
+                            v9_0.d(0);
+                            v4_19.b();
+                            v9_0.b.a.W(xp0.c);
+                        }
+                        int v3_11 = this.H.i;
+                        if (v2_0 != this.h0(v3_11)) {
+                            this.d0(v3_11, v2_0);
+                        }
+                        if (p43) {
+                            v2_0 = 1;
+                        }
+                        this.H.e();
+                        v9_0.c();
+                    } else {
+                        if (p43) {
+                            int v2_3 = this.P;
+                            w40 v4_22 = v2_3.d;
+                            if (v4_22.d == 0) {
+                                pl.a("Cannot end node insertion, there are no pending operations that can be realized.");
+                            }
+                            int v2_4 = v2_3.c;
+                            int v5_18 = v4_22.c;
+                            int v6_13 = (v4_22.d - 1);
+                            v4_22.d = v6_13;
+                            int v7_13 = v5_18[v6_13];
+                            v5_18[v6_13] = 0;
+                            v2_4.W(v7_13);
+                            long v11_2 = v7_13.b;
+                            int v12_1 = v4_22.h;
+                            long v13_2 = (v12_1 - v11_2);
+                            System.arraycopy(v4_22.g, v13_2, v2_4.g, (v2_4.h - v11_2), (v12_1 - v13_2));
+                            int v6_15 = v4_22.h;
+                            java.util.Arrays.fill(v4_22.g, (v6_15 - v11_2), v6_15, 0);
+                            int v7_14 = v7_13.a;
+                            int v8_17 = v4_22.f;
+                            zb.R(v4_22.e, v2_4.e, (v2_4.f - v7_14), (v8_17 - v7_14), v8_17);
+                            v4_22.h = (v4_22.h - v11_2);
+                            v4_22.f = (v4_22.f - v7_14);
+                            v2_0 = 1;
+                        }
+                        w40 v4_23 = this.H;
+                        if (v4_23.k <= 0) {
+                            zw0.a("Unbalanced begin/end empty");
+                        }
+                        v4_23.k = (v4_23.k - 1);
+                        w40 v4_25 = this.J;
+                        int v5_26 = v4_25.v;
+                        v4_25.k();
+                        if (this.H.k <= 0) {
+                            int v3_29;
+                            w40 v4_28 = (-2 - v5_26);
+                            this.J.l();
+                            this.J.f(1);
+                            int v5_29 = this.O;
+                            int v7_15 = this.I;
+                            if (!this.P.c.V()) {
+                                int v8_19 = this.P;
+                                v9_0.b();
+                                v9_0.d(0);
+                                int v6_21 = v9_0.d;
+                                vq0 v10_10 = v9_0.a.H;
+                                if (v10_10.c > 0) {
+                                    long v11_4 = v10_10.i;
+                                    if (v6_21.a(-2) != v11_4) {
+                                        if ((!v9_0.c) && (v9_0.e)) {
+                                            v9_0.d(0);
+                                            v9_0.b.a.W(bq0.c);
+                                            v9_0.c = 1;
+                                        }
+                                        if (v11_4 > 0) {
+                                            int v3_21 = v10_10.a(v11_4);
+                                            v6_21.c(v11_4);
+                                            v9_0.d(0);
+                                            vq0 v10_12 = v9_0.b.a;
+                                            v10_12.W(aq0.c);
+                                            np.P(v10_12, 0, v3_21);
+                                            v9_0.c = 1;
+                                        }
+                                    }
+                                }
+                                v9_0.c();
+                                int v3_24 = v9_0.b.a;
+                                v3_24.W(eq0.c);
+                                int v6_25 = (v3_24.h - v3_24.c[(v3_24.d - 1)].b);
+                                int v3_26 = v3_24.g;
+                                v3_26[v6_25] = v5_29;
+                                v3_26[(v6_25 + 1)] = v7_15;
+                                v3_26[(v6_25 + 2)] = v8_19;
+                                this.P = new ty();
+                                v3_29 = 0;
+                            } else {
+                                int v8_24;
+                                v9_0.b();
+                                v9_0.d(0);
+                                int v6_27 = v9_0.d;
+                                int v8_23 = v9_0.a.H;
+                                if (v8_23.c <= 0) {
+                                    v8_24 = 1;
+                                } else {
+                                    vq0 v10_16 = v8_23.i;
+                                    if (v6_27.a(-2) == v10_16) {
+                                    } else {
+                                        if ((!v9_0.c) && (v9_0.e)) {
+                                            v9_0.d(0);
+                                            v9_0.b.a.W(bq0.c);
+                                            v9_0.c = 1;
+                                        }
+                                        if (v10_16 <= null) {
+                                        } else {
+                                            int v3_37 = v8_23.a(v10_16);
+                                            v6_27.c(v10_16);
+                                            v9_0.d(0);
+                                            int v6_29 = v9_0.b.a;
+                                            v6_29.W(aq0.c);
+                                            np.P(v6_29, 0, v3_37);
+                                            v8_24 = 1;
+                                            v9_0.c = 1;
+                                        }
+                                    }
+                                }
+                                v9_0.c();
+                                int v3_39 = v9_0.b.a;
+                                v3_39.W(dq0.c);
+                                np.Q(v3_39, 0, v5_29, v8_24, v7_15);
+                                v3_29 = 0;
+                            }
+                            this.T = v3_29;
+                            if (this.c.f != 0) {
+                                this.c0(v4_28, v3_29);
+                                this.d0(v4_28, v2_0);
+                            }
+                        }
+                    }
+                    int v3_42 = ((t30) np.L(this.i));
+                    if ((v3_42 != 0) && (v1_3 == 0)) {
+                        v3_42.c = (v3_42.c + 1);
+                    }
+                    this.j = v3_42;
+                    this.k = (v21_0.b() + v2_0);
+                    this.m = v21_0.b();
+                    this.l = (v21_0.b() + v2_0);
+                    return;
+                }
+            }
+            this.U = v4_31;
+        } else {
+            w40 v4_0;
+            w40 v4_48 = this.J;
+            int v8_38 = v4_48.v;
+            w40 v4_52 = v4_48.s(v8_38);
+            int v9_8 = this.J.t(v8_38);
+            int v8_45 = this.J.q(v8_38);
+            if (v9_8 != 0) {
+                int v2_15;
+                if (!(v9_8 instanceof Enum)) {
+                    v2_15 = v9_8.hashCode();
+                } else {
+                    v2_15 = ((Enum) v9_8).ordinal();
+                }
+                v4_0 = Long.rotateRight((Long.rotateRight(this.U, 3) ^ ((long) v2_15)), 3);
+            } else {
+                if ((v8_45 == 0) || ((v4_52 != 207) || (v8_45.equals(v5_56)))) {
+                    v4_0 = Long.rotateRight((Long.rotateRight((this.U ^ ((long) v2_13)), 3) ^ ((long) v4_52)), 3);
+                } else {
+                    this.U = Long.rotateRight((Long.rotateRight((this.U ^ ((long) v2_13)), 3) ^ ((long) v8_45.hashCode())), 3);
+                }
+            }
+            this.U = v4_0;
+        }
+    }

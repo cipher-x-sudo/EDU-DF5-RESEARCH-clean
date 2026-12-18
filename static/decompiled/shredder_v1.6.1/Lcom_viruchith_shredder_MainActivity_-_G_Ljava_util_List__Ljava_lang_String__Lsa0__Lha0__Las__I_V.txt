@@ -1,0 +1,82 @@
+// Lcom/viruchith/shredder/MainActivity;->G(Ljava/util/List; Ljava/lang/String; Lsa0; Lha0; Las; I)V
+
+    public final void G(java.util.List p17, String p18, sa0 p19, ha0 p20, as p21, int p22)
+    {
+        r91 v0_11;
+        p21.Y(1588383528);
+        if (!p21.h(p17)) {
+            v0_11 = 2;
+        } else {
+            v0_11 = 4;
+        }
+        mh v4_3;
+        if (!p21.f(p18)) {
+            v4_3 = 16;
+        } else {
+            v4_3 = 32;
+        }
+        int v6_3;
+        if (!p21.h(p19)) {
+            v6_3 = 128;
+        } else {
+            v6_3 = 256;
+        }
+        sa0 v8_3;
+        if (!p21.h(p20)) {
+            v8_3 = 1024;
+        } else {
+            v8_3 = 2048;
+        }
+        sa0 v8_5;
+        if (!p21.h(this)) {
+            v8_5 = 8192;
+        } else {
+            v8_5 = 16384;
+        }
+        sa0 v8_7;
+        r91 v0_8 = (((((p22 | v0_11) | v4_3) | v6_3) | v8_3) | v8_5);
+        if ((v0_8 & 9363) == 9362) {
+            v8_7 = 0;
+        } else {
+            v8_7 = 1;
+        }
+        if (!p21.O((v0_8 & 1), v8_7)) {
+            p21.R();
+        } else {
+            int v5_3;
+            sa0 v8_10 = ft0.L(pk1.a, 1090519040, 1073741824);
+            ve v11_4 = new ve(1090519040, new re(0));
+            int v15_2 = p21.h(p17);
+            if ((v0_8 & 112) != 32) {
+                v5_3 = 0;
+            } else {
+                v5_3 = 1;
+            }
+            int v5_6;
+            int v15_3 = (v15_2 | v5_3);
+            int v5_4 = p21.h(this);
+            if ((v0_8 & 896) != 256) {
+                v5_6 = 0;
+            } else {
+                v5_6 = 1;
+            }
+            int v12_2;
+            if ((v0_8 & 7168) != 2048) {
+                v12_2 = 0;
+            } else {
+                v12_2 = 1;
+            }
+            int v15_6 = (((v15_3 | v5_4) | v5_6) | v12_2);
+            r91 v0_12 = p21.L();
+            if ((v15_6 != 0) || (v0_12 == ur.a)) {
+                v0_12 = new y7(p17, p18, this, p19, p20, 3);
+                p21.h0(v0_12);
+            }
+            m00.i(v8_10, 0, 0, v11_4, f4.p, 0, 0, 0, ((sa0) v0_12), p21, 221190);
+        }
+        sa0 v8_1 = p21.r();
+        if (v8_1 != null) {
+            v8_1.d = new qr0(this, p17, p18, p19, p20, p22, 0);
+        }
+        return;
+    }

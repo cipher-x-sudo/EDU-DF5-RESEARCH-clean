@@ -1,0 +1,117 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+\usetheme{default}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{tabularx,colortbl,array,booktabs,float,caption}
+\definecolor{au_blue}{RGB}{0, 75, 135}
+\definecolor{au_gold}{RGB}{198, 156, 64}
+\definecolor{light_blue_bg}{RGB}{234, 242, 248}
+\setbeamercolor{frametitle}{fg=white,bg=au_blue}
+\setbeamercolor{title}{fg=au_blue}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}{\hfill\scriptsize\color{gray}\insertframenumber/\inserttotalframenumber\quad}
+\setbeamertemplate{frametitle}{\nointerlineskip\begin{beamercolorbox}[wd=\paperwidth,ht=2.4ex,dp=1.2ex,leftskip=1em]{frametitle}\insertframetitle\end{beamercolorbox}}
+\captionsetup{font=scriptsize,labelformat=empty}
+% generated tables use [H]; make them plain inside beamer
+\let\oscriptsize\scriptsize\let\otiny\tiny\let\ofootnotesize\footnotesize\let\osmall\small
+\newcommand{\tabfont}{\ofootnotesize}
+\newcommand{\tabin}[2]{\begingroup\renewcommand{\tabfont}{#1}\input{#2}\endgroup}
+\renewenvironment{table}[1][]{\begin{center}\let\scriptsize\tabfont\let\small\tabfont\renewcommand\caption[2][]{}\renewcommand\label[1]{}}{\end{center}}
+\input{results/tex/numbers.tex}
+
+\title{Detecting Anti-Forensic Traces in Android File-Wiping Apps Under Database Schema Drift}
+\author{Eman Sajid (242353) \and Muhammad Huzaifa (241110)}
+\institute{Digital Forensics, Air University --- Instructor: Ms.\ Maila}
+\date{Fall 2026}
+
+\begin{document}
+\frame{\titlepage}
+
+\begin{frame}{Problem and question}
+\begin{itemize}
+  \item File-wiping apps are an anti-forensic tool. Oh et al.\ (J.\ Forensic Sci.\ 71(1), 2026): wipers still leave traces.
+  \item Azahari et al.\ (FSI:DI 56, 2026): app updates change SQLite schemas and break fixed forensic queries.
+  \item \textbf{Our questions:} which traces are really caused by the wiper (not by any delete)? Is the content gone? What changes between versions, and can queries adapt?
+  \item \textbf{Contribution:} \texttt{dfx.py} --- acquisition with chain of custody, trace search, raw-block content check, schema diff, adaptive queries.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Setup}
+\begin{itemize}
+  \item MuMu emulator, Android 15 (API 35), root via \texttt{adb root}; userdata ext4, \texttt{ro.crypto.state=\CryptoState} (no encryption).
+  \item Apps (open source): Shredder 1.0 / 1.6.1, Ashes 1.0.0 / 1.1.0, Extirpater 1.6 / 1.8 (free-space eraser, reported separately).
+  \item Per run: 8 synthetic files with a marker in every 4\,KiB block + 1 real JPEG + 1 real PDF.
+  \item \textbf{Controls:} A = no wipe, B = plain \texttt{rm}, C = delete in a file-manager app, D = benign app, no delete (C, D added in R3). \textbf{n=3} per condition, \NRtwoRuns{} runs in total.
+  \item \textbf{Finding during setup:} MuMu's \texttt{Download/Pictures/Camera} are a Windows host share --- the pilot runs had wiped files on the host disk. R2 uses \texttt{Documents} (ext4).
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Controls: Shredder}
+\tabin{\otiny}{results/tex/f1_shredder.tex}
+{\scriptsize A no wipe, B \texttt{rm}, C file-manager delete, D benign app; cells = files of 10 with the trace, min--max. R2 rule: absent in B; \textbf{R3 rule: absent in A, B, C and D}.}
+\end{frame}
+
+\begin{frame}{Controls: Ashes}
+\tabin{\otiny}{results/tex/f1_ashes.tex}
+{\scriptsize A no wipe, B \texttt{rm}, C file-manager delete, D benign app; cells = files of 10 with the trace, min--max. R2 rule: absent in B; \textbf{R3 rule: absent in A, B, C and D}.}
+\end{frame}
+
+\begin{frame}{What MediaStore proves --- and what it does not}
+\begin{itemize}
+  \item MediaStore had a record of the test files in \textbf{every} condition, including all four controls.
+  \item So it proves the files \textbf{existed} (name, size, dates) --- it is OS-level evidence, not a wiper artifact.
+  \item Deleted records (live rows gone) after Shredder 1.0 and Ashes --- but \textbf{also after a normal file-manager delete} (control C). R2 called this wiper-specific; R3 shows it is not.
+  \item It does \textbf{not} prove a wiper was used, nor that content was destroyed.
+  \item Wiper-specific (absent in A--D): usagestats events of the app (= the app was used), Ashes 1.0.0 residue files, Shredder 1.6.1 in-place files, Extirpater's inflated directory.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Content on the raw partition}
+\tabin{\otiny}{results/tex/f2_content.tex}\vspace{-1ex}{\tiny Marker = \texttt{DFMARK} string in every 4\,KiB block; counts from raw \texttt{dd} reads of the userdata partition.}
+\end{frame}
+
+\begin{frame}{Version change: storage layout, not schema}
+\tabin{\oscriptsize}{results/tex/storage_drift.tex}
+\begin{itemize}\small
+  \item Ashes orphan DB only after \textbf{in-place upgrade}; fresh 1.1.0 has none $\Rightarrow$ upgrade path, not version.
+  \item Shredder 1.6.1 has a different signing key: not an update of 1.0; needs a screen lock.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Extirpater (free-space eraser, time-boxed)}
+\begin{itemize}\small
+  \item Fills free space with random files in its cache; does not wipe chosen files (test files were deleted with \texttt{rm} first). Code of 1.6 and 1.8 is identical.
+  \item Not run to completion: filling the guest almost completely hung the emulator once. Runs stop at 600\,s or $<$30\,GB free $\Rightarrow$ about 30--35\,GB of 120\,GB written.
+  \item Result: in 7 of 9 runs \textbf{every} marker was still in the original blocks; in 2 runs 2 of 64 blocks of one file were overwritten.
+  \item Specific traces: usagestats events, app directory inode 1.1--1.2\,MB (20{,}000 empty files). MediaStore rows stayed live.
+  \item One run (\texttt{ext18up\_r1}) deviated: stop failed, app wrote $\approx$25\,min until force-stopped --- kept and flagged.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Validating the drift detector on real drift}
+\begin{itemize}\small
+  \item 3 non-wiping apps with real Room schemas (NewPipe, Tusky, Home Assistant): \NPairs{} version pairs, \NDiffTruth{} hand-labelled changes. \texttt{dfx.py} frozen (git tag) before evaluation.
+  \item Diff precision \NDiffPrecision, recall \NDiffRecall{} (\NDiffTP/\NDiffTruth). Threshold 0.4--0.8: no effect (renames were all easy).
+\end{itemize}
+\tabin{\oscriptsize}{results/tex/f5_levels.tex}
+\end{frame}
+
+\begin{frame}{What is synthetic}
+\begin{itemize}
+  \item The \texttt{wipe\_log $\rightarrow$ wipe\_history} example and the self-test (0\% vs 50\% query success) are \textbf{written by us} --- illustration only.
+  \item Rows in the validation databases are synthetic (one per table); the \textbf{schemas} and change labels are real.
+  \item The scenario person and data are fictional; social apps use spare personal accounts of a team member. Raw acquisitions are never published.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Conclusion and limitations}
+\begin{itemize}
+  \item Shredder and Ashes destroyed content in every scanned run; a plain or file-manager delete left all of it; a time-boxed Extirpater run left almost all of it.
+  \item File names survive through OS-level sources (MediaStore, examiner-caused logcat) --- with controls, these are \emph{not} wiper artifacts.
+  \item Updates changed storage layout; the Ashes orphan DB comes from the upgrade path.
+  \item Limits: one emulator, no encryption, n=3, default methods only, Extirpater time-boxed, drift validation on easy renames.
+\end{itemize}
+\end{frame}
+
+\end{document}

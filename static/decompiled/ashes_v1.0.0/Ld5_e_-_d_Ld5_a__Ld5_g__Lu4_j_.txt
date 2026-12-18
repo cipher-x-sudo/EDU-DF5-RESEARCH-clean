@@ -1,0 +1,183 @@
+// Ld5/e;->d(Ld5/a; Ld5/g;)Lu4/j;
+
+    public final u4.j d(d5.a p43, d5.g p44)
+    {
+        int v2_2 = u4.b.d;
+        String v3_3 = u4.b.g;
+        String v4_8 = a.a.v(this.a, p43.b);
+        if (v4_8 == null) {
+            u4.g v0_1 = p43.b;
+            int v2_1 = new StringBuilder("Storage \'");
+            v2_1.append(v0_1);
+            v2_1.append("\' is not available");
+            throw new IllegalStateException(v2_1.toString());
+        } else {
+            StringBuilder v5_1 = new s4.g();
+            this.e = v5_1;
+            s4.f v7_0 = p43.a;
+            int v8_9 = v4_8.c.toPath();
+            v5.j.d(v8_9, "toPath(...)");
+            long v6_2 = new u4.h(v7_0, v8_9, v4_8.b, q4.a.a(p43.d), p43.e, new u4.i(p43.f));
+            s4.f v7_1 = p43.d;
+            int v8_12 = v4_8.b;
+            String v4_2 = v4_8.h;
+            u4.g v0_52 = p43.f;
+            int v9_5 = new StringBuilder("starting ");
+            v9_5.append(v7_1);
+            v9_5.append(" on ");
+            v9_5.append(v8_12);
+            v9_5.append(" (");
+            v9_5.append(v4_2);
+            v9_5.append("), cap=");
+            v9_5.append(v0_52);
+            android.util.Log.i("Ashes", v9_5.toString());
+            s4.f v7_5 = new s4.f(this.b, v6_2, v5_1, new d5.d(this, v5_1, p44, 0));
+            String v4_7 = v7_5.b;
+            StringBuilder v5_8 = v7_5.q;
+            long v6_3 = v7_5.s;
+            u4.g v0_55 = v7_5.f;
+            Number v15_2 = v7_5.j;
+            int v8_0 = v7_5.e;
+            int v9_0 = v7_5.g;
+            u4.g v10_6 = v7_5.c;
+            int v11_0 = v7_5.r;
+            try {
+                int v9_1;
+                int v14_1;
+                int v8_3;
+                u4.g v10_2;
+                int v1_2;
+                v7_5.j();
+                v10_6.getClass();
+                u4.g v10_9 = ((q4.i) i5.m.k0(v9_0.d));
+                long v12_8 = ((Number) v8_0.a()).longValue();
+                int v14_5 = v7_5.e(v10_9, u4.d.e);
+                v7_5.v = v14_5;
+                int v14_6 = v14_5.ordinal();
+            } catch (s4.c) {
+                v8_3 = u4.b.f;
+                v9_1 = 0;
+                v10_2 = 0;
+                if ((v5_8 == null) || (!v5_8.isEmpty())) {
+                    u4.g v0_37 = v5_8.size();
+                    int v11_1 = 0;
+                    long v12_2 = 0;
+                    while (v12_2 < v0_37) {
+                        int v13_1 = v5_8.get(v12_2);
+                        v12_2++;
+                        if (((s4.d) v13_1).c == w4.a.f) {
+                            v11_1++;
+                            if (v11_1 < 0) {
+                                i5.n.b0();
+                                throw 0;
+                            }
+                        }
+                    }
+                    int v27 = v11_1;
+                } else {
+                    v27 = 0;
+                }
+                try {
+                    v7_5.l(v8_3);
+                    v15_2.a();
+                } catch (u4.g v0_43) {
+                    v15_2.a();
+                    throw v0_43;
+                } catch (u4.g v0_39) {
+                    if (v8_3 == v3_3) {
+                        u4.g v0_40 = s4.f.c(v0_39);
+                        String v3_2 = new StringBuilder();
+                        v3_2.append("release: ");
+                        v3_2.append(v0_40);
+                        v1_2.add(v3_2.toString());
+                        v3_3 = v8_3;
+                    } else {
+                        u4.g v0_42 = s4.f.c(v0_39);
+                        int v8_8 = new StringBuilder();
+                        v8_8.append("release: ");
+                        v8_8.append(v0_42);
+                        v9_1 = v8_8.toString();
+                    }
+                    v15_2.a();
+                    v8_3 = v3_3;
+                }
+                int v41 = v9_1;
+                if ((v8_3 == v2_2) && ((!v1_2.isEmpty()) || ((v10_2 != null) && (!v10_2.a())))) {
+                    v8_3 = u4.b.e;
+                }
+                StringBuilder v23 = v8_3;
+                if ((v10_2 != null) && (!v10_2.a())) {
+                    int v2_3 = v10_2.c;
+                    u4.g v0_47 = v10_2.d;
+                    StringBuilder v5_4 = new StringBuilder("Verification found ");
+                    v5_4.append(v2_3);
+                    v5_4.append(" mismatched bytes in ");
+                    v5_4.append(v0_47);
+                    v5_4.append(" file(s).");
+                    v1_2.add(0, v5_4.toString());
+                }
+                return new u4.j(v4_7.a, v4_7.c, v14_1.a, v14_1.b, v14_1.d.size(), v23, v7_5.v, v7_5.w, v27, v7_5.y, v7_5.x, v7_5.z, v7_5.A, i5.m.u0(v6_3), v10_2, v7_5.B, ((Number) String v44_1.a()).longValue(), i5.m.u0(v1_2), v41);
+            }
+            if (v14_6 == 0) {
+                if (v0_55.b) {
+                    v7_5.b(v10_9);
+                }
+                if (v0_55.e) {
+                    v7_5.h();
+                }
+            } else {
+                if (v14_6 == 1) {
+                    v11_0.add("Fill stopped at the developer cap: crumbs, name scrub and top-up were skipped. This was a partial wipe.");
+                } else {
+                    if (v14_6 != 2) {
+                        throw new e6.p();
+                    } else {
+                    }
+                }
+            }
+            if (v7_5.w == 0) {
+                v11_0.add("No free space was available to overwrite.");
+            }
+            java.util.UUID v18_0;
+            u4.g v0_15;
+            u4.g v0_11 = v10_9.a;
+            int v1_1 = v10_9.b;
+            v5.j.e(v1_1, "pattern");
+            v14_1 = (v1_1 instanceof q4.c);
+            if (v14_1 == 0) {
+                v18_0 = v0_11;
+                if (!(v1_1 instanceof q4.d)) {
+                    v44_1 = v8_0;
+                    v14_1 = v9_0;
+                    v1_2 = v11_0;
+                    throw new e6.p();
+                } else {
+                    v0_15 = "random";
+                }
+            } else {
+                v14_1 = " ";
+                v18_0 = v0_11;
+                v0_15 = "0x".concat(d6.l.f0(((q4.c) v1_1).a(), " ", " 0x"));
+            }
+            v6_3.add(new u4.c(v18_0, v0_15, (v7_5.w + v7_5.x), (((Number) v8_0.a()).longValue() - v12_8), v5_8.size(), 0, 0));
+            v1_2 = v8_0;
+            v8_0 = v4.e.i;
+            v44_1 = v1_2;
+            v1_2 = v11_0;
+            v11_0 = (v7_5.w + v7_5.x);
+            v14_1 = v9_0;
+            v9_0 = v10_9.a;
+            s4.f.g(v7_5, v8_0, v9_0, 0, v11_0, 4);
+            u4.g v0_31 = i5.m.j0(v14_1.d).iterator();
+            while (v0_31.hasNext()) {
+                v7_5.i(((q4.i) v0_31.next()));
+            }
+            if (v4_7.e == u4.f.d) {
+                v8_3 = v2_2;
+            } else {
+                v10_2 = v7_5.n();
+                v8_3 = v2_2;
+                v9_1 = 0;
+            }
+        }
+    }

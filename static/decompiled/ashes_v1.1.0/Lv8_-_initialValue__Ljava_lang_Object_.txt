@@ -1,0 +1,24 @@
+// Lv8;->initialValue()Ljava/lang/Object;
+
+    public final Object initialValue()
+    {
+        switch (this.a) {
+            case 0:
+                int v2_2;
+                int v2_4 = new x8;
+                z8 v0_1 = android.view.Choreographer.getInstance();
+                android.os.Handler v1_1 = android.os.Looper.myLooper();
+                if (v1_1 == null) {
+                    kb.g("no Looper on this thread");
+                    v2_2 = 0;
+                } else {
+                    v2_4(v0_1, yo.r(v1_1));
+                    v2_2 = oo.M(v2_4, v2_4.p);
+                }
+                return v2_2;
+            default:
+                int v2_3 = new java.util.Random;
+                v2_3();
+                return v2_3;
+        }
+    }

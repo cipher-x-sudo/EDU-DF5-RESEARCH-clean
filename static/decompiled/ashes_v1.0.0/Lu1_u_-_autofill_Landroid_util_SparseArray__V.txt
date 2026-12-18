@@ -1,0 +1,78 @@
+// Lu1/u;->autofill(Landroid/util/SparseArray;)V
+
+    public final void autofill(android.util.SparseArray p8)
+    {
+        String v0_0 = 0;
+        v0.i v1_0 = this.E;
+        if (v1_0 != null) {
+            int v2_3 = p8.size();
+            boolean v3_0 = 0;
+            while (v3_0 < v2_3) {
+                Boolean v4_8 = p8.keyAt(v3_0);
+                String v5_4 = ((android.view.autofill.AutofillValue) p8.get(v4_8));
+                if (!v5_4.isText()) {
+                    if (!v5_4.isDate()) {
+                        if (!v5_4.isList()) {
+                            if (v5_4.isToggle()) {
+                                android.util.Log.w("ComposeAutofillManager", "Auto filling toggle fields are not yet supported.");
+                            }
+                        } else {
+                            android.util.Log.w("ComposeAutofillManager", "Auto filling dropdown lists is not yet supported.");
+                        }
+                    } else {
+                        android.util.Log.w("ComposeAutofillManager", "Auto filling Date fields is not yet supported.");
+                    }
+                } else {
+                    Boolean v4_16 = ((t1.f0) v1_0.b.c.b(v4_8));
+                    if (v4_16 != null) {
+                        Boolean v4_17 = v4_16.w();
+                        if (v4_17 != null) {
+                            Boolean v4_19 = v4_17.d.g(b2.g.f);
+                            if (v4_19 == null) {
+                                v4_19 = 0;
+                            }
+                            Boolean v4_0 = ((b2.a) v4_19);
+                            if (v4_0 != null) {
+                                Boolean v4_2 = ((u5.c) v4_0.b);
+                                if (v4_2 != null) {
+                                    v4_2.g(new e2.h(v5_4.getTextValue().toString()));
+                                }
+                            }
+                        }
+                    }
+                }
+                v3_0++;
+            }
+        }
+        v0.i v1_2 = this.D;
+        if (v1_2 != null) {
+            v0.i v1_1 = ((v0.i) v1_2.e);
+            if (!v1_1.a.isEmpty()) {
+                int v2_2 = p8.size();
+                while (v0_0 < v2_2) {
+                    boolean v3_1 = p8.keyAt(v0_0);
+                    Boolean v4_5 = ((android.view.autofill.AutofillValue) p8.get(v3_1));
+                    if (!v4_5.isText()) {
+                        if (v4_5.isDate()) {
+                            throw new h5.g("An operation is not implemented: b/138604541: Add onFill() callback for date");
+                        } else {
+                            if (v4_5.isList()) {
+                                throw new h5.g("An operation is not implemented: b/138604541: Add onFill() callback for list");
+                            } else {
+                                if (v4_5.isToggle()) {
+                                    throw new h5.g("An operation is not implemented: b/138604541:  Add onFill() callback for toggle");
+                                }
+                            }
+                        }
+                    } else {
+                        v4_5.getTextValue().toString();
+                        if (v1_1.a.get(Integer.valueOf(v3_1)) != null) {
+                            throw new ClassCastException();
+                        }
+                    }
+                    v0_0++;
+                }
+            }
+        }
+        return;
+    }

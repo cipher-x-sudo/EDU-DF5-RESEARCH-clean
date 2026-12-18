@@ -1,0 +1,20 @@
+\begin{table}[H]
+\centering
+\small
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{3.4cm}|c|X|X|}
+\hline
+\rowcolor{light_blue_bg}\textbf{Condition} & \textbf{Runs} & \textbf{SQLite databases in app data} & \textbf{Shared preferences} \\
+\hline
+Ashes 1.0.0 & 3 & androidx.work.workdb (9 tables) & none \\ \hline
+Ashes 1.1.0 upgrade & 3 & androidx.work.workdb (9 tables) & none \\ \hline
+Ashes 1.1.0 fresh & 3 & none & none \\ \hline
+Shredder 1.0 & 3 & none & none \\ \hline
+Shredder 1.6.1 (fresh) & 3 & none & none \\ \hline
+Extirpater 1.6 & 3 & none & none \\ \hline
+Extirpater 1.8 upgrade & 3 & none & none \\ \hline
+Extirpater 1.8 fresh & 3 & none & none \\ \hline
+\end{tabularx}
+\caption{Storage layout found in the app's private data after each R2 run (all runs of a condition agree unless several values are listed).}
+\label{tab:storage}
+\end{table}

@@ -1,0 +1,357 @@
+// Lbe;->d(Lct; I I)Lm91;
+
+    public final m91 d(ct p30, int p31, int p32)
+    {
+        int v2_6 = p31;
+        x91 v8_6 = ((ua0) this.c);
+        java.util.ArrayList v11_0 = x91.g;
+        long v12_7 = p30.a;
+        int v9_0 = p30.c;
+        t20 v13_1 = ((t20) this.e);
+        int v14 = ((kr1) this.a).d;
+        int v3_0 = "Cannot open for writing: ";
+        int v15_1 = new java.util.ArrayList();
+        int v10_1 = new tz0();
+        long v5_3 = new vz0();
+        int v6_10 = new rz0();
+        java.util.ArrayList v7_4 = new uz0();
+        v7_4.e = p30.d;
+        try {
+            int v26;
+            int v17_1;
+            int v2_7;
+            Exception v0_27 = v12_7.openFileDescriptor(p30.b, "rw");
+        } catch (Exception v0_31) {
+            v2_7 = v7_4;
+            v17_1 = v10_1;
+            v26 = v11_0;
+            java.util.ArrayList v7_6 = v15_1;
+            int v3_11 = v17_1;
+            x91 v8_3 = v26;
+            return be.e(p30, v2_7, v3_11, this, v5_3, v6_10, v7_6, v8_3, v3_0.concat(be.b(v0_31)), 768);
+        } catch (iy) {
+            v3_11 = v17_1;
+            return be.e(p30, v2_7, v3_11, this, v5_3, v6_10, v7_6, x91.h, 0, 1792);
+        } catch (Exception v0_28) {
+            v3_11 = v17_1;
+            v8_3 = v26;
+            return be.e(p30, v2_7, v3_11, this, v5_3, v6_10, v7_6, v8_3, be.b(v0_28), 768);
+        } catch (iy) {
+            return be.e(p30, v2_7, v3_11, this, v5_3, v6_10, v7_6, x91.h, 0, 1792);
+        } catch (Exception v0_28) {
+            return be.e(p30, v2_7, v3_11, this, v5_3, v6_10, v7_6, v8_3, be.b(v0_28), 768);
+        }
+        if (v0_27 == null) {
+            v2_7 = v7_4;
+            v17_1 = v10_1;
+            v26 = v11_0;
+            v7_6 = v15_1;
+            try {
+                throw new java.io.IOException("The provider returned no file descriptor");
+            } catch (Exception v0_31) {
+            }
+        } else {
+            be v4_20 = v0_27.getFileDescriptor();
+            v4_20.getClass();
+            un1 v16_2 = v5_3;
+            try {
+                int v17_3 = v6_10;
+                v6_10 = 12;
+                try {
+                    ct v1_28 = new yq0(v4_20, new m2(v0_27, 12));
+                    v3_0 = v1_28.e;
+                    try {
+                        v7_4.e = v1_28.b();
+                        be v4_18 = v14.size();
+                        Exception v0_50 = 0;
+                    } catch (Exception v0_0) {
+                        int v24 = v1_28;
+                        v2_7 = v7_4;
+                        v26 = v11_0;
+                        v7_6 = v15_1;
+                        v5_3 = v16_2;
+                        v6_10 = v17_3;
+                        v17_1 = v10_1;
+                        v24.close();
+                        throw v0_0;
+                    }
+                    while(true) {
+                        ct v1_1;
+                        int v27_0;
+                        android.content.ContentResolver v21_0;
+                        int v23_0;
+                        long v5_10 = gy.i;
+                        if (v0_50 >= v4_18) {
+                            break;
+                        }
+                        int v22 = (v0_50 + 1);
+                        int v6_1 = ((rr1) v14.get(v0_50));
+                        android.content.ContentResolver v21_2 = v1_28;
+                        if (v7_4.e == 0) {
+                            v24 = v21_2;
+                            v1_1 = this;
+                            v27_0 = v9_0;
+                            v26 = v11_0;
+                            v11_0 = v16_2;
+                            v23_0 = 1;
+                            v9_0 = v7_4;
+                            v21_0 = v12_7;
+                            un1 v16_0 = v14;
+                            v14 = v17_3;
+                            java.util.ArrayList v7_0 = v2_6;
+                            int v17_0 = v3_0;
+                            try {
+                                if ((((un1) v1_1.b) == un1.e) || (v9_0.e <= 0)) {
+                                    java.util.ArrayList v7_1 = v9_0;
+                                } else {
+                                    int v6_3 = ((rr1) ki.i0(v16_0));
+                                    long v12_0 = xo.x(v6_3.b, v8_6, v6_3.a, v5_10, v7_0);
+                                    v7_1 = v9_0;
+                                    Exception v0_10 = v6_3;
+                                    int v6_4 = new hy(this, v7_0, p32, p30, v6_3, v7_1, 1);
+                                    this.a();
+                                    com.norypt.ashes.platform.fs.NativeIo.a(v17_0);
+                                    int v3_2 = v12_0;
+                                    int v2_4 = v24;
+                                    x91 v8_1 = this.f(v2_4, v3_2, v7_1.e, v6_4);
+                                    v24 = v2_4;
+                                    v9_0 = v3_2;
+                                    long v12_1 = v6_4;
+                                    if (!v8_1.a()) {
+                                        this.a();
+                                        int v6_6 = v7_1;
+                                        long v19_0 = v7_1.e;
+                                        v7_1 = v6_6;
+                                        int v6_7 = new hy(this, p31, p32, p30, v0_10, v6_6, 2);
+                                        int v3_4 = v9_0;
+                                        v2_4 = v24;
+                                        this.c(v2_4, v3_4, v19_0, v6_7);
+                                        try {
+                                            v2_4.a();
+                                        } catch (Exception v0_13) {
+                                            Exception v0_14 = be.b(v0_13);
+                                            ct v1_9 = new StringBuilder();
+                                            v1_9.append("fsync failed after rewriting the final pass: ");
+                                            v1_9.append(v0_14);
+                                            v15_1.add(v1_9.toString());
+                                        }
+                                        com.norypt.ashes.platform.fs.NativeIo.a(v17_0);
+                                        Exception v0_16 = this.f(v2_4, v3_4, v7_1.e, v12_1);
+                                        v24 = v2_4;
+                                        ct v1_14;
+                                        if (!v0_16.a()) {
+                                            ct v1_12 = v0_16.c;
+                                            int v3_6 = new StringBuilder();
+                                            v3_6.append("Verification found ");
+                                            v3_6.append(v1_12);
+                                            v3_6.append(" mismatched bytes, also after rewriting the final pass.");
+                                            v1_14 = v3_6.toString();
+                                        } else {
+                                            ct v1_15 = v8_1.c;
+                                            int v3_8 = new StringBuilder();
+                                            v3_8.append("Verification first found ");
+                                            v3_8.append(v1_15);
+                                            v3_8.append(" mismatched bytes; the final pass was rewritten and then verified.");
+                                            v1_14 = v3_8.toString();
+                                        }
+                                        v15_1.add(v1_14);
+                                        v8_1 = v0_16;
+                                    }
+                                    v11_0.f = v8_1;
+                                }
+                            } catch (Exception v0_0) {
+                                v2_7 = v7_1;
+                                v17_1 = v10_1;
+                                v5_3 = v11_0;
+                                v6_10 = v14;
+                                v7_6 = v15_1;
+                            }
+                            int v2_8 = v7_1;
+                            try {
+                                java.util.ArrayList v7_5 = v2_8.e;
+                                v9_0 = v7_5;
+                                v17_1 = v10_1;
+                                long v19_1 = v11_0;
+                                int v3_10 = v27_0;
+                                v11_0 = v2_8;
+                                v2_7 = p32;
+                                try {
+                                    v13_1.h(new l91(p31, p32, v3_10, k91.g, v16_0.size(), v16_0.size(), v7_5, v9_0));
+                                    try {
+                                        v24.d();
+                                        ct v1_18 = v23_0;
+                                        try {
+                                            v14.e = v1_18;
+                                            try {
+                                                v24.close();
+                                                java.util.ArrayList v7_7 = v11_0.e;
+                                                int v23_1 = v1_18;
+                                                v13_1.h(new l91(p31, p32, v3_10, k91.h, v16_0.size(), v16_0.size(), v7_7, v7_7));
+                                                try {
+                                                } catch (Exception) {
+                                                }
+                                                if (android.provider.DocumentsContract.deleteDocument(v21_0, p30.b)) {
+                                                    int v15_2 = v11_0;
+                                                    java.util.ArrayList v11_1 = v15_1;
+                                                    long v12_4 = v19_1;
+                                                    try {
+                                                        java.util.ArrayList v7_8 = v15_2.e;
+                                                        v13_1.h(new l91(p31, p32, v3_10, k91.i, v16_0.size(), v16_0.size(), v7_8, v7_8));
+                                                    } catch (iy) {
+                                                        v7_6 = v11_1;
+                                                        v5_3 = v12_4;
+                                                        v6_10 = v14;
+                                                        v2_7 = v15_2;
+                                                    } catch (Exception v0_28) {
+                                                    }
+                                                    if (!v11_1.isEmpty()) {
+                                                        Exception v0_36 = x91.f;
+                                                    } else {
+                                                        Exception v0_35 = ((wn1) v12_4.f);
+                                                        if (v0_35 == null) {
+                                                            int v6_14 = v23_1;
+                                                        } else {
+                                                            v6_14 = v0_35.a();
+                                                        }
+                                                        if (v6_14 == 0) {
+                                                        } else {
+                                                            v0_36 = x91.e;
+                                                        }
+                                                    }
+                                                    v7_6 = v11_1;
+                                                    v5_3 = v12_4;
+                                                    v6_10 = v14;
+                                                    v2_7 = v15_2;
+                                                    v3_11 = v17_1;
+                                                    try {
+                                                        return be.e(p30, v2_7, v3_11, this, v5_3, v6_10, v7_6, v0_36, 0, 1024);
+                                                    } catch (Exception v0_28) {
+                                                    }
+                                                } else {
+                                                    try {
+                                                        v2_7 = v11_0;
+                                                        v6_10 = v14;
+                                                        v7_6 = v15_1;
+                                                        v3_11 = v17_1;
+                                                        v5_3 = v19_1;
+                                                        v8_3 = v26;
+                                                    } catch (iy) {
+                                                        v7_6 = v15_1;
+                                                        v6_10 = v14;
+                                                        v2_7 = v11_0;
+                                                        v3_11 = v17_1;
+                                                        v5_3 = v19_1;
+                                                        return be.e(p30, v2_7, v3_11, this, v5_3, v6_10, v7_6, x91.h, 0, 1792);
+                                                    } catch (Exception v0_28) {
+                                                        v15_2 = v11_0;
+                                                        v11_1 = v15_1;
+                                                        v12_4 = v19_1;
+                                                    }
+                                                    return be.e(p30, v2_7, v3_11, this, v5_3, v6_10, v7_6, v8_3, "The file was overwritten but could not be deleted.", 512);
+                                                }
+                                                v7_6 = v11_1;
+                                                v5_3 = v12_4;
+                                                v6_10 = v14;
+                                                v2_7 = v15_2;
+                                            } catch (iy) {
+                                                v2_7 = v11_0;
+                                                v6_10 = v14;
+                                                v7_6 = v15_1;
+                                            } catch (Exception v0_28) {
+                                                v2_7 = v11_0;
+                                                v6_10 = v14;
+                                                v7_6 = v15_1;
+                                                v5_3 = v19_1;
+                                            }
+                                        } catch (Exception v0_20) {
+                                            Exception v0_22 = be.b(v0_20);
+                                            int v2_10 = new StringBuilder();
+                                            v2_10.append("The provider refused to truncate the file: ");
+                                            v2_10.append(v0_22);
+                                            v15_1.add(v2_10.toString());
+                                        }
+                                    } catch (Exception v0_20) {
+                                        v1_18 = v23_0;
+                                    }
+                                } catch (Exception v0_0) {
+                                    v2_7 = v11_0;
+                                    v6_10 = v14;
+                                    v7_6 = v15_1;
+                                    v5_3 = v19_1;
+                                }
+                            } catch (Exception v0_0) {
+                            }
+                        } else {
+                            this.a();
+                            v24 = v7_4.e;
+                            long v5_7 = v6_1;
+                            int v6_15 = v7_4;
+                            be v20 = v4_18;
+                            v26 = v11_0;
+                            v11_0 = v16_2;
+                            un1 v16_1 = v14;
+                            v14 = v17_3;
+                            int v17_2 = v3_0;
+                            java.util.ArrayList v7_10 = v2_6;
+                            int v27_1 = v9_0;
+                            int v2_13 = v21_2;
+                            v9_0 = v6_15;
+                            v21_2 = v12_7;
+                            int v6_16 = new hy(this, v2_6, p32, p30, v5_7, v6_15, 0);
+                            long v12_6 = v5_7;
+                            this.c(v2_13, xo.x(v6_1.b, v8_6, v6_1.a, v5_10, v2_6), v24, v6_16);
+                            v24 = v2_13;
+                            try {
+                                v24.a();
+                            } catch (Exception v0_45) {
+                                int v2_14 = v12_6.a;
+                                Exception v0_46 = be.b(v0_45);
+                                int v3_15 = new StringBuilder();
+                                v3_15.append("fsync failed after pass ");
+                                v3_15.append(v2_14);
+                                v3_15.append(": ");
+                                v3_15.append(v0_46);
+                                v15_1.add(v3_15.toString());
+                            }
+                            v10_1.e = (v10_1.e + 1);
+                            v2_6 = v7_10;
+                            v7_4 = v9_0;
+                            v3_0 = v17_2;
+                            v4_18 = v20;
+                            v12_7 = v21_2;
+                            v0_50 = v22;
+                            v1_28 = v24;
+                            v9_0 = v27_1;
+                            v17_3 = v14;
+                            v14 = v16_1;
+                            v16_2 = v11_0;
+                            v11_0 = v26;
+                        }
+                        v24 = v21_2;
+                        v2_7 = v9_0;
+                    }
+                    v24 = v1_28;
+                    v27_0 = v9_0;
+                    v26 = v11_0;
+                    v21_0 = v12_7;
+                    v11_0 = v16_2;
+                    v23_0 = 1;
+                    v1_1 = this;
+                    v9_0 = v7_4;
+                } catch (Exception v0_31) {
+                    v2_7 = v7_4;
+                    v26 = v11_0;
+                    v7_6 = v15_1;
+                    v5_3 = v16_2;
+                    v6_10 = v17_3;
+                    v17_1 = v10_1;
+                }
+            } catch (Exception v0_31) {
+                v2_7 = v7_4;
+                v17_1 = v10_1;
+                v26 = v11_0;
+                v7_6 = v15_1;
+                v5_3 = v16_2;
+            }
+        }
+    }

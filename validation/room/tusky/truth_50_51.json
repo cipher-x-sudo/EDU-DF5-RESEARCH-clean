@@ -1,0 +1,16 @@
+{
+ "app": "tusky",
+ "old": 50,
+ "new": 51,
+ "db": "tuskyDB.db",
+ "changes": [
+  {
+   "kind": "column_added",
+   "table": "AccountEntity",
+   "column": "notificationMarkerId",
+   "new_type": "TEXT",
+   "evidence": "app/src/main/java/com/keylesspalace/tusky/db/AppDatabase.java:72 @AutoMigration(from = 50, to = 51) (no spec); field present only in 51.json"
+  }
+ ],
+ "index_changes": []
+}

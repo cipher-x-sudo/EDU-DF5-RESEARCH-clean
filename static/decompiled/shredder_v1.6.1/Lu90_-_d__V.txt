@@ -1,0 +1,51 @@
+// Lu90;->d()V
+
+    public final void d()
+    {
+        ln0 v1_0 = this.c;
+        if (n90.H(3)) {
+            q90 v0_11 = new StringBuilder("moveto CREATED: ");
+            v0_11.append(v1_0);
+            android.util.Log.d("FragmentManager", v0_11.toString());
+        }
+        q90 v0_3;
+        q90 v0_2 = v1_0.f;
+        if (v0_2 == null) {
+            v0_3 = 0;
+        } else {
+            v0_3 = v0_2.getBundle("savedInstanceState");
+        }
+        if (v1_0.M) {
+            v1_0.e = 1;
+            n90 v6_1 = v1_0.f;
+            if (v6_1 != null) {
+                n90 v6_2 = v6_1.getBundle("childFragmentManager");
+                if (v6_2 != null) {
+                    v1_0.x.U(v6_2);
+                    n90 v6_3 = v1_0.x;
+                    v6_3.E = 0;
+                    v6_3.F = 0;
+                    v6_3.L.g = 0;
+                    v6_3.t(1);
+                }
+            }
+            return;
+        } else {
+            n90 v6_4 = this.a;
+            v6_4.u(0);
+            v1_0.x.O();
+            v1_0.e = 1;
+            v1_0.G = 0;
+            v1_0.P.a(new y80());
+            v1_0.w(v0_3);
+            v1_0.M = 1;
+            if (!v1_0.G) {
+                gl.e(v1_0, " did not call through to super.onCreate()");
+                return;
+            } else {
+                v1_0.P.d(ln0.ON_CREATE);
+                v6_4.p(0);
+                return;
+            }
+        }
+    }

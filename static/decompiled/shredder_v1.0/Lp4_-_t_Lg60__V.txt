@@ -1,0 +1,17 @@
+// Lp4;->t(Lg60;)V
+
+    public void t(g60 p4)
+    {
+        java.util.HashMap v0_1 = ((java.util.HashMap) this.g);
+        k50 v1 = p4.c;
+        if (v1.F) {
+            ((c60) this.i).f(v1);
+        }
+        if ((v0_1.get(v1.j) == p4) && ((((g60) v0_1.put(v1.j, 0)) != null) && (z50.H(2)))) {
+            String v3_7 = new StringBuilder;
+            v3_7("Removed fragment from active set ");
+            v3_7.append(v1);
+            android.util.Log.v("FragmentManager", v3_7.toString());
+        }
+        return;
+    }

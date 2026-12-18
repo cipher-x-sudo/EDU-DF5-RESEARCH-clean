@@ -1,0 +1,12 @@
+// Lus/spotco/extirpater/Utils;->getRandomString(Ljava/util/Random; I)Ljava/lang/String;
+
+    public static String getRandomString(java.util.Random p4, int p5)
+    {
+        StringBuilder v0_1 = new StringBuilder();
+        int v1 = 0;
+        while (v1 < p5) {
+            v0_1.append("abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890".charAt(p4.nextInt(62)));
+            v1++;
+        }
+        return v0_1.toString();
+    }

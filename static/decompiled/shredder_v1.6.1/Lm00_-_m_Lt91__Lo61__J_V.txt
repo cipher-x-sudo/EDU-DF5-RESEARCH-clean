@@ -1,0 +1,43 @@
+// Lm00;->m(Lt91; Lo61; J)V
+
+    public static final void m(t91 p16, o61 p17, long p18)
+    {
+        cy v1_2 = ((cy) p16.f);
+        f02 v4 = v1_2.b;
+        f02 v5 = v1_2.a;
+        long v7 = p17.b;
+        if (m00.u(p17)) {
+            int v6_0 = v5.d;
+            java.util.Arrays.fill(v6_0, 0, v6_0.length, 0);
+            v5.e = 0;
+            int v6_1 = v4.d;
+            java.util.Arrays.fill(v6_1, 0, v6_1.length, 0);
+            v4.e = 0;
+            v1_2.c = 0;
+        }
+        if (!m00.w(p17)) {
+            int v6_3 = p17.k;
+            if (v6_3 == 0) {
+                v6_3 = c40.e;
+            }
+            int v13_2 = v6_3.size();
+            int v14 = 0;
+            while (v14 < v13_2) {
+                wc0 v15_1 = ((wc0) v6_3.get(v14));
+                v1_2.a(v15_1.a, gz0.e(v15_1.c, p18));
+                v14++;
+            }
+            v1_2.a(v7, gz0.e(p17.l, p18));
+        }
+        if ((m00.w(p17)) && ((v7 - v1_2.c) > 40)) {
+            kw[] v0_3 = v5.d;
+            java.util.Arrays.fill(v0_3, 0, v0_3.length, 0);
+            v5.e = 0;
+            kw[] v0_4 = v4.d;
+            java.util.Arrays.fill(v0_4, 0, v0_4.length, 0);
+            v4.e = 0;
+            v1_2.c = 0;
+        }
+        v1_2.c = v7;
+        return;
+    }

@@ -1,0 +1,27 @@
+// Lq30;->c0(I I)V
+
+    public final void c0(int p5, int p6)
+    {
+        if (this.h0(p5) != p6) {
+            if (p5 >= 0) {
+                int[] v0_1 = this.o;
+                if (v0_1 == null) {
+                    int[] v0_5 = this.H.c;
+                    int[] v1 = new int[v0_5];
+                    java.util.Arrays.fill(v1, 0, v0_5, -1);
+                    this.o = v1;
+                    v0_1 = v1;
+                }
+                v0_1[p5] = p6;
+            } else {
+                int[] v0_2 = this.p;
+                if (v0_2 == null) {
+                    v0_2 = new yk0();
+                    this.p = v0_2;
+                }
+                v0_2.f(p5, p6);
+                return;
+            }
+        }
+        return;
+    }

@@ -1,0 +1,23 @@
+// Lk4/b;->k(Landroidx/work/impl/foreground/SystemForegroundService; I Landroid/app/Notification; I)V
+
+    public static void k(androidx.work.impl.foreground.SystemForegroundService p2, int p3, android.app.Notification p4, int p5)
+    {
+        try {
+            p2.startForeground(p3, p4, p5);
+            return;
+        } catch (SecurityException v2_1) {
+            if (c4.t.e().a > 5) {
+                return;
+            } else {
+                android.util.Log.w(androidx.work.impl.foreground.SystemForegroundService.h, "Unable to start foreground service", v2_1);
+                return;
+            }
+        } catch (SecurityException v2_2) {
+            if (c4.t.e().a > 5) {
+                return;
+            } else {
+                android.util.Log.w(androidx.work.impl.foreground.SystemForegroundService.h, "Unable to start foreground service", v2_2);
+                return;
+            }
+        }
+    }

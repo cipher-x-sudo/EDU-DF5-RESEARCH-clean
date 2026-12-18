@@ -1,0 +1,11 @@
+test_file,status,current_size,percent_original_blocks,overwrite_pattern
+DF_ctlB_ashes_r3_jpg1.jpg,removed,,,
+DF_ctlB_ashes_r3_jpg2.jpg,removed,,,
+DF_ctlB_ashes_r3_pdf1.pdf,removed,,,
+DF_ctlB_ashes_r3_pdf2.pdf,removed,,,
+DF_ctlB_ashes_r3_doc1.doc,removed,,,
+DF_ctlB_ashes_r3_doc2.doc,removed,,,
+DF_ctlB_ashes_r3_txt1.txt,removed,,,
+DF_ctlB_ashes_r3_txt2.txt,removed,,,
+DF_ctlB_ashes_r3_realjpg1.jpg,removed,,,
+DF_ctlB_ashes_r3_realpdf1.pdf,removed,,,

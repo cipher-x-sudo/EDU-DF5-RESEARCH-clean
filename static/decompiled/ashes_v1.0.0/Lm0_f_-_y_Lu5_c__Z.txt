@@ -1,0 +1,77 @@
+// Lm0/f;->y(Lu5/c;)Z
+
+    public final boolean y(u5.c p16)
+    {
+        int v1_0 = p16;
+        int v8 = this.E();
+        Object[] v9 = 0;
+        int v5_6 = new a2.m(19, 0);
+        int v10 = 0;
+        if (this.i != null) {
+            m0.a v12 = this.j(0);
+            m0.f v0_1 = 32;
+            while ((v0_1 == 32) && (v12.hasNext())) {
+                v0_1 = this.w(p16, ((Object[]) v12.next()), 32, v5_6);
+            }
+            if (v0_1 != 32) {
+                int v14_0 = ((v12.d - 1) << 5);
+                int v7_1 = new java.util.ArrayList();
+                int v6_1 = new java.util.ArrayList();
+                Object[] v4_0 = v0_1;
+                while (v12.hasNext()) {
+                    v4_0 = this.v(v1_0, ((Object[]) v12.next()), 32, v4_0, v5_6, v6_1, v7_1);
+                    v1_0 = p16;
+                }
+                Object[] v4_3;
+                int v1_4 = this.v(p16, this.j, v8, v4_0, v5_6, v6_1, v7_1);
+                Object[] v2_4 = v5_6.e;
+                v5.j.c(v2_4, "null cannot be cast to non-null type kotlin.Array<kotlin.Any?>");
+                Object[] v2_5 = ((Object[]) v2_4);
+                java.util.Arrays.fill(v2_5, v1_4, 32, 0);
+                if (!v7_1.isEmpty()) {
+                    v4_3 = this.r(this.i, v14_0, this.g, v7_1.iterator());
+                } else {
+                    v4_3 = this.i;
+                    v5.j.b(v4_3);
+                }
+                int v14_1 = (v14_0 + (v7_1.size() << 5));
+                if ((v14_1 & 31) != 0) {
+                    i0.m1.a("invalid size");
+                }
+                if (v14_1 != 0) {
+                    int v5_7 = (v14_1 - 1);
+                    while(true) {
+                        int v6_3 = this.g;
+                        if ((v5_7 >> v6_3) != 0) {
+                            break;
+                        }
+                        this.g = (v6_3 - 5);
+                        Object[] v4_4 = v4_3[0];
+                        v5.j.c(v4_4, "null cannot be cast to non-null type kotlin.Array<kotlin.Any?>");
+                        v4_3 = ((Object[]) v4_4);
+                    }
+                    v9 = this.o(v4_3, v5_7, v6_3);
+                } else {
+                    this.g = 0;
+                }
+                this.i = v9;
+                this.j = v2_5;
+                this.k = (v14_1 + v1_4);
+                v10 = 1;
+            } else {
+                m0.f v0_8 = this.x(p16, v8, v5_6);
+                if (v0_8 == null) {
+                    this.q(this.i, this.k, this.g);
+                }
+                if (v0_8 != v8) {
+                }
+            }
+        } else {
+            if (this.x(p16, v8, v5_6) != v8) {
+            }
+        }
+        if (v10 != 0) {
+            this.modCount = (this.modCount + 1);
+        }
+        return v10;
+    }

@@ -1,0 +1,6 @@
+// Le/f;->a()Ljava/lang/Object;
+
+    public final Object a()
+    {
+        return Integer.valueOf((y5.d.e.a().nextInt(2147418112) + 65536));
+    }

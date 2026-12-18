@@ -1,0 +1,7 @@
+// Lsd;->j(I)V
+
+    public final void j(int p1)
+    {
+        android.util.Log.e("AppCompatSpinner", "Cannot set vertical offset for MODE_DIALOG, ignoring");
+        return;
+    }

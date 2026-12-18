@@ -1,0 +1,17 @@
+// Lwy0;->x(Ly60; I Lu2;)I
+
+    public final int x(y60 p2, int p3, u2 p4)
+    {
+        int v2_1 = this.w(p2, this.l, p3, p4);
+        int v4_3 = p4.a;
+        if (v2_1 != p3) {
+            v4_3.getClass();
+            int v4_4 = ((Object[]) v4_3);
+            java.util.Arrays.fill(v4_4, v2_1, p3, 0);
+            this.l = v4_4;
+            this.m = (this.m - (p3 - v2_1));
+            return v2_1;
+        } else {
+            return p3;
+        }
+    }

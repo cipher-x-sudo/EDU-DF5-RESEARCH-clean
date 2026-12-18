@@ -1,0 +1,29 @@
+// Lcom/viruchith/shredder/MainActivity;->v(Lz50;)Z
+
+    public static boolean v(z50 p4)
+    {
+        java.util.Iterator v4_3 = p4.c.p().iterator();
+        int v0_0 = 0;
+        while (v4_3.hasNext()) {
+            ij0 v1_1 = ((k50) v4_3.next());
+            if (v1_1 != null) {
+                int v2_1;
+                int v2_0 = v1_1.x;
+                if (v2_0 != 0) {
+                    v2_1 = v2_0.z;
+                } else {
+                    v2_1 = 0;
+                }
+                if (v2_1 != 0) {
+                    v0_0 |= com.viruchith.shredder.MainActivity.v(v1_1.i());
+                }
+                if (v1_1.Q.c.compareTo(ij0.i) >= 0) {
+                    int v0_1 = v1_1.Q;
+                    v0_1.c("setCurrentState");
+                    v0_1.e(ij0.h);
+                    v0_0 = 1;
+                }
+            }
+        }
+        return v0_0;
+    }

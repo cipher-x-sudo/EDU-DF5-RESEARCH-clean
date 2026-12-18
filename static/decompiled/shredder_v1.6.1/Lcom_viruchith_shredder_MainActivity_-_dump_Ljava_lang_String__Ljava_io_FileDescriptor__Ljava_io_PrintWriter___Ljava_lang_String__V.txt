@@ -1,0 +1,71 @@
+// Lcom/viruchith/shredder/MainActivity;->dump(Ljava/lang/String; Ljava/io/FileDescriptor; Ljava/io/PrintWriter; [Ljava/lang/String;)V
+
+    public final void dump(String p6, java.io.FileDescriptor p7, java.io.PrintWriter p8, String[] p9)
+    {
+        super.dump(p6, p7, p8, p9);
+        if ((p9 != null) && (p9.length != 0)) {
+            int v1_13 = p9[0];
+            switch (v1_13.hashCode()) {
+                case -645125871:
+                    if ((v1_13.equals("--translation")) && (android.os.Build$VERSION.SDK_INT >= 31)) {
+                    }
+                    break;
+                case 100470631:
+                    if (v1_13.equals("--dump-dumpable")) {
+                        if (android.os.Build$VERSION.SDK_INT >= 33) {
+                        }
+                    }
+                    break;
+                case 472614934:
+                    if (v1_13.equals("--list-dumpables")) {
+                    }
+                    break;
+                case 1159329357:
+                    if ((v1_13.equals("--contentcapture")) && (android.os.Build$VERSION.SDK_INT >= 29)) {
+                    }
+                    break;
+                case 1455016274:
+                    if ((v1_13.equals("--autofill")) && (android.os.Build$VERSION.SDK_INT >= 26)) {
+                    }
+                    break;
+                default:
+            }
+            return;
+        }
+        p8.print(p6);
+        p8.print("Local FragmentActivity ");
+        p8.print(Integer.toHexString(System.identityHashCode(this)));
+        p8.println(" State:");
+        int v1_16 = new StringBuilder();
+        v1_16.append(p6);
+        v1_16.append("  ");
+        int v1_17 = v1_16.toString();
+        p8.print(v1_17);
+        p8.print("mCreated=");
+        p8.print(this.y);
+        p8.print(" mResumed=");
+        p8.print(this.z);
+        p8.print(" mStopped=");
+        p8.print(this.A);
+        if (this.getApplication() != null) {
+            int v2_22 = ((gp0) new hk1(this.g(), gp0.c).q(la1.a(gp0))).b;
+            if (v2_22.g > 0) {
+                p8.print(v1_17);
+                p8.println("Loaders:");
+                if (v2_22.g > 0) {
+                    if (v2_22.c(0) == null) {
+                        p8.print(v1_17);
+                        p8.print("  #");
+                        p8.print(v2_22.e[0]);
+                        p8.print(": ");
+                        throw 0;
+                    } else {
+                        nn1.a();
+                        return;
+                    }
+                }
+            }
+        }
+        ((c90) this.w.f).s.v(p6, p7, p8, p9);
+        return;
+    }

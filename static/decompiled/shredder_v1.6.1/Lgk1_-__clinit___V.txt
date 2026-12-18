@@ -1,0 +1,30 @@
+// Lgk1;-><clinit>()V
+
+    static gk1()
+    {
+        gk1.a = new java.security.SecureRandom();
+        gk1.b = new java.util.concurrent.ThreadPoolExecutor(Runtime.getRuntime().availableProcessors(), Runtime.getRuntime().availableProcessors(), 60, java.util.concurrent.TimeUnit.SECONDS, new java.util.concurrent.ArrayBlockingQueue(1024), new java.util.concurrent.ThreadPoolExecutor$CallerRunsPolicy());
+        bk1 v0_4 = Float.valueOf(0);
+        gk1.c = oh0.h(v0_4);
+        gk1.d = oh0.h("");
+        long v2_1 = c40.e;
+        gk1.e = oh0.h(v2_1);
+        gk1.f = oh0.h(Integer.valueOf(0));
+        gk1.g = oh0.h(new ea0(0, fa0.e, 0, 0, 0, "Idle"));
+        gk1.h = oh0.h(v0_4);
+        gk1.i = oh0.h("");
+        gk1.j = oh0.h(v2_1);
+        gk1.k = oh0.h(0);
+        bk1 v0_11 = bk1.f;
+        gk1.l = oh0.h(v0_11);
+        Object v1_5 = Boolean.FALSE;
+        gk1.m = oh0.h(v1_5);
+        gk1.n = oh0.h(v1_5);
+        gk1.o = new java.util.concurrent.atomic.AtomicLong(0);
+        gk1.p = new java.util.concurrent.atomic.AtomicLong(0);
+        gk1.q = new java.util.concurrent.ConcurrentHashMap();
+        gk1.r = new Object();
+        gk1.s = new Object();
+        gk1.t = v0_11;
+        return;
+    }

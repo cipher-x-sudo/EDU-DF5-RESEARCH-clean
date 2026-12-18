@@ -1,0 +1,11 @@
+// Lcom/viruchith/shredder/ShredderService;->onCreate()V
+
+    public final void onCreate()
+    {
+        super.onCreate();
+        if (android.os.Build$VERSION.SDK_INT >= 26) {
+            bf.k();
+            bf.l(((android.app.NotificationManager) this.getSystemService(android.app.NotificationManager)), bf.b(this.f));
+        }
+        return;
+    }

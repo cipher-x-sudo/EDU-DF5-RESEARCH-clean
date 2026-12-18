@@ -1,0 +1,152 @@
+// Lwc;->a(Landroid/view/View; Lj32;)Lj32;
+
+    public final j32 a(android.view.View p17, j32 p18)
+    {
+        int v8_6;
+        android.view.WindowInsets v3_2 = p18.a;
+        int v4_2 = v3_2.k().b;
+        t22 v5_6 = this.f;
+        int v6_4 = v5_6.h;
+        int v7 = v3_2.k().b;
+        android.view.View v0_6 = v5_6.q;
+        if ((v0_6 == null) || (!(v0_6.getLayoutParams() instanceof android.view.ViewGroup$MarginLayoutParams))) {
+            v8_6 = 0;
+        } else {
+            int v11_0;
+            android.view.ViewGroup$MarginLayoutParams v10_1 = ((android.view.ViewGroup$MarginLayoutParams) v5_6.q.getLayoutParams());
+            if (!v5_6.q.isShown()) {
+                if (v10_1.topMargin == 0) {
+                    v8_6 = 0;
+                    v11_0 = 0;
+                } else {
+                    v10_1.topMargin = 0;
+                    v8_6 = 0;
+                    v11_0 = 1;
+                }
+            } else {
+                if (v5_6.X == null) {
+                    v5_6.X = new android.graphics.Rect();
+                    v5_6.Y = new android.graphics.Rect();
+                }
+                int v12_7 = v5_6.X;
+                android.view.View v0_32 = v5_6.Y;
+                v12_7.set(v3_2.k().a, v3_2.k().b, v3_2.k().c, v3_2.k().d);
+                android.view.View v13_3 = t12.a;
+                if (v13_3 != null) {
+                    try {
+                        v13_3.invoke(v5_6.w, new Object[] {v12_7, v0_32}));
+                    } catch (android.view.View v0_35) {
+                        android.util.Log.d("ViewUtils", "Could not invoke computeFitSystemWindows", v0_35);
+                    }
+                }
+                int v14_3;
+                android.view.View v13_9;
+                android.view.View v0_36 = v12_7.top;
+                int v11_5 = v12_7.left;
+                int v12_8 = v12_7.right;
+                android.view.View v13_6 = s02.a(v5_6.w);
+                if (v13_6 != null) {
+                    android.view.View v13_7 = v13_6.a;
+                    v14_3 = v13_7.k().a;
+                    v13_9 = v13_7.k().c;
+                } else {
+                    v13_9 = 0;
+                    v14_3 = 0;
+                }
+                if ((v10_1.topMargin != v0_36) || ((v10_1.leftMargin != v11_5) || (v10_1.rightMargin != v12_8))) {
+                    v10_1.topMargin = v0_36;
+                    v10_1.leftMargin = v11_5;
+                    v10_1.rightMargin = v12_8;
+                    v11_0 = 1;
+                } else {
+                    v11_0 = 0;
+                }
+                if ((v0_36 <= null) || (v5_6.y != null)) {
+                    android.view.View v0_1 = v5_6.y;
+                    if (v0_1 != null) {
+                        android.view.View v0_3 = ((android.view.ViewGroup$MarginLayoutParams) v0_1.getLayoutParams());
+                        int v12_0 = v10_1.topMargin;
+                        if ((v0_3.height != v12_0) || ((v0_3.leftMargin != v14_3) || (v0_3.rightMargin != v13_9))) {
+                            v0_3.height = v12_0;
+                            v0_3.leftMargin = v14_3;
+                            v0_3.rightMargin = v13_9;
+                            v5_6.y.setLayoutParams(v0_3);
+                        }
+                    }
+                } else {
+                    android.view.View v0_5 = new android.view.View(v6_4);
+                    v5_6.y = v0_5;
+                    v0_5.setVisibility(8);
+                    android.view.View v0_8 = new android.widget.FrameLayout$LayoutParams(-1, v10_1.topMargin, 51);
+                    v0_8.leftMargin = v14_3;
+                    v0_8.rightMargin = v13_9;
+                    v5_6.w.addView(v5_6.y, -1, v0_8);
+                }
+                android.view.View v0_9 = v5_6.y;
+                if (v0_9 == null) {
+                    v8_6 = 0;
+                } else {
+                    v8_6 = 1;
+                }
+                if ((v8_6 != 0) && (v0_9.getVisibility() != 0)) {
+                    int v6_0;
+                    android.view.View v0_11 = v5_6.y;
+                    if ((v0_11.getWindowSystemUiVisibility() & 8192) == 0) {
+                        v6_0 = v6_4.getColor(2131099653);
+                    } else {
+                        v6_0 = v6_4.getColor(2131099654);
+                    }
+                    v0_11.setBackgroundColor(v6_0);
+                }
+                if ((!v5_6.D) && (v8_6 != 0)) {
+                    v7 = 0;
+                }
+            }
+            if (v11_0 != 0) {
+                v5_6.q.setLayoutParams(v10_1);
+            }
+        }
+        android.view.View v0_14 = v5_6.y;
+        if (v0_14 != null) {
+            int v8_7;
+            if (v8_6 == 0) {
+                v8_7 = 8;
+            } else {
+                v8_7 = 0;
+            }
+            v0_14.setVisibility(v8_7);
+        }
+        android.view.View v0_15;
+        if (v4_2 == v7) {
+            v0_15 = p18;
+        } else {
+            t22 v5_2;
+            android.view.View v0_17 = v3_2.k().a;
+            int v4_1 = v3_2.k().c;
+            android.view.WindowInsets v3_1 = v3_2.k().d;
+            t22 v5_0 = android.os.Build$VERSION.SDK_INT;
+            if (v5_0 < 34) {
+                if (v5_0 < 30) {
+                    if (v5_0 < 29) {
+                        v5_2 = new t22(p18);
+                    } else {
+                        v5_2 = new u22(p18);
+                    }
+                } else {
+                    v5_2 = new v22(p18);
+                }
+            } else {
+                v5_2 = new w22(p18);
+            }
+            v5_2.g(eg0.b(v0_17, v7, v4_1, v3_1));
+            v0_15 = v5_2.b();
+        }
+        boolean v2_1 = v0_15.b();
+        if (v2_1) {
+            android.view.WindowInsets v3_3 = p02.b(p17, v2_1);
+            if (!v3_3.equals(v2_1)) {
+                v0_15 = j32.c(v3_3, p17);
+            }
+        }
+        return v0_15;
+    }

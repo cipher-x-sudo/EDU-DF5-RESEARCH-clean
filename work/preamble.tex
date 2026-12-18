@@ -1,0 +1,168 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{graphicx}
+\usepackage{geometry}
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage{colortbl}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage[most]{tcolorbox}
+\tcbuselibrary{skins,breakable}
+\usepackage{fancyhdr}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,fit,calc,backgrounds}
+\usepackage{float}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{caption}
+\usepackage[explicit]{titlesec}
+\usepackage{needspace}
+\usepackage{etoolbox}
+\AtBeginEnvironment{tabularx}{\small}
+\setlist{itemsep=1pt,topsep=3pt,parsep=0pt}
+
+\definecolor{au_blue}{RGB}{0, 75, 135}
+\definecolor{au_gold}{RGB}{198, 156, 64}
+\definecolor{dark_blue}{RGB}{0, 43, 91}
+\definecolor{dark_gray}{RGB}{80, 80, 80}
+\definecolor{light_blue_bg}{RGB}{234, 242, 248}
+\definecolor{light_gray_bg}{RGB}{245, 245, 245}
+\definecolor{light_gold_bg}{RGB}{250, 242, 220}
+\definecolor{cmd_purple}{RGB}{203, 166, 247}
+\definecolor{cmd_bg}{RGB}{30, 30, 46}
+\definecolor{cmd_red}{RGB}{243, 139, 168}
+\definecolor{cmd_green}{RGB}{166, 227, 161}
+\definecolor{cmd_blue}{RGB}{137, 180, 250}
+\definecolor{cmd_text}{RGB}{205, 214, 244}
+\definecolor{kf_bg}{RGB}{253, 242, 242}
+\definecolor{kf_frame}{RGB}{186, 24, 24}
+\definecolor{ok_green}{RGB}{30, 120, 60}
+\definecolor{ok_green_bg}{RGB}{229, 245, 233}
+
+\captionsetup{
+  font=small,
+  labelfont={bf,color=au_blue},
+  textfont=small,
+  margin=10pt,
+  justification=centering,
+  skip=8pt
+}
+
+\geometry{margin=2.5cm, top=3cm, bottom=2.5cm, headheight=2cm}
+\hypersetup{colorlinks=true, linkcolor=au_blue, urlcolor=au_blue, citecolor=au_blue}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.5pt}
+\renewcommand{\footrule}{\hbox to\headwidth{\color{au_blue}\leaders\hrule height \footrulewidth\hfill}}
+
+\fancyhead[C]{%
+\begin{tikzpicture}[remember picture,overlay]
+    \node[anchor=north west, fill=au_blue, minimum width=0.67\paperwidth, minimum height=1.2cm, inner sep=10pt] (lefthead) at (current page.north west) {};
+    \node[anchor=north west, text=white, align=left] at ([xshift=0.8cm,yshift=-0.2cm]lefthead.north west) {\textbf{AIR UNIVERSITY, ISLAMABAD}\\[-0.1cm]\textit{\small Department of Cyber Security}};
+    \node[anchor=north east, fill=au_gold, minimum width=0.33\paperwidth, minimum height=1.2cm, inner sep=10pt] (righthead) at (current page.north east) {};
+    \node[anchor=north east, text=au_blue, align=right] at ([xshift=-0.8cm,yshift=-0.2cm]righthead.north east) {\textbf{DIGITAL FORENSICS}\\[-0.1cm]{\small Course Project}};
+\end{tikzpicture}
+}
+\fancyfoot[L]{\footnotesize\color{gray} BS Cyber Security $\cdot$ Fall 2026}
+\fancyfoot[C]{\footnotesize\color{gray} Anti-Forensic Trace Detection Project Report}
+\fancyfoot[R]{\footnotesize\color{gray} Page \thepage}
+
+\titleformat{\section}[block]{\normalfont}{}{0pt}{%
+  \clearpage
+  \vspace{1em}\begin{tcolorbox}[enhanced, sharp corners, colframe=light_blue_bg, colback=light_blue_bg, before skip=0pt, after skip=6pt, width=\textwidth, boxrule=0pt, top=1.5mm, bottom=1.5mm, left=2mm, right=2mm]%
+    \Large\color{dark_blue}\textbf{\thesection\quad #1}%
+  \end{tcolorbox}%
+}[\setcounter{subsection}{0}]
+
+\titleformat{name=\section,numberless}[block]{\normalfont}{}{0pt}{%
+  \vspace{1em}\begin{tcolorbox}[enhanced, sharp corners, colframe=light_blue_bg, colback=light_blue_bg, before skip=0pt, after skip=6pt, width=\textwidth, boxrule=0pt, top=1.5mm, bottom=1.5mm, left=2mm, right=2mm]%
+    \Large\color{dark_blue}\textbf{#1}%
+  \end{tcolorbox}%
+}
+
+\titleformat{\subsection}[block]{\normalfont}{}{0pt}{%
+  \vspace{0.5em}\begin{tcolorbox}[enhanced, sharp corners, colframe=light_gray_bg, colback=light_gray_bg, before skip=0pt, after skip=3pt, width=\textwidth, boxrule=0pt, top=1mm, bottom=1mm, left=2mm, right=2mm]%
+    \large\color{dark_blue}\textbf{\thesubsection\quad #1}%
+  \end{tcolorbox}%
+}
+
+\titleformat{name=\subsection,numberless}[block]{\normalfont}{}{0pt}{%
+  \vspace{0.5em}\begin{tcolorbox}[enhanced, sharp corners, colframe=light_gray_bg, colback=light_gray_bg, before skip=0pt, after skip=3pt, width=\textwidth, boxrule=0pt, top=1mm, bottom=1mm, left=2mm, right=2mm]%
+    \large\color{dark_blue}\textbf{#1}%
+  \end{tcolorbox}%
+}
+
+\titlespacing*{\subsection}{0pt}{0.6em}{0.2em}
+\titlespacing*{\section}{0pt}{0pt}{0.5em}
+
+\newtcolorbox{commandbox}[1][]{
+  enhanced, breakable, colback=cmd_bg,
+  boxrule=0pt, leftrule=2.5pt, bottomrule=0pt, toprule=0pt, rightrule=0pt,
+  colframe=cmd_purple,
+  arc=2.5mm, auto outer arc, top=3mm, bottom=3mm, left=4mm, right=3mm,
+  coltext=cmd_text, #1
+}
+
+\newtcolorbox{vivabox}[1][]{
+  enhanced, breakable, colback=white, colframe=dark_blue,
+  colbacktitle=dark_blue, fonttitle=\bfseries\color{white},
+  boxrule=0.5pt, arc=2mm, auto outer arc, top=2mm, bottom=2mm, left=2mm, right=2mm, #1
+}
+
+\newtcolorbox{notebox}[1][]{
+  enhanced, breakable, colback=light_blue_bg, colframe=au_blue,
+  fonttitle=\bfseries\color{dark_blue}, title=Note,
+  attach boxed title to top left={yshift=-2mm, xshift=2mm},
+  boxed title style={colback=au_blue, colframe=au_blue, coltitle=white},
+  boxrule=1pt, #1
+}
+
+\newtcolorbox{resultbox}[1]{
+  enhanced, breakable, colback=light_blue_bg, colframe=au_blue,
+  fonttitle=\bfseries\color{white}, title={#1},
+  attach boxed title to top left={yshift=-2mm, xshift=2mm},
+  boxed title style={colback=au_blue, colframe=au_blue, sharp corners},
+  boxrule=1.5pt, left=3mm, right=3mm, top=3mm, bottom=3mm
+}
+
+\newtcolorbox{imagebox}[1][]{
+  enhanced, colback=white, colframe=au_blue, sharp corners,
+  drop fuzzy shadow=dark_gray!40, boxrule=1.5pt, center upper, #1
+}
+
+\newtcolorbox{taskrefbox}[1][]{
+  enhanced, breakable, colback=light_gray_bg, colframe=au_gold,
+  fonttitle=\bfseries\color{white}, title=Diagram Explanation,
+  attach boxed title to top left={yshift=-2mm, xshift=2mm},
+  boxed title style={colback=au_gold, colframe=au_gold, sharp corners},
+  boxrule=1.5pt, left=3mm, right=3mm, top=3mm, bottom=3mm, drop fuzzy shadow=dark_gray!30, #1
+}
+
+\newtcolorbox{keyfindingbox}[1][]{
+  enhanced, breakable, colback=kf_bg, colframe=kf_frame,
+  colbacktitle=kf_frame, fonttitle=\bfseries\color{white},
+  boxrule=0.5pt, arc=2mm, auto outer arc, top=2mm, bottom=2mm, left=2mm, right=2mm, #1
+}
+
+% ---------- TikZ styles used by the diagrams ----------
+\tikzset{
+  stage/.style={draw=au_blue, fill=light_blue_bg, rounded corners=3pt, align=center,
+                minimum height=1.25cm, text width=2.7cm, font=\footnotesize, inner sep=3pt},
+  novel/.style={stage, draw=au_gold, fill=light_gold_bg, line width=1pt},
+  io/.style={stage, draw=dark_gray, fill=light_gray_bg},
+  decision/.style={draw=au_blue, fill=light_blue_bg, diamond, aspect=2.3, align=center,
+                   font=\footnotesize, inner sep=1pt, text width=2.0cm},
+  flow/.style={-{Stealth[length=2.2mm]}, thick, color=dark_blue},
+  tag/.style={font=\scriptsize\itshape, color=dark_gray}
+}
+
+\newcommand{\diagramcaption}[3]{%
+  \caption{#1}\label{#2}
+  \begin{taskrefbox}\small #3\end{taskrefbox}}
+

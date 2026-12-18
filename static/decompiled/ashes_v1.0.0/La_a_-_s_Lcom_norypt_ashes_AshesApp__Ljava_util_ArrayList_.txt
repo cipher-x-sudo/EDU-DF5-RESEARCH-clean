@@ -1,0 +1,70 @@
+// La/a;->s(Lcom/norypt/ashes/AshesApp;)Ljava/util/ArrayList;
+
+    public static java.util.ArrayList s(com.norypt.ashes.AshesApp p16)
+    {
+        java.util.ArrayList v2_1 = new java.util.ArrayList();
+        v2_1.add(a.a.r("internal", "Internal storage", new java.io.File(p16.getFilesDir(), "ashes"), 1, 0));
+        android.os.storage.StorageManager v3_1 = ((android.os.storage.StorageManager) p16.getSystemService(android.os.storage.StorageManager));
+        java.io.File v5_0 = 0;
+        java.io.File[] v8 = p16.getExternalFilesDirs(0);
+        v5.j.d(v8, "getExternalFilesDirs(...)");
+        int v9 = v8.length;
+        int v10 = 0;
+        int v11 = 0;
+        while (v10 < v9) {
+            java.io.File v12 = v8[v10];
+            int v13 = (v11 + 1);
+            if ((v12 != null) && ((v11 != 0) && (v5.j.a(android.os.Environment.getExternalStorageState(v12), "mounted")))) {
+                c5.b v0_7;
+                if (v3_1 == null) {
+                    v0_7 = v5_0;
+                } else {
+                    try {
+                        v0_7 = v3_1.getStorageVolume(v12);
+                    } catch (c5.b v0_8) {
+                        v0_7 = a.a.p(v0_8);
+                    }
+                }
+                if ((v0_7 instanceof h5.j)) {
+                    v0_7 = v5_0;
+                }
+                int v14_2;
+                c5.b v0_9 = ((android.os.storage.StorageVolume) v0_7);
+                if (v0_9 == null) {
+                    v14_2 = "SD card";
+                } else {
+                    v14_2 = v0_9.getDescription(p16);
+                    if (v14_2 == 0) {
+                    } else {
+                        if (d6.l.b0(v14_2)) {
+                            v14_2 = v5_0;
+                        }
+                        if (v14_2 == 0) {
+                        }
+                    }
+                }
+                String v15_1;
+                if (v0_9 == null) {
+                    String v15_3 = new StringBuilder("external-");
+                    v15_3.append(v11);
+                    v15_1 = v15_3.toString();
+                } else {
+                    v15_1 = v0_9.getUuid();
+                    if (v15_1 == null) {
+                    }
+                }
+                c5.b v0_11;
+                java.io.File v5_3 = new java.io.File(v12, "ashes");
+                if (v0_9 == null) {
+                    v0_11 = 1;
+                } else {
+                    v0_11 = v0_9.isRemovable();
+                }
+                v2_1.add(a.a.r(v15_1, v14_2, v5_3, 0, v0_11));
+            }
+            v10++;
+            v11 = v13;
+            v5_0 = 0;
+        }
+        return v2_1;
+    }

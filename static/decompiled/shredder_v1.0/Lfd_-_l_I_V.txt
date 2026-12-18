@@ -1,0 +1,7 @@
+// Lfd;->l(I)V
+
+    public final void l(int p1)
+    {
+        android.util.Log.e("AppCompatSpinner", "Cannot set horizontal offset for MODE_DIALOG, ignoring");
+        return;
+    }

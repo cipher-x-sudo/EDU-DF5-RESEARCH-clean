@@ -1,0 +1,11 @@
+// La5/d;->a()V
+
+    public final void a()
+    {
+        try {
+            android.system.Os.fsync(this.d);
+            return;
+        } catch (java.io.IOException v0_1) {
+            throw x5.a.V(v0_1);
+        }
+    }

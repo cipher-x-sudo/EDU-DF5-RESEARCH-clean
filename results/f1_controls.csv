@@ -1,0 +1,25 @@
+app,trace_source,A: no wipe,B: plain delete,C: file-manager delete,"D: benign app, no delete",Shredder 1.0,Shredder 1.6.1 (fresh; different signing key),Ashes 1.0.0,Ashes 1.1.0 (in-place upgrade),Ashes 1.1.0 (fresh install),Extirpater 1.6,Extirpater 1.8 (in-place upgrade),Extirpater 1.8 (fresh install),wiper_specific,specific_vs_B_only
+shredder,MediaStore any record (live or deleted),10 (n=3),10 (n=4),4-9 (n=3),10 (n=3),3-8 (n=3),10 (n=3),,,,,,,no,no
+shredder,MediaStore live row,10 (n=3),10 (n=4),0 (n=3),10 (n=3),0 (n=3),10 (n=3),,,,,,,no,no
+shredder,MediaStore deleted record / WAL only,0 (n=3),0 (n=4),4-9 (n=3),0 (n=3),3-8 (n=3),0 (n=3),,,,,,,no,yes
+shredder,logcat,10 (n=3),10 (n=4),10 (n=3),10 (n=3),10 (n=3),10 (n=3),,,,,,,no,no
+shredder,app private data,0 (n=3),0 (n=4),0 (n=3),0 (n=3),0 (n=3),0 (n=3),,,,,,,no,no
+shredder,residue files in test folder,0 (n=3),0 (n=4),0 (n=3),0 (n=3),0 (n=3),0 (n=3),,,,,,,no,no
+shredder,app directory inode > 4096 B,4096 (n=3),4096 (n=4),4096 (n=3),4096 (n=3),4096 (n=3),4096 (n=3),,,,,,,no,no
+shredder,usagestats app events since push,0 (n=3),0 (n=4),0 (n=3),0 (n=3),2 (n=3),2 (n=3),,,,,,,yes,yes
+ashes,MediaStore any record (live or deleted),10 (n=3),10 (n=3),4-10 (n=3),10 (n=3),,,8-10 (n=3),4-10 (n=3),6-10 (n=3),,,,no,no
+ashes,MediaStore live row,10 (n=3),10 (n=3),0 (n=3),10 (n=3),,,0 (n=3),0 (n=3),0 (n=3),,,,no,no
+ashes,MediaStore deleted record / WAL only,0 (n=3),0 (n=3),4-10 (n=3),0 (n=3),,,8-10 (n=3),4-10 (n=3),6-10 (n=3),,,,no,yes
+ashes,logcat,10 (n=3),10 (n=3),10 (n=3),10 (n=3),,,10 (n=3),10 (n=3),10 (n=3),,,,no,no
+ashes,app private data,0 (n=3),0 (n=3),0 (n=3),0 (n=3),,,0 (n=3),0 (n=3),0 (n=3),,,,no,no
+ashes,residue files in test folder,0 (n=3),0 (n=3),0 (n=3),0 (n=3),,,10 (n=3),0 (n=3),0 (n=3),,,,yes,yes
+ashes,app directory inode > 4096 B,4096 (n=3),4096 (n=3),4096 (n=3),4096 (n=3),,,4096 (n=3),4096 (n=3),4096 (n=3),,,,no,no
+ashes,usagestats app events since push,0 (n=3),0 (n=3),0 (n=3),0 (n=3),,,3 (n=3),3 (n=3),3 (n=3),,,,yes,yes
+extirpater,MediaStore any record (live or deleted),10 (n=3),10 (n=3),4-10 (n=3),10 (n=3),,,,,,10 (n=3),10 (n=3),10 (n=3),no,no
+extirpater,MediaStore live row,10 (n=3),10 (n=3),0 (n=3),10 (n=3),,,,,,10 (n=3),10 (n=3),10 (n=3),no,no
+extirpater,MediaStore deleted record / WAL only,0 (n=3),0 (n=3),4-10 (n=3),0 (n=3),,,,,,0 (n=3),0 (n=3),0 (n=3),no,no
+extirpater,logcat,10 (n=3),10 (n=3),10 (n=3),10 (n=3),,,,,,10 (n=3),10 (n=3),10 (n=3),no,no
+extirpater,app private data,0 (n=3),0 (n=3),0 (n=3),0 (n=3),,,,,,0 (n=3),0 (n=3),0 (n=3),no,no
+extirpater,residue files in test folder,0 (n=3),0 (n=3),0 (n=3),0 (n=3),,,,,,0 (n=3),0 (n=3),0 (n=3),no,no
+extirpater,app directory inode > 4096 B,4096 (n=3),4096 (n=3),4096 (n=3),4096 (n=3),,,,,,1089536-1163264 (n=3),1171456-1224704 (n=3),1097728-1138688 (n=3),yes,yes
+extirpater,usagestats app events since push,0 (n=3),0 (n=3),0 (n=3),0 (n=3),,,,,,1 (n=3),1-2 (n=3),1 (n=3),yes,yes

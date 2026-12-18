@@ -1,0 +1,28 @@
+// Lcy1;-><clinit>()V
+
+    static cy1()
+    {
+        t00.i("TypefaceCompat static init");
+        ey1 v0_6 = android.os.Build$VERSION.SDK_INT;
+        if (v0_6 < 29) {
+            if (v0_6 < 28) {
+                if (v0_6 < 26) {
+                    if (ey1.r != null) {
+                        cy1.a = new ey1();
+                    } else {
+                        android.util.Log.w("TypefaceCompatApi24Impl", "Unable to collect necessary private methods.Fallback to legacy implementation.");
+                        cy1.a = new dy1();
+                    }
+                } else {
+                    cy1.a = new fy1();
+                }
+            } else {
+                cy1.a = new gy1();
+            }
+        } else {
+            cy1.a = new hy1();
+        }
+        cy1.b = new oq0(16);
+        android.os.Trace.endSection();
+        return;
+    }

@@ -1,0 +1,34 @@
+// Lcq1;->H(Landroid/view/View;)Ls80;
+
+    private s80 H(android.view.View p5)
+    {
+        if (android.os.Build$VERSION.SDK_INT >= 30) {
+            s80 v4_2 = new UnsupportedOperationException;
+            v4_2("getVisibleInsets() should not be called on API >= 30. Use WindowInsets.isVisible() instead.");
+            throw v4_2;
+        } else {
+            if (!cq1.m) {
+                cq1.J();
+            }
+            int v0_1 = cq1.n;
+            if ((v0_1 != 0) && ((cq1.o != null) && (cq1.p != null))) {
+                try {
+                    int v5_1 = v0_1.invoke(p5, 0);
+                } catch (int v5_7) {
+                    int v0_8 = new StringBuilder("Failed to get visible insets. (Reflection error). ");
+                    v0_8.append(v5_7.getMessage());
+                    android.util.Log.e("WindowInsetsCompat", v0_8.toString(), v5_7);
+                }
+                if (v5_1 != 0) {
+                    int v5_4 = ((android.graphics.Rect) cq1.p.get(cq1.q.get(v5_1)));
+                    if (v5_4 != 0) {
+                        return s80.c(v5_4.left, v5_4.top, v5_4.right, v5_4.bottom);
+                    }
+                } else {
+                    android.util.Log.w("WindowInsetsCompat", "Failed to get visible insets. getViewRootImpl() returned null from the provided view. This means that the view is either not attached or the method has been overridden", new NullPointerException());
+                    return 0;
+                }
+            }
+            return 0;
+        }
+    }

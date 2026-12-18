@@ -1,0 +1,13 @@
+// Lcom/viruchith/shredder/ShredderService;->onCreate()V
+
+    public final void onCreate()
+    {
+        super.onCreate();
+        android.app.NotificationChannel v0_2 = this.getApplicationContext();
+        v0_2.getClass();
+        gk1.m(v0_2);
+        if (android.os.Build$VERSION.SDK_INT >= 26) {
+            ((android.app.NotificationManager) this.getSystemService(android.app.NotificationManager)).createNotificationChannel(new android.app.NotificationChannel(this.e, "Shredder Service Channel", 2));
+        }
+        return;
+    }

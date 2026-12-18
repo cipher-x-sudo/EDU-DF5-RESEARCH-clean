@@ -1,0 +1,25 @@
+// Lz50;->d0(Ljava/lang/IllegalStateException;)V
+
+    public final void d0(IllegalStateException p8)
+    {
+        android.util.Log.e("FragmentManager", p8.getMessage());
+        android.util.Log.e("FragmentManager", "Activity state:");
+        java.io.PrintWriter v2_1 = new java.io.PrintWriter(new ml0());
+        String[] v0_1 = this.t;
+        if (v0_1 == null) {
+            try {
+                String[] v0_2 = new String[0];
+                this.v("  ", 0, v2_1, v0_2);
+            } catch (Exception v7_1) {
+                android.util.Log.e("FragmentManager", "Failed dumping state", v7_1);
+            }
+        } else {
+            try {
+                Exception v7_2 = new String[0];
+                v0_1.z.dump("  ", 0, v2_1, v7_2);
+            } catch (Exception v7_3) {
+                android.util.Log.e("FragmentManager", "Failed dumping state", v7_3);
+            }
+        }
+        throw p8;
+    }

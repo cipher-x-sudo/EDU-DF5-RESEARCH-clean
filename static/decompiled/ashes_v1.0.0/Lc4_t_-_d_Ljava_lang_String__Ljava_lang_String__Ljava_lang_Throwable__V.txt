@@ -1,0 +1,9 @@
+// Lc4/t;->d(Ljava/lang/String; Ljava/lang/String; Ljava/lang/Throwable;)V
+
+    public final void d(String p3, String p4, Throwable p5)
+    {
+        if (this.a <= 6) {
+            android.util.Log.e(p3, p4, p5);
+        }
+        return;
+    }

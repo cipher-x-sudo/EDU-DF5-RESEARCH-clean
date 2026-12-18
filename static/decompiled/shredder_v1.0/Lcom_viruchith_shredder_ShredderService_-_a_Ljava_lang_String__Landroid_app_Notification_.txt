@@ -1,0 +1,165 @@
+// Lcom/viruchith/shredder/ShredderService;->a(Ljava/lang/String;)Landroid/app/Notification;
+
+    public final android.app.Notification a(String p17)
+    {
+        int v1_4 = new java.util.ArrayList();
+        boolean v2_2 = new java.util.ArrayList();
+        String v3_3 = new java.util.ArrayList();
+        int v4_15 = new android.app.Notification();
+        v4_15.when = System.currentTimeMillis();
+        v4_15.audioStreamType = -1;
+        String v5_3 = new java.util.ArrayList();
+        android.os.Bundle v6_10 = "Secure Shredder";
+        if ("Secure Shredder".length() > 5120) {
+            v6_10 = "Secure Shredder".subSequence(0, 5120);
+        }
+        int v7_15;
+        if (p17.length() <= 5120) {
+            v7_15 = p17;
+        } else {
+            v7_15 = p17.subSequence(0, 5120);
+        }
+        android.app.Notification v0_7;
+        v4_15.icon = 17301564;
+        new java.util.ArrayList();
+        android.os.Bundle v9_4 = new android.os.Bundle();
+        int v10_1 = android.os.Build$VERSION.SDK_INT;
+        String v11 = this.f;
+        if (v10_1 < 26) {
+            v0_7 = new android.app.Notification$Builder(this);
+        } else {
+            v0_7 = qm.b(this, v11);
+        }
+        int v12_4;
+        int v15_1 = 0;
+        android.app.Notification$Builder vtmp12 = v0_7.setWhen(v4_15.when).setSmallIcon(v4_15.icon, v4_15.iconLevel).setContent(v4_15.contentView).setTicker(v4_15.tickerText, 0).setVibrate(v4_15.vibrate).setLights(v4_15.ledARGB, v4_15.ledOnMS, v4_15.ledOffMS);
+        if ((v4_15.flags & 2) == 0) {
+            v12_4 = 0;
+        } else {
+            v12_4 = 1;
+        }
+        int v12_7;
+        android.os.Bundle v8_7 = vtmp12.setOngoing(v12_4);
+        if ((v4_15.flags & 8) == 0) {
+            v12_7 = 0;
+        } else {
+            v12_7 = 1;
+        }
+        int v12_10;
+        android.os.Bundle v8_8 = v8_7.setOnlyAlertOnce(v12_7);
+        if ((v4_15.flags & 16) == 0) {
+            v12_10 = 0;
+        } else {
+            v12_10 = 1;
+        }
+        int v7_3;
+        android.app.Notification$Builder vtmp21 = v8_8.setAutoCancel(v12_10).setDefaults(v4_15.defaults).setContentTitle(v6_10).setContentText(v7_15).setContentInfo(v15_1).setContentIntent(v15_1).setDeleteIntent(v4_15.deleteIntent);
+        if ((v4_15.flags & 128) == 0) {
+            v7_3 = 0;
+        } else {
+            v7_3 = 1;
+        }
+        vtmp21.setFullScreenIntent(0, v7_3).setNumber(0).setProgress(0, 0, 0);
+        v0_7.setLargeIcon(0);
+        v0_7.setSubText(0).setUsesChronometer(0).setPriority(0);
+        int v1_1 = v1_4.iterator();
+        if (v1_1.hasNext()) {
+            v1_1.next().getClass();
+            pj.e();
+            return 0;
+        } else {
+            v0_7.setShowWhen(1);
+            v0_7.setLocalOnly(0);
+            v0_7.setGroup(0);
+            v0_7.setSortKey(0);
+            v0_7.setGroupSummary(0);
+            v0_7.setCategory(0);
+            v0_7.setColor(0);
+            v0_7.setVisibility(0);
+            v0_7.setPublicVersion(0);
+            v0_7.setSound(v4_15.sound, v4_15.audioAttributes);
+            if (v10_1 < 28) {
+                int v4_2 = new java.util.ArrayList(v2_2.size());
+                android.os.Bundle v6_8 = v2_2.iterator();
+                if (v6_8.hasNext()) {
+                    v6_8.next().getClass();
+                    pj.e();
+                    return 0;
+                } else {
+                    android.os.Bundle v6_11 = new qe((v5_3.size() + v4_2.size()));
+                    v6_11.addAll(v4_2);
+                    v6_11.addAll(v5_3);
+                    v5_3 = new java.util.ArrayList(v6_11);
+                }
+            }
+            if (!v5_3.isEmpty()) {
+                int v4_4 = v5_3.size();
+                android.os.Bundle v6_12 = 0;
+                while (v6_12 < v4_4) {
+                    int v7_13 = v5_3.get(v6_12);
+                    v6_12++;
+                    v0_7.addPerson(((String) v7_13));
+                }
+            }
+            int v4_6;
+            if (v3_3.size() <= 0) {
+                v4_6 = 0;
+            } else {
+                v4_6 = new android.os.Bundle();
+                android.os.Bundle v6_13 = v4_6.getBundle("android.car.EXTENSIONS");
+                if (v6_13 == null) {
+                    v6_13 = new android.os.Bundle();
+                }
+                int v7_9 = new android.os.Bundle(v6_13);
+                android.os.Bundle v8_4 = new android.os.Bundle();
+                if (v3_3.size() > 0) {
+                    Integer.toString(0);
+                    if (v3_3.get(0) == null) {
+                        new android.os.Bundle();
+                        throw 0;
+                    } else {
+                        pj.e();
+                        return 0;
+                    }
+                } else {
+                    v6_13.putBundle("invisible_actions", v8_4);
+                    v7_9.putBundle("invisible_actions", v8_4);
+                    v4_6.putBundle("android.car.EXTENSIONS", v6_13);
+                    v9_4.putBundle("android.car.EXTENSIONS", v7_9);
+                }
+            }
+            v0_7.setExtras(v4_6);
+            v0_7.setRemoteInputHistory(0);
+            String v3_1 = android.os.Build$VERSION.SDK_INT;
+            if (v3_1 >= 26) {
+                qm.i(v0_7);
+                qm.o(v0_7);
+                qm.p(v0_7);
+                qm.q(v0_7);
+                qm.k(v0_7);
+                if (!android.text.TextUtils.isEmpty(v11)) {
+                    v0_7.setSound(0).setDefaults(0).setLights(0, 0, 0).setVibrate(0);
+                }
+            }
+            if (v3_1 >= 28) {
+                int v1_5 = v2_2.iterator();
+                if (v1_5.hasNext()) {
+                    v1_5.next().getClass();
+                    pj.e();
+                    return 0;
+                }
+            }
+            if (v3_1 >= 29) {
+                yd.k(v0_7);
+                yd.l(v0_7);
+            }
+            android.app.Notification v0_6;
+            if (v3_1 < 26) {
+                v0_6 = v0_7.build();
+            } else {
+                v0_6 = v0_7.build();
+            }
+            v0_6.getClass();
+            return v0_6;
+        }
+    }

@@ -1,0 +1,16 @@
+// Ltd;->e(Ljava/lang/Object; Ljava/lang/Object; Ljava/lang/String;)Ljava/lang/Object;
+
+    public static Object e(Object p2, Object p3, String p4)
+    {
+        try {
+            return td.d(p4).invoke(p2, 0);
+        } catch (Throwable v2_3) {
+            String v0_1 = new StringBuilder("Failed to invoke TextView#");
+            v0_1.append(p4);
+            v0_1.append("() method");
+            android.util.Log.w("ACTVAutoSizeHelper", v0_1.toString(), v2_3);
+            return p3;
+        } catch (Throwable v2_2) {
+            throw v2_2;
+        }
+    }

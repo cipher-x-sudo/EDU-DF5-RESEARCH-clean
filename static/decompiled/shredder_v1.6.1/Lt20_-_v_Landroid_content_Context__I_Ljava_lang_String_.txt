@@ -1,0 +1,30 @@
+// Lt20;->v(Landroid/content/Context; I)Ljava/lang/String;
+
+    public static String v(android.content.Context p2, int p3)
+    {
+        if (p2 != null) {
+            if (p3 == 1) {
+                return p2.getString(2131623982);
+            } else {
+                if (p3 != 7) {
+                    switch (p3) {
+                        case 9:
+                        case 10:
+                            return p2.getString(2131623986);
+                        case 11:
+                            return p2.getString(2131623985);
+                        case 12:
+                            return p2.getString(2131623983);
+                        default:
+                            String v0_2 = new StringBuilder("Unknown error code: ");
+                            v0_2.append(p3);
+                            android.util.Log.e("BiometricUtils", v0_2.toString());
+                            return p2.getString(2131623978);
+                    }
+                }
+                return p2.getString(2131623984);
+            }
+        } else {
+            return "";
+        }
+    }

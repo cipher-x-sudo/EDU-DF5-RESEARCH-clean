@@ -1,0 +1,70 @@
+// Lcn;->a(I I I I [I I [I)Z
+
+    public final boolean a(int p15, int p16, int p17, int p18, int[] p19, int p20, int[] p21)
+    {
+        androidx.core.widget.NestedScrollView v3_1 = ((androidx.core.widget.NestedScrollView) this.d);
+        if (this.a) {
+            by0 v2_2 = this.b(p20);
+            if (v2_2 != null) {
+                if ((p15 != null) || ((p16 != 0) || ((p17 != 0) || (p18 != 0)))) {
+                    int v12;
+                    int v13;
+                    if (p19 == null) {
+                        v12 = 0;
+                        v13 = 0;
+                    } else {
+                        v3_1.getLocationInWindow(p19);
+                        v12 = p19[0];
+                        v13 = p19[1];
+                    }
+                    int[] v9;
+                    if (p21 != null) {
+                        v9 = p21;
+                    } else {
+                        String v0_3 = ((int[]) this.e);
+                        if (v0_3 == null) {
+                            v0_3 = new int[2];
+                            this.e = v0_3;
+                        }
+                        v0_3[0] = 0;
+                        v0_3[1] = 0;
+                        v9 = v0_3;
+                    }
+                    if (!(v2_2 instanceof cy0)) {
+                        v9[0] = (v9[0] + p17);
+                        v9[1] = (v9[1] + p18);
+                        if (!(v2_2 instanceof by0)) {
+                            if (p20 == 0) {
+                                try {
+                                    v2_2.onNestedScroll(v3_1, p15, p16, p17, p18);
+                                } catch (String v0_6) {
+                                    AbstractMethodError v14_7 = v0_6;
+                                    String v15_2 = new StringBuilder("ViewParent ");
+                                    v15_2.append(v2_2);
+                                    v15_2.append(" does not implement interface method onNestedScroll");
+                                    android.util.Log.e("ViewParentCompat", v15_2.toString(), v14_7);
+                                }
+                            }
+                        } else {
+                            ((by0) v2_2).e(v3_1, p15, p16, p17, p18, p20);
+                        }
+                    } else {
+                        ((cy0) v2_2).c(v3_1, p15, p16, p17, p18, p20, v9);
+                    }
+                    if (p19 != null) {
+                        v3_1.getLocationInWindow(p19);
+                        p19[0] = (p19[0] - v12);
+                        p19[1] = (p19[1] - v13);
+                    }
+                    return 1;
+                } else {
+                    if (p19 != null) {
+                        p19[0] = 0;
+                        p19[1] = 0;
+                        return 0;
+                    }
+                }
+            }
+        }
+        return 0;
+    }

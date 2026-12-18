@@ -1,0 +1,48 @@
+// Lcom/viruchith/shredder/MainActivity;->u(Ljava/io/File; Lbx0; Lbx0; Lbx0; Lw21; Lgn1;)V
+
+    public static final void u(java.io.File p8, bx0 p9, bx0 p10, bx0 p11, w21 p12, gn1 p13)
+    {
+        String v0 = p13.a;
+        String v1 = p13.c;
+        fs0 v2_0 = p13.h;
+        p9.setValue(v0);
+        p10.setValue("");
+        es0 v9_7 = p13.k.ordinal();
+        if (v9_7 == null) {
+            if (v2_0 != null) {
+                p8 = v2_0;
+            }
+            p8.getClass();
+            p11.setValue(new es0(v0, p8, p8, v1));
+        } else {
+            if (v9_7 == 1) {
+                android.net.Uri v4 = p13.j;
+                if (v4 != null) {
+                    String v3 = p13.a;
+                    android.net.Uri v5 = android.provider.DocumentsContract.buildDocumentUriUsingTree(v4, android.provider.DocumentsContract.getTreeDocumentId(v4));
+                    v5.getClass();
+                    p11.setValue(new fs0(v3, v4, v5, p13.c, c40.e));
+                }
+            } else {
+                if ((v9_7 == 2) || (v9_7 == 3)) {
+                    fs0 v13_3;
+                    if (v2_0 != null) {
+                        v13_3 = v2_0;
+                    } else {
+                        v13_3 = p8;
+                    }
+                    v13_3.getClass();
+                    if (v2_0 != null) {
+                        p8 = v2_0;
+                    }
+                    p8.getClass();
+                    p11.setValue(new es0(v0, v13_3, p8, v1));
+                } else {
+                    gl.k();
+                    return;
+                }
+            }
+        }
+        p12.h((p12.g() + 1));
+        return;
+    }

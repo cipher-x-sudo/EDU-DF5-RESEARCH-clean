@@ -1,0 +1,44 @@
+// Le5/f;->a()Ljava/lang/Object;
+
+    public final Object a()
+    {
+        h5.n v1 = h5.n.a;
+        e5.o v2_1 = this.f;
+        e5.c v3 = this.e;
+        switch (this.d) {
+            case 0:
+                h6.l0 v0_13 = v2_1.a;
+                v3.getClass();
+                v5.j.e(v0_13, "targetId");
+                e6.z.t(androidx.lifecycle.o0.g(v3), 0, 0, new b0.n0(v3, v0_13, 0, 7), 3);
+                return v1;
+            default:
+                Class vtmp1 = v3.getClass();
+                h6.l0 v0_3 = v3.h(v2_1.a);
+                if (v0_3 != null) {
+                    long v5_1 = java.util.UUID.randomUUID();
+                    v5.j.d(v5_1, "randomUUID(...)");
+                    String v6_2 = v0_3.a;
+                    String v7 = v0_3.b;
+                    String v8 = v2_1.b;
+                    u4.f v9 = v2_1.c;
+                    boolean v11 = ((Boolean) v3.q.getValue()).booleanValue();
+                    String v4_3 = new d5.a(v5_1, v6_2, v7, v8, v9, 0, v11);
+                    h6.l0 v0_9 = ((d5.e) v3.b.d);
+                    e5.o v2_2 = v0_9.a;
+                    if (!v0_9.b()) {
+                        h6.l0 v0_10 = v0_9.c;
+                        d5.l v12_2 = new d5.l(v4_3, 0, 0);
+                        v0_10.getClass();
+                        v0_10.j(0, v12_2);
+                        h6.l0 v0_20 = new android.content.Intent(v2_2, com.norypt.ashes.service.WipeService).putExtra("jobId", v5_1.toString()).putExtra("target", v6_2).putExtra("targetLabel", v7).putExtra("algorithm", v8).putExtra("verify", v9.name()).putExtra("maxFill", -1).putExtra("keepScreenOn", v11);
+                        v5.j.d(v0_20, "putExtra(...)");
+                        v2_2.startForegroundService(v0_20);
+                        h6.l0 v0_21 = v3.g;
+                        v0_21.getClass();
+                        v0_21.j(0, e5.o.a);
+                    }
+                }
+                return v1;
+        }
+    }

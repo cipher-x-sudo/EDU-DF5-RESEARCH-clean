@@ -1,0 +1,72 @@
+[
+ {
+  "id": "tuskyDB.AccountEntity",
+  "db": "tuskyDB.db",
+  "table": "AccountEntity",
+  "columns": [
+   "id",
+   "domain",
+   "accessToken",
+   "accountId",
+   "username",
+   "displayName",
+   "profilePictureUrl",
+   "lastNotificationId"
+  ]
+ },
+ {
+  "id": "tuskyDB.TimelineStatusEntity",
+  "db": "tuskyDB.db",
+  "table": "TimelineStatusEntity",
+  "columns": [
+   "serverId",
+   "url",
+   "timelineUserId",
+   "authorServerId",
+   "content",
+   "createdAt",
+   "attachments",
+   "mentions"
+  ]
+ },
+ {
+  "id": "tuskyDB.TimelineAccountEntity",
+  "db": "tuskyDB.db",
+  "table": "TimelineAccountEntity",
+  "columns": [
+   "serverId",
+   "username",
+   "displayName",
+   "url",
+   "avatar"
+  ]
+ },
+ {
+  "id": "tuskyDB.ConversationEntity",
+  "db": "tuskyDB.db",
+  "table": "ConversationEntity",
+  "columns": [
+   "accountId",
+   "id",
+   "accounts",
+   "s_url",
+   "s_account",
+   "s_content",
+   "s_createdAt"
+  ]
+ },
+ {
+  "id": "tuskyDB.DraftEntity",
+  "db": "tuskyDB.db",
+  "table": "DraftEntity",
+  "columns": [
+   "id",
+   "accountId",
+   "inReplyToId",
+   "content",
+   "contentWarning",
+   "attachments",
+   "failedToSend"
+  ]
+ }
+]

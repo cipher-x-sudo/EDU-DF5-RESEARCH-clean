@@ -1,0 +1,9 @@
+2026-12-16T13:36:33.913643+00:00  start run ash100_r1: action=ashes package=com.norypt.ashes (1 pkg records, 1.0.0)
+2026-12-16T13:36:33.918181+00:00  examiner: pushed test files (dfx testfiles --real)
+2026-12-16T13:36:34.844640+00:00  rawscan pre done
+2026-12-16T13:37:45.269935+00:00  examiner: Ashes 1.0.0 UI: picker > device root > Documents > DF_Test > select all (10) > 1-Pass > typed 10 > Shred
+2026-12-16T13:38:00.317466+00:00  files left in test folder: 10
+2026-12-16T13:46:49.366712+00:00  rawscan post (whole filesystem) done
+2026-12-16T13:46:49.670316+00:00  thumbnail files created since push: 0
+2026-12-16T13:46:51.864139+00:00  acquired (dfx acquire --sdcard Documents/DF_Test Documents/.thumbnails DCIM/.thumbnails Android/.thumbnails)
+2026-12-16T13:46:52.815379+00:00  traces, sources, schema done

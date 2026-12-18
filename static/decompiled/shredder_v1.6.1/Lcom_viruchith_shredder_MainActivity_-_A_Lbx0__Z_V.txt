@@ -1,0 +1,7 @@
+// Lcom/viruchith/shredder/MainActivity;->A(Lbx0; Z)V
+
+    public static final void A(bx0 p0, boolean p1)
+    {
+        p0.setValue(Boolean.valueOf(p1));
+        return;
+    }

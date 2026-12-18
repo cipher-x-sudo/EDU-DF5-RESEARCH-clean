@@ -1,0 +1,25 @@
+// Lr11;->b()V
+
+    public final void b()
+    {
+        if (2 > this.h) {
+            String v6_2 = this.h;
+            int v0_8 = new StringBuilder("n shouldn\'t be greater than the buffer size: n = 2, size = ");
+            v0_8.append(v6_2);
+            throw new IllegalArgumentException(v0_8.toString().toString());
+        } else {
+            int v0_3 = this.g;
+            int v3 = this.f;
+            int v2_1 = ((v0_3 + 2) % v3);
+            Object[] v4 = this.e;
+            if (v0_3 <= v2_1) {
+                java.util.Arrays.fill(v4, v0_3, v2_1, 0);
+            } else {
+                java.util.Arrays.fill(v4, v0_3, v3, 0);
+                java.util.Arrays.fill(v4, 0, v2_1, 0);
+            }
+            this.g = v2_1;
+            this.h = (this.h - 2);
+            return;
+        }
+    }

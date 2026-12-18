@@ -1,0 +1,7 @@
+// Lus/spotco/extirpater/Drive$Eraser;->onProgressUpdate([Ljava/lang/Integer;)V
+
+    protected varargs void onProgressUpdate(Integer[] p3)
+    {
+        us.spotco.extirpater.Drive.access$400(this.this$0).setProgress(p3[0].intValue());
+        return;
+    }

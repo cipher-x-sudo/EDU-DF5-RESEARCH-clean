@@ -1,0 +1,13 @@
+// Lcom/viruchith/shredder/MainActivity;->onPostResume()V
+
+    public final void onPostResume()
+    {
+        super.onPostResume();
+        this.y.d(hj0.ON_RESUME);
+        z50 v2_4 = ((m50) this.x.g).y;
+        v2_4.E = 0;
+        v2_4.F = 0;
+        v2_4.L.g = 0;
+        v2_4.t(7);
+        return;
+    }

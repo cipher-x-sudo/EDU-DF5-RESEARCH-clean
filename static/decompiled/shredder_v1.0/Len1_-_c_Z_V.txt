@@ -1,0 +1,145 @@
+// Len1;->c(Z)V
+
+    public final void c(boolean p21)
+    {
+        android.view.View v1 = this.f;
+        if (v1.isAttachedToWindow()) {
+            en1.b(0);
+            long v2_19 = en1.p;
+            if (v2_19 != 0) {
+                v2_19.a();
+            }
+            en1.p = this;
+            this.n = p21;
+            long v2_6 = new fn1(v1.getContext());
+            this.m = v2_6;
+            int v3_13 = this.k;
+            int v4_11 = this.l;
+            int v5_1 = this.n;
+            android.view.View v6 = v2_6.b;
+            android.content.Context v9 = v2_6.a;
+            if ((v6.getParent() != null) && (v6.getParent() != null)) {
+                ((android.view.WindowManager) v9.getSystemService("window")).removeView(v6);
+            }
+            v2_6.c.setText(this.g);
+            android.view.WindowManager$LayoutParams v10_1 = v2_6.d;
+            v10_1.token = v1.getApplicationWindowToken();
+            int v7_7 = v9.getResources().getDimensionPixelOffset(2131165298);
+            if (v1.getWidth() < v7_7) {
+                v3_13 = (v1.getWidth() / 2);
+            }
+            int v11_3;
+            int v4_12;
+            if (v1.getHeight() < v7_7) {
+                v11_3 = v1.getHeight();
+                v4_12 = 0;
+            } else {
+                int v7_9 = v9.getResources().getDimensionPixelOffset(2131165297);
+                v11_3 = (v4_11 + v7_9);
+                v4_12 = (v4_11 - v7_9);
+            }
+            android.view.View v14_0;
+            v10_1.gravity = 49;
+            int v7_11 = v9.getResources();
+            if (v5_1 == 0) {
+                v14_0 = 2131165300;
+            } else {
+                v14_0 = 2131165301;
+            }
+            int v7_12 = v7_11.getDimensionPixelOffset(v14_0);
+            android.view.View v14_1 = v1.getRootView();
+            android.graphics.Rect v15_1 = v14_1.getLayoutParams();
+            if ((!(v15_1 instanceof android.view.WindowManager$LayoutParams)) || (((android.view.WindowManager$LayoutParams) v15_1).type != 2)) {
+                int v13_4 = v1.getContext();
+                while ((v13_4 instanceof android.content.ContextWrapper)) {
+                    if (!(v13_4 instanceof android.app.Activity)) {
+                        v13_4 = ((android.content.ContextWrapper) v13_4).getBaseContext();
+                    } else {
+                        v14_1 = ((android.app.Activity) v13_4).getWindow().getDecorView();
+                        break;
+                    }
+                }
+            }
+            int v17;
+            if (v14_1 != null) {
+                int v13_0;
+                int v19;
+                int v18;
+                android.graphics.Rect v15_0 = v2_6.e;
+                v14_1.getWindowVisibleDisplayFrame(v15_0);
+                if ((v15_0.left >= 0) || (v15_0.top >= 0)) {
+                    v18 = v3_13;
+                    v19 = v4_12;
+                    v13_0 = 0;
+                    v17 = 1;
+                } else {
+                    int v3_2;
+                    int v12_2 = v9.getResources();
+                    v17 = 1;
+                    v18 = v3_13;
+                    v19 = v4_12;
+                    int v3_1 = v12_2.getIdentifier("status_bar_height", "dimen", "android");
+                    if (v3_1 == 0) {
+                        v3_2 = 0;
+                    } else {
+                        v3_2 = v12_2.getDimensionPixelSize(v3_1);
+                    }
+                    int v4_1 = v12_2.getDisplayMetrics();
+                    v13_0 = 0;
+                    v15_0.set(0, v3_2, v4_1.widthPixels, v4_1.heightPixels);
+                }
+                int v3_3 = v2_6.g;
+                v14_1.getLocationOnScreen(v3_3);
+                long v2_1 = v2_6.f;
+                v1.getLocationOnScreen(v2_1);
+                int v4_4 = (v2_1[v13_0] - v3_3[v13_0]);
+                v2_1[v13_0] = v4_4;
+                v2_1[v17] = (v2_1[v17] - v3_3[v17]);
+                v10_1.x = ((v4_4 + v18) - (v14_1.getWidth() / 2));
+                v6.measure(android.view.View$MeasureSpec.makeMeasureSpec(v13_0, v13_0), android.view.View$MeasureSpec.makeMeasureSpec(v13_0, v13_0));
+                int v3_8 = v6.getMeasuredHeight();
+                long v2_3 = v2_1[v17];
+                int v4_9 = (((v2_3 + v19) - v7_12) - v3_8);
+                long v2_5 = ((v2_3 + v11_3) + v7_12);
+                if (v5_1 == 0) {
+                    if ((v3_8 + v2_5) > v15_0.height()) {
+                        v10_1.y = v4_9;
+                    } else {
+                        v10_1.y = v2_5;
+                    }
+                } else {
+                    if (v4_9 < 0) {
+                        v10_1.y = v2_5;
+                    } else {
+                        v10_1.y = v4_9;
+                    }
+                }
+            } else {
+                android.util.Log.e("TooltipPopup", "Cannot find app view");
+                v17 = 1;
+            }
+            long v2_16;
+            ((android.view.WindowManager) v9.getSystemService("window")).addView(v6, v10_1);
+            v1.addOnAttachStateChangeListener(this);
+            if (!this.n) {
+                int v4_10;
+                long v2_14;
+                if ((v1.getWindowSystemUiVisibility() & 1) != v17) {
+                    v2_14 = ((long) android.view.ViewConfiguration.getLongPressTimeout());
+                    v4_10 = 15000;
+                } else {
+                    v2_14 = ((long) android.view.ViewConfiguration.getLongPressTimeout());
+                    v4_10 = 3000;
+                }
+                v2_16 = (v4_10 - v2_14);
+            } else {
+                v2_16 = 2500;
+            }
+            dn1 v0_1 = this.j;
+            v1.removeCallbacks(v0_1);
+            v1.postDelayed(v0_1, v2_16);
+            return;
+        } else {
+            return;
+        }
+    }

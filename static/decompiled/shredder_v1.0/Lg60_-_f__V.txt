@@ -1,0 +1,83 @@
+// Lg60;->f()V
+
+    public final void f()
+    {
+        k50 v1 = this.c;
+        if (z50.H(3)) {
+            k50 v0_12 = new StringBuilder("movefrom CREATED: ");
+            v0_12.append(v1);
+            android.util.Log.d("FragmentManager", v0_12.toString());
+        }
+        k50 v0_5;
+        int v3 = 0;
+        if ((!v1.q) || (v1.r())) {
+            v0_5 = 0;
+        } else {
+            v0_5 = 1;
+        }
+        p4 v5 = this.b;
+        if (v0_5 != null) {
+            v5.w(v1.j, 0);
+        }
+        if (v0_5 == null) {
+            k50 v6_3;
+            k50 v6_2 = ((c60) v5.i);
+            if ((!v6_2.b.containsKey(v1.j)) || (!v6_2.e)) {
+                v6_3 = 1;
+            } else {
+                v6_3 = v6_2.f;
+            }
+            if (v6_3 == null) {
+                k50 v9_1 = v1.m;
+                if (v9_1 != null) {
+                    k50 v9_2 = v5.k(v9_1);
+                    if ((v9_2 != null) && (v9_2.F)) {
+                        v1.l = v9_2;
+                    }
+                }
+                v1.f = 0;
+                return;
+            }
+        }
+        k50 v6_6;
+        k50 v6_4 = v1.x;
+        if (v6_4 == null) {
+            k50 v6_5 = v6_4.w;
+            if (v6_5 == null) {
+                v6_6 = 1;
+            } else {
+                v6_6 = (v6_5.isChangingConfigurations() ^ 1);
+            }
+        } else {
+            v6_6 = ((c60) v5.i).f;
+        }
+        if ((v0_5 != null) || (v6_6 != null)) {
+            ((c60) v5.i).c(v1, 0);
+        }
+        v1.y.k();
+        v1.Q.d(hj0.ON_DESTROY);
+        v1.f = 0;
+        v1.N = 0;
+        v1.H = 1;
+        this.a.q(0);
+        k50 v0_14 = v5.n();
+        int v2_3 = v0_14.size();
+        while (v3 < v2_3) {
+            k50 v6_11 = v0_14.get(v3);
+            v3++;
+            k50 v6_12 = ((g60) v6_11);
+            if (v6_12 != null) {
+                k50 v6_13 = v6_12.c;
+                if (v1.j.equals(v6_13.m)) {
+                    v6_13.l = v1;
+                    v6_13.m = 0;
+                }
+            }
+        }
+        k50 v0_15 = v1.m;
+        if (v0_15 != null) {
+            v1.l = v5.k(v0_15);
+        }
+        v5.t(this);
+        return;
+    }

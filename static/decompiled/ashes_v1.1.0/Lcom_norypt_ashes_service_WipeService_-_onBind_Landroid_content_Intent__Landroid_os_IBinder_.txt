@@ -1,0 +1,6 @@
+// Lcom/norypt/ashes/service/WipeService;->onBind(Landroid/content/Intent;)Landroid/os/IBinder;
+
+    public final android.os.IBinder onBind(android.content.Intent p1)
+    {
+        return 0;
+    }

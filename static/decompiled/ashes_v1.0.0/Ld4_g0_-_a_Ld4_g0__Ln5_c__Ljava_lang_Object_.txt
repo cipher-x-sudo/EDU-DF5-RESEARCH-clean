@@ -1,0 +1,210 @@
+// Ld4/g0;->a(Ld4/g0; Ln5/c;)Ljava/lang/Object;
+
+    public static final Object a(d4.g0 p20, n5.c p21)
+    {
+        d4.f0 v8_1;
+        m5.a v2_3 = p20.c;
+        e6.s v6_1 = p20.d;
+        androidx.work.impl.WorkDatabase v7 = p20.h;
+        r3.m v3_11 = p20.e;
+        java.util.LinkedHashMap v4_12 = v3_11.m;
+        androidx.lifecycle.z0 v5_13 = p20.a;
+        if (!(p21 instanceof d4.f0)) {
+            v8_1 = new d4.f0(p20, p21);
+        } else {
+            v8_1 = ((d4.f0) p21);
+            e6.z0 v9_0 = ((d4.f0) p21).j;
+            if ((v9_0 & -2147483648) == 0) {
+            } else {
+                ((d4.f0) p21).j = (v9_0 - -2147483648);
+            }
+        }
+        c4.t v1_3;
+        c4.f v0_14;
+        m5.a v2_12;
+        c4.f v0_16 = v8_1.h;
+        e6.z0 v9_2 = v8_1.j;
+        try {
+            if (v9_2 == null) {
+                m4.n v19;
+                d4.e v18;
+                StringBuilder v17;
+                a.a.T(v0_16);
+                e6.z0 v9_5 = v3_11.e;
+                v4_12.getClass();
+                java.util.LinkedHashMap v4_5 = l4.f.J();
+                java.util.LinkedHashMap v11_8 = v5_13.x;
+                String v12 = v5_13.c;
+                int v13_8 = v5_13.d;
+                java.util.Map v14_8 = v5_13.e;
+                if ((v4_5 == null) || (v11_8 == null)) {
+                    v17 = v4_5;
+                    v18 = v5_13;
+                    v19 = v11_8;
+                } else {
+                    c4.f v0_43 = v5_13.hashCode();
+                    if (android.os.Build$VERSION.SDK_INT < 29) {
+                        int v10_4 = l4.f.Y(v11_8);
+                        Class v16_1;
+                        if (l4.f.c != null) {
+                            v16_1 = v0_43;
+                            v17 = v4_5;
+                            v18 = v5_13;
+                            v19 = v11_8;
+                        } else {
+                            v16_1 = v0_43;
+                            v17 = v4_5;
+                            v18 = v5_13;
+                            v19 = v11_8;
+                            l4.f.c = android.os.Trace.getMethod("asyncTraceBegin", new Class[] {Long.TYPE, String, Integer.TYPE}));
+                        }
+                        l4.f.c.invoke(0, new Object[] {Long.valueOf(l4.f.a), v10_4, Integer.valueOf(v16_1)}));
+                    } else {
+                        a4.a.a(l4.f.Y(v11_8), v0_43);
+                    }
+                }
+                java.util.LinkedHashMap v4_1 = 0;
+                c4.f v0_51 = ((Boolean) v7.n(new d4.x(0, p20)));
+                v5.j.d(v0_51, "shouldExit");
+                if (!v0_51.booleanValue()) {
+                    int v10_0;
+                    if (!v18.c()) {
+                        v3_11.f.getClass();
+                        v5.j.e(v13_8, "className");
+                        try {
+                            v10_0 = 0;
+                            try {
+                                c4.f v0_6 = Class.forName(v13_8).getDeclaredConstructor(0).newInstance(0);
+                                v5.j.c(v0_6, "null cannot be cast to non-null type androidx.work.InputMerger");
+                                androidx.lifecycle.z0 v5_2 = ((androidx.work.OverwritingInputMerger) v0_6);
+                            } catch (c4.f v0_4) {
+                                c4.t.e().d(c4.k.a, "Trouble instantiating ".concat(v13_8), v0_4);
+                                v5_2 = v10_0;
+                            }
+                            if (v5_2 != null) {
+                                c4.f v0_7 = a.a.E(v14_8);
+                                androidx.lifecycle.z0 v5_4 = p20.i;
+                                v5_4.getClass();
+                                java.util.LinkedHashMap v11_2 = r3.m.a("SELECT output FROM workspec WHERE id IN\n             (SELECT prerequisite_id FROM dependency WHERE work_spec_id=?)", 1);
+                                v11_2.m(v2_3, 1);
+                                androidx.lifecycle.z0 v5_5 = v5_4.a;
+                                v5_5.b();
+                                androidx.lifecycle.z0 v5_6 = v5_5.m(v11_2);
+                                try {
+                                    int v13_2 = new java.util.ArrayList(v5_6.getCount());
+                                } catch (c4.f v0_8) {
+                                    v5_6.close();
+                                    v11_2.b();
+                                    throw v0_8;
+                                }
+                                while (v5_6.moveToNext()) {
+                                    v13_2.add(c4.f.a(v5_6.getBlob(0)));
+                                }
+                                v5_6.close();
+                                v11_2.b();
+                                c4.f v0_9 = i5.m.r0(v0_7, v13_2);
+                                androidx.lifecycle.z0 v5_8 = new androidx.lifecycle.z0(1);
+                                java.util.LinkedHashMap v11_5 = new java.util.LinkedHashMap();
+                                int v13_4 = v0_9.size();
+                                while (v4_1 < v13_4) {
+                                    java.util.Map v14_2 = v0_9.get(v4_1);
+                                    v4_1++;
+                                    java.util.Map v14_5 = java.util.Collections.unmodifiableMap(((c4.f) v14_2).a);
+                                    v5.j.d(v14_5, "unmodifiableMap(values)");
+                                    v11_5.putAll(v14_5);
+                                }
+                                v5_8.b(v11_5);
+                                a.a.U(new c4.f(v5_8.a));
+                            } else {
+                                c4.t.e().c(d4.h0.a, "Could not create Input Merger ".concat(v13_8));
+                                v0_14 = new d4.z();
+                                return v0_14;
+                            }
+                        } catch (c4.f v0_4) {
+                            v10_0 = 0;
+                        }
+                    } else {
+                        v10_0 = 0;
+                    }
+                    m5.a v2_2 = java.util.UUID.fromString(v2_3);
+                    java.util.LinkedHashMap v4_2 = p20.k;
+                    r3.m v3_0 = v3_11.a;
+                    java.util.LinkedHashMap v11_7 = new m4.n(v7, p20.g, v6_1);
+                    c4.f v0_17 = new androidx.work.WorkerParameters();
+                    v0_17.a = v2_2;
+                    new java.util.HashSet(v4_2);
+                    v0_17.b = v3_0;
+                    try {
+                        m5.a v2_6 = v9_5.a(p20.b, v12, v0_17);
+                        v2_6.d = 1;
+                        c4.f v0_18 = v8_1.e;
+                        v5.j.b(v0_18);
+                        c4.f v0_19 = v0_18.p(e6.t.e);
+                        v5.j.b(v0_19);
+                        e6.z0 v9_4 = ((e6.z0) v0_19);
+                        c4.t v1_2 = v2_6;
+                        m5.a v2_8 = v1_2;
+                        v1_3 = p20;
+                        v9_4.l(new b0.h(v1_2, v17, v19, p20, 1));
+                        c4.f v0_24 = v7.n(new d4.x(1, p20));
+                        v5.j.d(v0_24, "workDatabase.runInTransa\u2026e\n            }\n        )");
+                    } catch (Throwable) {
+                        c4.t v1_4 = c4.t.e();
+                        m5.a v2_10 = new StringBuilder("Could not create Worker ");
+                        v2_10.append(v12);
+                        v1_4.c(d4.h0.a, v2_10.toString());
+                        v0_14 = new d4.z();
+                    }
+                    if (((Boolean) v0_24).booleanValue()) {
+                        if (!v9_4.isCancelled()) {
+                            c4.f v0_31 = ((c3.o) v6_1.g);
+                            v5.j.d(v0_31, "workTaskExecutor.getMainThreadExecutor()");
+                            e6.s v6_0 = e6.z.k(v0_31);
+                            c4.f v0_33 = new b0.n0(p20, v2_8, v11_7, v10_0, 3);
+                            v8_1.g = p20;
+                            v8_1.j = 1;
+                            v0_16 = e6.z.A(v6_0, v0_33, v8_1);
+                            v2_12 = m5.a.d;
+                            if (v0_16 != v2_12) {
+                                c4.f v0_39 = ((c4.s) v0_16);
+                                v5.j.d(v0_39, "result");
+                                v2_12 = new d4.a0(v0_39);
+                                v0_14 = v2_12;
+                            }
+                        } else {
+                            v0_14 = new d4.b0();
+                        }
+                    } else {
+                        v0_14 = new d4.b0();
+                    }
+                } else {
+                    v0_14 = new d4.b0();
+                }
+            } else {
+                if (v9_2 != 1) {
+                    throw new IllegalStateException("call to \'resume\' before \'invoke\' with coroutine");
+                } else {
+                    v1_3 = v8_1.g;
+                    a.a.T(v0_16);
+                }
+            }
+        } catch (c4.f v0_42) {
+            r3.m v3_9 = c4.t.e();
+            java.util.LinkedHashMap v4_9 = new StringBuilder();
+            v4_9.append(v1_3.l);
+            v4_9.append(" was cancelled");
+            c4.t v1_11 = v4_9.toString();
+            if (v3_9.a <= 4) {
+                android.util.Log.i(d4.h0.a, v1_11, v0_42);
+            }
+            throw v0_42;
+        } catch (c4.f v0_40) {
+            r3.m v3_8 = c4.t.e();
+            java.util.LinkedHashMap v4_7 = new StringBuilder();
+            v4_7.append(v1_3.l);
+            v4_7.append(" failed because it threw an exception/error");
+            v3_8.d(d4.h0.a, v4_7.toString(), v0_40);
+            v0_14 = new d4.z();
+        }
+        return v0_14;
+    }

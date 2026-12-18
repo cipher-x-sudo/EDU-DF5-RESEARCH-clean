@@ -1,0 +1,10 @@
+2026-12-16T14:14:38.461008+00:00  examiner: emptied test folder before push (10 file(s) left by earlier runs removed with rm)
+2026-12-16T14:14:38.563599+00:00  start run ctlB_ashes_r3: action=rm package=com.norypt.ashes (1 pkg records, 1.0.0)
+2026-12-16T14:14:38.567069+00:00  examiner: pushed test files (dfx testfiles --real)
+2026-12-16T14:14:39.555637+00:00  rawscan pre done
+2026-12-16T14:14:39.644005+00:00  examiner: plain delete `rm -f /sdcard/Documents/DF_Test/*` (FUSE path, as a file manager would)
+2026-12-16T14:14:39.686999+00:00  files left in test folder: 0
+2026-12-16T14:14:40.734386+00:00  rawscan post done
+2026-12-16T14:14:40.935558+00:00  thumbnail files created since push: 0
+2026-12-16T14:14:42.892126+00:00  acquired (dfx acquire --sdcard Documents/DF_Test Documents/.thumbnails DCIM/.thumbnails Android/.thumbnails)
+2026-12-16T14:14:43.854448+00:00  traces, sources, schema done

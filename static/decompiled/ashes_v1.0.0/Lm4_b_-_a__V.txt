@@ -1,0 +1,192 @@
+// Lm4/b;->a()V
+
+    public final void a()
+    {
+        m4.d v3 = this.f;
+        l4.d v4_2 = this.e;
+        int v5_8 = v4_2.f;
+        c4.a v6 = v4_2.e;
+        java.util.List v0_21 = v4_2.j;
+        androidx.work.impl.WorkDatabase v7 = v4_2.f;
+        int v8_1 = this.d;
+        long v9_1 = g4.a.b(v8_1);
+        java.util.ArrayList v10_0 = g4.c.e(v8_1, v9_1);
+        int v11_1 = v5_8.p();
+        v11_1.getClass();
+        String v12_2 = r3.m.a("SELECT DISTINCT work_spec_id FROM SystemIdInfo", 0);
+        int v11_3 = ((androidx.work.impl.WorkDatabase_Impl) v11_1.d);
+        v11_3.b();
+        int v11_4 = v11_3.m(v12_2);
+        try {
+            long v14_3 = new java.util.ArrayList(v11_4.getCount());
+        } catch (java.util.List v0_20) {
+            v11_4.close();
+            v12_2.b();
+            throw v0_20;
+        }
+        while (v11_4.moveToNext()) {
+            v14_3.add(v11_4.getString(0));
+        }
+        int v11_6;
+        v11_4.close();
+        v12_2.b();
+        if (v10_0 == null) {
+            v11_6 = 0;
+        } else {
+            v11_6 = v10_0.size();
+        }
+        String v12_7 = new java.util.HashSet(v11_6);
+        if ((v10_0 != null) && (!v10_0.isEmpty())) {
+            int v11_8 = v10_0.size();
+            long v15_2 = 0;
+            while (v15_2 < v11_8) {
+                android.app.job.JobInfo v16_0 = v10_0.get(v15_2);
+                v15_2++;
+                android.app.job.JobInfo v16_1 = ((android.app.job.JobInfo) v16_0);
+                int v13_10 = g4.c.f(v16_1);
+                if (v13_10 == 0) {
+                    g4.c.c(v9_1, v16_1.getId());
+                } else {
+                    v12_7.add(v13_10.a);
+                }
+            }
+        }
+        long v9_5 = v14_3.size();
+        java.util.ArrayList v10_2 = 0;
+        while (v10_2 < v9_5) {
+            int v13_13 = v14_3.get(v10_2);
+            v10_2++;
+            if (!v12_7.contains(((String) v13_13))) {
+                c4.t.e().a(g4.c.i, "Reconciling jobs");
+                long v9_4 = 1;
+            }
+            if (v9_4 != 0) {
+                v5_8.c();
+                java.util.ArrayList v10_4 = v5_8.t();
+                long v15_6 = v14_3.size();
+                int v11_5 = 0;
+                while (v11_5 < v15_6) {
+                    java.util.ArrayList v17_2 = v14_3.get(v11_5);
+                    v11_5++;
+                    v10_4.h(((String) v17_2), -1);
+                }
+                v5_8.o();
+                v5_8.k();
+            }
+            long v1_26 = v7.t();
+            int v5_9 = v7.s();
+            v7.c();
+            java.util.ArrayList v10_1 = v1_26.d();
+            int v11_9 = v10_1.isEmpty();
+            if (v11_9 == 0) {
+                long v14_4 = v10_1.size();
+                long v15_1 = 0;
+                while (v15_1 < v14_4) {
+                    java.util.ArrayList v17_0 = v10_1.get(v15_1);
+                    v15_1++;
+                    String v12_5 = ((l4.n) v17_0).a;
+                    v1_26.l(v12_5, 1);
+                    v1_26.m(v12_5, -512);
+                    int v13_9 = v9_4;
+                    java.util.ArrayList v17_1 = v10_1;
+                    v1_26.h(v12_5, -1);
+                    v9_4 = v13_9;
+                    v10_1 = v17_1;
+                }
+            }
+            int v13_16 = v9_4;
+            long v1_28 = ((androidx.work.impl.WorkDatabase_Impl) v5_9.d);
+            v1_28.b();
+            int v5_1 = ((l4.h) v5_9.f);
+            long v9_0 = v5_1.a();
+            try {
+                v1_28.c();
+                try {
+                    v9_0.a();
+                    v1_28.o();
+                } catch (java.util.List v0_0) {
+                    v1_28.k();
+                    throw v0_0;
+                }
+                v1_28.k();
+                int v11_0;
+                v5_1.d(v9_0);
+                v7.o();
+                v7.k();
+                if ((v11_9 != 0) && (v13_16 == 0)) {
+                    v11_0 = 0;
+                } else {
+                    v11_0 = 1;
+                }
+                long v1_3 = v0_21.a.l().i("reschedule_needed");
+                long v9_2 = 0;
+                String v12_0 = m4.b.h;
+                if ((v1_3 == 0) || (v1_3.longValue() != 1)) {
+                    long v1_6;
+                    java.util.List v0_2 = android.os.Build$VERSION.SDK_INT;
+                    if (v0_2 < 31) {
+                        v1_6 = 536870912;
+                    } else {
+                        v1_6 = 570425344;
+                    }
+                    int v5_4 = new android.content.Intent();
+                    v5_4.setComponent(new android.content.ComponentName(v8_1, androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver));
+                    v5_4.setAction("ACTION_FORCE_STOP_RESCHEDULE");
+                    long v1_7 = android.app.PendingIntent.getBroadcast(v8_1, -1, v5_4, v1_6);
+                    if (v0_2 < 30) {
+                        if (v1_7 == 0) {
+                            m4.b.c(v8_1);
+                            c4.t.e().a(v12_0, "Application was force-stopped, rescheduling.");
+                            v4_2.V();
+                            v6.d.getClass();
+                            java.util.List v0_12 = System.currentTimeMillis();
+                            v3.getClass();
+                            v3.a.l().k(new l4.d("last_force_stop_ms", Long.valueOf(v0_12)));
+                            return;
+                        }
+                    } else {
+                        if (v1_7 != 0) {
+                            v1_7.cancel();
+                        }
+                        java.util.List v0_6 = e3.r0.f(((android.app.ActivityManager) v8_1.getSystemService("activity")));
+                        if ((v0_6 != null) && (!v0_6.isEmpty())) {
+                            long v1_11 = v3.a.l().i("last_force_stop_ms");
+                            if (v1_11 != 0) {
+                                v9_2 = v1_11.longValue();
+                            }
+                            int v13_5 = 0;
+                            while (v13_5 < v0_6.size()) {
+                                long v1_15 = e3.r0.c(v0_6.get(v13_5));
+                                if ((e3.r0.a(v1_15) != 10) || (e3.r0.b(v1_15) < v9_2)) {
+                                    v13_5++;
+                                } else {
+                                    c4.t.e().a(v12_0, "Application was force-stopped, rescheduling.");
+                                    v4_2.V();
+                                    v6.d.getClass();
+                                    v0_12 = System.currentTimeMillis();
+                                    v3.getClass();
+                                    v3.a.l().k(new l4.d("last_force_stop_ms", Long.valueOf(v0_12)));
+                                    return;
+                                }
+                            }
+                        }
+                    }
+                    if (v11_0 != 0) {
+                        c4.t.e().a(v12_0, "Found unfinished work, scheduling it.");
+                        d4.j.b(v6, v7, v4_2.h);
+                    }
+                    return;
+                } else {
+                    c4.t.e().a(v12_0, "Rescheduling Workers.");
+                    v4_2.V();
+                    v0_21.getClass();
+                    v0_21.a.l().k(new l4.d("reschedule_needed", Long.valueOf(0)));
+                    return;
+                }
+            } catch (java.util.List v0_1) {
+                v5_1.d(v9_0);
+                throw v0_1;
+            }
+        }
+        v9_4 = 0;
+    }

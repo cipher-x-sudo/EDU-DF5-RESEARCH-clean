@@ -1,0 +1,544 @@
+// Lae1;->k(Ljava/lang/Object;)Ljava/lang/Object;
+
+    public final Object k(Object p38)
+    {
+        sa0 v11_0 = yy1.a;
+        int v15 = 1;
+        boolean v10_0 = 0;
+        gj1 v16_1 = 0;
+        switch (this.e) {
+            case 0:
+                Object v0_114;
+                if (!ph0.n(p38, Boolean.FALSE)) {
+                    long v1_118;
+                    p38.getClass();
+                    long v1_117 = ((java.util.List) p38).get(0);
+                    if (v1_117 == 0) {
+                        v1_118 = 0;
+                    } else {
+                        v1_118 = ((Float) v1_117);
+                    }
+                    v1_118.getClass();
+                    long v1_119 = v1_118.floatValue();
+                    Object v0_108 = ((java.util.List) p38).get(1);
+                    if (v0_108 != null) {
+                        v16_1 = ((Float) v0_108);
+                    }
+                    v16_1.getClass();
+                    v0_114 = new gz0(((((long) Float.floatToRawIntBits(v1_119)) << 32) | (((long) Float.floatToRawIntBits(v16_1.floatValue())) & 4294967295)));
+                } else {
+                    v0_114 = new gz0(9205357640488583168);
+                }
+                return v0_114;
+            case 1:
+                p38.getClass();
+                long v1_116 = new java.util.ArrayList(((java.util.List) p38).size());
+                boolean v2_41 = ((java.util.List) p38).size();
+                while (v10_0 < v2_41) {
+                    int v3_35;
+                    int v3_34 = ((java.util.List) p38).get(v10_0);
+                    if ((ph0.n(v3_34, Boolean.FALSE)) || (v3_34 == 0)) {
+                        v3_35 = 0;
+                    } else {
+                        v3_35 = ((mp0) ((sa0) ee1.z.g).k(v3_34));
+                    }
+                    v3_35.getClass();
+                    v1_116.add(v3_35);
+                    v10_0++;
+                }
+                return new np0(v1_116);
+            case 2:
+                p38.getClass();
+                g51.a.getClass();
+                boolean v2_39 = java.util.Locale.forLanguageTag(((String) p38));
+                if (ph0.n(v2_39.toLanguageTag(), "und")) {
+                    int v3_32 = new StringBuilder("The language tag ");
+                    v3_32.append(((String) p38));
+                    v3_32.append(" is not well-formed. Locale is resolved to Undetermined. Note that underscore \'_\' is not a valid subtag delimiter and must be replaced with \'-\'.");
+                    android.util.Log.e("Locale", v3_32.toString());
+                }
+                return new mp0(v2_39);
+            case 3:
+                long v1_109;
+                p38.getClass();
+                long v1_108 = ((java.util.List) p38).get(0);
+                if (v1_108 == 0) {
+                    v1_109 = 0;
+                } else {
+                    v1_109 = ((String) v1_108);
+                }
+                v1_109.getClass();
+                Object v0_94 = ((java.util.List) p38).get(1);
+                if ((!ph0.n(v0_94, Boolean.FALSE)) && (v0_94 != null)) {
+                    v16_1 = ((ku1) ((sa0) ee1.i.g).k(v0_94));
+                }
+                return new lo0(v1_109, v16_1);
+            case 4:
+                boolean v2_30;
+                p38.getClass();
+                boolean v2_29 = ((java.util.List) p38).get(0);
+                int v4_11 = Boolean.FALSE;
+                ph0.n(v2_29, v4_11);
+                if (!v2_29) {
+                    v2_30 = 0;
+                } else {
+                    v2_30 = ((co0) ee1.B.f.k(v2_29));
+                }
+                int v3_24;
+                v2_30.getClass();
+                boolean v2_32 = v2_30.a;
+                int v3_23 = ((java.util.List) p38).get(1);
+                ph0.n(v3_23, v4_11);
+                if (v3_23 == 0) {
+                    v3_24 = 0;
+                } else {
+                    v3_24 = ((eo0) ee1.C.f.k(v3_23));
+                }
+                v3_24.getClass();
+                int v3_26 = v3_24.a;
+                Object v0_86 = ((java.util.List) p38).get(2);
+                ph0.n(v0_86, v4_11);
+                if (v0_86 != null) {
+                    v16_1 = ((do0) ee1.D.f.k(v0_86));
+                }
+                Object v0_89 = v16_1;
+                v0_89.getClass();
+                return new fo0(v2_32, v3_26, v0_89.a);
+            case 5:
+                p38.getClass();
+                Object v0_82 = ((Float) p38).floatValue();
+                co0.a(v0_82);
+                return new co0(v0_82);
+            case 6:
+                p38.getClass();
+                return new eo0(((Integer) p38).intValue());
+            case 7:
+                long v1_70;
+                p38.getClass();
+                long v1_69 = ((java.util.List) p38).get(0);
+                if (v1_69 == 0) {
+                    v1_70 = 0;
+                } else {
+                    v1_70 = ((ac) v1_69);
+                }
+                boolean v2_27;
+                v1_70.getClass();
+                boolean v2_26 = ((java.util.List) p38).get(2);
+                if (!v2_26) {
+                    v2_27 = 0;
+                } else {
+                    v2_27 = ((Integer) v2_26);
+                }
+                int v3_14;
+                v2_27.getClass();
+                boolean v2_28 = v2_27.intValue();
+                int v3_13 = ((java.util.List) p38).get(3);
+                if (v3_13 == 0) {
+                    v3_14 = 0;
+                } else {
+                    v3_14 = ((Integer) v3_13);
+                }
+                int v4_8;
+                v3_14.getClass();
+                int v3_15 = v3_14.intValue();
+                int v4_7 = ((java.util.List) p38).get(4);
+                if (v4_7 == 0) {
+                    v4_8 = 0;
+                } else {
+                    v4_8 = ((String) v4_7);
+                }
+                long v1_74;
+                v4_8.getClass();
+                switch (v1_70.ordinal()) {
+                    case 0:
+                        Object v0_73 = ((java.util.List) p38).get(1);
+                        if ((!ph0.n(v0_73, Boolean.FALSE)) && (v0_73 != null)) {
+                            v16_1 = ((t21) ((sa0) ee1.g.g).k(v0_73));
+                        }
+                        Object v0_75 = v16_1;
+                        v0_75.getClass();
+                        v1_74 = new ub(v2_28, v3_15, v0_75, v4_8);
+                        v16_1 = v1_74;
+                        break;
+                    case 1:
+                        Object v0_70 = ((java.util.List) p38).get(1);
+                        if ((!ph0.n(v0_70, Boolean.FALSE)) && (v0_70 != null)) {
+                            v16_1 = ((am1) ((sa0) ee1.h.g).k(v0_70));
+                        }
+                        Object v0_72 = v16_1;
+                        v0_72.getClass();
+                        v1_74 = new ub(v2_28, v3_15, v0_72, v4_8);
+                        break;
+                    case 2:
+                        Object v0_67 = ((java.util.List) p38).get(1);
+                        if ((!ph0.n(v0_67, Boolean.FALSE)) && (v0_67 != null)) {
+                            v16_1 = ((i02) ((sa0) ee1.c.g).k(v0_67));
+                        }
+                        Object v0_69 = v16_1;
+                        v0_69.getClass();
+                        v1_74 = new ub(v2_28, v3_15, v0_69, v4_8);
+                        break;
+                    case 3:
+                        Object v0_64 = ((java.util.List) p38).get(1);
+                        if ((!ph0.n(v0_64, Boolean.FALSE)) && (v0_64 != null)) {
+                            v16_1 = ((iz1) ((sa0) ee1.d.g).k(v0_64));
+                        }
+                        Object v0_66 = v16_1;
+                        v0_66.getClass();
+                        v1_74 = new ub(v2_28, v3_15, v0_66, v4_8);
+                        break;
+                    case 4:
+                        Object v0_61 = ((java.util.List) p38).get(1);
+                        if ((!ph0.n(v0_61, Boolean.FALSE)) && (v0_61 != null)) {
+                            v16_1 = ((mo0) ((sa0) ee1.e.g).k(v0_61));
+                        }
+                        Object v0_63 = v16_1;
+                        v0_63.getClass();
+                        v1_74 = new ub(v2_28, v3_15, v0_63, v4_8);
+                        break;
+                    case 5:
+                        Object v0_58 = ((java.util.List) p38).get(1);
+                        if ((!ph0.n(v0_58, Boolean.FALSE)) && (v0_58 != null)) {
+                            v16_1 = ((lo0) ((sa0) ee1.f.g).k(v0_58));
+                        }
+                        Object v0_60 = v16_1;
+                        v0_60.getClass();
+                        v1_74 = new ub(v2_28, v3_15, v0_60, v4_8);
+                        break;
+                    case 6:
+                        Object v0_56 = ((java.util.List) p38).get(1);
+                        if (v0_56 != null) {
+                            v16_1 = ((String) v0_56);
+                        }
+                        Object v0_57 = v16_1;
+                        v0_57.getClass();
+                        v1_74 = new ub(v2_28, v3_15, new mn1(v0_57), v4_8);
+                        break;
+                    default:
+                        gl.k();
+                }
+                return v16_1;
+            case 8:
+                p38.getClass();
+                return new do0(((Integer) p38).intValue());
+            case 9:
+                if (p38 != null) {
+                    v16_1 = ((String) p38);
+                }
+                long v1_66 = v16_1;
+                v1_66.getClass();
+                return new i02(v1_66);
+            case 10:
+                if (p38 != null) {
+                    v16_1 = ((String) p38);
+                }
+                long v1_65 = v16_1;
+                v1_65.getClass();
+                return new iz1(v1_65);
+            case 11:
+                long v1_57;
+                p38.getClass();
+                long v1_56 = ((java.util.List) p38).get(0);
+                boolean v6_5 = Boolean.FALSE;
+                ph0.n(v1_56, v6_5);
+                if (v1_56 == 0) {
+                    v1_57 = 0;
+                } else {
+                    v1_57 = ((jq1) ee1.q.f.k(v1_56));
+                }
+                sa0 v5_7;
+                v1_57.getClass();
+                long v1_59 = v1_57.a;
+                sa0 v5_6 = ((java.util.List) p38).get(1);
+                ph0.n(v5_6, v6_5);
+                if (v5_6 == null) {
+                    v5_7 = 0;
+                } else {
+                    v5_7 = ((ur1) ee1.r.f.k(v5_6));
+                }
+                boolean v10_8;
+                v5_7.getClass();
+                sa0 v5_9 = v5_7.a;
+                boolean v10_7 = ((java.util.List) p38).get(2);
+                ph0.n(v10_7, v6_5);
+                if (!v10_7) {
+                    v10_8 = 0;
+                } else {
+                    v10_8 = ((av1) ee1.v.f.k(v10_7));
+                }
+                ut1 v22_1;
+                v10_8.getClass();
+                boolean v10_10 = v10_8.a;
+                sa0 v9_7 = ((java.util.List) p38).get(3);
+                if ((ph0.n(v9_7, v6_5)) || (v9_7 == null)) {
+                    v22_1 = 0;
+                } else {
+                    v22_1 = ((ut1) ((sa0) ee1.l.g).k(v9_7));
+                }
+                o51 v23_1;
+                xf0 v8_15 = ((java.util.List) p38).get(4);
+                if ((ph0.n(v8_15, v6_5)) || (v8_15 == null)) {
+                    v23_1 = 0;
+                } else {
+                    v23_1 = ((o51) ((sa0) zx1.Z.g).k(v8_15));
+                }
+                fo0 v24_1;
+                sa0 v7_0 = ((java.util.List) p38).get(5);
+                if ((ph0.n(v7_0, v6_5)) || (v7_0 == null)) {
+                    v24_1 = 0;
+                } else {
+                    v24_1 = ((fo0) ((sa0) ee1.A.g).k(v7_0));
+                }
+                int v4_3;
+                int v4_2 = ((java.util.List) p38).get(6);
+                if ((ph0.n(v4_2, v6_5)) || (v4_2 == 0)) {
+                    v4_3 = 0;
+                } else {
+                    v4_3 = ((ao0) ((sa0) zx1.b0.g).k(v4_2));
+                }
+                int v3_9;
+                v4_3.getClass();
+                int v4_6 = v4_3.a;
+                int v3_8 = ((java.util.List) p38).get(7);
+                ph0.n(v3_8, v6_5);
+                if (v3_8 == 0) {
+                    v3_9 = 0;
+                } else {
+                    v3_9 = ((rd0) ee1.s.f.k(v3_8));
+                }
+                v3_9.getClass();
+                int v3_11 = v3_9.a;
+                Object v0_41 = ((java.util.List) p38).get(8);
+                if ((!ph0.n(v0_41, v6_5)) && (v0_41 != null)) {
+                    v16_1 = ((mu1) ((sa0) zx1.c0.g).k(v0_41));
+                }
+                return new t21(v1_59, v5_9, v10_10, v22_1, v23_1, v24_1, v4_6, v3_11, v16_1);
+            case 12:
+                long v1_15;
+                p38.getClass();
+                long v1_14 = ((java.util.List) p38).get(0);
+                sa0 v5_0 = Boolean.FALSE;
+                ph0.n(v1_14, v5_0);
+                if (v1_14 == 0) {
+                    v1_15 = 0;
+                } else {
+                    if (!ph0.n(v1_14, Boolean.FALSE)) {
+                        v1_15 = new wo(ft0.d(((Integer) v1_14).intValue()));
+                    } else {
+                        v1_15 = new wo(wo.k);
+                    }
+                }
+                long v1_21;
+                v1_15.getClass();
+                boolean v6_4 = v1_15.a;
+                long v1_20 = ((java.util.List) p38).get(1);
+                boolean v10_3 = ee1.v.f;
+                ph0.n(v1_20, v5_0);
+                if (v1_20 == 0) {
+                    v1_21 = 0;
+                } else {
+                    v1_21 = ((av1) v10_3.k(v1_20));
+                }
+                ut1 v22_0;
+                v1_21.getClass();
+                sa0 v11_1 = v1_21.a;
+                long v1_23 = ((java.util.List) p38).get(2);
+                if ((ph0.n(v1_23, v5_0)) || (v1_23 == 0)) {
+                    v22_0 = 0;
+                } else {
+                    v22_0 = ((p80) ((sa0) ee1.m.g).k(v1_23));
+                }
+                o51 v23_0;
+                long v1_27 = ((java.util.List) p38).get(3);
+                if ((ph0.n(v1_27, v5_0)) || (v1_27 == 0)) {
+                    v23_0 = 0;
+                } else {
+                    v23_0 = ((n80) ((sa0) ee1.t.g).k(v1_27));
+                }
+                fo0 v24_0;
+                long v1_30 = ((java.util.List) p38).get(4);
+                if ((ph0.n(v1_30, v5_0)) || (v1_30 == 0)) {
+                    v24_0 = 0;
+                } else {
+                    v24_0 = ((o80) ((sa0) ee1.u.g).k(v1_30));
+                }
+                int v26_0;
+                long v1_33 = ((java.util.List) p38).get(6);
+                if (v1_33 == 0) {
+                    v26_0 = 0;
+                } else {
+                    v26_0 = ((String) v1_33);
+                }
+                long v1_36;
+                long v1_35 = ((java.util.List) p38).get(7);
+                ph0.n(v1_35, v5_0);
+                if (v1_35 == 0) {
+                    v1_36 = 0;
+                } else {
+                    v1_36 = ((av1) v10_3.k(v1_35));
+                }
+                tg v29;
+                v1_36.getClass();
+                int v3_5 = v1_36.a;
+                long v1_38 = ((java.util.List) p38).get(8);
+                if ((ph0.n(v1_38, v5_0)) || (v1_38 == 0)) {
+                    v29 = 0;
+                } else {
+                    v29 = ((tg) ((sa0) ee1.n.g).k(v1_38));
+                }
+                tt1 v30;
+                long v1_42 = ((java.util.List) p38).get(9);
+                if ((ph0.n(v1_42, v5_0)) || (v1_42 == 0)) {
+                    v30 = 0;
+                } else {
+                    v30 = ((tt1) ((sa0) ee1.k.g).k(v1_42));
+                }
+                np0 v31;
+                long v1_46 = ((java.util.List) p38).get(10);
+                if ((ph0.n(v1_46, v5_0)) || (v1_46 == 0)) {
+                    v31 = 0;
+                } else {
+                    v31 = ((np0) ((sa0) ee1.y.g).k(v1_46));
+                }
+                xf0 v8_6;
+                long v1_50 = ((java.util.List) p38).get(11);
+                ph0.n(v1_50, v5_0);
+                if (v1_50 == 0) {
+                    v8_6 = 0;
+                } else {
+                    if (!ph0.n(v1_50, Boolean.FALSE)) {
+                        v8_6 = new wo(ft0.d(((Integer) v1_50).intValue()));
+                    } else {
+                        v8_6 = new wo(wo.k);
+                    }
+                }
+                rr1 v34;
+                v8_6.getClass();
+                long v1_55 = v8_6.a;
+                xf0 v8_10 = ((java.util.List) p38).get(12);
+                if ((ph0.n(v8_10, v5_0)) || (v8_10 == null)) {
+                    v34 = 0;
+                } else {
+                    v34 = ((rr1) ((sa0) ee1.j.g).k(v8_10));
+                }
+                Object v0_32 = ((java.util.List) p38).get(13);
+                if ((!ph0.n(v0_32, v5_0)) && (v0_32 != null)) {
+                    v16_1 = ((gj1) ((sa0) ee1.o.g).k(v0_32));
+                }
+                return new am1(v6_4, v11_1, v22_0, v23_0, v24_0, 0, v26_0, v3_5, v29, v30, v31, v1_55, v34, v16_1, 49184);
+            case 13:
+                long v1_12;
+                p38.getClass();
+                long v1_11 = ((java.util.List) p38).get(0);
+                if (v1_11 == 0) {
+                    v1_12 = 0;
+                } else {
+                    v1_12 = ((Boolean) v1_11);
+                }
+                v1_12.getClass();
+                long v1_13 = v1_12.booleanValue();
+                Object v0_20 = ((java.util.List) p38).get(1);
+                if ((!ph0.n(v0_20, Boolean.FALSE)) && (v0_20 != null)) {
+                    v16_1 = ((w30) ((sa0) zx1.a0.g).k(v0_20));
+                }
+                Object v0_23 = v16_1;
+                v0_23.getClass();
+                return new o51(v0_23.a, v1_13);
+            case 14:
+                p38.getClass();
+                return new w30(((Integer) p38).intValue());
+            case 15:
+                p38.getClass();
+                return new ao0(((Integer) p38).intValue());
+            case 16:
+                boolean v2_1;
+                p38.getClass();
+                boolean v2_0 = ((java.util.List) p38).get(0);
+                if ((ph0.n(v2_0, Boolean.FALSE)) || (!v2_0)) {
+                    v2_1 = 0;
+                } else {
+                    v2_1 = ((lu1) ((sa0) zx1.d0.g).k(v2_0));
+                }
+                v2_1.getClass();
+                boolean v2_3 = v2_1.a;
+                Object v0_10 = ((java.util.List) p38).get(1);
+                if (v0_10 != null) {
+                    v16_1 = ((Boolean) v0_10);
+                }
+                v16_1.getClass();
+                return new mu1(v2_3, v16_1.booleanValue());
+            case 17:
+                p38.getClass();
+                return new lu1(((Integer) p38).intValue());
+            case 18:
+                return new cf1(((Integer) p38).intValue());
+            case 19:
+                if ((((u61) p38) != null) && (((u61) p38).a == 2)) {
+                    v10_0 = 1;
+                }
+                return Boolean.valueOf((v10_0 ^ 1));
+            case 20:
+                ((android.content.Context) p38).getClass();
+                return new ci(new bi(((android.content.Context) p38), 0));
+            case 21:
+                ((android.content.Context) p38).getClass();
+                Object v0_98 = ((android.content.Context) p38).getSystemService("keyguard");
+                if ((v0_98 instanceof android.app.KeyguardManager)) {
+                    v16_1 = ((android.app.KeyguardManager) v0_98);
+                }
+                return v16_1;
+            case 22:
+                int v3_19;
+                long v1_71 = ((gz0) p38).a;
+                if ((9223372034707292159 & v1_71) == 9205357640488583168) {
+                    v3_19 = oh0.X;
+                } else {
+                    v3_19 = new nb(Float.intBitsToFloat(((int) (v1_71 >> 32))), Float.intBitsToFloat(((int) (((gz0) p38).a & 4294967295))));
+                }
+                return v3_19;
+            case 23:
+                return new gz0(((((long) Float.floatToRawIntBits(((nb) p38).a)) << 32) | (((long) Float.floatToRawIntBits(((nb) p38).b)) & 4294967295)));
+            case 24:
+                if (p38 != null) {
+                    v15 = 0;
+                }
+                return Boolean.valueOf(v15);
+            case 25:
+                return v11_0;
+            case 26:
+                return v11_0;
+            case 27:
+                ((zh1) p38).a(vh1.l, Boolean.TRUE);
+                return v11_0;
+            case 28:
+                return v11_0;
+            default:
+                long v1_127;
+                long v1_125 = ((us1) p38).g.f;
+                boolean v2_44 = ((int) (((us1) p38).f & 4294967295));
+                if (v2_44) {
+                    v1_127 = -1;
+                } else {
+                    int v4_18 = t20.u();
+                    if (v4_18 != 0) {
+                        int v4_19 = v4_18.b((v2_44 - 1), v1_125);
+                        if (v4_19 >= 0) {
+                            v1_127 = v4_19;
+                        } else {
+                            if (v2_44) {
+                                v1_127 = Character.offsetByCodePoints(v1_125, v2_44, -1);
+                            }
+                        }
+                    } else {
+                        if (v2_44) {
+                        } else {
+                            v1_127 = Character.offsetByCodePoints(v1_125, v2_44, -1);
+                        }
+                    }
+                }
+                if (v1_127 != -1) {
+                    v16_1 = new my((((int) (((us1) p38).f & 4294967295)) - v1_127), 0);
+                }
+                return v16_1;
+        }
+    }

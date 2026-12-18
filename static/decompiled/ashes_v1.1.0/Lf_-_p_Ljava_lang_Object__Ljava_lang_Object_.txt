@@ -1,0 +1,731 @@
+// Lf;->p(Ljava/lang/Object;)Ljava/lang/Object;
+
+    public final Object p(Object p31)
+    {
+        String v15_0 = 0;
+        switch (this.i) {
+            case 0:
+                Object v0_89 = fp.e;
+                String v2_36 = this.j;
+                if (v2_36 == null) {
+                    np.R(p31);
+                    String v2_38 = ((cl0) this.k);
+                    int v3_62 = ((lx0) this.l);
+                    this.j = 1;
+                    if (v2_38.a(v3_62, this) != v0_89) {
+                        Object v0_92 = ((us) this.m);
+                        if (v0_92 != null) {
+                            v0_92.a();
+                        }
+                        v15_0 = gm1.a;
+                    } else {
+                        v15_0 = v0_89;
+                    }
+                } else {
+                    if (v2_36 != 1) {
+                        kb.g("call to \'resume\' before \'invoke\' with coroutine");
+                    } else {
+                        np.R(p31);
+                    }
+                }
+                return v15_0;
+            case 1:
+                Object v0_87 = ((k9) this.k);
+                String v2_35 = fp.e;
+                int v3_59 = this.j;
+                if (v3_59 == 0) {
+                    np.R(p31);
+                    int v3_60 = v0_87.f;
+                    int v4_53 = this.l;
+                    String v5_31 = ((w9) this.m);
+                    this.j = 1;
+                    if (j9.a(v3_60, v4_53, v5_31, this, 12) != v2_35) {
+                        v0_87.getClass();
+                        v15_0 = gm1.a;
+                    } else {
+                        v15_0 = v2_35;
+                    }
+                } else {
+                    if (v3_59 != 1) {
+                        kb.g("call to \'resume\' before \'invoke\' with coroutine");
+                    } else {
+                        np.R(p31);
+                    }
+                }
+                return v15_0;
+            case 2:
+                Object v0_83;
+                String v1_10;
+                Object v0_82 = fp.e;
+                np.R(p31);
+                String v2_32 = this.j;
+                if (v2_32 == null) {
+                    String v2_34 = ((fb) this.l);
+                    int v3_58 = v2_34.i;
+                    String v5_29 = new db(v2_34, ((String) this.m), 0);
+                    this.k = v3_58;
+                    this.j = 1;
+                    v1_10 = u4.Q(kq.g, v5_29, this);
+                    if (v1_10 != v0_82) {
+                        v0_83 = v3_58;
+                        v0_83.i(v1_10);
+                        v15_0 = gm1.a;
+                    } else {
+                        v15_0 = v0_82;
+                    }
+                } else {
+                    if (v2_32 != 1) {
+                        kb.g("call to \'resume\' before \'invoke\' with coroutine");
+                    } else {
+                        v0_83 = ((mc1) this.k);
+                        v1_10 = p31;
+                    }
+                }
+                return v15_0;
+            case 3:
+                Object v0_79 = ((ve) this.k);
+                String v2_31 = fp.e;
+                int v3_56 = this.j;
+                if (v3_56 == 0) {
+                    np.R(p31);
+                    int v3_57 = v0_79.s;
+                    int v4_51 = new te(v0_79, ((pn0) this.l), ((w3) this.m));
+                    this.j = 1;
+                    if (v3_57.N0(v4_51, this) != v2_31) {
+                        v15_0 = gm1.a;
+                    } else {
+                        v15_0 = v2_31;
+                    }
+                } else {
+                    if (v3_56 != 1) {
+                        kb.g("call to \'resume\' before \'invoke\' with coroutine");
+                    } else {
+                        np.R(p31);
+                    }
+                }
+                return v15_0;
+            case 4:
+                Object v0_76 = gm1.a;
+                String v2_28 = ((dp) this.k);
+                int v3_53 = fp.e;
+                int v4_45 = this.j;
+                if (v4_45 == 0) {
+                    np.R(p31);
+                    int v4_47 = ((cz) this.l);
+                    String v5_24 = ((ug) this.m);
+                    int v6_15 = v5_24.e;
+                    int v7_9 = v5_24.f;
+                    if (v7_9 == -3) {
+                        v7_9 = -2;
+                    }
+                    gf v8_5 = v5_24.g;
+                    long v11_8 = new d(v5_24, 0, 8);
+                    String v5_25 = da0.h(v7_9, 4, v8_5);
+                    String v2_30 = so.o(v2_28.f(), v6_15, 1);
+                    int v6_16 = ns.a;
+                    if ((v2_30 != v6_16) && (v2_30.l(c3.I) == null)) {
+                        v2_30 = v2_30.i(v6_16);
+                    }
+                    int v6_18 = new ux0(v2_30, v5_25);
+                    v6_18.g0(hp.g, v6_18, v11_8);
+                    this.k = 0;
+                    this.j = 1;
+                    String v1_9 = np.i(v4_47, v6_18, 1, this);
+                    if (v1_9 != v3_53) {
+                        v1_9 = v0_76;
+                    }
+                    if (v1_9 != v3_53) {
+                        v15_0 = v0_76;
+                    } else {
+                        v15_0 = v3_53;
+                    }
+                } else {
+                    if (v4_45 != 1) {
+                        kb.g("call to \'resume\' before \'invoke\' with coroutine");
+                    } else {
+                        np.R(p31);
+                    }
+                }
+                return v15_0;
+            case 5:
+                String v2_26 = ((qq) this.l).d;
+                Object v0_71 = ((i51) this.k);
+                int v3_52 = fp.e;
+                int v4_41 = this.j;
+                try {
+                    if (v4_41 == 0) {
+                        np.R(p31);
+                        v2_26.setValue(Boolean.TRUE);
+                        int v4_44 = ((f) this.m);
+                        this.k = 0;
+                        this.j = 1;
+                        if (v4_44.f(v0_71, this) != v3_52) {
+                            v2_26.setValue(Boolean.FALSE);
+                            v15_0 = gm1.a;
+                        } else {
+                            v15_0 = v3_52;
+                        }
+                    } else {
+                        if (v4_41 != 1) {
+                            kb.g("call to \'resume\' before \'invoke\' with coroutine");
+                        } else {
+                            np.R(p31);
+                        }
+                    }
+                } catch (Object v0_74) {
+                    v2_26.setValue(Boolean.FALSE);
+                    throw v0_74;
+                }
+                return v15_0;
+            case 6:
+                Object v0_65 = fp.e;
+                String v2_23 = this.j;
+                if (v2_23 == null) {
+                    np.R(p31);
+                    String v2_25 = ((qq) this.k);
+                    int v10_0 = v2_25.c;
+                    int v12_4 = v2_25.b;
+                    long v9_5 = ((cm0) this.l);
+                    long v11_6 = new f(v2_25, ((f) this.m), 0, 5);
+                    this.j = 1;
+                    v10_0.getClass();
+                    if (ep.A(new im0(v9_5, v10_0, v11_6, v12_4, 0), this) != v0_65) {
+                        v15_0 = gm1.a;
+                    } else {
+                        v15_0 = v0_65;
+                    }
+                } else {
+                    if (v2_23 != 1) {
+                        kb.g("call to \'resume\' before \'invoke\' with coroutine");
+                    } else {
+                        np.R(p31);
+                    }
+                }
+                return v15_0;
+            case 7:
+                Object v0_63 = gm1.a;
+                String v2_22 = fp.e;
+                int v3_43 = this.j;
+                if (v3_43 == 0) {
+                    String v1_6;
+                    np.R(p31);
+                    int v4_40 = ((ue0) this.l);
+                    String v5_22 = new q6(((kc1) this.m), ((tx0) this.k), 0, 2);
+                    this.j = 1;
+                    if (v4_40.h == je0.e) {
+                        v1_6 = v0_63;
+                    } else {
+                        v1_6 = ep.A(new f(v4_40, v5_22, 0, 12), this);
+                        if (v1_6 != v2_22) {
+                        }
+                    }
+                    if (v1_6 != v2_22) {
+                        v15_0 = v0_63;
+                    } else {
+                        v15_0 = v2_22;
+                    }
+                } else {
+                    if (v3_43 != 1) {
+                        kb.g("call to \'resume\' before \'invoke\' with coroutine");
+                    } else {
+                        np.R(p31);
+                    }
+                }
+                return v15_0;
+            case 8:
+                Object v0_59 = fp.e;
+                String v2_18 = this.j;
+                if (v2_18 == null) {
+                    np.R(p31);
+                    String v2_20 = ((cl0) this.k);
+                    int v3_41 = ((a00) this.l);
+                    this.j = 1;
+                    if (v2_20.a(v3_41, this) != v0_59) {
+                        Object v0_62 = ((us) this.m);
+                        if (v0_62 != null) {
+                            v0_62.a();
+                        }
+                        v15_0 = gm1.a;
+                    } else {
+                        v15_0 = v0_59;
+                    }
+                } else {
+                    if (v2_18 != 1) {
+                        kb.g("call to \'resume\' before \'invoke\' with coroutine");
+                    } else {
+                        np.R(p31);
+                    }
+                }
+                return v15_0;
+            case 9:
+                int v3_38;
+                String v2_14;
+                int v4_34;
+                Object v0_54 = fp.e;
+                String v2_11 = this.j;
+                try {
+                    if (v2_11 == null) {
+                        np.R(p31);
+                        v3_38 = ((jf) this.m);
+                        v2_14 = new hf(v3_38);
+                        this.k = v3_38;
+                        this.l = v2_14;
+                        this.j = 1;
+                        v4_34 = v2_14.b(this);
+                        if (v4_34 == v0_54) {
+                            v15_0 = v0_54;
+                        } else {
+                            if (!((Boolean) v4_34).booleanValue()) {
+                                v3_38.a(0);
+                                v15_0 = gm1.a;
+                            } else {
+                                v2_14.c();
+                                f40.b.set(0);
+                                String v5_20;
+                                String v5_18 = ab1.k.h;
+                                if ((v5_18 == null) || (v5_18.h() != 1)) {
+                                    v5_20 = 0;
+                                } else {
+                                    v5_20 = 1;
+                                }
+                                if (v5_20 == null) {
+                                } else {
+                                    ab1.c();
+                                }
+                            }
+                        }
+                    } else {
+                        if (v2_11 != 1) {
+                            kb.g("call to \'resume\' before \'invoke\' with coroutine");
+                        } else {
+                            v2_14 = ((hf) this.l);
+                            v3_38 = ((jf) this.k);
+                            np.R(p31);
+                            v4_34 = p31;
+                        }
+                    }
+                } catch (Object v0_57) {
+                    String v1_5 = v0_57;
+                    try {
+                        throw v1_5;
+                    } catch (Object v0_58) {
+                        if ((v1_5 instanceof java.util.concurrent.CancellationException)) {
+                            v15_0 = ((java.util.concurrent.CancellationException) v1_5);
+                        }
+                        if (v15_0 == null) {
+                            v15_0 = new java.util.concurrent.CancellationException("Channel was consumed, consumer had failed");
+                            v15_0.initCause(v1_5);
+                        }
+                        v3_38.a(v15_0);
+                        throw v0_58;
+                    }
+                }
+                return v15_0;
+            case 10:
+                String v1_3;
+                Object v0_50;
+                Object v0_47 = ((dp) this.l);
+                String v2_10 = fp.e;
+                int v3_33 = this.j;
+                if (v3_33 == 0) {
+                    np.R(p31);
+                    int v3_36 = u4.s(v0_47, 0, new wd(2, 0), 3);
+                    try {
+                        Object v0_49 = ((jf) this.m);
+                        this.l = 0;
+                        this.k = v3_36;
+                        this.j = 1;
+                        v0_50 = v0_49.t(this);
+                    } catch (Object v0_51) {
+                        v1_3 = v3_36;
+                        v1_3.a(0);
+                        throw v0_51;
+                    }
+                    if (v0_50 != v2_10) {
+                        v1_3 = v3_36;
+                        v1_3.a(0);
+                        v15_0 = v0_50;
+                    } else {
+                        v15_0 = v2_10;
+                    }
+                } else {
+                    if (v3_33 != 1) {
+                        kb.g("call to \'resume\' before \'invoke\' with coroutine");
+                    } else {
+                        v1_3 = ((dc1) this.k);
+                        try {
+                            np.R(p31);
+                            v0_50 = p31;
+                        } catch (Object v0_51) {
+                        }
+                    }
+                }
+                return v15_0;
+            case 11:
+                Object v0_44 = ((dp) this.k);
+                int v3_30 = this.j;
+                if (v3_30 == 0) {
+                    np.R(p31);
+                    int v3_32 = ((hz0) this.l);
+                    int v4_32 = ((z8) this.m);
+                    this.k = 0;
+                    this.j = 1;
+                    v3_32.c(v0_44, v4_32, this);
+                    v15_0 = fp.e;
+                } else {
+                    if (v3_30 != 1) {
+                        kb.g("call to \'resume\' before \'invoke\' with coroutine");
+                    } else {
+                        np.R(p31);
+                        v15_0 = gm1.a;
+                    }
+                }
+                return v15_0;
+            case 12:
+                Object v0_41 = fp.e;
+                String v2_6 = this.j;
+                if (v2_6 == null) {
+                    np.R(p31);
+                    int v4_29 = new s6(((ue0) this.l), ((dp) this.k), ((q6) this.m), 0);
+                    this.j = 1;
+                    if (u4.Q(rh0.a.j, v4_29, this) != v0_41) {
+                        v15_0 = gm1.a;
+                    } else {
+                        v15_0 = v0_41;
+                    }
+                } else {
+                    if (v2_6 != 1) {
+                        kb.g("call to \'resume\' before \'invoke\' with coroutine");
+                    } else {
+                        np.R(p31);
+                    }
+                }
+                return v15_0;
+            case 13:
+                Object v0_36 = ((c61) this.k);
+                String v2_5 = fp.e;
+                int v3_23 = this.j;
+                if (v3_23 == 0) {
+                    np.R(p31);
+                    int v3_25 = ((t6) this.l);
+                    String v5_14 = new c(v0_36, ((f61) this.m), 21);
+                    this.k = 0;
+                    this.j = 1;
+                    if (v3_25.f(v5_14, this) != v2_5) {
+                        v15_0 = gm1.a;
+                    } else {
+                        v15_0 = v2_5;
+                    }
+                } else {
+                    if (v3_23 != 1) {
+                        kb.g("call to \'resume\' before \'invoke\' with coroutine");
+                    } else {
+                        np.R(p31);
+                    }
+                }
+                return v15_0;
+            case 14:
+                Object v0_30 = ((i51) this.k);
+                String v2_4 = fp.e;
+                int v3_19 = this.j;
+                if (v3_19 == 0) {
+                    np.R(p31);
+                    int v3_21 = ((f61) this.l);
+                    v3_21.k = v0_30;
+                    Object v0_32 = ((x20) this.m);
+                    int v3_22 = v3_21.l;
+                    this.k = 0;
+                    this.j = 1;
+                    if (v0_32.f(v3_22, this) != v2_4) {
+                        v15_0 = gm1.a;
+                    } else {
+                        v15_0 = v2_4;
+                    }
+                } else {
+                    if (v3_19 != 1) {
+                        kb.g("call to \'resume\' before \'invoke\' with coroutine");
+                    } else {
+                        np.R(p31);
+                    }
+                }
+                return v15_0;
+            case 15:
+                Object v0_26 = ((dp) this.k);
+                String v2_3 = fp.e;
+                int v3_11 = this.j;
+                if (v3_11 == 0) {
+                    np.R(p31);
+                    int v4_23 = new m1(new q81(new o51(((jc1) this.l), 1), 0), 24);
+                    int v3_18 = new zs(((j9) this.m), v0_26, 3);
+                    this.k = 0;
+                    this.j = 1;
+                    if (v4_23.b(v3_18, this) != v2_3) {
+                        v15_0 = gm1.a;
+                    } else {
+                        v15_0 = v2_3;
+                    }
+                } else {
+                    if (v3_11 != 1) {
+                        kb.g("call to \'resume\' before \'invoke\' with coroutine");
+                    } else {
+                        np.R(p31);
+                    }
+                }
+                return v15_0;
+            case 16:
+                Object v0_19 = ((dp) this.k);
+                String v2_2 = fp.e;
+                int v3_7 = this.j;
+                if (v3_7 == 0) {
+                    np.R(p31);
+                    int v3_9 = ((x20) this.l);
+                    int v4_19 = new tx0(((yl0) this.m), v0_19.f());
+                    this.k = 0;
+                    this.j = 1;
+                    if (v3_9.f(v4_19, this) != v2_2) {
+                        v15_0 = gm1.a;
+                    } else {
+                        v15_0 = v2_2;
+                    }
+                } else {
+                    if (v3_7 != 1) {
+                        kb.g("call to \'resume\' before \'invoke\' with coroutine");
+                    } else {
+                        np.R(p31);
+                    }
+                }
+                return v15_0;
+            case 17:
+                Object v0_15 = gm1.a;
+                String v2_1 = fp.e;
+                int v3_2 = this.j;
+                if (v3_2 == 0) {
+                    np.R(p31);
+                    int v3_4 = ((mh1) this.k);
+                    int v4_17 = ((kx0) this.l);
+                    String v5_7 = ((iw0) this.m).c;
+                    this.j = 1;
+                    int v7_2 = new mh1(v3_4.l, v3_4.m, v3_4.n, this);
+                    v7_2.j = v4_17;
+                    v7_2.k = v5_7;
+                    if (v7_2.p(v0_15) != v2_1) {
+                        v15_0 = v0_15;
+                    } else {
+                        v15_0 = v2_1;
+                    }
+                } else {
+                    if (v3_2 != 1) {
+                        kb.g("call to \'resume\' before \'invoke\' with coroutine");
+                    } else {
+                        np.R(p31);
+                    }
+                }
+                return v15_0;
+            case 18:
+                String v2_0 = fp.e;
+                np.R(p31);
+                Object v0_7 = this.j;
+                if (v0_7 == null) {
+                    xp.Q(rw.e, new wd(((com.norypt.ashes.service.WipeService) this.m), 0, 12));
+                    try {
+                        int v3_13 = ((wa0) this.l);
+                        Object v0_37 = ((nr1) this.k).f(v3_13, new vk1(((com.norypt.ashes.service.WipeService) this.m), v3_13, 4));
+                    } catch (Object v0_40) {
+                        int v3_29 = ((nr1) this.k);
+                        int v4_33 = ((wa0) this.l);
+                        v3_29.e = 0;
+                        v3_29.f = 0;
+                        v3_29.i();
+                        android.util.Log.e("Ashes", "failed: ".concat(v0_40.getClass().getSimpleName()));
+                        int v3_42 = v3_29.c;
+                        long v11_4 = v0_40.getMessage();
+                        if (v11_4 == 0) {
+                            v11_4 = v0_40.getClass().getSimpleName();
+                        }
+                        v3_42.j(0, new sr1(v4_33, v11_4));
+                        v0_37 = 0;
+                    }
+                    if (v0_37 != null) {
+                        int v3_55 = ((nr1) this.k);
+                        int v4_50 = ((wa0) this.l);
+                        v3_55.e = 0;
+                        v3_55.f = 0;
+                        int v7_12 = v0_37.f;
+                        ki.h0(v0_37.p, 0, 0, 0, new xm1(18), 31);
+                        v0_37.t.size();
+                        java.util.Objects.toString(v7_12);
+                        v3_55.c.j(0, new tr1(v4_50, v0_37));
+                    }
+                    int v7_21;
+                    int v3_74 = ((com.norypt.ashes.service.WipeService) this.m);
+                    int v4_67 = ((wa0) this.l);
+                    if (v0_37 == null) {
+                        v7_21 = 0;
+                    } else {
+                        v7_21 = v0_37.f;
+                    }
+                    int v12_2;
+                    if (v7_21 != 0) {
+                        v12_2 = fo0.a[v7_21.ordinal()];
+                    } else {
+                        v12_2 = -1;
+                    }
+                    int v6_1;
+                    if (v12_2 == -1) {
+                        v6_1 = v3_74.getString(2131361894);
+                    } else {
+                        if (v12_2 == 1) {
+                            v6_1 = v3_74.getString(2131361892);
+                        } else {
+                            if (v12_2 == 2) {
+                                v6_1 = v3_74.getString(2131361893);
+                            } else {
+                                if (v12_2 == 3) {
+                                    v6_1 = v3_74.getString(2131361891);
+                                } else {
+                                    if (v12_2 == 4) {
+                                    } else {
+                                        bd1.n(v7_21);
+                                        throw 0;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    Object v0_2;
+                    v6_1.getClass();
+                    if (v0_37 == null) {
+                        v0_2 = v4_67.c;
+                    } else {
+                        v0_2 = v3_74.getString(2131361900, new Object[] {jl1.p(v0_37.o), jl1.m((v0_37.s - v0_37.r))}));
+                    }
+                    v0_2.getClass();
+                    Object v0_6 = new android.app.Notification$Builder(v3_74, "wipe_result").setSmallIcon(2130968584).setContentTitle(v6_1).setContentText(v0_2).setAutoCancel(1);
+                    int v4_9 = android.app.PendingIntent.getActivity(v3_74, 0, new android.content.Intent(v3_74, com.norypt.ashes.ui.MainActivity).addFlags(536870912), 201326592);
+                    v4_9.getClass();
+                    Object v0_8 = v0_6.setContentIntent(v4_9);
+                    v0_8.getClass();
+                    Object v0_11 = v0_8.setVisibility(0).setPublicVersion(new android.app.Notification$Builder(v3_74, "wipe_result").setSmallIcon(2130968584).setContentTitle(v3_74.getString(2131361795)).setContentText(v3_74.getString(2131361899)).build());
+                    v0_11.getClass();
+                    Object v0_12 = v0_11.build();
+                    v0_12.getClass();
+                    this.j = 1;
+                    if (v3_74.a(v0_12, this) != v2_0) {
+                        v15_0 = gm1.a;
+                    } else {
+                        v15_0 = v2_0;
+                    }
+                } else {
+                    if (v0_7 == 1) {
+                    } else {
+                        kb.g("call to \'resume\' before \'invoke\' with coroutine");
+                    }
+                }
+                return v15_0;
+            default:
+                long v9_8 = fp.e;
+                np.R(p31);
+                Object v0_93 = this.j;
+                if (v0_93 == null) {
+                    try {
+                        int v10_3 = ((w91) this.l);
+                        Object v0_96 = ((nr1) this.k).g(v10_3, new vk1(((com.norypt.ashes.service.WipeService) this.m), v10_3, 5));
+                    } catch (Object v0_97) {
+                        String v2_43 = ((nr1) this.k);
+                        int v7_14 = ((w91) this.l);
+                        v2_43.e = 0;
+                        v2_43.f = 0;
+                        v2_43.i();
+                        int v10_4 = v2_43.a;
+                        long v11_13 = v7_14.b.iterator();
+                    }
+                    if (v0_96 != null) {
+                        String v2_47 = ((nr1) this.k);
+                        int v3_69 = ((w91) this.l);
+                        v2_47.e = 0;
+                        v2_47.f = 0;
+                        int v4_61 = new java.util.LinkedHashMap();
+                        int v7_15 = v0_96.size();
+                        int v10_14 = 0;
+                        while (v10_14 < v7_15) {
+                            long v11_23 = v0_96.get(v10_14);
+                            v10_14++;
+                            long v11_25 = ((m91) v11_23).c;
+                            x91 v13_1 = v4_61.get(v11_25);
+                            if ((v13_1 == null) && (!v4_61.containsKey(v11_25))) {
+                                v13_1 = new tz0();
+                            }
+                            x91 v13_2 = ((tz0) v13_1);
+                            v13_2.e = (v13_2.e + 1);
+                            v4_61.put(v11_25, v13_2);
+                        }
+                        int v7_18 = ((Iterable) v4_61.entrySet()).iterator();
+                        while (v7_18.hasNext()) {
+                            int v10_18 = ((java.util.Map$Entry) v7_18.next());
+                            v10_18.getClass();
+                            if ((!(v10_18 instanceof hb0)) || ((v10_18 instanceof ib0))) {
+                                v10_18.setValue(Integer.valueOf(((tz0) v10_18.getValue()).e));
+                            } else {
+                                jl1.B(v10_18, "kotlin.collections.MutableMap.MutableEntry");
+                                throw 0;
+                            }
+                        }
+                        java.util.Objects.toString(jl1.i(v4_61));
+                        v2_47.c.j(0, new wr1(v3_69, v0_96));
+                    }
+                    int v10_16;
+                    String v2_50 = ((com.norypt.ashes.service.WipeService) this.m);
+                    int v3_72 = ((w91) this.l);
+                    if ((v0_96 == null) || (v0_96.isEmpty())) {
+                        v10_16 = 0;
+                    } else {
+                        int v7_20 = v0_96.size();
+                        v10_16 = 0;
+                        long v11_15 = 0;
+                        while (v11_15 < v7_20) {
+                            int v12_8 = v0_96.get(v11_15);
+                            v11_15++;
+                            int v12_10 = ((m91) v12_8).c;
+                            if ((v12_10 == x91.e) || (v12_10 == x91.f)) {
+                                v10_16++;
+                                if (v10_16 < 0) {
+                                    throw new ArithmeticException("Count overflow has happened.");
+                                }
+                            }
+                        }
+                    }
+                    Object v0_102;
+                    if (v0_96 != null) {
+                        if (v10_16 != v0_96.size()) {
+                            v0_102 = v2_50.getString(2131361904, new Object[] {Integer.valueOf(v10_16), Integer.valueOf(v0_96.size())}));
+                        } else {
+                            v0_102 = v2_50.getString(2131361903, new Object[] {Integer.valueOf(v10_16)}));
+                        }
+                    } else {
+                        v0_102 = v2_50.getString(2131361894);
+                    }
+                    v0_102.getClass();
+                    Object v0_107 = new android.app.Notification$Builder(v2_50, "wipe_result").setSmallIcon(2130968584).setContentTitle(v0_102).setContentText(v3_72.a().b).setAutoCancel(1);
+                    int v3_80 = android.app.PendingIntent.getActivity(v2_50, 0, new android.content.Intent(v2_50, com.norypt.ashes.ui.MainActivity).addFlags(536870912), 201326592);
+                    v3_80.getClass();
+                    Object v0_108 = v0_107.setContentIntent(v3_80);
+                    v0_108.getClass();
+                    Object v0_110 = v0_108.setVisibility(0).setPublicVersion(new android.app.Notification$Builder(v2_50, "wipe_result").setSmallIcon(2130968584).setContentTitle(v2_50.getString(2131361795)).setContentText(v2_50.getString(2131361899)).build());
+                    v0_110.getClass();
+                    Object v0_111 = v0_110.build();
+                    v0_111.getClass();
+                    this.j = 1;
+                    if (v2_50.a(v0_111, this) != v9_8) {
+                        v15_0 = gm1.a;
+                    } else {
+                        v15_0 = v9_8;
+                    }
+                } else {
+                    if (v0_93 == 1) {
+                    } else {
+                        kb.g("call to \'resume\' before \'invoke\' with coroutine");
+                    }
+                }
+                return v15_0;
+        }
+    }

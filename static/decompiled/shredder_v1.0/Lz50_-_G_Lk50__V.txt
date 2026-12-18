@@ -1,0 +1,28 @@
+// Lz50;->g(Lk50;)V
+
+    public final void g(k50 p5)
+    {
+        if (z50.H(2)) {
+            int v2_5 = new StringBuilder("detach: ");
+            v2_5.append(p5);
+            android.util.Log.v("FragmentManager", v2_5.toString());
+        }
+        if (!p5.E) {
+            p5.E = 1;
+            if (p5.p) {
+                if (z50.H(2)) {
+                    java.util.ArrayList v1_3 = new StringBuilder("remove from detach: ");
+                    v1_3.append(p5);
+                    android.util.Log.v("FragmentManager", v1_3.toString());
+                }
+                ((java.util.ArrayList) this.c.f).remove(p5);
+                p5.p = 0;
+                if (z50.I(p5)) {
+                    this.D = 1;
+                }
+                this.a0(p5);
+                return;
+            }
+        }
+        return;
+    }

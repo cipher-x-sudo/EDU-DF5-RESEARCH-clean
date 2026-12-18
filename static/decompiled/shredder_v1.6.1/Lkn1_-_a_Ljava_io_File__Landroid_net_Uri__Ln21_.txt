@@ -1,0 +1,24 @@
+// Lkn1;->a(Ljava/io/File; Landroid/net/Uri;)Ln21;
+
+    public final n21 a(java.io.File p5, android.net.Uri p6)
+    {
+        try {
+            if ((p5 == 0) || (!p5.exists())) {
+                if (p6 != null) {
+                    n21 v4_1 = this.a;
+                    int v5_2 = ph0.L(v4_1, p6);
+                    n21 v4_2 = ph0.M(v4_1, p6);
+                    if ((v5_2 != 0) || (v4_2 != null)) {
+                        return new n21(v5_2, v4_2);
+                    }
+                }
+                n21 v4_3 = new n21;
+                v4_3(0, 0);
+                return v4_3;
+            } else {
+                Long v0_3 = new android.os.StatFs(p5.getAbsolutePath());
+                return new n21(Long.valueOf(v0_3.getAvailableBytes()), Long.valueOf(v0_3.getTotalBytes()));
+            }
+        } catch (Exception) {
+        }
+    }

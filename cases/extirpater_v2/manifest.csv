@@ -1,0 +1,9 @@
+name,device_path,size,device_mtime,device_mtime_iso,sha256,marker,kind
+DF_extirpater_v2_jpg1.jpg,/sdcard/Download/DF_Test/DF_extirpater_v2_jpg1.jpg,32790,1797371307,2026-12-15T21:48:27+00:00,bf1dc79e491eacbcf0173bfbbbde9b65f291d5d9cd03d1ada4a16b6b476c6001,DFMARK-extirpater_v2-jpg1-,jpg
+DF_extirpater_v2_jpg2.jpg,/sdcard/Download/DF_Test/DF_extirpater_v2_jpg2.jpg,32790,1797371307,2026-12-15T21:48:27+00:00,eeb5c5c5d186bdc8dcb5529b7f87e87e06691bae873f21b1fef96d807d89eb19,DFMARK-extirpater_v2-jpg2-,jpg
+DF_extirpater_v2_pdf1.pdf,/sdcard/Download/DF_Test/DF_extirpater_v2_pdf1.pdf,32784,1797371307,2026-12-15T21:48:27+00:00,7f567b61a97737537527aba5c2fbf7d65e9a016542bac2a96500bf20a89efabf,DFMARK-extirpater_v2-pdf1-,pdf
+DF_extirpater_v2_pdf2.pdf,/sdcard/Download/DF_Test/DF_extirpater_v2_pdf2.pdf,65552,1797371308,2026-12-15T21:48:28+00:00,9a1f6bf13aa74cbed2f21d33b2f6b379e65b5fd708bc911a92bba7cc37551c33,DFMARK-extirpater_v2-pdf2-,pdf
+DF_extirpater_v2_doc1.doc,/sdcard/Download/DF_Test/DF_extirpater_v2_doc1.doc,262152,1797371308,2026-12-15T21:48:28+00:00,70311ba09c51d35d6351f974748021a9413978533e7792dbbc5d48ee2b876dae,DFMARK-extirpater_v2-doc1-,doc
+DF_extirpater_v2_doc2.doc,/sdcard/Download/DF_Test/DF_extirpater_v2_doc2.doc,131080,1797371308,2026-12-15T21:48:28+00:00,e687d9b51ba3aa337046f07518c54456555483cfe7941773e771610b789bc473,DFMARK-extirpater_v2-doc2-,doc
+DF_extirpater_v2_txt1.txt,/sdcard/Download/DF_Test/DF_extirpater_v2_txt1.txt,131072,1797371308,2026-12-15T21:48:28+00:00,10d0346e633aba72dcea04aa606a56070fcc6927faa3e73fff6227125054b894,DFMARK-extirpater_v2-txt1-,txt
+DF_extirpater_v2_txt2.txt,/sdcard/Download/DF_Test/DF_extirpater_v2_txt2.txt,32768,1797371308,2026-12-15T21:48:28+00:00,38a6a738bc0932b6356ae5fb1616b13298d9fa9a3e5710d287a0dffd3f151e09,DFMARK-extirpater_v2-txt2-,txt

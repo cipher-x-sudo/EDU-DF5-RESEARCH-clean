@@ -1,0 +1,50 @@
+// Lus/spotco/extirpater/MainActivity;->onOptionsItemSelected(Landroid/view/MenuItem;)Z
+
+    public boolean onOptionsItemSelected(android.view.MenuItem p4)
+    {
+        switch (p4.getItemId()) {
+            case 2130903043:
+                String v4_8 = new android.app.AlertDialog$Builder(this);
+                v4_8.setTitle(this.getString(2131165190));
+                v4_8.setMessage("Version: 1.6-33\nLicense: GPLv3\nCopyright: 2017-2023\nAuthor: Divested Computing Group");
+                v4_8.create().show();
+                return 1;
+            case 2130903044:
+                us.spotco.extirpater.MainActivity.dataOutput = 4;
+                p4.setChecked(1);
+                android.util.Log.d("Extirpater", "Switched to CMWC4096RNG");
+                return 1;
+            case 2130903045:
+                us.spotco.extirpater.MainActivity.dataOutput = 3;
+                p4.setChecked(1);
+                android.util.Log.d("Extirpater", "Switched to MersenneTwisterRNG");
+                return 1;
+            case 2130903046:
+                us.spotco.extirpater.MainActivity.dataOutput = 1;
+                p4.setChecked(1);
+                android.util.Log.d("Extirpater", "Switched to Random");
+                return 1;
+            case 2130903047:
+                us.spotco.extirpater.MainActivity.dataOutput = 5;
+                p4.setChecked(1);
+                android.util.Log.d("Extirpater", "Switched to SecureRandom");
+                return 1;
+            case 2130903048:
+                us.spotco.extirpater.MainActivity.dataOutput = 2;
+                p4.setChecked(1);
+                android.util.Log.d("Extirpater", "Switched to XORShiftRNG");
+                return 1;
+            case 2130903049:
+                us.spotco.extirpater.MainActivity.dataOutput = 0;
+                p4.setChecked(1);
+                android.util.Log.d("Extirpater", "Switched to zeroes");
+                return 1;
+            case 2130903050:
+                int v0_10 = (p4.isChecked() ^ 1);
+                us.spotco.extirpater.MainActivity.fillFileTable = v0_10;
+                p4.setChecked(v0_10);
+                return 1;
+            default:
+                return super.onOptionsItemSelected(p4);
+        }
+    }

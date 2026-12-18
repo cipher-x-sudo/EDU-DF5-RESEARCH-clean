@@ -1,0 +1,65 @@
+// Lxp;->D(Lt01; Landroid/content/Context;)Landroid/graphics/Typeface;
+
+    public static final android.graphics.Typeface D(t01 p9, android.content.Context p10)
+    {
+        String v5 = 0;
+        if (!p10.isRestricted()) {
+            String v9_5 = new android.util.TypedValue();
+            StringBuilder v2_2 = p10.getResources();
+            v2_2.getValue(2131034112, v9_5, 1);
+            String v0_0 = v9_5.string;
+            if (v0_0 == null) {
+                String v0_1 = v2_2.getResourceName(2131034112);
+                String v1_0 = Integer.toHexString(2131034112);
+                StringBuilder v2_1 = new StringBuilder("Resource \"");
+                v2_1.append(v0_1);
+                v2_1.append("\" (");
+                v2_1.append(v1_0);
+                v2_1.append(") is not a Font: ");
+                v2_1.append(v9_5);
+                throw new android.content.res.Resources$NotFoundException(v2_1.toString());
+            } else {
+                String v3_1 = v0_0.toString();
+                if (!v3_1.startsWith("res/")) {
+                    v5 = 0;
+                } else {
+                    String v1_1 = kl1.b;
+                    String v0_9 = ((android.graphics.Typeface) v1_1.a(kl1.b(v2_2, v3_1, v9_5.assetCookie)));
+                    if (v0_9 == null) {
+                        try {
+                            if (!v3_1.toLowerCase().endsWith(".xml")) {
+                                String v9_4 = v9_5.assetCookie;
+                                String v10_5 = kl1.a.h(p10, v2_2, v3_1);
+                                if (v10_5 != null) {
+                                    v1_1.b(kl1.b(v2_2, v3_1, v9_4), v10_5);
+                                }
+                                v5 = v10_5;
+                            } else {
+                                String v1_2 = so.y(v2_2.getXml(2131034112), v2_2);
+                                if (v1_2 != null) {
+                                    v5 = kl1.a(p10, v1_2, v2_2, v3_1, v9_5.assetCookie, 0);
+                                } else {
+                                    android.util.Log.e("ResourcesCompat", "Failed to find font-family tag");
+                                }
+                            }
+                        } catch (String v0_16) {
+                            android.util.Log.e("ResourcesCompat", "Failed to parse xml resource ".concat(v3_1), v0_16);
+                        } catch (String v0_15) {
+                            android.util.Log.e("ResourcesCompat", "Failed to read xml resource ".concat(v3_1), v0_15);
+                        }
+                    } else {
+                        v5 = v0_9;
+                    }
+                }
+                if (v5 == null) {
+                    String v10_10 = Integer.toHexString(2131034112);
+                    String v0_19 = new StringBuilder("Font resource ID #0x");
+                    v0_19.append(v10_10);
+                    v0_19.append(" could not be retrieved.");
+                    throw new android.content.res.Resources$NotFoundException(v0_19.toString());
+                }
+            }
+        }
+        v5.getClass();
+        return v5;
+    }

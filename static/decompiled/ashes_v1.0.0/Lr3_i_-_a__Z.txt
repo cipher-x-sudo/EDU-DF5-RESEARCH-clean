@@ -1,0 +1,19 @@
+// Lr3/i;->a()Z
+
+    public final boolean a()
+    {
+        String v0_1 = this.a.a;
+        if ((v0_1 == null) || (v0_1.d.isOpen() != 1)) {
+            return 0;
+        } else {
+            if (!this.g) {
+                this.a.h().r();
+            }
+            if (this.g) {
+                return 1;
+            } else {
+                android.util.Log.e("ROOM", "database is not initialized even though it is open");
+                return 0;
+            }
+        }
+    }

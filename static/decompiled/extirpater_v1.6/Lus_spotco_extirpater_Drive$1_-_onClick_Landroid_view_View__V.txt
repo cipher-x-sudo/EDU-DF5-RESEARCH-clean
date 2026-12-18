@@ -1,0 +1,16 @@
+// Lus/spotco/extirpater/Drive$1;->onClick(Landroid/view/View;)V
+
+    public void onClick(android.view.View p4)
+    {
+        if (!us.spotco.extirpater.Drive.access$000(this.this$0)) {
+            us.spotco.extirpater.Drive.access$100(this.this$0).setEnabled(0);
+            us.spotco.extirpater.Drive$Eraser v4_1 = new us.spotco.extirpater.Drive$Eraser(this.this$0, 0);
+            String[] v1_2 = new String[1];
+            v1_2[0] = "";
+            v4_1.execute(v1_2);
+        } else {
+            us.spotco.extirpater.Drive.access$100(this.this$0).setEnabled(0);
+            us.spotco.extirpater.Drive.access$002(this.this$0, 0);
+        }
+        return;
+    }

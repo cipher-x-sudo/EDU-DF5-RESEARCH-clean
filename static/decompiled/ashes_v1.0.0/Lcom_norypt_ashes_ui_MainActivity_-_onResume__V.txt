@@ -1,0 +1,8 @@
+// Lcom/norypt/ashes/ui/MainActivity;->onResume()V
+
+    public final void onResume()
+    {
+        super.onResume();
+        ((e5.c) this.w.getValue()).g();
+        return;
+    }

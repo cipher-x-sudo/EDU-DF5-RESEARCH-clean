@@ -1,0 +1,33 @@
+// Lgk1;->i([B I Ldk1; J)V
+
+    public static void i(byte[] p6, int p7, dk1 p8, long p9)
+    {
+        byte[] v8_1 = p8.a;
+        if (!(v8_1 instanceof d31)) {
+            int v1 = 0;
+            if (!(v8_1 instanceof e31)) {
+                if (!(v8_1 instanceof b31)) {
+                    if (!(v8_1 instanceof c31)) {
+                        gl.k();
+                        return;
+                    } else {
+                        byte[] v8_3 = ((c31) v8_1).c;
+                        while (v1 < p7) {
+                            p6[v1] = v8_3[((int) ((((long) v1) + p9) % ((long) v8_3.length)))];
+                            v1++;
+                        }
+                        return;
+                    }
+                } else {
+                    java.util.Arrays.fill(p6, 0, p6.length, -1);
+                    return;
+                }
+            } else {
+                java.util.Arrays.fill(p6, 0, p6.length, 0);
+                return;
+            }
+        } else {
+            gk1.a.nextBytes(p6);
+            return;
+        }
+    }

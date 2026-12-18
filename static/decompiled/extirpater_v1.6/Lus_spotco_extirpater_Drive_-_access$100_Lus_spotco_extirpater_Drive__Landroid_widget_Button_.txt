@@ -1,0 +1,6 @@
+// Lus/spotco/extirpater/Drive;->access$100(Lus/spotco/extirpater/Drive;)Landroid/widget/Button;
+
+    static synthetic android.widget.Button access$100(us.spotco.extirpater.Drive p0)
+    {
+        return p0.btnControl;
+    }

@@ -1,0 +1,15 @@
+2026-12-17T18:53:18.217901+00:00  start run ext18up_r1: action=extirpater package=us.spotco.extirpater (1 pkg records, 1.8)
+2026-12-17T18:53:18.237197+00:00  examiner: pushed test files (dfx testfiles --real)
+2026-12-17T18:53:19.402051+00:00  rawscan pre done
+2026-12-17T18:53:19.562014+00:00  examiner: plain delete `rm -f /sdcard/Documents/DF_Test/*` (FUSE path, as a file manager would)
+2026-12-17T18:53:28.156775+00:00  examiner: Extirpater 1.8 START on primary storage (time-boxed: stop at 600 s or < 30 GB free; free at start 120 GB)
+2026-12-17T18:54:29.382902+00:00  Extirpater 1.8: ran 61 s; guest free 120 GB at start, minimum 110 GB (~10 GB written); status before stop '', after 'Erasing'; cache entries now 571
+2026-12-17T18:59:32.318551+00:00  guest free after cleanup wait: 85 GB
+2026-12-17T18:59:32.379317+00:00  files left in test folder: 0
+2026-12-17T19:18:16.619818+00:00  examiner (outside runner): Extirpater 1.8 found still writing during post scan (guest free 40 GB); force-stopped
+2026-12-17T19:35:21.679031+00:00  rawscan post (whole filesystem) done
+2026-12-17T19:35:21.961391+00:00  thumbnail files created since push: 0
+2026-12-17T19:49:48.127102+00:00  examiner (outside runner): acquire was tarring the app's ~81 GB fill cache into /data/local/tmp (guest free 11 GB); tar killed and partial tar deleted
+2026-12-17T19:50:50.883615+00:00  examiner: removed the empty acquisition folder left by the failed acquire; re-running acquire with fill-cache contents excluded (dfx.py change, see DECISIONS.md)
+2026-12-17T19:50:53.325866+00:00  acquired (dfx acquire --sdcard Documents/DF_Test Documents/.thumbnails DCIM/.thumbnails Android/.thumbnails; app cache contents excluded)
+2026-12-17T19:50:54.278508+00:00  traces, sources, schema done

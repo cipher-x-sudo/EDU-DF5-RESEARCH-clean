@@ -1,0 +1,31 @@
+// Lcom/viruchith/shredder/MainActivity;->r(Ljava/lang/String; Ly60; Lhp; I)V
+
+    public final void r(String p18, y60 p19, hp p20, int p21)
+    {
+        x9 v1_0;
+        p18.getClass();
+        p19.getClass();
+        p20.X(1867660023);
+        if (!p20.f(p18)) {
+            v1_0 = 2;
+        } else {
+            v1_0 = 4;
+        }
+        com.viruchith.shredder.MainActivity v2_1;
+        x9 v1_1 = (p21 | v1_0);
+        if ((v1_1 & 19) == 18) {
+            v2_1 = 0;
+        } else {
+            v2_1 = 1;
+        }
+        if (!p20.O((v1_1 & 1), v2_1)) {
+            p20.R();
+        } else {
+            v80.e(p18, p19, tn0.L(rc1.a, 1090519040), 0, 0, bm.m, bm.n, 0, new gf0(119), 0, 1, 0, 0, 0, 0, p20, ((v1_1 & 14) | 113246640));
+        }
+        u21 v0_1 = p20.r();
+        if (v0_1 != null) {
+            v0_1.d = new x9(this, p18, p19, p21, 4);
+        }
+        return;
+    }

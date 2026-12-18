@@ -1,0 +1,19 @@
+// Lfv1;->a(Landroid/view/View; Landroid/content/Context;)V
+
+    public static void a(android.view.View p3, android.content.Context p4)
+    {
+        android.content.res.TypedArray v4_1 = p4.obtainStyledAttributes(j91.j);
+        try {
+            if (!v4_1.hasValue(115)) {
+                StringBuilder v2_0 = new StringBuilder("View ");
+                v2_0.append(p3.getClass());
+                v2_0.append(" is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).");
+                android.util.Log.e("ThemeUtils", v2_0.toString());
+            }
+        } catch (String v3_4) {
+            v4_1.recycle();
+            throw v3_4;
+        }
+        v4_1.recycle();
+        return;
+    }

@@ -1,0 +1,64 @@
+// Lcom/viruchith/shredder/ShredderService;->onStartCommand(Landroid/content/Intent; I I)I
+
+    public final int onStartCommand(android.content.Intent p11, int p12, int p13)
+    {
+        int v13_1;
+        if (p11 == null) {
+            v13_1 = 0;
+        } else {
+            v13_1 = p11.getSerializableExtra("files");
+        }
+        int v13_3;
+        if (!(v13_1 instanceof java.util.ArrayList)) {
+            v13_3 = 0;
+        } else {
+            v13_3 = ((java.util.ArrayList) v13_1);
+        }
+        a9 v11_2;
+        int v0_0 = 0;
+        if (p11 == null) {
+            v11_2 = 0;
+        } else {
+            v11_2 = p11.getBooleanExtra("fullWipe", 0);
+        }
+        this.startForeground(1, this.a("Starting shredding session..."));
+        if (v11_2 == null) {
+            if (v13_3 == 0) {
+                this.stopSelf();
+                return 2;
+            } else {
+                int v10_10;
+                a9 v11_4 = new a9(20, this);
+                java.util.concurrent.ThreadPoolExecutor v2_2 = kc1.b(v13_3);
+                kc1.f.set(v2_2);
+                kc1.g.set(0);
+                int v10_3 = kc1.c;
+                long v6_1 = Float.valueOf(0);
+                v10_3.getClass();
+                v10_3.h(0, v6_1);
+                if (v2_2 > 0) {
+                    java.util.concurrent.ThreadPoolExecutor v2_3 = ((double) v2_2);
+                    java.io.File v12_3 = ((int) (Math.log10(v2_3) / Math.log10(4652218415073722368)));
+                    v10_10 = String.format(java.util.Locale.getDefault(), "%.1f %s", java.util.Arrays.copyOf(new Object[] {Double.valueOf((v2_3 / Math.pow(4652218415073722368, ((double) v12_3)))), new String[] {"B", "KB", "MB", "GB", "TB"})[v12_3]}), 2));
+                } else {
+                    v10_10 = "0 B";
+                }
+                kc1.a("[Started Session] Total size: ".concat(v10_10));
+                if (!v13_3.isEmpty()) {
+                    int v10_13 = v13_3.size();
+                    while (v0_0 < v10_13) {
+                        java.io.File v12_6 = v13_3.get(v0_0);
+                        v0_0++;
+                        kc1.b.execute(new l6(((java.io.File) v12_6), 3, v11_4));
+                    }
+                    return 2;
+                } else {
+                    v11_4.a();
+                    return 2;
+                }
+            }
+        } else {
+            new Thread(new o2(11, this)).start();
+            return 2;
+        }
+    }

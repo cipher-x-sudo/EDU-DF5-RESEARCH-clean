@@ -1,0 +1,21 @@
+// Lz2/g;->e(Landroid/content/Context; Ljava/util/List;)Landroid/graphics/Typeface;
+
+    public final android.graphics.Typeface e(android.content.Context p6, java.util.List p7)
+    {
+        android.graphics.Typeface v6_1 = p6.getContentResolver();
+        String v0_4 = z2.g.i(((c3.l[]) p7.get(0)), v6_1);
+        if (v0_4 != null) {
+            android.graphics.Typeface$CustomFallbackBuilder v2_1 = new android.graphics.Typeface$CustomFallbackBuilder(v0_4);
+            int v3 = 1;
+            while (v3 < p7.size()) {
+                android.graphics.fonts.FontFamily v4_3 = z2.g.i(((c3.l[]) p7.get(v3)), v6_1);
+                if (v4_3 != null) {
+                    v2_1.addCustomFallback(v4_3);
+                }
+                v3++;
+            }
+            return v2_1.setStyle(z2.g.h(v0_4).getStyle()).build();
+        } else {
+            return 0;
+        }
+    }

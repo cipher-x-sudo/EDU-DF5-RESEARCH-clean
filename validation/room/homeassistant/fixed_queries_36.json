@@ -1,0 +1,117 @@
+[
+ {
+  "id": "HomeAssistantDB.Authentication_List",
+  "db": "HomeAssistantDB.db",
+  "table": "Authentication_List",
+  "columns": [
+   "host",
+   "Username",
+   "Password"
+  ]
+ },
+ {
+  "id": "HomeAssistantDB.notification_history",
+  "db": "HomeAssistantDB.db",
+  "table": "notification_history",
+  "columns": [
+   "id",
+   "received",
+   "message",
+   "data",
+   "source"
+  ]
+ },
+ {
+  "id": "HomeAssistantDB.sensors",
+  "db": "HomeAssistantDB.db",
+  "table": "sensors",
+  "columns": [
+   "id",
+   "name",
+   "type",
+   "state",
+   "last_sent_state"
+  ]
+ },
+ {
+  "id": "HomeAssistantDB.button_widgets",
+  "db": "HomeAssistantDB.db",
+  "table": "button_widgets",
+  "columns": [
+   "id",
+   "domain",
+   "service",
+   "service_data",
+   "label"
+  ]
+ },
+ {
+  "id": "HomeAssistantDB.camera_widgets",
+  "db": "HomeAssistantDB.db",
+  "table": "camera_widgets",
+  "columns": [
+   "id",
+   "entityId"
+  ]
+ },
+ {
+  "id": "HomeAssistantDB.mediaplayctrls_widgets",
+  "db": "HomeAssistantDB.db",
+  "table": "mediaplayctrls_widgets",
+  "columns": [
+   "id",
+   "entityId",
+   "label"
+  ]
+ },
+ {
+  "id": "HomeAssistantDB.static_widget",
+  "db": "HomeAssistantDB.db",
+  "table": "static_widget",
+  "columns": [
+   "id",
+   "entity_id",
+   "label",
+   "last_update"
+  ]
+ },
+ {
+  "id": "HomeAssistantDB.template_widgets",
+  "db": "HomeAssistantDB.db",
+  "table": "template_widgets",
+  "columns": [
+   "id",
+   "template",
+   "last_update"
+  ]
+ },
+ {
+  "id": "HomeAssistantDB.qs_tiles",
+  "db": "HomeAssistantDB.db",
+  "table": "qs_tiles",
+  "columns": [
+   "id",
+   "tileId",
+   "entityId",
+   "label"
+  ]
+ },
+ {
+  "id": "HomeAssistantDB.favorites",
+  "db": "HomeAssistantDB.db",
+  "table": "favorites",
+  "columns": [
+   "id",
+   "position"
+  ]
+ },
+ {
+  "id": "HomeAssistantDB.favorite_cache",
+  "db": "HomeAssistantDB.db",
+  "table": "favorite_cache",
+  "columns": [
+   "id",
+   "friendly_name"
+  ]
+ }
+]

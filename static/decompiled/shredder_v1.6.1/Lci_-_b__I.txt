@@ -1,0 +1,23 @@
+// Lci;->b()I
+
+    public final int b()
+    {
+        int v1_1 = this.c;
+        if (v1_1 != 0) {
+            int v1_6 = v1_1.a;
+            boolean v0_1 = u50.c(v1_6);
+            if ((!v0_1) || (!u50.e(v0_1))) {
+                return 12;
+            } else {
+                int v1_2 = u50.c(v1_6);
+                if ((v1_2 == 0) || (!u50.d(v1_2))) {
+                    return 11;
+                } else {
+                    return 0;
+                }
+            }
+        } else {
+            android.util.Log.e("BiometricManager", "Failure in canAuthenticate(). FingerprintManager was null.");
+            return 1;
+        }
+    }

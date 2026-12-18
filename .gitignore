@@ -1,0 +1,15 @@
+# raw acquisitions are never published: device data may hold private data/tokens of team-member accounts
+cases/*/acquisition/
+*.tar
+# file listings from the scenario device include paths of those accounts' app data
+cases/scenario_*/hashes.csv
+# everyday fill apps (WhatsApp is proprietary, 175 MB); hashes kept in SHA256SUMS.txt
+apks/daily/*.apk
+# bulk downloaded fill data (photos/videos) and vendored libs
+work/device_fill_more/DCIM/
+work/picsum_cache*/
+work/pylib*/
+__pycache__/
+validation/_src/
+work/texbuild/
+work/scratch/

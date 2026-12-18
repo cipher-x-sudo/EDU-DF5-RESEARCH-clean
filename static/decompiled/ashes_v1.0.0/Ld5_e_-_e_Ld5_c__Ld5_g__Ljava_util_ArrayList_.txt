@@ -1,0 +1,128 @@
+// Ld5/e;->e(Ld5/c; Ld5/g;)Ljava/util/ArrayList;
+
+    public final java.util.ArrayList e(d5.c p27, d5.g p28)
+    {
+        i5.u v14 = i5.u.d;
+        y4.g v7_5 = new s4.g();
+        this.e = v7_5;
+        y4.f v0_11 = p27.a;
+        int v4_0 = new byte[32];
+        new java.security.SecureRandom().nextBytes(v4_0);
+        int v6_2 = new b0.u0(v4_0, v0_11);
+        y4.f v3_9 = new y4.c(p27.a(), p27.f, v6_2, v7_5, new d5.d(this, v7_5, p28, 1));
+        b0.u0 v16 = v6_2;
+        y4.f v0_2 = v7_5;
+        int v4_16 = p27.b.size();
+        int v5_9 = p27.e;
+        int v6_7 = new StringBuilder("shredding ");
+        v6_7.append(v4_16);
+        v6_7.append(" file(s) with ");
+        v6_7.append(v5_9);
+        android.util.Log.i("Ashes", v6_7.toString());
+        int v4_12 = new java.util.ArrayList(p27.b.size());
+        int v5_8 = 3;
+        try {
+            java.util.Iterator v17 = p27.b.iterator();
+            int v6_5 = 0;
+            int v18 = 0;
+        } catch (y4.f v0_9) {
+            int v12_3 = 3;
+            y4.f v3_10 = v0_9;
+            v16.a();
+            java.util.Iterator v2_1 = p27.b.iterator();
+        }
+        while (v17.hasNext()) {
+            y4.g v7_7 = v17.next();
+            int v19 = (v6_5 + 1);
+            if (v6_5 < 0) {
+                i5.n.c0();
+                throw 0;
+            } else {
+                int v9_0;
+                y4.g v7_8 = ((android.net.Uri) v7_7);
+                int v9_5 = p27.c;
+                try {
+                    if ((v6_5 < 0) || (v6_5 >= v9_5.size())) {
+                        v9_0 = v7_8.getLastPathSegment();
+                        if (v9_0 == 0) {
+                            v9_0 = "file";
+                        }
+                    } else {
+                        v9_0 = v9_5.get(v6_5);
+                    }
+                    y4.f v0_0;
+                    y4.f v3_2;
+                    int v25;
+                    y4.f v28_1;
+                    int v9_1 = ((String) v9_0);
+                    if ((v18 == 0) && (!v0_2.c)) {
+                        y4.g v7_0 = b5.d.a(this.a, v7_8);
+                        if (v7_0 != null) {
+                            v28_1 = v0_2;
+                            v0_0 = v3_9;
+                            v25 = v4_12;
+                            int v4_2 = this.a.getContentResolver();
+                            v5.j.d(v4_2, "getContentResolver(...)");
+                            v3_2 = v0_0.e(new b5.c(v4_2, v7_0), v6_5, p27.b.size());
+                        } else {
+                            int v24 = 0;
+                            v28_1 = v0_2;
+                            v0_0 = v3_9;
+                            v25 = v4_12;
+                            v3_2 = new y4.f(v9_1, 0, y4.g.f, 0, p27.a().d.size(), 0, 0, 0, 0, v14, "No longer reachable through its provider.");
+                        }
+                    } else {
+                        v28_1 = v0_2;
+                        v0_0 = v3_9;
+                        v25 = v4_12;
+                        v3_2 = new y4.f(v9_1, 0, y4.g.h, 0, p27.a().d.size(), 0, 0, 0, 0, v14, 0);
+                        v18 = 1;
+                    }
+                    if (v3_2.c == y4.g.g) {
+                        v18 = 1;
+                    }
+                    int v8_3;
+                    int v11_3 = v25;
+                    v11_3.add(v3_2);
+                    y4.f v3_7 = this.c.getValue();
+                    if (!(v3_7 instanceof d5.n)) {
+                        v8_3 = 0;
+                    } else {
+                        v8_3 = ((d5.n) v3_7);
+                    }
+                    int v8_5;
+                    y4.f v3_8 = this.c;
+                    if (v8_3 == 0) {
+                        v8_5 = 0;
+                    } else {
+                        v8_5 = v8_3.b;
+                    }
+                    int v4_11 = new d5.n(p27, v8_5, i5.m.u0(v11_3));
+                    v3_8.getClass();
+                    v3_8.j(0, v4_11);
+                    v3_9 = v0_0;
+                    v4_12 = v11_3;
+                    v6_5 = v19;
+                    v5_8 = 3;
+                    v0_2 = v28_1;
+                } catch (y4.f v0_16) {
+                    v3_10 = v0_16;
+                    v12_3 = v5_8;
+                }
+            }
+        }
+        int v11_4 = v4_12;
+        v16.a();
+        java.util.Iterator v2_2 = p27.b.iterator();
+        while (v2_2.hasNext()) {
+            try {
+                try {
+                    this.a.getContentResolver().releasePersistableUriPermission(((android.net.Uri) v2_2.next()), 3);
+                } catch (y4.f v0_15) {
+                    a.a.p(v0_15);
+                }
+            } catch (y4.f v0_15) {
+            }
+        }
+        return v11_4;
+    }

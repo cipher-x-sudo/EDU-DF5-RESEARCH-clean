@@ -1,0 +1,18 @@
+pushed 10 test files to /sdcard/Documents/DF_Test; manifest: cases\ctlA_extirpater_r3\manifest.csv
+now wipe these files with the app, then run: acquire
+2026-12-17T20:59:47.641014+00:00  start run ctlA_extirpater_r3: action=none package=us.spotco.extirpater (1 pkg records, 1.6)
+2026-12-17T20:59:47.643036+00:00  examiner: pushed test files (dfx testfiles --real)
+rawscan pre: jpg1.jpg=16, jpg2.jpg=8, pdf1.pdf=32, pdf2.pdf=32, doc1.doc=32, doc2.doc=64, txt1.txt=575, txt2.txt=4599, realjpg1.jpg=1, realpdf1.pdf=1
+2026-12-17T20:59:48.991105+00:00  rawscan pre done
+2026-12-17T21:00:19.049975+00:00  examiner: no action, waited 30 s
+2026-12-17T21:00:19.109123+00:00  files left in test folder: 10
+rawscan post: jpg1.jpg=16, jpg2.jpg=8, pdf1.pdf=32, pdf2.pdf=32, doc1.doc=32, doc2.doc=64, txt1.txt=575, txt2.txt=4599, realjpg1.jpg=1, realpdf1.pdf=1
+2026-12-17T21:00:20.479959+00:00  rawscan post done
+2026-12-17T21:00:20.701809+00:00  thumbnail files created since push: 0
+acquired 27 files into cases\ctlA_extirpater_r3\acquisition; hashes: cases\ctlA_extirpater_r3\hashes.csv
+2026-12-17T21:00:24.200957+00:00  acquired (dfx acquire --sdcard Documents/DF_Test Documents/.thumbnails DCIM/.thumbnails Android/.thumbnails)
+wipe outcome: intact (not wiped), intact (not wiped), intact (not wiped), intact (not wiped), intact (not wiped), intact (not wiped), intact (not wiped), intact (not wiped), intact (not wiped), intact (not wiped)
+28 trace hits; 10/10 test files leave a trace
+ctlA_extirpater_r3: mediastore_live_row=10/10; mediastore_deleted_or_wal_only=0/0; mediastore_any_bytes=10/142; logcat=10/61; app_private_data=0/0; other_sdcard_files=0/0; other_apps_data(--full)=0/0; residue_files_in_test_folder=/0; app_max_directory_inode_bytes=/4096; usagestats_app_events_since_push=/0; rawscan_post:markers_in_original_blocks=10/5360; rawscan_pre:markers_in_original_blocks=10/5360
+0 databases, 0 tables -> cases\ctlA_extirpater_r3\analysis\schema.json
+2026-12-17T21:00:25.507490+00:00  traces, sources, schema done

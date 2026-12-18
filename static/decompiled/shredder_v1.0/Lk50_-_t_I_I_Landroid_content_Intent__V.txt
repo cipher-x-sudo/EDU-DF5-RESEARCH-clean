@@ -1,0 +1,17 @@
+// Lk50;->t(I I Landroid/content/Intent;)V
+
+    public void t(int p3, int p4, android.content.Intent p5)
+    {
+        if (z50.H(2)) {
+            StringBuilder v0_3 = new StringBuilder("Fragment ");
+            v0_3.append(this);
+            v0_3.append(" received the following in onActivityResult(): requestCode: ");
+            v0_3.append(p3);
+            v0_3.append(" resultCode: ");
+            v0_3.append(p4);
+            v0_3.append(" data: ");
+            v0_3.append(p5);
+            android.util.Log.v("FragmentManager", v0_3.toString());
+        }
+        return;
+    }

@@ -1,0 +1,135 @@
+// Lci;->a(I)I
+
+    public final int a(int p12)
+    {
+        String[] v0_0 = android.os.Build$VERSION.SDK_INT;
+        int v2 = 1;
+        if (v0_0 < 30) {
+            if (f6.C(p12)) {
+                if (p12) {
+                    bi v6 = this.a;
+                    android.content.Context v7 = v6.a;
+                    if (ij0.a(v7) != null) {
+                        int v9 = 0;
+                        if (!f6.B(p12)) {
+                            if (v0_0 != 29) {
+                                if (v0_0 != 28) {
+                                    return this.b();
+                                } else {
+                                    if ((v7 == null) || ((v7.getPackageManager() == null) || (!c21.a(v7.getPackageManager())))) {
+                                        return 12;
+                                    } else {
+                                        boolean v12_10;
+                                        boolean v12_9 = ij0.a(v6.a);
+                                        if (v12_9) {
+                                            v12_10 = ij0.b(v12_9);
+                                        } else {
+                                            v12_10 = 0;
+                                        }
+                                        if (v12_10) {
+                                            if (this.b() != 0) {
+                                                return -1;
+                                            } else {
+                                                return 0;
+                                            }
+                                        } else {
+                                            return this.b();
+                                        }
+                                    }
+                                }
+                            } else {
+                                if ((p12 & 255) != 255) {
+                                    boolean v12_12 = zh.c();
+                                    if (v12_12) {
+                                        String[] v0_3 = oh0.H(oh0.s());
+                                        if (v0_3 != null) {
+                                            try {
+                                                boolean v12_13 = v12_12.invoke(this.b, new Object[] {v0_3}));
+                                            } catch (boolean v12_16) {
+                                                android.util.Log.w("BiometricManager", "Failed to invoke canAuthenticate(CryptoObject).", v12_16);
+                                            } catch (boolean v12_16) {
+                                            } catch (boolean v12_16) {
+                                            }
+                                            if (!(v12_13 instanceof Integer)) {
+                                                android.util.Log.w("BiometricManager", "Invalid return type for canAuthenticate(CryptoObject).");
+                                            } else {
+                                                this = ((Integer) v12_13).intValue();
+                                                return this;
+                                            }
+                                        }
+                                    }
+                                    boolean v12_17 = this.b;
+                                    if (v12_17) {
+                                        v2 = zh.a(v12_17);
+                                    } else {
+                                        android.util.Log.e("BiometricManager", "Failure in canAuthenticate(). BiometricManager was null.");
+                                    }
+                                    boolean v12_18 = android.os.Build.MODEL;
+                                    if ((android.os.Build$VERSION.SDK_INT >= 30) || (!v12_18)) {
+                                        if (v2 == 0) {
+                                            boolean v12_3;
+                                            boolean v12_2 = ij0.a(v6.a);
+                                            if (v12_2) {
+                                                v12_3 = ij0.b(v12_2);
+                                            } else {
+                                                v12_3 = 0;
+                                            }
+                                            if (v12_3) {
+                                                if (this.b() != 0) {
+                                                    v9 = -1;
+                                                }
+                                            } else {
+                                                v9 = this.b();
+                                            }
+                                            v2 = v9;
+                                        }
+                                    } else {
+                                        String[] v0_9 = v7.getResources().getStringArray(2130903040);
+                                        int v3_0 = 0;
+                                        while (v3_0 < v0_9.length) {
+                                            if (!v12_18.equals(v0_9[v3_0])) {
+                                                v3_0++;
+                                            }
+                                        }
+                                    }
+                                    return v2;
+                                } else {
+                                    int v11_2 = this.b;
+                                    if (v11_2 != 0) {
+                                        return zh.a(v11_2);
+                                    } else {
+                                        android.util.Log.e("BiometricManager", "Failure in canAuthenticate(). BiometricManager was null.");
+                                        return 1;
+                                    }
+                                }
+                            }
+                        } else {
+                            int v11_5;
+                            int v11_4 = ij0.a(v7);
+                            if (v11_4 != 0) {
+                                v11_5 = ij0.b(v11_4);
+                            } else {
+                                v11_5 = 0;
+                            }
+                            if (v11_5 == 0) {
+                                return 11;
+                            } else {
+                                return 0;
+                            }
+                        }
+                    }
+                }
+                return 12;
+            } else {
+                return -2;
+            }
+        } else {
+            int v11_8 = this.b;
+            if (v11_8 != 0) {
+                return ai.a(v11_8, p12);
+            } else {
+                android.util.Log.e("BiometricManager", "Failure in canAuthenticate(). BiometricManager was null.");
+                return 1;
+            }
+        }
+    }

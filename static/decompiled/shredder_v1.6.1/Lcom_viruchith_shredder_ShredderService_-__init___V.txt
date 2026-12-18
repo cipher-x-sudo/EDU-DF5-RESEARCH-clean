@@ -1,0 +1,9 @@
+// Lcom/viruchith/shredder/ShredderService;-><init>()V
+
+    public ShredderService()
+    {
+        this.e = "ShredderServiceChannel";
+        this.f = 1;
+        this.g = f6.c(ro.K(new oo1(0), ix.g));
+        return;
+    }

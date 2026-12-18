@@ -1,0 +1,447 @@
+// Lkn1;->c()Ljava/util/List;
+
+    public final java.util.List c()
+    {
+        int v1_17;
+        int v2_0 = this.a;
+        int v1_15 = v2_0.getSystemService("storage");
+        if (!(v1_15 instanceof android.os.storage.StorageManager)) {
+            v1_17 = 0;
+        } else {
+            v1_17 = ((android.os.storage.StorageManager) v1_15);
+        }
+        int v1_1;
+        if (v1_17 == 0) {
+            v1_1 = 0;
+        } else {
+            v1_1 = v1_17.getStorageVolumes();
+        }
+        if (v1_1 == 0) {
+            v1_1 = c40.e;
+        }
+        x12 v5_4;
+        x12 v3_0 = "usb";
+        x12 v5_3 = v2_0.getSystemService("usb");
+        if (!(v5_3 instanceof android.hardware.usb.UsbManager)) {
+            v5_4 = 0;
+        } else {
+            v5_4 = ((android.hardware.usb.UsbManager) v5_3);
+        }
+        x12 v5_22;
+        boolean v7_0 = 0;
+        try {
+            if (v5_4 == null) {
+                v5_22 = 0;
+            } else {
+                x12 v5_8 = v5_4.getDeviceList().values();
+                v5_8.getClass();
+                x12 v5_12 = ((Iterable) v5_8);
+                if (((java.util.Collection) v5_12).isEmpty()) {
+                } else {
+                    x12 v5_17 = v5_12.iterator();
+                    while (v5_17.hasNext()) {
+                        android.net.Uri v8_6 = ((android.hardware.usb.UsbDevice) v5_17.next());
+                        if (v8_6.getDeviceClass() != 8) {
+                            int v9_3 = d20.V(0, v8_6.getInterfaceCount());
+                            if ((!(v9_3 instanceof java.util.Collection)) || (!((java.util.Collection) v9_3).isEmpty())) {
+                                int v9_4 = v9_3.iterator();
+                                while (((vg0) v9_4).g) {
+                                    if (v8_6.getInterface(((vg0) v9_4).nextInt()).getInterfaceClass() == 8) {
+                                    }
+                                }
+                            }
+                        }
+                        v5_22 = 1;
+                    }
+                }
+            }
+        } catch (Exception) {
+        }
+        android.net.Uri v8_8 = v2_0.getContentResolver().getPersistedUriPermissions();
+        v8_8.getClass();
+        int v9_6 = new java.util.ArrayList();
+        android.net.Uri v8_9 = v8_8.iterator();
+        while (v8_9.hasNext()) {
+            java.util.ArrayList v10_2 = v8_9.next();
+            String v11_22 = ((android.content.UriPermission) v10_2);
+            if ((v11_22.isReadPermission()) && (v11_22.isWritePermission())) {
+                v9_6.add(v10_2);
+            }
+        }
+        android.net.Uri v8_11 = new java.util.ArrayList(ro.r(v9_6, 10));
+        java.util.ArrayList v10_6 = v9_6.size();
+        String v11_20 = 0;
+        while (v11_20 < v10_6) {
+            int v12_6 = v9_6.get(v11_20);
+            v11_20++;
+            v8_11.add(((android.content.UriPermission) v12_6).getUri());
+        }
+        boolean v13_4;
+        int v9_8 = new java.util.LinkedHashSet();
+        java.util.ArrayList v10_0 = new java.util.ArrayList();
+        String v11_0 = android.os.Build$VERSION.SDK_INT;
+        if (v11_0 < 30) {
+            if ((x2.h(v2_0, "android.permission.READ_EXTERNAL_STORAGE") != 0) || (x2.h(v2_0, "android.permission.WRITE_EXTERNAL_STORAGE") != 0)) {
+                v13_4 = 0;
+            } else {
+                v13_4 = 1;
+            }
+        } else {
+            v13_4 = e1.u();
+        }
+        if ((v11_0 < 30) || (!e1.u())) {
+            String v11_2 = 0;
+        } else {
+            v11_2 = 1;
+        }
+        java.util.LinkedHashMap v14_1 = new java.util.LinkedHashMap();
+        int v15_0 = java.io.File.separator;
+        int v16 = 1;
+        String v6_1 = new StringBuilder();
+        v6_1.append(v15_0);
+        v6_1.append("Android");
+        v6_1.append(v15_0);
+        v6_1.append("data");
+        v6_1.append(v15_0);
+        String v6_2 = v6_1.toString();
+        try {
+            int v15_1 = v2_0.getExternalFilesDirs(0);
+            v15_1.getClass();
+            int v15_2 = gf.g0(v15_1);
+            int v17 = 0;
+            try {
+                int v4_0 = v15_2.size();
+            } catch (Exception) {
+                int v19_0 = v1_1;
+                int v22 = v5_22;
+                int v1_5 = v19_0.iterator();
+                int v4_3 = 0;
+                while(true) {
+                    String v6_3 = w12.g;
+                    w12 v34 = w12.f;
+                    boolean v7_1 = w12.e;
+                    x12 v39 = x12.e;
+                    int v15_3 = x12.g;
+                    if (!v1_5.hasNext()) {
+                        break;
+                    }
+                    x12 v5_14 = v1_5.next();
+                    int v19_3 = (v4_3 + 1);
+                    if (v4_3 < 0) {
+                        ro.Q();
+                        throw v17;
+                    } else {
+                        int v41_1;
+                        String v25_1;
+                        x12 v5_15 = ((android.os.storage.StorageVolume) v5_14);
+                        int v21_1 = v1_5;
+                        int v1_14 = v5_15.getUuid();
+                        Long v47_2 = v5_15.isPrimary();
+                        gn1 v23_3 = v6_3;
+                        String v6_12 = v5_15.getState();
+                        String v24_2 = v7_1;
+                        if (v47_2 == null) {
+                            v25_1 = v11_2;
+                            if (v1_14 != 0) {
+                                v41_1 = v1_14;
+                            } else {
+                                v41_1 = y3.g("vol_", v4_3);
+                            }
+                        } else {
+                            v41_1 = "primary";
+                            v25_1 = v11_2;
+                        }
+                        try {
+                            int v4_11 = v5_15.getDescription(v2_0);
+                        } catch (Exception) {
+                            v4_11 = v17;
+                        }
+                        if (v47_2 == null) {
+                            if ((v4_11 == 0) || (tn1.j0(v4_11))) {
+                                v4_11 = "External Storage";
+                            }
+                        } else {
+                            v4_11 = "Internal Storage";
+                        }
+                        x12 v5_18;
+                        String v55 = v5_15;
+                        if (android.os.Build$VERSION.SDK_INT < 30) {
+                            if (v47_2 == null) {
+                                if ((v1_14 != 0) && (!tn1.j0(v1_14))) {
+                                    v5_18 = ((java.io.File) v14_1.get(v1_14));
+                                    if (v5_18 != null) {
+                                        boolean v26_2;
+                                        String v44_1;
+                                        String v43_1;
+                                        x12 v27_1;
+                                        if (v47_2 == null) {
+                                            int v4_13;
+                                            String v11_10 = java.util.Locale.getDefault();
+                                            v11_10.getClass();
+                                            String v11_11 = v4_11.toLowerCase(v11_10);
+                                            v11_11.getClass();
+                                            v43_1 = v4_11;
+                                            if (v5_18 == null) {
+                                                v26_2 = v13_4;
+                                                v4_13 = v17;
+                                            } else {
+                                                int v4_12 = v5_18.getAbsolutePath();
+                                                v26_2 = v13_4;
+                                                if (v4_12 == 0) {
+                                                } else {
+                                                    boolean v13_5 = java.util.Locale.getDefault();
+                                                    v13_5.getClass();
+                                                    v4_13 = v4_12.toLowerCase(v13_5);
+                                                    v4_13.getClass();
+                                                }
+                                            }
+                                            if (v4_13 == 0) {
+                                                v4_13 = "";
+                                            }
+                                            v27_1 = v3_0;
+                                            if ((!tn1.d0(v11_11, v3_0, 0)) && ((!tn1.d0(v11_11, "otg", 0)) && ((!tn1.d0(v11_11, "flash", 0)) && ((!tn1.d0(v11_11, "mass storage", 0)) && ((!v4_13.startsWith("/mnt/media_rw")) || (tn1.d0(v11_11, "sd", 0))))))) {
+                                                v39 = x12.f;
+                                                if ((tn1.d0(v11_11, "sd", 0)) || ((tn1.d0(v11_11, "card", 0)) || (v22 == 0))) {
+                                                    v44_1 = v39;
+                                                    x12 v3_17 = v8_11.size();
+                                                    int v4_15 = 0;
+                                                    while (v4_15 < v3_17) {
+                                                        int v20;
+                                                        String v11_13 = v8_11.get(v4_15);
+                                                        int v4_16 = (v4_15 + 1);
+                                                        boolean v13_8 = ((android.net.Uri) v11_13);
+                                                        v13_8.getClass();
+                                                        int v15_4 = ph0.C(v13_8);
+                                                        String v28_1 = v3_17;
+                                                        int v29_1 = v4_16;
+                                                        try {
+                                                            if (ph0.n(v13_8.getAuthority(), "com.android.externalstorage.documents")) {
+                                                                x12 v3_20 = android.provider.DocumentsContract.getTreeDocumentId(v13_8);
+                                                                v3_20.getClass();
+                                                                v20 = v11_13;
+                                                                int v4_19 = tn1.h0(v3_20, 58, 0, 6);
+                                                                if ((v4_19 >= 0) && (v4_19 == (v3_20.length() - 1))) {
+                                                                    if (((v47_2 != null) && (tn1.f0(v15_4, "primary"))) || ((v1_14 != 0) && ((!tn1.j0(v1_14)) && (tn1.f0(v15_4, v1_14))))) {
+                                                                        String v11_12 = v20;
+                                                                        String v11_15 = ((android.net.Uri) v11_12);
+                                                                        try {
+                                                                            if (v11_15 == null) {
+                                                                                v11_15 = v17;
+                                                                            } else {
+                                                                                x12 v3_27 = zx1.p(v2_0, v11_15);
+                                                                                if (!v3_27.e0()) {
+                                                                                } else {
+                                                                                    int v4_22;
+                                                                                    int v4_21 = v3_27.L0;
+                                                                                    x12 v3_28 = v3_27.M0;
+                                                                                    if ((v4_21.checkCallingOrSelfUriPermission(v3_28, v16) == 0) && (!android.text.TextUtils.isEmpty(x2.H(v4_21, v3_28, "mime_type")))) {
+                                                                                        v4_22 = 1;
+                                                                                    } else {
+                                                                                        v4_22 = 0;
+                                                                                    }
+                                                                                    if (v4_22 == 0) {
+                                                                                    }
+                                                                                }
+                                                                            }
+                                                                            if (v11_15 != null) {
+                                                                                v9_8.add(v11_15);
+                                                                            }
+                                                                            int v49_1;
+                                                                            x12 v3_32 = ph0.n(v6_12, "mounted");
+                                                                            int v4_24 = ph0.n(v6_12, "mounted_ro");
+                                                                            if (v3_32 == null) {
+                                                                                v49_1 = 0;
+                                                                            } else {
+                                                                                if (v47_2 == null) {
+                                                                                    if ((android.os.Build$VERSION.SDK_INT < 30) || ((v25_1 == null) || (!kn1.d(v5_18)))) {
+                                                                                    }
+                                                                                } else {
+                                                                                    if ((!v26_2) || (!kn1.d(v5_18))) {
+                                                                                    }
+                                                                                }
+                                                                                v49_1 = 1;
+                                                                            }
+                                                                            if ((android.os.Build$VERSION.SDK_INT < 31) || ((v25_1 == null) || ((v3_32 == null) || ((v47_2 != null) || (v49_1 != 0))))) {
+                                                                                int v54 = 0;
+                                                                            } else {
+                                                                                v54 = 1;
+                                                                            }
+                                                                            if ((v3_32 != null) || (v4_24 != 0)) {
+                                                                                if (v49_1 == 0) {
+                                                                                    if (v11_15 == null) {
+                                                                                        gn1 v51 = v23_3;
+                                                                                    } else {
+                                                                                        v51 = v34;
+                                                                                    }
+                                                                                } else {
+                                                                                    v51 = v24_2;
+                                                                                }
+                                                                            } else {
+                                                                                v51 = w12.h;
+                                                                            }
+                                                                            x12 v3_34 = this.a(v5_18, v11_15);
+                                                                            Long v52_1 = ((Long) v3_34.e);
+                                                                            Long v53_1 = ((Long) v3_34.f);
+                                                                            v6_12.getClass();
+                                                                            v10_0.add(new gn1(v41_1, v1_14, v43_1, v44_1, v6_12, v55.isRemovable(), v47_2, v5_18, v49_1, v11_15, v51, v52_1, v53_1, v54, v55));
+                                                                            v4_3 = v19_3;
+                                                                            v1_5 = v21_1;
+                                                                            v11_2 = v25_1;
+                                                                            v13_4 = v26_2;
+                                                                            v3_0 = v27_1;
+                                                                            v16 = 1;
+                                                                        } catch (Exception) {
+                                                                        }
+                                                                        int v4_6;
+                                                                        x12 v3_1;
+                                                                        gn1 v23_0 = v6_3;
+                                                                        String v24_0 = v7_1;
+                                                                        boolean v26_0 = v13_4;
+                                                                        if (v10_0.isEmpty()) {
+                                                                            String v44_0;
+                                                                            int v1_8 = android.os.Environment.getExternalStorageDirectory();
+                                                                            v3_1 = v17;
+                                                                            java.util.List v0_1 = this.a(v1_8, v3_1);
+                                                                            Long v47_1 = ((Long) v0_1.e);
+                                                                            x12 v48_1 = ((Long) v0_1.f);
+                                                                            if ((!v26_0) || (!kn1.d(v1_8))) {
+                                                                                v44_0 = 0;
+                                                                            } else {
+                                                                                v44_0 = 1;
+                                                                            }
+                                                                            boolean v46_0;
+                                                                            gn1 v40_0 = android.os.Environment.getExternalStorageState();
+                                                                            v40_0.getClass();
+                                                                            if (v44_0 == null) {
+                                                                                v46_0 = v23_0;
+                                                                            } else {
+                                                                                v46_0 = v24_0;
+                                                                            }
+                                                                            v4_6 = 0;
+                                                                            v10_0.add(0, new gn1("primary", 0, "Internal Storage", v39, v40_0, 0, 1, v1_8, v44_0, 0, v46_0, v47_1, v48_1, 0, 0));
+                                                                        } else {
+                                                                            int v1_7 = v10_0.size();
+                                                                            int v4_4 = 0;
+                                                                            while (v4_4 < v1_7) {
+                                                                                x12 v3_2 = v10_0.get(v4_4);
+                                                                                v4_4++;
+                                                                                if (((gn1) v3_2).g) {
+                                                                                    v3_1 = v17;
+                                                                                    v4_6 = 0;
+                                                                                }
+                                                                            }
+                                                                        }
+                                                                        java.util.List v0_6 = new java.util.ArrayList();
+                                                                        int v1_9 = v8_11.size();
+                                                                        x12 v5_5 = v4_6;
+                                                                        while (v5_5 < v1_9) {
+                                                                            String v6_11 = v8_11.get(v5_5);
+                                                                            v5_5++;
+                                                                            if (!v9_8.contains(((android.net.Uri) v6_11))) {
+                                                                                v0_6.add(v6_11);
+                                                                            }
+                                                                            v1_1 = v19_0;
+                                                                            v4_0 = int v21_0;
+                                                                            v5_22 = v22;
+                                                                            while (v7_0 < v4_0) {
+                                                                                int v19_1 = v15_2.get(v7_0);
+                                                                                v7_0++;
+                                                                                int v12_3 = ((java.io.File) v19_1).getAbsolutePath();
+                                                                                v12_3.getClass();
+                                                                                v19_0 = v1_1;
+                                                                                v21_0 = v4_0;
+                                                                                v22 = v5_22;
+                                                                                x12 v5_0 = tn1.i0(v12_3, v6_2, 0, 0, 6);
+                                                                                if (v5_0 > null) {
+                                                                                    int v1_4 = new java.io.File(v12_3.substring(0, v5_0));
+                                                                                    v14_1.put(v1_4.getName(), v1_4);
+                                                                                }
+                                                                            }
+                                                                        }
+                                                                        int v1_10 = v0_6.size();
+                                                                        boolean v7_2 = v4_6;
+                                                                        while (v7_2 < v1_10) {
+                                                                            int v4_7 = v0_6.get(v7_2);
+                                                                            v7_2++;
+                                                                            int v4_8 = ((android.net.Uri) v4_7);
+                                                                            try {
+                                                                                x12 v5_7 = zx1.p(v2_0, v4_8);
+                                                                            } catch (Exception) {
+                                                                                v5_7 = v3_1;
+                                                                            }
+                                                                            if ((v5_7 != null) && (v5_7.e0())) {
+                                                                                String v6_6 = v5_7.L0;
+                                                                                android.net.Uri v8_0 = v5_7.M0;
+                                                                                if ((v6_6.checkCallingOrSelfUriPermission(v8_0, 1) == 0) && (!android.text.TextUtils.isEmpty(x2.H(v6_6, v8_0, "mime_type")))) {
+                                                                                    x12 v5_9 = v5_7.u();
+                                                                                    if (v5_9 == null) {
+                                                                                        v5_9 = "Linked External Folder";
+                                                                                    } else {
+                                                                                        if (tn1.j0(v5_9)) {
+                                                                                            v5_9 = v3_1;
+                                                                                        }
+                                                                                        if (v5_9 == null) {
+                                                                                        }
+                                                                                    }
+                                                                                    x12 v27_0;
+                                                                                    boolean v26_1 = v5_9;
+                                                                                    v4_8.getClass();
+                                                                                    Long v35_2 = ph0.L(v2_0, v4_8);
+                                                                                    Long v36_1 = ph0.M(v2_0, v4_8);
+                                                                                    x12 v5_11 = new StringBuilder("saf:");
+                                                                                    v5_11.append(v4_8);
+                                                                                    String v24_1 = v5_11.toString();
+                                                                                    String v25_0 = ph0.C(v4_8);
+                                                                                    if (v22 == 0) {
+                                                                                        v27_0 = x12.h;
+                                                                                    } else {
+                                                                                        v27_0 = v15_3;
+                                                                                    }
+                                                                                    v10_0.add(new gn1(v24_1, v25_0, v26_1, v27_0, "mounted", 1, 0, 0, 0, v4_8, v34, v35_2, v36_1, 0, 0));
+                                                                                }
+                                                                            }
+                                                                        }
+                                                                        return qo.g0(v10_0, new bi1(new l70(12), 2));
+                                                                    }
+                                                                }
+                                                            } else {
+                                                                v20 = v11_13;
+                                                            }
+                                                            v3_17 = v28_1;
+                                                            v4_15 = v29_1;
+                                                        } catch (Exception) {
+                                                        }
+                                                    }
+                                                    v11_12 = v17;
+                                                }
+                                            }
+                                            v44_1 = v15_3;
+                                        } else {
+                                            v27_1 = v3_0;
+                                            v43_1 = v4_11;
+                                            v26_2 = v13_4;
+                                        }
+                                    } else {
+                                        v5_18 = new java.io.File("/storage/".concat(v1_14));
+                                        if (v5_18.exists()) {
+                                        }
+                                    }
+                                }
+                                v5_18 = v17;
+                            } else {
+                                v5_18 = android.os.Environment.getExternalStorageDirectory();
+                            }
+                        } else {
+                            v5_18 = e1.k(v55);
+                            if (v5_18 == null) {
+                            }
+                        }
+                    }
+                }
+            }
+        } catch (Exception) {
+            v19_0 = v1_1;
+            v17 = 0;
+        } catch (Exception) {
+        }
+    }

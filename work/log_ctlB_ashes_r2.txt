@@ -1,0 +1,19 @@
+pushed 10 test files to /sdcard/Documents/DF_Test; manifest: cases\ctlB_ashes_r2\manifest.csv
+now wipe these files with the app, then run: acquire
+2026-12-16T14:08:56.234125+00:00  examiner: emptied test folder before push (10 file(s) left by earlier runs removed with rm)
+2026-12-16T14:08:56.338944+00:00  start run ctlB_ashes_r2: action=rm package=com.norypt.ashes (1 pkg records, 1.0.0)
+2026-12-16T14:08:56.341711+00:00  examiner: pushed test files (dfx testfiles --real)
+rawscan pre: jpg1.jpg=16, jpg2.jpg=32, pdf1.pdf=8, pdf2.pdf=16, doc1.doc=64, doc2.doc=32, txt1.txt=1260, txt2.txt=2521, realjpg1.jpg=1, realpdf1.pdf=1
+2026-12-16T14:08:57.330970+00:00  rawscan pre done
+2026-12-16T14:08:57.423234+00:00  examiner: plain delete `rm -f /sdcard/Documents/DF_Test/*` (FUSE path, as a file manager would)
+2026-12-16T14:08:57.470903+00:00  files left in test folder: 0
+rawscan post: jpg1.jpg=16, jpg2.jpg=32, pdf1.pdf=8, pdf2.pdf=16, doc1.doc=64, doc2.doc=32, txt1.txt=1260, txt2.txt=2521, realjpg1.jpg=1, realpdf1.pdf=1
+2026-12-16T14:08:58.428407+00:00  rawscan post done
+2026-12-16T14:08:58.612595+00:00  thumbnail files created since push: 0
+acquired 17 files into cases\ctlB_ashes_r2\acquisition; hashes: cases\ctlB_ashes_r2\hashes.csv
+2026-12-16T14:09:00.659534+00:00  acquired (dfx acquire --sdcard Documents/DF_Test Documents/.thumbnails DCIM/.thumbnails Android/.thumbnails)
+wipe outcome: removed, removed, removed, removed, removed, removed, removed, removed, removed, removed
+26 trace hits; 10/10 test files leave a trace
+ctlB_ashes_r2: mediastore_live_row=10/10; mediastore_deleted_or_wal_only=0/0; mediastore_any_bytes=10/148; logcat=10/63; app_private_data=0/0; other_sdcard_files=0/0; other_apps_data(--full)=0/0; residue_files_in_test_folder=/0; app_max_directory_inode_bytes=/4096; usagestats_app_events_since_push=/0; rawscan_post:markers_in_original_blocks=10/3951; rawscan_pre:markers_in_original_blocks=10/3951
+0 databases, 0 tables -> cases\ctlB_ashes_r2\analysis\schema.json
+2026-12-16T14:09:01.574154+00:00  traces, sources, schema done

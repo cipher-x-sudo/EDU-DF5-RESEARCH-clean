@@ -1,0 +1,150 @@
+// Lkc1;->f(Ljava/io/File;)V
+
+    public static void f(java.io.File p20)
+    {
+        int v2_0 = 0;
+        if (!p20.isDirectory()) {
+            String v5_6 = p20.getName();
+            long v6_0 = p20.length();
+            long v8_1 = new StringBuilder("[Started] ");
+            v8_1.append(v5_6);
+            kc1.a(v8_1.toString());
+            try {
+                if (v6_0 <= 0) {
+                    kc1.g(0);
+                } else {
+                    Throwable v10_12 = new java.io.RandomAccessFile(p20, "rw");
+                    try {
+                        java.util.ArrayList v14_1 = new StringBuilder("[Pass 1/3] ");
+                        v14_1.append(v5_6);
+                        kc1.a(v14_1.toString());
+                        kc1.e(v10_12, v6_0, 0);
+                        v10_12.getFD().sync();
+                        java.util.ArrayList v14_4 = new StringBuilder("[Pass 2/3] ");
+                        v14_4.append(v5_6);
+                        kc1.a(v14_4.toString());
+                        Throwable v3_19 = new byte[2];
+                        v3_19 = {-86, 85};
+                        kc1.e(v10_12, v6_0, v3_19);
+                        v10_12.getFD().sync();
+                        Throwable v3_22 = new StringBuilder("[Pass 3/3] ");
+                        v3_22.append(v5_6);
+                        kc1.a(v3_22.toString());
+                        kc1.e(v10_12, v6_0, 0);
+                        v10_12.getFD().sync();
+                    } catch (Throwable v0_18) {
+                        Throwable v3_24 = v0_18;
+                        try {
+                            throw v3_24;
+                        } catch (Throwable v0_19) {
+                            int v4_15 = v0_19;
+                            try {
+                                v10_12.close();
+                            } catch (Throwable v0_20) {
+                                rd0.g(v3_24, v0_20);
+                            }
+                            throw v4_15;
+                        }
+                    }
+                    v10_12.close();
+                }
+            } catch (Throwable v0_9) {
+                Throwable v3_12 = v0_9.getMessage();
+                int v4_11 = new StringBuilder("[Failed] ");
+                v4_11.append(v5_6);
+                v4_11.append(": ");
+                v4_11.append(v3_12);
+                kc1.a(v4_11.toString());
+                Throwable v3_15 = (3 * v6_0);
+                Throwable v0_10 = v0_9.getMessage();
+                if (v0_10 == null) {
+                    v0_10 = "";
+                }
+                if (!of1.Q(v0_10, "Pass 1", 0)) {
+                    if (!of1.Q(v0_10, "Pass 2", 0)) {
+                        if (of1.Q(v0_10, "Pass 3", 0)) {
+                            v2_0 = 2;
+                        }
+                    } else {
+                        v2_0 = 1;
+                    }
+                }
+                kc1.g(Math.max(0, (v3_15 - (v6_0 * ((long) v2_0)))));
+                if (!p20.delete()) {
+                    p20.deleteOnExit();
+                }
+                return;
+            }
+            Throwable v0_22 = new zc0(1, 16, 1);
+            java.util.ArrayList v14_6 = new java.util.ArrayList(bm.p(v0_22));
+            Throwable v0_23 = v0_22.iterator();
+            while (((rk) v0_23).i) {
+                Throwable v3_6;
+                ((rk) v0_23).nextInt();
+                Throwable v3_5 = new sk(97, 122);
+                int v4_4 = new sk(65, 90);
+                if (!(v3_5 instanceof java.util.Collection)) {
+                    Throwable v10_5 = new java.util.ArrayList();
+                    fm.T(v10_5, v3_5);
+                    fm.T(v10_5, v4_4);
+                    v3_6 = v10_5;
+                } else {
+                    v3_6 = am.d0(((java.util.Collection) v3_5), v4_4);
+                }
+                Throwable v3_8 = am.d0(v3_6, new sk(48, 57));
+                if (v3_8.isEmpty()) {
+                    throw new java.util.NoSuchElementException("Collection is empty.");
+                } else {
+                    Throwable v3_11 = ((Character) v3_8.get(p21.f.b(v3_8.size())));
+                    v3_11.getClass();
+                    v14_6.add(v3_11);
+                }
+            }
+            Throwable v3_31 = new java.io.File(p20.getParent(), am.a0(v14_6, "", 0, 0, 0, 62));
+            if (!p20.renameTo(v3_31)) {
+                if (!p20.delete()) {
+                    p20.deleteOnExit();
+                }
+            } else {
+                int v4_1 = new java.io.RandomAccessFile(v3_31, "rw");
+                try {
+                    v4_1.setLength(0);
+                } catch (Throwable v0_0) {
+                    Throwable v3_0 = v0_0;
+                    try {
+                        throw v3_0;
+                    } catch (Throwable v0_1) {
+                        Throwable v10_0 = v0_1;
+                        try {
+                            v4_1.close();
+                        } catch (Throwable v0_2) {
+                            rd0.g(v3_0, v0_2);
+                        }
+                        throw v10_0;
+                    }
+                }
+                v4_1.close();
+                if (!v3_31.delete()) {
+                    v3_31.deleteOnExit();
+                }
+            }
+            Throwable v0_5 = new StringBuilder();
+            v0_5.append("[Deleted] ");
+            v0_5.append(v5_6);
+            kc1.a(v0_5.toString());
+            return;
+        } else {
+            Throwable v0_14 = p20.listFiles();
+            if (v0_14 != null) {
+                Throwable v3_17 = v0_14.length;
+                while (v2_0 < v3_17) {
+                    int v4_12 = v0_14[v2_0];
+                    v4_12.getClass();
+                    kc1.f(v4_12);
+                    v2_0++;
+                }
+            }
+            p20.delete();
+            return;
+        }
+    }

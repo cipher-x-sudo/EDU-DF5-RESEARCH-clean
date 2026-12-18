@@ -1,0 +1,17 @@
+// Lb5/c;->b(Ljava/lang/String;)Z
+
+    public final boolean b(String p3)
+    {
+        if (this.e) {
+            try {
+                int v3_2 = android.provider.DocumentsContract.renameDocument(this.a, this.b, p3);
+            } catch (Exception) {
+                v3_2 = 0;
+            }
+            if (v3_2 != 0) {
+                this.b = v3_2;
+                return 1;
+            }
+        }
+        return 0;
+    }

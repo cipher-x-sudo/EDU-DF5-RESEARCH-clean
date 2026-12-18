@@ -1,0 +1,103 @@
+// Lml1;->f(Landroid/content/Context; [Lz10;)Landroid/graphics/Typeface;
+
+    public final android.graphics.Typeface f(android.content.Context p13, z10[] p14)
+    {
+        try {
+            if (p14.length >= 1) {
+                int v3 = 0;
+                if (this.e != null) {
+                    int v0_7 = new java.util.HashMap();
+                    int v4_2 = p14.length;
+                    int v5_0 = 0;
+                    while (v5_0 < v4_2) {
+                        int v6_12 = p14[v5_0];
+                        if (v6_12.f == 0) {
+                            int v6_13 = v6_12.a;
+                            if (!v0_7.containsKey(v6_13)) {
+                                v0_7.put(v6_13, tc1.h(p13, v6_13));
+                            }
+                        }
+                        v5_0++;
+                    }
+                    boolean v13_2 = java.util.Collections.unmodifiableMap(v0_7);
+                    try {
+                        int v0_3 = this.d.newInstance(0);
+                    } catch (reflect.InvocationTargetException) {
+                        v0_3 = 0;
+                    }
+                    if (v0_3 != 0) {
+                        int v4_1 = p14.length;
+                        int v5_2 = 0;
+                        int v6_5 = 0;
+                        while(true) {
+                            reflect.Method v7_1 = this.h;
+                            if (v5_2 >= v4_1) {
+                                if (v6_5 != 0) {
+                                    if (this.t(v0_3)) {
+                                        android.graphics.Typeface v12_2 = this.s(v0_3);
+                                        if (v12_2 != null) {
+                                            return android.graphics.Typeface.create(v12_2, 0);
+                                        }
+                                    }
+                                } else {
+                                    v7_1.invoke(v0_3, 0);
+                                }
+                            } else {
+                                Integer v8_0 = p14[v5_2];
+                                java.nio.ByteBuffer v9_2 = ((java.nio.ByteBuffer) v13_2.get(v8_0.a));
+                                if (v9_2 != null) {
+                                    try {
+                                        int v6_11 = ((Boolean) this.f.invoke(v0_3, new Object[] {v9_2, Integer.valueOf(v8_0.b), 0, Integer.valueOf(v8_0.c), Integer.valueOf(v8_0.d)}))).booleanValue();
+                                    } catch (reflect.InvocationTargetException) {
+                                        v6_11 = 0;
+                                    }
+                                    if (v6_11 == 0) {
+                                        break;
+                                    }
+                                    v6_5 = 1;
+                                }
+                                v5_2++;
+                            }
+                        }
+                        v7_1.invoke(v0_3, 0);
+                    }
+                } else {
+                    android.util.Log.w("TypefaceCompatApi26Impl", "Unable to collect necessary private methods. Fallback to legacy implementation.");
+                    android.graphics.Typeface v12_5 = p14.length;
+                    int v0_1 = 2147483647;
+                    int v4_0 = 0;
+                    while (v3 < v12_5) {
+                        int v5_1 = p14[v3];
+                        int v6_4 = ((Math.abs((v5_1.c + -400)) << 1) + v5_1.d);
+                        if ((v4_0 == 0) || (v0_1 > v6_4)) {
+                            v4_0 = v5_1;
+                            v0_1 = v6_4;
+                        }
+                        v3++;
+                    }
+                    android.graphics.Typeface v12_7 = p13.getContentResolver().openFileDescriptor(v4_0.a, "r", 0);
+                    if (v12_7 != null) {
+                        try {
+                            boolean v13_9 = new android.graphics.Typeface$Builder(v12_7.getFileDescriptor()).setWeight(v4_0.c).setItalic(v4_0.d).build();
+                        } catch (boolean v13_1) {
+                            try {
+                                v12_7.close();
+                            } catch (android.graphics.Typeface v12_1) {
+                                v13_1.addSuppressed(v12_1);
+                            }
+                            throw v13_1;
+                        }
+                        v12_7.close();
+                        return v13_9;
+                    } else {
+                        if (v12_7 != null) {
+                            v12_7.close();
+                            return 0;
+                        }
+                    }
+                }
+            }
+        } catch (reflect.InvocationTargetException) {
+        }
+        return 0;
+    }

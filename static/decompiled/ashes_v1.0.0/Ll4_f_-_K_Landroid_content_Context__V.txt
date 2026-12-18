@@ -1,0 +1,75 @@
+// Ll4/f;->K(Landroid/content/Context;)V
+
+    public static final void K(android.content.Context p10)
+    {
+        v5.j.e(p10, "context");
+        c4.t v1_3 = p10.getDatabasePath("androidx.work.workdb");
+        v5.j.d(v1_3, "context.getDatabasePath(WORK_DATABASE_NAME)");
+        if (v1_3.exists()) {
+            c4.t.e().a(d4.s.a, "Migrating WorkDatabase to the no-backup directory");
+            c4.t v1_2 = p10.getDatabasePath("androidx.work.workdb");
+            v5.j.d(v1_2, "context.getDatabasePath(WORK_DATABASE_NAME)");
+            java.util.Iterator v10_1 = p10.getNoBackupFilesDir();
+            v5.j.d(v10_1, "context.noBackupFilesDir");
+            String v2_2 = new java.io.File(v10_1, "androidx.work.workdb");
+            java.util.Iterator v10_2 = d4.s.b;
+            String v0_4 = i5.y.U(v10_2.length);
+            if (v0_4 < 16) {
+                v0_4 = 16;
+            }
+            String v3_4 = new java.util.LinkedHashMap(v0_4);
+            String v0_5 = v10_2.length;
+            String v4_0 = 0;
+            while (v4_0 < v0_5) {
+                String v5_0 = v10_2[v4_0];
+                java.io.File v7_1 = new StringBuilder();
+                v7_1.append(v1_2.getPath());
+                v7_1.append(v5_0);
+                java.io.File v6_1 = new java.io.File(v7_1.toString());
+                StringBuilder v8_2 = new StringBuilder();
+                v8_2.append(v2_2.getPath());
+                v8_2.append(v5_0);
+                v3_4.put(v6_1, new java.io.File(v8_2.toString()));
+                v4_0++;
+            }
+            java.util.Iterator v10_5;
+            if (!v3_4.isEmpty()) {
+                v10_5 = new java.util.LinkedHashMap(v3_4);
+                v10_5.put(v1_2, v2_2);
+            } else {
+                v10_5 = java.util.Collections.singletonMap(v1_2, v2_2);
+                v5.j.d(v10_5, "singletonMap(...)");
+            }
+            java.util.Iterator v10_7 = v10_5.entrySet().iterator();
+            while (v10_7.hasNext()) {
+                String v0_9 = ((java.util.Map$Entry) v10_7.next());
+                c4.t v1_5 = ((java.io.File) v0_9.getKey());
+                String v0_11 = ((java.io.File) v0_9.getValue());
+                if (v1_5.exists()) {
+                    if (v0_11.exists()) {
+                        String v2_6 = c4.t.e();
+                        String v4_3 = new StringBuilder("Over-writing contents of ");
+                        v4_3.append(v0_11);
+                        v2_6.h(d4.s.a, v4_3.toString());
+                    }
+                    String v0_1;
+                    if (!v1_5.renameTo(v0_11)) {
+                        String v2_9 = new StringBuilder("Renaming ");
+                        v2_9.append(v1_5);
+                        v2_9.append(" to ");
+                        v2_9.append(v0_11);
+                        v2_9.append(" failed");
+                        v0_1 = v2_9.toString();
+                    } else {
+                        String v2_11 = new StringBuilder("Migrated ");
+                        v2_11.append(v1_5);
+                        v2_11.append("to ");
+                        v2_11.append(v0_11);
+                        v0_1 = v2_11.toString();
+                    }
+                    c4.t.e().a(d4.s.a, v0_1);
+                }
+            }
+        }
+        return;
+    }

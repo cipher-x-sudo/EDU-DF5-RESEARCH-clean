@@ -1,0 +1,12 @@
+// Lq90;->b()V
+
+    public final void b()
+    {
+        if (n90.H(3)) {
+            int v0_4 = new StringBuilder("onCleared called for ");
+            v0_4.append(this);
+            android.util.Log.d("FragmentManager", v0_4.toString());
+        }
+        this.f = 1;
+        return;
+    }

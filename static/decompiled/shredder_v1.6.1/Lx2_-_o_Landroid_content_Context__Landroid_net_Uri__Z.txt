@@ -1,0 +1,28 @@
+// Lx2;->o(Landroid/content/Context; Landroid/net/Uri;)Z
+
+    public static boolean o(android.content.Context p9, android.net.Uri p10)
+    {
+        int v9_2 = 0;
+        try {
+            android.database.Cursor v8 = p9.getContentResolver().query(p10, new String[] {"document_id"}), 0, 0, 0);
+        } catch (String v0_0) {
+            String v10_2 = v0_0;
+            StringBuilder v2_2 = new StringBuilder("Failed query: ");
+            v2_2.append(v10_2);
+            android.util.Log.w("DocumentFile", v2_2.toString());
+            x2.k(v8);
+            return v9_2;
+        } catch (String v0_2) {
+            int v9_1 = v0_2;
+            x2.k(v8);
+            throw v9_1;
+        }
+        if (v8.getCount() <= 0) {
+            x2.k(v8);
+            return v9_2;
+        } else {
+            v9_2 = 1;
+            x2.k(v8);
+            return v9_2;
+        }
+    }

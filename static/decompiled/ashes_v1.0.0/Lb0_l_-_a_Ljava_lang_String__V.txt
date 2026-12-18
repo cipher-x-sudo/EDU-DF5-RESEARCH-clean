@@ -1,0 +1,46 @@
+// Lb0/l;->a(Ljava/lang/String;)V
+
+    public static void a(String p7)
+    {
+        if (!p7.equalsIgnoreCase(":memory:")) {
+            int v0_2 = (p7.length() - 1);
+            int v3 = 0;
+            String v4 = 0;
+            while (v3 <= v0_2) {
+                int v5_0;
+                if (v4 != null) {
+                    v5_0 = v0_2;
+                } else {
+                    v5_0 = v3;
+                }
+                int v5_3;
+                if (v5.j.f(p7.charAt(v5_0), 32) > 0) {
+                    v5_3 = 0;
+                } else {
+                    v5_3 = 1;
+                }
+                if (v4 != null) {
+                    if (v5_3 == 0) {
+                        break;
+                    }
+                    v0_2--;
+                } else {
+                    if (v5_3 != 0) {
+                        v3++;
+                    } else {
+                        v4 = 1;
+                    }
+                }
+            }
+            if (p7.subSequence(v3, (v0_2 + 1)).toString().length() != 0) {
+                android.util.Log.w("SupportSQLite", "deleting the database file: ".concat(p7));
+                try {
+                    android.database.sqlite.SQLiteDatabase.deleteDatabase(new java.io.File(p7));
+                    return;
+                } catch (Exception v7_1) {
+                    android.util.Log.w("SupportSQLite", "delete failed: ", v7_1);
+                }
+            }
+        }
+        return;
+    }

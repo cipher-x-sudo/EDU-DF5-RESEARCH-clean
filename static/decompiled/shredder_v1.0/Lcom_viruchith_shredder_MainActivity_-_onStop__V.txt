@@ -1,0 +1,16 @@
+// Lcom/viruchith/shredder/MainActivity;->onStop()V
+
+    public final void onStop()
+    {
+        super.onStop();
+        this.B = 1;
+        do {
+            z50 v1_3 = this.x;
+        } while(com.viruchith.shredder.MainActivity.v(((m50) v1_3.g).y));
+        z50 v1_2 = ((m50) v1_3.g).y;
+        v1_2.F = 1;
+        v1_2.L.g = 1;
+        v1_2.t(4);
+        this.y.d(hj0.ON_STOP);
+        return;
+    }

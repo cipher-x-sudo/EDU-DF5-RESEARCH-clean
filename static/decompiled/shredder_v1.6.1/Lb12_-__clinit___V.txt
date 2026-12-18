@@ -1,0 +1,14 @@
+// Lb12;-><clinit>()V
+
+    static b12()
+    {
+        if (android.os.Build$VERSION.SDK_INT == 25) {
+            try {
+                b12.a = android.view.ViewConfiguration.getDeclaredMethod("getScaledScrollFactor", 0);
+                return;
+            } catch (Exception) {
+                android.util.Log.i("ViewConfigCompat", "Could not find method getScaledScrollFactor() on ViewConfiguration");
+            }
+        }
+        return;
+    }

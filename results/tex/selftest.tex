@@ -1,0 +1,17 @@
+\begin{table}[H]
+\centering
+\small
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{|X|c|c|c|}
+\hline
+\rowcolor{light_blue_bg}\textbf{Metric (SYNTHETIC test, written by the authors)} & \textbf{Fixed} & \textbf{Schema-aware} & \textbf{Difference} \\
+\hline
+Query success rate (\%) & 0.0 & 50.0 & +50.0 \\ \hline
+Artifacts recovered (rows) & 0 & 1 & +1 \\ \hline
+Artifact fields (non-null values) & 0 & 5 & +5 \\ \hline
+Execution time (s) & 0.0086 & 0.0076 & -0.001 \\ \hline
+Schema changes detected & 6 of 6 &  &  \\ \hline
+\end{tabularx}
+\caption{Synthetic drift test (\texttt{python dfx.py selftest}): a database pair written by the authors to follow Figure~\ref{fig:drift}. Not a real-app result.}
+\label{tab:selftest}
+\end{table}

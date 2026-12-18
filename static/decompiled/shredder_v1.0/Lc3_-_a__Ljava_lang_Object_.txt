@@ -1,0 +1,164 @@
+// Lc3;->a()Ljava/lang/Object;
+
+    public final Object a()
+    {
+        android.view.Choreographer v0_0 = 0;
+        switch (this.g) {
+            case 0:
+                return java.util.UUID.randomUUID().toString();
+            case 1:
+                j6.b("LocalConfiguration");
+                throw 0;
+                break;
+            case 2:
+                j6.b("LocalContext");
+                throw 0;
+                break;
+            case 3:
+                j6.b("LocalImageVectorCache");
+                throw 0;
+                break;
+            case 4:
+                j6.b("LocalResourceIdCache");
+                throw 0;
+                break;
+            case 5:
+                j6.b("LocalView");
+                throw 0;
+                break;
+            case 6:
+                return java.util.UUID.randomUUID();
+            case 7:
+                return Boolean.FALSE;
+            case 8:
+                return "DEFAULT_TEST_TAG";
+            case 9:
+                return java.util.UUID.randomUUID();
+            case 10:
+                android.view.Choreographer v0_3;
+                Throwable v8_29 = new ea;
+                if (android.os.Looper.myLooper() != android.os.Looper.getMainLooper()) {
+                    Object v1_6;
+                    int v5_5;
+                    Object v1_5 = en0.a;
+                    boolean v2_3 = new ba(2, 0);
+                    java.util.concurrent.atomic.AtomicReferenceFieldUpdater v3_3 = Thread.currentThread();
+                    es v4_0 = d4.x;
+                    ou v6_0 = w00.f;
+                    if (((is) v1_5.k(v4_0)) != null) {
+                        v5_5 = ((h10) fm1.a.get());
+                        v1_6 = tn0.A(v6_0, v1_5, 1);
+                        ou v6_1 = ww.a;
+                        if ((v1_6 != v6_1) && (v1_6.k(v4_0) == null)) {
+                            v1_6 = v1_6.i(v6_1);
+                        }
+                    } else {
+                        v5_5 = fm1.a();
+                        v1_6 = tn0.A(v6_0, bm.L(v1_5, v5_5), 1);
+                        ou v6_2 = ww.a;
+                        if ((v1_6 != v6_2) && (v1_6.k(v4_0) == null)) {
+                            v1_6 = v1_6.i(v6_2);
+                        }
+                    }
+                    es v4_4 = new lh(v1_6, v3_3, v5_5);
+                    v4_4.f0(ss.f, v4_4, v2_3);
+                    boolean v2_4 = v4_4.j;
+                    if (v2_4) {
+                        v2_4.p(0);
+                    }
+                    while (!Thread.interrupted()) {
+                        int v5_0;
+                        if (!v2_4) {
+                            v5_0 = 9223372036854775807;
+                        } else {
+                            v5_0 = v2_4.r();
+                        }
+                        java.util.concurrent.atomic.AtomicReferenceFieldUpdater v3_1 = le0.f;
+                        if (!(v3_1.get(v4_4) instanceof sa0)) {
+                            if (v2_4) {
+                                v2_4.j(0);
+                            }
+                            Object v1_1 = mo1.S(v3_1.get(v4_4));
+                            if ((v1_1 instanceof in)) {
+                                v0_0 = ((in) v1_1);
+                            }
+                            if (v0_0 != null) {
+                                throw v0_0.a;
+                            } else {
+                                v0_3 = ((android.view.Choreographer) v1_1);
+                            }
+                        } else {
+                            java.util.concurrent.locks.LockSupport.parkNanos(v4_4, v5_0);
+                        }
+                    }
+                    Throwable v8_2 = new InterruptedException;
+                    v8_2();
+                    v4_4.A(v8_2);
+                    throw v8_2;
+                } else {
+                    v0_3 = android.view.Choreographer.getInstance();
+                }
+                v8_29(v0_3, y80.p(android.os.Looper.getMainLooper()));
+                return bm.L(v8_29, v8_29.q);
+            case 11:
+            case 12:
+                return 0;
+            case 13:
+                vp.b("LocalAutofillManager");
+                throw 0;
+                break;
+            case 14:
+                vp.b("LocalAutofillTree");
+                throw 0;
+                break;
+            case 15:
+                vp.b("LocalClipboard");
+                throw 0;
+                break;
+            case 16:
+                vp.b("LocalClipboardManager");
+                throw 0;
+                break;
+            case 17:
+                return Boolean.TRUE;
+            case 18:
+                vp.b("LocalDensity");
+                throw 0;
+                break;
+            case 19:
+                vp.b("LocalFocusManager");
+                throw 0;
+                break;
+            case 20:
+                vp.b("LocalFontFamilyResolver");
+                throw 0;
+                break;
+            case 21:
+                vp.b("LocalFontLoader");
+                throw 0;
+                break;
+            case 22:
+                vp.b("LocalGraphicsContext");
+                throw 0;
+                break;
+            case 23:
+                vp.b("LocalHapticFeedback");
+                throw 0;
+                break;
+            case 24:
+                vp.b("LocalInputManager");
+                throw 0;
+                break;
+            case 25:
+                vp.b("LocalLayoutDirection");
+                throw 0;
+                break;
+            case 26:
+                return 0;
+            case 27:
+                return Boolean.FALSE;
+            case 28:
+            default:
+                return 0;
+        }
+    }

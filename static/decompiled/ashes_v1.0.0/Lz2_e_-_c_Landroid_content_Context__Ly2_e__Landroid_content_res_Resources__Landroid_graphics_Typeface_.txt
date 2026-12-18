@@ -1,0 +1,78 @@
+// Lz2/e;->c(Landroid/content/Context; Ly2/e; Landroid/content/res/Resources;)Landroid/graphics/Typeface;
+
+    public final android.graphics.Typeface c(android.content.Context p11, y2.e p12, android.content.res.Resources p13)
+    {
+        reflect.InvocationTargetException v0_0 = this.c;
+        if (v0_0 == null) {
+            android.util.Log.w("TypefaceCompatApi26Impl", "Unable to collect necessary private methods. Fallback to legacy implementation.");
+        }
+        if (v0_0 == null) {
+            z2.e.l();
+            try {
+                reflect.InvocationTargetException v0_1 = 0;
+                reflect.InvocationTargetException v11_2 = z2.e.i.newInstance(0);
+                RuntimeException v12_1 = p12.a;
+                int v3_0 = v12_1.length;
+                int v5_0 = 0;
+            } catch (reflect.InvocationTargetException v0_2) {
+                throw new RuntimeException(v0_2);
+            } catch (reflect.InvocationTargetException v0_2) {
+            } catch (reflect.InvocationTargetException v0_2) {
+            }
+            while (v5_0 < v3_0) {
+                boolean v6_0 = v12_1[v5_0];
+                boolean v7_0 = y1.b.e(p11);
+                if (v7_0) {
+                    try {
+                        if ((y1.b.c(v7_0, p13, v6_0.f)) && (z2.e.i(v11_2, v7_0.getPath(), v6_0.b, v6_0.c))) {
+                            v7_0.delete();
+                            v5_0++;
+                        } else {
+                            v7_0.delete();
+                        }
+                    } catch (RuntimeException) {
+                    } catch (reflect.InvocationTargetException v0_5) {
+                        reflect.InvocationTargetException v11_7 = v0_5;
+                        v7_0.delete();
+                        throw v11_7;
+                    }
+                }
+                return v0_1;
+            }
+            z2.e.l();
+            try {
+                RuntimeException v12_5 = reflect.Array.newInstance(z2.e.h, 1);
+                reflect.Array.set(v12_5, 0, v11_2);
+                v0_1 = ((android.graphics.Typeface) z2.e.k.invoke(0, new Object[] {v12_5})));
+            } catch (reflect.InvocationTargetException v0_4) {
+                throw new RuntimeException(v0_4);
+            } catch (reflect.InvocationTargetException v0_4) {
+            }
+            return v0_1;
+        } else {
+            try {
+                int v3_1 = this.b.newInstance(0);
+                try {
+                    if (v3_1 != 0) {
+                        RuntimeException v12_9 = p12.a;
+                        int v9_1 = 0;
+                        while (v9_1 < v12_9.length) {
+                            z2.e v1_2 = v12_9[v9_1];
+                            if (this.h(p11, v3_1, v1_2.a, v1_2.e, v1_2.b, v1_2.c, android.graphics.fonts.FontVariationAxis.fromFontVariationSettings(v1_2.d))) {
+                                v9_1++;
+                            } else {
+                                this.f.invoke(v3_1, 0);
+                            }
+                        }
+                        if (this.k(v3_1)) {
+                            return this.j(v3_1);
+                        }
+                    }
+                } catch (reflect.InvocationTargetException) {
+                }
+                return 0;
+            } catch (reflect.InvocationTargetException) {
+                v3_1 = 0;
+            }
+        }
+    }

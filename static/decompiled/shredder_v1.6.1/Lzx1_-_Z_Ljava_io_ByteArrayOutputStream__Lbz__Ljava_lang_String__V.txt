@@ -1,0 +1,13 @@
+// Lzx1;->Z(Ljava/io/ByteArrayOutputStream; Lbz; Ljava/lang/String;)V
+
+    public static void Z(java.io.ByteArrayOutputStream p4, bz p5, String p6)
+    {
+        java.nio.charset.Charset v0 = java.nio.charset.StandardCharsets.UTF_8;
+        q20.a0(p4, p6.getBytes(v0).length);
+        q20.a0(p4, p5.e);
+        q20.Z(p4, ((long) p5.f), 4);
+        q20.Z(p4, p5.c, 4);
+        q20.Z(p4, ((long) p5.g), 4);
+        p4.write(p6.getBytes(v0));
+        return;
+    }

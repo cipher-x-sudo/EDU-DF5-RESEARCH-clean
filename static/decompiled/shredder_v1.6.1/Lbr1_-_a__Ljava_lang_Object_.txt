@@ -1,0 +1,20 @@
+// Lbr1;->a()Ljava/lang/Object;
+
+    public final Object a()
+    {
+        yy1 v3_3 = sq1.a(this.e);
+        if (android.os.Build$VERSION.SDK_INT < 34) {
+            v3_3.send();
+        } else {
+            try {
+                rc0.r(v3_3, rc0.d(android.app.ActivityOptions.makeBasic()).toBundle());
+            } catch (String v0_2) {
+                StringBuilder v1_1 = new StringBuilder("error sending pendingIntent: ");
+                v1_1.append(v3_3);
+                v1_1.append(" error: ");
+                v1_1.append(v0_2);
+                android.util.Log.e("TextClassification", v1_1.toString());
+            }
+        }
+        return yy1.a;
+    }

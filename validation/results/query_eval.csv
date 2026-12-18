@@ -1,0 +1,114 @@
+app,old,new,query,level,fixed_ok,fixed_rows,fixed_fields,adaptive_ok,adaptive_rows,adaptive_fields,adaptive_mapping,adaptive_false_positive,fixed_s,adaptive_s,notes
+homeassistant,36,37,HomeAssistantDB.Authentication_List,L2,True,1,3,True,1,3,correct,False,0.00451,0.01298,table Authentication_List -> authentication_list; column Username -> username; column Password -> password
+homeassistant,36,37,HomeAssistantDB.notification_history,L0,True,1,5,True,1,5,correct,False,0.00373,0.00934,
+homeassistant,36,37,HomeAssistantDB.sensors,L0,True,1,5,True,1,5,correct,False,0.00468,0.01031,
+homeassistant,36,37,HomeAssistantDB.button_widgets,L0,True,1,5,True,1,5,correct,False,0.00427,0.01127,
+homeassistant,36,37,HomeAssistantDB.camera_widgets,L1,True,1,2,True,1,2,correct,False,0.0042,0.00995,column entityId -> entity_id
+homeassistant,36,37,HomeAssistantDB.mediaplayctrls_widgets,L2,False,0,0,True,1,3,correct,False,0.0048,0.01008,table mediaplayctrls_widgets -> media_player_controls_widgets; column entityId -> entity_id
+homeassistant,36,37,HomeAssistantDB.static_widget,L0,True,1,4,True,1,4,correct,False,0.00454,0.01087,
+homeassistant,36,37,HomeAssistantDB.template_widgets,L0,True,1,3,True,1,3,correct,False,0.00501,0.01268,
+homeassistant,36,37,HomeAssistantDB.qs_tiles,L1,True,1,4,True,1,4,correct,False,0.00457,0.00963,column tileId -> tile_id; column entityId -> entity_id
+homeassistant,36,37,HomeAssistantDB.favorites,L0,True,1,2,True,1,2,correct,False,0.00435,0.01,
+homeassistant,36,37,HomeAssistantDB.favorite_cache,L0,True,1,2,True,1,2,correct,False,0.00396,0.0108,
+homeassistant,37,38,HomeAssistantDB.authentication_list,L0,True,1,3,True,1,3,correct,False,0.00427,0.011,
+homeassistant,37,38,HomeAssistantDB.notification_history,L1,True,1,5,True,1,6,correct,False,0.00579,0.01263,new column server_id added to query
+homeassistant,37,38,HomeAssistantDB.sensors,L1,True,1,5,True,1,6,correct,False,0.00371,0.01022,new column server_id added to query
+homeassistant,37,38,HomeAssistantDB.button_widgets,L1,True,1,5,True,1,6,correct,False,0.0041,0.01066,new column server_id added to query
+homeassistant,37,38,HomeAssistantDB.camera_widgets,L1,True,1,2,True,1,3,correct,False,0.00459,0.01106,new column server_id added to query
+homeassistant,37,38,HomeAssistantDB.media_player_controls_widgets,L1,True,1,3,True,1,4,correct,False,0.00536,0.01413,new column server_id added to query
+homeassistant,37,38,HomeAssistantDB.static_widget,L1,True,1,4,True,1,5,correct,False,0.00513,0.01458,new column server_id added to query
+homeassistant,37,38,HomeAssistantDB.template_widgets,L1,True,1,3,True,1,4,correct,False,0.00527,0.01294,new column server_id added to query
+homeassistant,37,38,HomeAssistantDB.qs_tiles,L1,True,1,4,True,1,5,correct,False,0.00498,0.01169,new column server_id added to query
+homeassistant,37,38,HomeAssistantDB.favorites,L0,True,1,2,True,1,2,correct,False,0.00411,0.0114,
+homeassistant,37,38,HomeAssistantDB.favorite_cache,L0,True,1,2,True,1,2,correct,False,0.00477,0.0138,
+homeassistant,38,39,HomeAssistantDB.authentication_list,L0,True,1,3,True,1,3,correct,False,0.00581,0.01193,
+homeassistant,38,39,HomeAssistantDB.notification_history,L0,True,1,6,True,1,6,correct,False,0.00465,0.01352,
+homeassistant,38,39,HomeAssistantDB.sensors,L0,True,1,5,True,1,5,correct,False,0.0045,0.01189,
+homeassistant,38,39,HomeAssistantDB.button_widgets,L0,True,1,5,True,1,5,correct,False,0.00402,0.01116,
+homeassistant,38,39,HomeAssistantDB.camera_widgets,L0,True,1,2,True,1,2,correct,False,0.00488,0.01226,
+homeassistant,38,39,HomeAssistantDB.media_player_controls_widgets,L0,True,1,3,True,1,3,correct,False,0.00497,0.01173,
+homeassistant,38,39,HomeAssistantDB.static_widget,L0,True,1,4,True,1,4,correct,False,0.0061,0.01186,
+homeassistant,38,39,HomeAssistantDB.template_widgets,L0,True,1,3,True,1,3,correct,False,0.00417,0.01353,
+homeassistant,38,39,HomeAssistantDB.qs_tiles,L0,True,1,4,True,1,4,correct,False,0.00675,0.01495,
+homeassistant,38,39,HomeAssistantDB.favorites,L0,True,1,2,True,1,2,correct,False,0.0059,0.01354,
+homeassistant,38,39,HomeAssistantDB.favorite_cache,L0,True,1,2,True,1,2,correct,False,0.00576,0.01347,
+homeassistant,38,39,HomeAssistantDB.servers,L1,True,1,9,True,1,13,correct,False,0.00475,0.01147,new column user_id added to query; new column user_name added to query; new column user_is_owner added to query; new column user_is_admin added to query
+homeassistant,39,40,HomeAssistantDB.authentication_list,L0,True,1,3,True,1,3,correct,False,0.0052,0.01382,
+homeassistant,39,40,HomeAssistantDB.notification_history,L0,True,1,6,True,1,6,correct,False,0.00524,0.01253,
+homeassistant,39,40,HomeAssistantDB.sensors,L0,True,1,5,True,1,5,correct,False,0.00482,0.01204,
+homeassistant,39,40,HomeAssistantDB.button_widgets,L0,True,1,5,True,1,5,correct,False,0.00514,0.01215,
+homeassistant,39,40,HomeAssistantDB.camera_widgets,L0,True,1,2,True,1,2,correct,False,0.00566,0.01225,
+homeassistant,39,40,HomeAssistantDB.media_player_controls_widgets,L0,True,1,3,True,1,3,correct,False,0.00547,0.01239,
+homeassistant,39,40,HomeAssistantDB.static_widget,L0,True,1,4,True,1,4,correct,False,0.00475,0.01141,
+homeassistant,39,40,HomeAssistantDB.template_widgets,L0,True,1,3,True,1,3,correct,False,0.00407,0.01249,
+homeassistant,39,40,HomeAssistantDB.qs_tiles,L0,True,1,4,True,1,4,correct,False,0.00634,0.01444,
+homeassistant,39,40,HomeAssistantDB.favorites,L0,True,1,2,True,1,2,correct,False,0.00598,0.01182,
+homeassistant,39,40,HomeAssistantDB.favorite_cache,L0,True,1,2,True,1,2,correct,False,0.00483,0.01275,
+homeassistant,39,40,HomeAssistantDB.servers,L0,True,1,11,True,1,11,correct,False,0.00494,0.01281,
+homeassistant,40,41,HomeAssistantDB.authentication_list,L0,True,1,3,True,1,3,correct,False,0.00521,0.01235,
+homeassistant,40,41,HomeAssistantDB.notification_history,L0,True,1,6,True,1,6,correct,False,0.00522,0.01172,
+homeassistant,40,41,HomeAssistantDB.sensors,L0,True,1,5,True,1,5,correct,False,0.00461,0.01109,
+homeassistant,40,41,HomeAssistantDB.button_widgets,L1,True,1,5,True,1,6,correct,False,0.00403,0.01079,new column icon_name added to query
+homeassistant,40,41,HomeAssistantDB.camera_widgets,L0,True,1,2,True,1,2,correct,False,0.00506,0.01409,
+homeassistant,40,41,HomeAssistantDB.media_player_controls_widgets,L0,True,1,3,True,1,3,correct,False,0.00486,0.01166,
+homeassistant,40,41,HomeAssistantDB.static_widget,L0,True,1,4,True,1,4,correct,False,0.00505,0.01374,
+homeassistant,40,41,HomeAssistantDB.template_widgets,L0,True,1,3,True,1,3,correct,False,0.00518,0.01246,
+homeassistant,40,41,HomeAssistantDB.qs_tiles,L1,True,1,4,True,1,5,correct,False,0.00449,0.01149,new column icon_name added to query
+homeassistant,40,41,HomeAssistantDB.favorites,L0,True,1,2,True,1,2,correct,False,0.00388,0.01049,
+homeassistant,40,41,HomeAssistantDB.favorite_cache,L0,True,1,2,True,1,2,correct,False,0.00367,0.00974,
+homeassistant,40,41,HomeAssistantDB.servers,L0,True,1,11,True,1,11,correct,False,0.00506,0.0109,
+newpipe,6,7,newpipe.search_history,L0,True,1,3,True,1,3,correct,False,0.00429,0.01075,
+newpipe,6,7,newpipe.streams,L0,True,1,8,True,1,8,correct,False,0.00438,0.01113,
+newpipe,6,7,newpipe.stream_history,L0,True,1,3,True,1,3,correct,False,0.00448,0.00987,
+newpipe,6,7,newpipe.stream_state,L0,True,1,2,True,1,2,correct,False,0.00392,0.01074,
+newpipe,6,7,newpipe.subscriptions,L0,True,1,4,True,1,4,correct,False,0.00386,0.01142,
+newpipe,6,7,newpipe.playlist_stream_join,L0,True,1,3,True,1,3,correct,False,0.00429,0.01104,
+newpipe,6,7,newpipe.remote_playlists,L0,True,1,5,True,1,5,correct,False,0.00457,0.00971,
+newpipe,6,7,newpipe.playlists,L1,True,1,3,True,1,3,correct,False,0.0043,0.01116,column thumbnail_url removed; new column thumbnail_stream_id added to query
+newpipe,7,8,newpipe.search_history,L0,True,1,3,True,1,3,correct,False,0.00581,0.00997,
+newpipe,7,8,newpipe.streams,L0,True,1,8,True,1,8,correct,False,0.00595,0.0103,
+newpipe,7,8,newpipe.stream_history,L0,True,1,3,True,1,3,correct,False,0.00436,0.01143,
+newpipe,7,8,newpipe.stream_state,L0,True,1,2,True,1,2,correct,False,0.00453,0.01131,
+newpipe,7,8,newpipe.subscriptions,L0,True,1,4,True,1,4,correct,False,0.00554,0.01183,
+newpipe,7,8,newpipe.playlist_stream_join,L0,True,1,3,True,1,3,correct,False,0.00462,0.01186,
+newpipe,7,8,newpipe.remote_playlists,L0,True,1,5,True,1,5,correct,False,0.00545,0.01104,
+newpipe,7,8,newpipe.playlists,L0,True,1,3,True,1,3,correct,False,0.00407,0.00942,
+newpipe,8,9,newpipe.search_history,L0,True,1,3,True,1,3,correct,False,0.00489,0.01061,
+newpipe,8,9,newpipe.streams,L0,True,1,8,True,1,8,correct,False,0.0044,0.01176,
+newpipe,8,9,newpipe.stream_history,L0,True,1,3,True,1,3,correct,False,0.00666,0.01242,
+newpipe,8,9,newpipe.stream_state,L0,True,1,2,True,1,2,correct,False,0.00556,0.01151,
+newpipe,8,9,newpipe.subscriptions,L0,True,1,4,True,1,4,correct,False,0.00464,0.01202,
+newpipe,8,9,newpipe.playlist_stream_join,L0,True,1,3,True,1,3,correct,False,0.00476,0.0133,
+newpipe,8,9,newpipe.remote_playlists,L1,True,1,5,True,1,6,correct,False,0.0053,0.01225,new column display_index added to query
+newpipe,8,9,newpipe.playlists,L1,True,1,3,True,1,4,correct,False,0.0042,0.01103,new column display_index added to query
+tusky,24,25,tuskyDB.AccountEntity,L0,True,1,8,True,1,8,correct,False,0.00446,0.01145,
+tusky,24,25,tuskyDB.TootEntity,L0,True,1,7,True,1,7,correct,False,0.00633,0.01308,
+tusky,24,25,tuskyDB.TimelineStatusEntity,L0,True,1,8,True,1,8,correct,False,0.00551,0.01701,
+tusky,24,25,tuskyDB.TimelineAccountEntity,L0,True,1,5,True,1,5,correct,False,0.00577,0.01403,
+tusky,24,25,tuskyDB.ConversationEntity,L0,True,1,7,True,1,7,correct,False,0.00614,0.01405,
+tusky,25,26,tuskyDB.AccountEntity,L0,True,1,8,True,1,8,correct,False,0.00503,0.01082,
+tusky,25,26,tuskyDB.TootEntity,L2,False,0,0,False,0,0,correct,False,0.00478,1e-05,table TootEntity removed in update
+tusky,25,26,tuskyDB.TimelineStatusEntity,L0,True,1,8,True,1,8,correct,False,0.00463,0.00989,
+tusky,25,26,tuskyDB.TimelineAccountEntity,L0,True,1,5,True,1,5,correct,False,0.00525,0.01067,
+tusky,25,26,tuskyDB.ConversationEntity,L0,True,1,7,True,1,7,correct,False,0.0045,0.01057,
+tusky,25,26,tuskyDB.DraftEntity,L0,True,1,7,True,1,7,correct,False,0.00491,0.01018,
+tusky,26,27,tuskyDB.AccountEntity,L0,True,1,8,True,1,8,correct,False,0.00458,0.00929,
+tusky,26,27,tuskyDB.TimelineStatusEntity,L0,True,1,8,True,1,8,correct,False,0.00494,0.01042,
+tusky,26,27,tuskyDB.TimelineAccountEntity,L0,True,1,5,True,1,5,correct,False,0.00455,0.01021,
+tusky,26,27,tuskyDB.ConversationEntity,L1,True,1,7,True,1,8,correct,False,0.00444,0.01179,new column s_muted added to query
+tusky,26,27,tuskyDB.DraftEntity,L0,True,1,7,True,1,7,correct,False,0.00495,0.01103,
+tusky,48,49,tuskyDB.AccountEntity,L1,True,1,10,True,1,11,correct,False,0.00377,0.00967,new column lastVisibleHomeTimelineStatusId added to query
+tusky,48,49,tuskyDB.DraftEntity,L0,True,1,9,True,1,9,correct,False,0.00517,0.00891,
+tusky,48,49,tuskyDB.TimelineStatusEntity,L0,True,1,9,True,1,9,correct,False,0.00436,0.00846,
+tusky,48,49,tuskyDB.TimelineAccountEntity,L0,True,1,5,True,1,5,correct,False,0.00456,0.01174,
+tusky,48,49,tuskyDB.ConversationEntity,L0,True,1,7,True,1,7,correct,False,0.00466,0.01068,
+tusky,49,50,tuskyDB.AccountEntity,L1,True,1,11,True,1,11,correct,False,0.00377,0.01005,
+tusky,49,50,tuskyDB.DraftEntity,L0,True,1,9,True,1,9,correct,False,0.00393,0.00934,
+tusky,49,50,tuskyDB.TimelineStatusEntity,L0,True,1,9,True,1,9,correct,False,0.00447,0.01006,
+tusky,49,50,tuskyDB.TimelineAccountEntity,L0,True,1,5,True,1,5,correct,False,0.00459,0.00932,
+tusky,49,50,tuskyDB.ConversationEntity,L0,True,1,7,True,1,7,correct,False,0.00447,0.00939,
+tusky,50,51,tuskyDB.AccountEntity,L1,True,1,11,True,1,12,correct,False,0.00395,0.00908,new column notificationMarkerId added to query
+tusky,50,51,tuskyDB.DraftEntity,L0,True,1,9,True,1,9,correct,False,0.00379,0.00919,
+tusky,50,51,tuskyDB.TimelineStatusEntity,L0,True,1,9,True,1,9,correct,False,0.00396,0.0101,
+tusky,50,51,tuskyDB.TimelineAccountEntity,L0,True,1,5,True,1,5,correct,False,0.00465,0.00964,
+tusky,50,51,tuskyDB.ConversationEntity,L0,True,1,7,True,1,7,correct,False,0.00393,0.00892,

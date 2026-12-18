@@ -1,0 +1,7 @@
+// Lsd;->f(Landroid/graphics/drawable/Drawable;)V
+
+    public final void f(android.graphics.drawable.Drawable p1)
+    {
+        android.util.Log.e("AppCompatSpinner", "Cannot set popup background for MODE_DIALOG, ignoring");
+        return;
+    }

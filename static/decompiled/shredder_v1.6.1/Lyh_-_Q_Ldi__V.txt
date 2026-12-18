@@ -1,0 +1,18 @@
+// Lyh;->Q(Ldi;)V
+
+    public final void Q(di p4)
+    {
+        wh v0_0 = this.X;
+        if (v0_0.l) {
+            v0_0.l = 0;
+            wh v0_2 = v0_0.b;
+            if (v0_2 == null) {
+                v0_2 = new wh(1);
+            }
+            v0_2.execute(new i2(this, p4, 4));
+        } else {
+            android.util.Log.w("BiometricFragment", "Success not sent to client. Client is not awaiting a result.");
+        }
+        this.J();
+        return;
+    }

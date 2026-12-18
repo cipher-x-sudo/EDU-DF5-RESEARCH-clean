@@ -1,0 +1,110 @@
+// Lr3/j;->onTransact(I Landroid/os/Parcel; Landroid/os/Parcel; I)Z
+
+    public final boolean onTransact(int p8, android.os.Parcel p9, android.os.Parcel p10, int p11)
+    {
+        boolean v0_0 = r3.f.b;
+        if ((p8 >= 1) && (p8 <= 16777215)) {
+            p9.enforceInterface(v0_0);
+        }
+        if (p8 != 1598968902) {
+            boolean v0_5 = 0;
+            if (p8 == 1) {
+                Throwable v8_1 = p9.readStrongBinder();
+                if (v8_1 != null) {
+                    java.util.LinkedHashMap v11_2 = v8_1.queryLocalInterface(r3.e.a);
+                    if ((v11_2 == null) || (!(v11_2 instanceof r3.e))) {
+                        v0_5 = new r3.d();
+                        v0_5.c = v8_1;
+                    } else {
+                        v0_5 = ((r3.e) v11_2);
+                    }
+                }
+                Throwable v8_7 = p9.readString();
+                v5.j.e(v0_5, "callback");
+                r3.k v9_4 = 0;
+                if (v8_7 != null) {
+                    java.util.LinkedHashMap v11_3 = this.c;
+                    int v3_2 = (v11_3.d + 1);
+                    v11_3.d = v3_2;
+                    if (!v11_3.f.register(v0_5, Integer.valueOf(v3_2))) {
+                        v11_3.d = (v11_3.d - 1);
+                    } else {
+                        v11_3.e.put(Integer.valueOf(v3_2), v8_7);
+                        v9_4 = v3_2;
+                    }
+                }
+                p10.writeNoException();
+                p10.writeInt(v9_4);
+                return 1;
+            } else {
+                if (p8 == 2) {
+                    Throwable v8_11 = p9.readStrongBinder();
+                    if (v8_11 != null) {
+                        java.util.LinkedHashMap v11_6 = v8_11.queryLocalInterface(r3.e.a);
+                        if ((v11_6 == null) || (!(v11_6 instanceof r3.e))) {
+                            v0_5 = new r3.d();
+                            v0_5.c = v8_11;
+                        } else {
+                            v0_5 = ((r3.e) v11_6);
+                        }
+                    }
+                    Throwable v8_12 = p9.readInt();
+                    v5.j.e(v0_5, "callback");
+                    r3.k v9_7 = this.c;
+                    try {
+                        v9_7.f.unregister(v0_5);
+                        v9_7.e.remove(Integer.valueOf(v8_12));
+                        p10.writeNoException();
+                        return 1;
+                    } catch (Throwable v8_15) {
+                        throw v8_15;
+                    }
+                } else {
+                    if (p8 == 3) {
+                        Throwable v8_16 = p9.readInt();
+                        r3.k v9_9 = p9.createStringArray();
+                        v5.j.e(v9_9, "tables");
+                        androidx.room.MultiInstanceInvalidationService v10_2 = this.c;
+                        try {
+                            boolean v0_2 = ((String) v10_2.e.get(Integer.valueOf(v8_16)));
+                        } catch (Throwable v8_4) {
+                            throw v8_4;
+                        }
+                        if (v0_2) {
+                            r3.k v2_2 = v10_2.f.beginBroadcast();
+                            int v3_0 = 0;
+                            while (v3_0 < v2_2) {
+                                try {
+                                    android.os.RemoteException v4_1 = v10_2.f.getBroadcastCookie(v3_0);
+                                    v5.j.c(v4_1, "null cannot be cast to non-null type kotlin.Int");
+                                    android.os.RemoteException v4_2 = ((Integer) v4_1);
+                                    String v5_1 = v4_2.intValue();
+                                    Object vtmp23 = v10_2.e.get(v4_2);
+                                } catch (Throwable v8_3) {
+                                    v10_2.f.finishBroadcast();
+                                    throw v8_3;
+                                }
+                                if ((v8_16 != v5_1) && (v0_2.equals(((String) vtmp23)))) {
+                                    try {
+                                        ((r3.e) v10_2.f.getBroadcastItem(v3_0)).a(v9_9);
+                                    } catch (android.os.RemoteException v4_9) {
+                                        android.util.Log.w("ROOM", "Error invoking a remote callback", v4_9);
+                                    }
+                                }
+                                v3_0++;
+                            }
+                            v10_2.f.finishBroadcast();
+                        } else {
+                            android.util.Log.w("ROOM", "Remote invalidation client ID not registered");
+                        }
+                        return 1;
+                    } else {
+                        return super.onTransact(p8, p9, p10, p11);
+                    }
+                }
+            }
+        } else {
+            p10.writeString(v0_0);
+            return 1;
+        }
+    }

@@ -1,0 +1,1026 @@
+// Lm80;->n(I)Ln1;
+
+    public final n1 n(int p47)
+    {
+        int v9_16;
+        int v6_7;
+        int[] v7_3;
+        int v2_17 = Float.valueOf(0);
+        wb1 v3_40 = ((t4) this.g);
+        int v4_20 = v3_40.h;
+        if (v4_20.getComposeViewContext().d().c().h != je0.e) {
+            int v5_12 = ((o2) v3_40.m().b(p47));
+            if (v5_12 != 0) {
+                int v6_6 = v5_12.a;
+                int v9_17 = v6_6.c;
+                int v8_45 = v6_6.k().e.g(w71.o);
+                if (v8_45 == 0) {
+                    v8_45 = 0;
+                }
+                int v8_46 = da0.s(v8_45, Boolean.TRUE);
+                if (v8_46 != 0) {
+                    int v12_19;
+                    if (android.os.Build$VERSION.SDK_INT < 34) {
+                        v12_19 = 1;
+                    } else {
+                        v12_19 = w0.f(((android.view.accessibility.AccessibilityManager) v4_20.getComposeViewContext().l.f));
+                    }
+                    if (v12_19 == 0) {
+                        v6_7 = p47;
+                        v9_16 = v3_40;
+                        v7_3 = 0;
+                        if (v9_16.r) {
+                            if (v6_7 == v9_16.n) {
+                                v9_16.p = v7_3;
+                            }
+                            if (v6_7 == v9_16.o) {
+                                v9_16.q = v7_3;
+                            }
+                        }
+                        return v7_3;
+                    }
+                }
+                int v12_13 = android.view.accessibility.AccessibilityNodeInfo.obtain();
+                n1 v13_2 = new n1(v12_13);
+                int v14_18 = android.os.Build$VERSION.SDK_INT;
+                if (v14_18 < 34) {
+                    v13_2.f(64, v8_46);
+                } else {
+                    w0.h(v12_13, v8_46);
+                }
+                java.util.ArrayList v16_1;
+                if (p47 != -1) {
+                    int v1_61;
+                    v16_1 = 0;
+                    int v1_60 = v6_6.l();
+                    if (v1_60 == 0) {
+                        v1_61 = 0;
+                    } else {
+                        v1_61 = Integer.valueOf(v1_60.f);
+                    }
+                    if (v1_61 == 0) {
+                        int v0_40 = new StringBuilder("semanticsNode ");
+                        v0_40.append(p47);
+                        v0_40.append(" has null parent");
+                        f80.c(v0_40.toString());
+                        kb.d();
+                        return 0;
+                    } else {
+                        int v1_76 = v1_61.intValue();
+                        if (v1_76 == v4_20.getSemanticsOwner().a().f) {
+                            v1_76 = -1;
+                        }
+                        v13_2.b = v1_76;
+                        v12_13.setParent(v4_20, v1_76);
+                    }
+                } else {
+                    int[] v15_0;
+                    int[] v15_19 = v4_20.getParentForAccessibility();
+                    v16_1 = 0;
+                    if (!(v15_19 instanceof android.view.View)) {
+                        v15_0 = 0;
+                    } else {
+                        v15_0 = ((android.view.View) v15_19);
+                    }
+                    v13_2.b = -1;
+                    v12_13.setParent(v15_0);
+                }
+                int[] v15_6;
+                v13_2.c = p47;
+                v12_13.setSource(v4_20, p47);
+                v12_13.setBoundsInScreen(v3_40.e(v5_12));
+                int v1_15 = v3_40.v;
+                int v5_2 = v4_20.getContext().getResources();
+                int[] v15_4 = ((o2) v3_40.m().b(p47));
+                if ((v15_4 == null) || (v15_4.c != 1)) {
+                    v15_6 = 0;
+                } else {
+                    v15_6 = 1;
+                }
+                v13_2.g("android.view.View");
+                int v8_17 = v6_6.d;
+                int[] v7_5 = v8_17.e;
+                if (v7_5.c(w71.H)) {
+                    v13_2.g("android.widget.EditText");
+                }
+                if (v7_5.c(w71.D)) {
+                    v13_2.g("android.widget.TextView");
+                }
+                int v11_27 = v7_5.g(w71.A);
+                if (v11_27 == 0) {
+                    v11_27 = 0;
+                }
+                int v20_1;
+                m4 v21;
+                int v11_28 = ((m21) v11_27);
+                if (v11_28 == 0) {
+                    v20_1 = v2_17;
+                    v21 = v4_20;
+                } else {
+                    int v2_1;
+                    hl0 v10_22 = v11_28.a;
+                    if (v6_6.n()) {
+                        v20_1 = v2_17;
+                        v2_1 = 4;
+                        v21 = v4_20;
+                    } else {
+                        v20_1 = v2_17;
+                        v2_1 = 4;
+                        v21 = v4_20;
+                        if (!t71.j(4, v6_6).isEmpty()) {
+                            int v2_15;
+                            v12_13.setPackageName(v21.getContext().getPackageName());
+                            v12_13.setImportantForAccessibility(ca0.B(v6_6));
+                            if (v14_18 < 34) {
+                                v2_15 = 1;
+                            } else {
+                                v2_15 = w0.f(((android.view.accessibility.AccessibilityManager) v21.getComposeViewContext().l.f));
+                            }
+                            int v4_7 = v7_5.g(w71.n);
+                            if (v4_7 == 0) {
+                                v4_7 = Boolean.FALSE;
+                            }
+                            int v17_1;
+                            int v22_1;
+                            hl0 v10_25 = v8_17.g;
+                            int v17_0 = ((Boolean) v4_7).booleanValue();
+                            int v4_10 = t71.j(4, v6_6);
+                            int v14_12 = v4_10.size();
+                            if ((v17_0 == 0) || ((v10_25 == null) || (v14_12 <= 1))) {
+                                v22_1 = v1_15;
+                                v17_1 = v15_6;
+                                int v1_48 = v4_10.size();
+                                hl0 v10_27 = 0;
+                                int v14_14 = 0;
+                                while (v10_27 < v1_48) {
+                                    int[] v15_8 = ((t71) v4_10.get(v10_27));
+                                    int v23_5 = v1_48;
+                                    int v24_4 = v4_10;
+                                    int v1_51 = ((o2) v3_40.m().b(v15_8.f));
+                                    if ((v1_51 != 0) && (v15_8.f != -1)) {
+                                        v3_40.b(v1_51, v13_2, v2_15, v14_14);
+                                        v14_14++;
+                                    }
+                                    v10_27++;
+                                    v1_48 = v23_5;
+                                    v4_10 = v24_4;
+                                }
+                            } else {
+                                hl0 v10_28 = v4_10.size();
+                                v17_1 = v15_6;
+                                int[] v15_10 = new t71[v10_28];
+                                v22_1 = v1_15;
+                                int v1_43 = 0;
+                                while (v1_43 < v10_28) {
+                                    v15_10[v1_43] = v4_10.get(v1_43);
+                                    v1_43++;
+                                }
+                                int v1_53 = new o4(0);
+                                if (v10_28 > 1) {
+                                    java.util.Arrays.sort(v15_10, v1_53);
+                                }
+                                int v1_42 = 0;
+                                int v4_0 = 0;
+                                while (v1_42 < v14_12) {
+                                    hl0 v10_20 = v15_10[v1_42];
+                                    int v23_3 = v1_42;
+                                    int v24_3 = v14_12;
+                                    int v1_41 = ((o2) v3_40.m().b(v10_20.f));
+                                    if ((v1_41 != 0) && (v10_20.f != -1)) {
+                                        v3_40.b(v1_41, v13_2, v2_15, v4_0);
+                                        v4_0++;
+                                    }
+                                    v1_42 = (v23_3 + 1);
+                                    v14_12 = v24_3;
+                                }
+                            }
+                            int v2_16 = v13_2.a;
+                            if (p47 != v3_40.n) {
+                                v2_16.setAccessibilityFocused(0);
+                                v13_2.a(h1.c);
+                            } else {
+                                v2_16.setAccessibilityFocused(1);
+                                v13_2.a(h1.d);
+                            }
+                            int v35_1;
+                            int v38_1;
+                            m21 v37_1;
+                            sl0 v41_1;
+                            android.content.res.Resources v36_1;
+                            int v0_27;
+                            p71 v40_1;
+                            int v31;
+                            t4 v30;
+                            int v1_57 = da0.J(v6_6);
+                            if (v1_57 == 0) {
+                                v31 = v3_40;
+                                v36_1 = v5_2;
+                                v35_1 = v6_6;
+                                v41_1 = v7_5;
+                                v40_1 = v8_17;
+                                v30 = v9_17;
+                                v37_1 = v11_28;
+                                v38_1 = v12_13;
+                                v0_27 = 0;
+                            } else {
+                                v21.getFontFamilyResolver();
+                                lr v26 = v21.getDensity();
+                                int v4_17 = v3_40.I;
+                                int v14_15 = v1_57.f;
+                                int[] v15_11 = v1_57.e;
+                                hl0 v10_19 = new android.text.SpannableString(v14_15);
+                                String v29 = v14_15;
+                                int v14_9 = v1_57.g;
+                                v30 = v9_17;
+                                if (v14_9 == 0) {
+                                    v31 = v3_40;
+                                } else {
+                                    int v9_15 = v14_9.size();
+                                    v31 = v3_40;
+                                    wb1 v3_34 = 0;
+                                    while (v3_34 < v9_15) {
+                                        int v8_34;
+                                        int v32 = v3_34;
+                                        wb1 v3_31 = ((ha) v14_9.get(v3_34));
+                                        int v33 = v9_15;
+                                        int v9_12 = ((ub1) v3_31.a);
+                                        java.util.ArrayList v34 = v14_9;
+                                        int v14_8 = v3_31.b;
+                                        wb1 v3_32 = v3_31.c;
+                                        android.content.res.Resources v36_0 = v5_2;
+                                        int v35_0 = v6_6;
+                                        int v5_5 = v9_12.a.b();
+                                        m21 v37_0 = v11_28;
+                                        int v38_0 = v12_13;
+                                        w10 v39 = v9_12.c;
+                                        int v0_19 = v9_12.d;
+                                        int v24_2 = v9_12.b;
+                                        int v11_24 = v9_12.j;
+                                        int v12_12 = v9_12.k;
+                                        sl0 v41_0 = v7_5;
+                                        p71 v40_0 = v8_17;
+                                        long v42 = v9_12.l;
+                                        int[] v7_12 = v9_12.m;
+                                        int v23_1 = v9_12.a;
+                                        if (!zl1.a(v5_5, v23_1.b())) {
+                                            if (v5_5 == 16) {
+                                                v8_34 = hi1.a;
+                                            } else {
+                                                v8_34 = new zi(v5_5);
+                                            }
+                                        } else {
+                                            v8_34 = v23_1;
+                                        }
+                                        int v0_20;
+                                        int v8_36;
+                                        yo.R(v10_19, v8_34.b(), v14_8, v3_32);
+                                        int v28 = v3_32;
+                                        int v23_2 = v10_19;
+                                        int v27 = v14_8;
+                                        yo.S(v23_2, v24_2, v26, v27, v28);
+                                        wb1 v3_33 = v23_2;
+                                        int v5_9 = v27;
+                                        int v6_5 = v28;
+                                        if (v39 != null) {
+                                            v8_36 = v39;
+                                            int v0_21;
+                                            if (v0_19 == 0) {
+                                                v0_21 = 0;
+                                            } else {
+                                                v0_21 = v0_19.a;
+                                            }
+                                            v0_20 = 33;
+                                            v3_33.setSpan(new android.text.style.StyleSpan(ca0.v(v8_36, v0_21)), v5_9, v6_5, 33);
+                                        } else {
+                                            if (v0_19 == 0) {
+                                                v0_20 = 33;
+                                            } else {
+                                                v8_36 = w10.i;
+                                            }
+                                        }
+                                        if (v7_12 != null) {
+                                            int[] v7_13 = v7_12.a;
+                                            if ((v7_13 | 1) == v7_13) {
+                                                v3_33.setSpan(new android.text.style.UnderlineSpan(), v5_9, v6_5, v0_20);
+                                            }
+                                            if ((v7_13 | 2) == v7_13) {
+                                                v3_33.setSpan(new android.text.style.StrikethroughSpan(), v5_9, v6_5, v0_20);
+                                            }
+                                        }
+                                        if (v11_24 != 0) {
+                                            v3_33.setSpan(new android.text.style.ScaleXSpan(v11_24.a), v5_9, v6_5, v0_20);
+                                        }
+                                        yo.T(v3_33, v12_12, v5_9, v6_5);
+                                        if (v42 != 16) {
+                                            v3_33.setSpan(new android.text.style.BackgroundColorSpan(ca0.G(v42)), v5_9, v6_5, v0_20);
+                                        }
+                                        v10_19 = v3_33;
+                                        v9_15 = v33;
+                                        v14_9 = v34;
+                                        v6_6 = v35_0;
+                                        v5_2 = v36_0;
+                                        v11_28 = v37_0;
+                                        v12_13 = v38_0;
+                                        v8_17 = v40_0;
+                                        v7_5 = v41_0;
+                                        v3_34 = (v32 + 1);
+                                    }
+                                }
+                                int v6_9;
+                                v36_1 = v5_2;
+                                v35_1 = v6_6;
+                                v41_1 = v7_5;
+                                v40_1 = v8_17;
+                                wb1 v3_35 = v10_19;
+                                v37_1 = v11_28;
+                                v38_1 = v12_13;
+                                int v0_28 = v29.length();
+                                int v5_13 = tw.e;
+                                if (v15_11 == null) {
+                                    v6_9 = v5_13;
+                                } else {
+                                    v6_9 = new java.util.ArrayList(v15_11.size());
+                                    int[] v7_24 = v15_11.size();
+                                    int v8_29 = 0;
+                                    while (v8_29 < v7_24) {
+                                        int v9_10 = v15_11.get(v8_29);
+                                        hl0 v10_16 = ((ha) v9_10);
+                                        if (((v10_16.a instanceof tn1)) && (ja.b(0, v0_28, v10_16.b, v10_16.c))) {
+                                            v6_9.add(v9_10);
+                                        }
+                                        v8_29++;
+                                    }
+                                }
+                                int v0_29 = v6_9.size();
+                                int[] v7_10 = 0;
+                                while (v7_10 < v0_29) {
+                                    int v8_27 = ((ha) v6_9.get(v7_10));
+                                    int v9_7 = ((tn1) v8_27.a);
+                                    if (!(v9_7 instanceof tn1)) {
+                                        kb.j();
+                                        return 0;
+                                    } else {
+                                        v3_35.setSpan(new android.text.style.TtsSpan$VerbatimBuilder(v9_7.a).build(), v8_27.b, v8_27.c, 33);
+                                        v7_10++;
+                                    }
+                                }
+                                int v0_30 = v29.length();
+                                if (v15_11 != null) {
+                                    v5_13 = new java.util.ArrayList(v15_11.size());
+                                    int v6_12 = v15_11.size();
+                                    int[] v7_9 = 0;
+                                    while (v7_9 < v6_12) {
+                                        int v8_25 = v15_11.get(v7_9);
+                                        int v9_3 = ((ha) v8_25);
+                                        if (((v9_3.a instanceof rm1)) && (ja.b(0, v0_30, v9_3.b, v9_3.c))) {
+                                            v5_13.add(v8_25);
+                                        }
+                                        v7_9++;
+                                    }
+                                }
+                                int v0_31 = v5_13.size();
+                                int v6_4 = 0;
+                                while (v6_4 < v0_31) {
+                                    int[] v7_7 = ((ha) v5_13.get(v6_4));
+                                    int v8_23 = ((rm1) v7_7.a);
+                                    int v9_1 = v7_7.b;
+                                    int[] v7_8 = v7_7.c;
+                                    hl0 v10_10 = ((java.util.WeakHashMap) v4_17.a);
+                                    int v11_9 = v10_10.get(v8_23);
+                                    if (v11_9 == 0) {
+                                        v11_9 = new android.text.style.URLSpan(v8_23.a);
+                                        v10_10.put(v8_23, v11_9);
+                                    }
+                                    v3_35.setSpan(((android.text.style.URLSpan) v11_9), v9_1, v7_8, 33);
+                                    v6_4++;
+                                }
+                                int v0_33 = v1_57.a(v29.length());
+                                int v1_58 = v0_33.size();
+                                int v5_3 = 0;
+                                while (v5_3 < v1_58) {
+                                    int v6_1 = ((ha) v0_33.get(v5_3));
+                                    int[] v7_4 = v6_1.b;
+                                    int v8_14 = v6_1.a;
+                                    int v9_0 = v6_1.c;
+                                    if (v7_4 != v9_0) {
+                                        hl0 v10_6 = ((of0) v8_14);
+                                        if (!(v10_6 instanceof nf0)) {
+                                            int v8_16 = ((java.util.WeakHashMap) v4_17.c);
+                                            int v11_2 = v8_16.get(v6_1);
+                                            if (v11_2 == 0) {
+                                                v11_2 = new vk(v10_6);
+                                                v8_16.put(v6_1, v11_2);
+                                            }
+                                            v3_35.setSpan(((android.text.style.ClickableSpan) v11_2), v7_4, v9_0, 33);
+                                        } else {
+                                            v8_14.getClass();
+                                            int v8_19 = ((nf0) v8_14);
+                                            int v6_3 = new ha(v7_4, v9_0, v8_19);
+                                            hl0 v10_8 = ((java.util.WeakHashMap) v4_17.b);
+                                            int v11_5 = v10_8.get(v6_3);
+                                            if (v11_5 == 0) {
+                                                v11_5 = new android.text.style.URLSpan(v8_19.a);
+                                                v10_8.put(v6_3, v11_5);
+                                            }
+                                            v3_35.setSpan(((android.text.style.URLSpan) v11_5), v7_4, v9_0, 33);
+                                        }
+                                    }
+                                    v5_3++;
+                                }
+                                v0_27 = ((android.text.SpannableString) t4.I(v3_35));
+                            }
+                            wb1 v3_37;
+                            v2_16.setText(v0_27);
+                            int v0_35 = w71.Q;
+                            int v1_59 = v41_1;
+                            if (!v1_59.c(v0_35)) {
+                                v3_37 = v38_1;
+                            } else {
+                                v3_37 = v38_1;
+                                v3_37.setContentInvalid(1);
+                                int v0_36 = v1_59.g(v0_35);
+                                if (v0_36 == 0) {
+                                    v0_36 = 0;
+                                }
+                                v3_37.setError(((CharSequence) v0_36));
+                            }
+                            int v0_38 = v35_1;
+                            int v4_19 = v36_1;
+                            int v5_15 = da0.I(v0_38, v4_19);
+                            if (android.os.Build$VERSION.SDK_INT < 30) {
+                                v2_16.getExtras().putCharSequence("androidx.view.accessibility.AccessibilityNodeInfoCompat.STATE_DESCRIPTION_KEY", v5_15);
+                            } else {
+                                i1.h(v2_16, v5_15);
+                            }
+                            v3_37.setCheckable(da0.H(v0_38));
+                            int v5_18 = v1_59.g(w71.M);
+                            if (v5_18 == 0) {
+                                v5_18 = 0;
+                            }
+                            int v5_19 = ((dk1) v5_18);
+                            if (v5_19 != 0) {
+                                if (v5_19 != dk1.e) {
+                                    if (v5_19 == dk1.f) {
+                                        v2_16.setChecked(0);
+                                    }
+                                } else {
+                                    v2_16.setChecked(1);
+                                }
+                            }
+                            int v5_21 = v1_59.g(w71.L);
+                            if (v5_21 == 0) {
+                                v5_21 = 0;
+                            }
+                            int v11_30;
+                            int v14_16;
+                            int v5_22 = ((Boolean) v5_21);
+                            if (v5_22 == 0) {
+                                v11_30 = v37_1;
+                                v14_16 = 4;
+                            } else {
+                                int v5_23 = v5_22.booleanValue();
+                                v11_30 = v37_1;
+                                if (v37_1 != null) {
+                                    v14_16 = 4;
+                                    if (v11_30.a == 4) {
+                                        v3_37.setSelected(v5_23);
+                                        int v5_24 = v40_1;
+                                        if ((!v5_24.g) || (t71.j(v14_16, v0_38).isEmpty())) {
+                                            int v6_22 = v1_59.g(w71.a);
+                                            if (v6_22 == 0) {
+                                                v6_22 = 0;
+                                            }
+                                            int v6_24;
+                                            int v6_23 = ((java.util.List) v6_22);
+                                            if (v6_23 == 0) {
+                                                v6_24 = 0;
+                                            } else {
+                                                v6_24 = ((String) ki.d0(v6_23));
+                                            }
+                                            v3_37.setContentDescription(v6_24);
+                                        }
+                                        int v6_27 = v1_59.g(w71.B);
+                                        if (v6_27 == 0) {
+                                            v6_27 = 0;
+                                        }
+                                        int v6_28 = ((String) v6_27);
+                                        if (v6_28 != 0) {
+                                            int[] v7_27 = v0_38;
+                                            while (v7_27 != null) {
+                                                int v8_47 = v7_27.d;
+                                                int v9_18 = da0.s;
+                                                if (!v8_47.e.c(v9_18)) {
+                                                    v7_27 = v7_27.l();
+                                                } else {
+                                                    int[] v7_28 = ((Boolean) v8_47.c(v9_18)).booleanValue();
+                                                }
+                                                if (v7_28 != null) {
+                                                    v3_37.setViewIdResourceName(v6_28);
+                                                }
+                                            }
+                                            v7_28 = 0;
+                                        }
+                                        int v6_30 = v1_59.g(w71.v);
+                                        if (v6_30 == 0) {
+                                            v6_30 = 0;
+                                        }
+                                        int v6_31 = ((String) v6_30);
+                                        if (v6_31 != 0) {
+                                            v3_37.setHintText(v6_31);
+                                        }
+                                        int v6_33 = v1_59.g(w71.h);
+                                        if (v6_33 == 0) {
+                                            v6_33 = 0;
+                                        }
+                                        if (((gm1) v6_33) != null) {
+                                            if (android.os.Build$VERSION.SDK_INT < 28) {
+                                                v13_2.f(2, 1);
+                                            } else {
+                                                c1.v(v2_16, 1);
+                                            }
+                                        }
+                                        int v6_38 = v1_59.g(w71.i);
+                                        if (v6_38 == 0) {
+                                            v6_38 = 0;
+                                        }
+                                        if (((gm1) v6_38) != null) {
+                                            if (android.os.Build$VERSION.SDK_INT < 29) {
+                                                v13_2.f(8, 1);
+                                            } else {
+                                                d1.c(v3_37);
+                                            }
+                                        }
+                                        v6_7 = p47;
+                                        v9_16 = v31;
+                                        if (p47 != -1) {
+                                            hl0 v10_40 = v9_16.M.d(v0_38.f, -1);
+                                            if (v10_40 == -1) {
+                                                android.util.Log.w("AccessibilityDelegate", "Drawing order is not available, was AccessibilityNodeInfo requested for a child node before its parent?");
+                                            } else {
+                                                v3_37.setDrawingOrder(v10_40);
+                                            }
+                                        }
+                                        hl0 v10_47;
+                                        if (!v1_59.c(w71.O)) {
+                                            v10_47 = 0;
+                                        } else {
+                                            hl0 v10_45 = v1_59.g(w71.P);
+                                            if (v10_45 == null) {
+                                                v10_45 = 0;
+                                            }
+                                            if (da0.s(v10_45, Boolean.FALSE)) {
+                                            } else {
+                                                v10_47 = 1;
+                                            }
+                                        }
+                                        v3_37.setPassword(v10_47);
+                                        hl0 v10_49 = v1_59.g(w71.R);
+                                        if (v10_49 == null) {
+                                            v10_49 = 0;
+                                        }
+                                        hl0 v10_54;
+                                        int v12_23 = Boolean.TRUE;
+                                        v3_37.setEditable(da0.s(v10_49, v12_23));
+                                        hl0 v10_53 = ((Integer) np.p(v5_24, w71.S));
+                                        if (v10_53 == null) {
+                                            v10_54 = -1;
+                                        } else {
+                                            v10_54 = v10_53.intValue();
+                                        }
+                                        v3_37.setMaxTextLength(v10_54);
+                                        v3_37.setEnabled(da0.D(v0_38));
+                                        hl0 v10_56 = w71.l;
+                                        v3_37.setFocusable(v1_59.c(v10_56));
+                                        if (v3_37.isFocusable()) {
+                                            v3_37.setFocused(((Boolean) v5_24.c(v10_56)).booleanValue());
+                                            if (!v3_37.isFocused()) {
+                                                v2_16.addAction(1);
+                                            } else {
+                                                v2_16.addAction(2);
+                                                v9_16.o = p47;
+                                            }
+                                        }
+                                        if ((ca0.A(v0_38)) || (v17_1 != 0)) {
+                                            int v14_28 = 0;
+                                        } else {
+                                            v14_28 = 1;
+                                        }
+                                        int v14_30;
+                                        v2_16.setVisibleToUser(v14_28);
+                                        if (!v0_38.n()) {
+                                            v14_30 = v0_38;
+                                        } else {
+                                            v14_30 = v0_38.l();
+                                            v14_30.getClass();
+                                        }
+                                        int v14_33;
+                                        if (!v14_30.m().g()) {
+                                            v14_33 = 0;
+                                        } else {
+                                            v14_33 = 0;
+                                            v2_16.setVisibleToUser(0);
+                                        }
+                                        l3.s(np.p(v5_24, w71.k));
+                                        v2_16.setClickable(v14_33);
+                                        int v14_36 = ((s0) np.p(v5_24, o71.b));
+                                        if (v14_36 != 0) {
+                                            int v11_32;
+                                            boolean vtmp145 = da0.s(np.p(v5_24, w71.L), v12_23);
+                                            if (v11_30 == 0) {
+                                                v11_32 = 0;
+                                            } else {
+                                                int v11_31 = v11_30.a;
+                                                if ((v11_31 != 4) && (v11_31 != 3)) {
+                                                } else {
+                                                    v11_32 = 1;
+                                                }
+                                            }
+                                            if ((v11_32 == 0) || ((v11_32 != 0) && (!vtmp145))) {
+                                                int v8_53 = 1;
+                                            } else {
+                                                v8_53 = 0;
+                                            }
+                                            v2_16.setClickable(v8_53);
+                                            if ((da0.D(v0_38)) && (v3_37.isClickable())) {
+                                                v13_2.a(new h1(v14_36.a, 16));
+                                            }
+                                        }
+                                        v2_16.setLongClickable(0);
+                                        int v8_60 = ((s0) np.p(v5_24, o71.c));
+                                        if (v8_60 != 0) {
+                                            v2_16.setLongClickable(1);
+                                            if (da0.D(v0_38)) {
+                                                v13_2.a(new h1(v8_60.a, 32));
+                                            }
+                                        }
+                                        int v8_64 = ((s0) np.p(v5_24, o71.p));
+                                        if (v8_64 != 0) {
+                                            v13_2.a(new h1(v8_64.a, 16384));
+                                        }
+                                        if (da0.D(v0_38)) {
+                                            int v8_69 = ((s0) np.p(v5_24, o71.j));
+                                            if (v8_69 != 0) {
+                                                v13_2.a(new h1(v8_69.a, 2097152));
+                                            }
+                                            int v8_73 = ((s0) np.p(v5_24, o71.o));
+                                            if (v8_73 != 0) {
+                                                v13_2.a(new h1(v8_73.a, 16908372));
+                                            }
+                                            int v8_77 = ((s0) np.p(v5_24, o71.q));
+                                            if (v8_77 != 0) {
+                                                v13_2.a(new h1(v8_77.a, 65536));
+                                            }
+                                            int v8_81 = ((s0) np.p(v5_24, o71.r));
+                                            if ((v8_81 != 0) && (v3_37.isFocused())) {
+                                                int v11_50;
+                                                int v11_49 = ((m80) v21.getClipboardManager()).r().getPrimaryClipDescription();
+                                                if (v11_49 == 0) {
+                                                    v11_50 = 0;
+                                                } else {
+                                                    v11_50 = v11_49.hasMimeType("text/*");
+                                                }
+                                                if (v11_50 != 0) {
+                                                    v13_2.a(new h1(v8_81.a, 32768));
+                                                }
+                                            }
+                                        }
+                                        int v8_83 = t4.n(v0_38);
+                                        if ((v8_83 != 0) && (v8_83.length() != 0)) {
+                                            wb1 v3_44;
+                                            v3_37.setTextSelection(v9_16.l(v0_38), v9_16.k(v0_38));
+                                            wb1 v3_43 = ((s0) np.p(v5_24, o71.i));
+                                            if (v3_43 == null) {
+                                                v3_44 = 0;
+                                            } else {
+                                                v3_44 = v3_43.a;
+                                            }
+                                            v13_2.a(new h1(v3_44, 131072));
+                                            v2_16.addAction(256);
+                                            v2_16.addAction(512);
+                                            v2_16.setMovementGranularities(11);
+                                            wb1 v3_50 = ((java.util.List) np.p(v5_24, w71.a));
+                                            if (((v3_50 == null) || (v3_50.isEmpty())) && ((v1_59.c(o71.a)) && ((!v1_59.c(w71.H)) || (da0.s(np.p(v5_24, v10_56), v12_23))))) {
+                                                int v1_38 = v30.t();
+                                                while (v1_38 != 0) {
+                                                    wb1 v3_55 = v1_38.v();
+                                                    if ((v3_55 == null) || ((v3_55.g != 1) || (!v3_55.e.c(w71.H)))) {
+                                                        v1_38 = v1_38.t();
+                                                    }
+                                                    if (v1_38 != 0) {
+                                                        int v1_69;
+                                                        int v1_68 = v1_38.v();
+                                                        if (v1_68 == 0) {
+                                                            v1_69 = 0;
+                                                        } else {
+                                                            int v1_71 = v1_68.e.g(w71.l);
+                                                            if (v1_71 == 0) {
+                                                                v1_71 = 0;
+                                                            }
+                                                            v1_69 = da0.s(v1_71, Boolean.TRUE);
+                                                        }
+                                                        if (v1_69 == 0) {
+                                                            int v1_75 = new java.util.ArrayList();
+                                                            v1_75.add("androidx.compose.ui.semantics.id");
+                                                            wb1 v3_61 = v13_2.e();
+                                                            if ((v3_61 != null) && ((v3_61.length() != 0) && (v5_24.b(o71.a)))) {
+                                                                v1_75.add("android.view.accessibility.extra.DATA_TEXT_CHARACTER_LOCATION_KEY");
+                                                            }
+                                                            if (android.os.Build$VERSION.SDK_INT >= 37) {
+                                                                wb1 v3_76;
+                                                                wb1 v3_67 = v13_2.e();
+                                                                if ((v3_67 != null) && (v3_67.length() != 0)) {
+                                                                    v3_76 = 1;
+                                                                } else {
+                                                                    wb1 v3_69 = v0_38.d;
+                                                                    int v8_91 = v3_69.e;
+                                                                    if ((v3_69.e.c(w71.H)) || ((v8_91.c(o71.a)) || (v8_91.c(w71.T)))) {
+                                                                    } else {
+                                                                        v3_76 = 0;
+                                                                    }
+                                                                }
+                                                                if (v3_76 != null) {
+                                                                    v1_75.add("android.view.accessibility.extra.DATA_RENDERING_INFO_KEY");
+                                                                }
+                                                            }
+                                                            if (v5_24.b(w71.B)) {
+                                                                v1_75.add("androidx.compose.ui.semantics.testTag");
+                                                            }
+                                                            if (v5_24.b(w71.U)) {
+                                                                v1_75.add("androidx.compose.ui.semantics.shapeType");
+                                                                v1_75.add("androidx.compose.ui.semantics.shapeRect");
+                                                                v1_75.add("androidx.compose.ui.semantics.shapeCorners");
+                                                                v1_75.add("androidx.compose.ui.semantics.shapeRegion");
+                                                            }
+                                                            v2_16.setAvailableExtraData(v1_75);
+                                                            int v1_79 = ((cy0) np.p(v5_24, w71.c));
+                                                            if (v1_79 != 0) {
+                                                                wb1 v3_87 = v1_79.a;
+                                                                int v8_93 = v1_79.b.a;
+                                                                hl0 v10_59 = o71.h;
+                                                                if (!v5_24.b(v10_59)) {
+                                                                    v13_2.g("android.widget.ProgressBar");
+                                                                } else {
+                                                                    v13_2.g("android.widget.SeekBar");
+                                                                }
+                                                                if (v1_79 != cy0.c) {
+                                                                    v2_16.setRangeInfo(((android.view.accessibility.AccessibilityNodeInfo$RangeInfo) new m1(android.view.accessibility.AccessibilityNodeInfo$RangeInfo.obtain(1, v20_1.floatValue(), Float.valueOf(v8_93).floatValue(), v3_87), 0).f));
+                                                                }
+                                                                if ((v5_24.b(v10_59)) && (da0.D(v0_38))) {
+                                                                    int v1_87 = Float.valueOf(v8_93).floatValue();
+                                                                    hl0 v10_60 = v20_1.floatValue();
+                                                                    if (v1_87 < v10_60) {
+                                                                        v1_87 = v10_60;
+                                                                    }
+                                                                    if (v3_87 < v1_87) {
+                                                                        v13_2.a(h1.e);
+                                                                    }
+                                                                    int v1_90 = v20_1.floatValue();
+                                                                    int v8_95 = Float.valueOf(v8_93).floatValue();
+                                                                    if (v1_90 > v8_95) {
+                                                                        v1_90 = v8_95;
+                                                                    }
+                                                                    if (v3_87 > v1_90) {
+                                                                        v13_2.a(h1.f);
+                                                                    }
+                                                                }
+                                                            }
+                                                            t4.d(v13_2, v0_38);
+                                                            u4.H(v13_2, v0_38);
+                                                            u4.I(v13_2, v0_38);
+                                                            int v1_95 = ((b51) np.p(v5_24, w71.w));
+                                                            wb1 v3_90 = ((s0) np.p(v5_24, o71.d));
+                                                            if ((v1_95 != 0) && (v3_90 != null)) {
+                                                                int v8_98 = v0_38.k().e.g(w71.f);
+                                                                if (v8_98 == 0) {
+                                                                    v8_98 = 0;
+                                                                }
+                                                                if (v8_98 == 0) {
+                                                                    int v8_101 = v0_38.k().e.g(w71.e);
+                                                                    if (v8_101 == 0) {
+                                                                        v8_101 = 0;
+                                                                    }
+                                                                    if (v8_101 == 0) {
+                                                                        v13_2.g("android.widget.HorizontalScrollView");
+                                                                    }
+                                                                }
+                                                                if (((Number) v1_95.b.a()).floatValue() > v16_1) {
+                                                                    v2_16.setScrollable(1);
+                                                                }
+                                                                if (da0.D(v0_38)) {
+                                                                    int v8_110;
+                                                                    hl0 v10_65 = kc0.f;
+                                                                    if (!t4.u(v1_95)) {
+                                                                        v8_110 = v30;
+                                                                    } else {
+                                                                        int v11_63;
+                                                                        v13_2.a(h1.e);
+                                                                        v8_110 = v30;
+                                                                        if (v8_110.C != v10_65) {
+                                                                            v11_63 = h1.j;
+                                                                        } else {
+                                                                            v11_63 = h1.h;
+                                                                        }
+                                                                        v13_2.a(v11_63);
+                                                                    }
+                                                                    if (t4.t(v1_95)) {
+                                                                        int v1_4;
+                                                                        v13_2.a(h1.f);
+                                                                        if (v8_110.C != v10_65) {
+                                                                            v1_4 = h1.h;
+                                                                        } else {
+                                                                            v1_4 = h1.j;
+                                                                        }
+                                                                        v13_2.a(v1_4);
+                                                                    }
+                                                                }
+                                                            }
+                                                            int v1_7 = ((b51) np.p(v5_24, w71.x));
+                                                            if ((v1_7 != 0) && (v3_90 != null)) {
+                                                                wb1 v3_2 = v0_38.k().e.g(w71.f);
+                                                                if (v3_2 == null) {
+                                                                    v3_2 = 0;
+                                                                }
+                                                                if (v3_2 == null) {
+                                                                    wb1 v3_5 = v0_38.k().e.g(w71.e);
+                                                                    if (v3_5 == null) {
+                                                                        v3_5 = 0;
+                                                                    }
+                                                                    if (v3_5 == null) {
+                                                                        v13_2.g("android.widget.ScrollView");
+                                                                    }
+                                                                }
+                                                                if (((Number) v1_7.b.a()).floatValue() > v16_1) {
+                                                                    v2_16.setScrollable(1);
+                                                                }
+                                                                if (da0.D(v0_38)) {
+                                                                    if (t4.u(v1_7)) {
+                                                                        v13_2.a(h1.e);
+                                                                        v13_2.a(h1.i);
+                                                                    }
+                                                                    if (t4.t(v1_7)) {
+                                                                        v13_2.a(h1.f);
+                                                                        v13_2.a(h1.g);
+                                                                    }
+                                                                }
+                                                            }
+                                                            int v1_12 = android.os.Build$VERSION.SDK_INT;
+                                                            if (v1_12 >= 29) {
+                                                                ca0.i(v13_2, v0_38);
+                                                            }
+                                                            wb1 v3_19 = ((CharSequence) np.p(v5_24, w71.d));
+                                                            if (v1_12 < 28) {
+                                                                v2_16.getExtras().putCharSequence("androidx.view.accessibility.AccessibilityNodeInfoCompat.PANE_TITLE_KEY", v3_19);
+                                                            } else {
+                                                                c1.l(v2_16, v3_19);
+                                                            }
+                                                            if (da0.D(v0_38)) {
+                                                                int v1_18 = ((s0) np.p(v5_24, o71.s));
+                                                                if (v1_18 != 0) {
+                                                                    v13_2.a(new h1(v1_18.a, 262144));
+                                                                }
+                                                                int v1_22 = ((s0) np.p(v5_24, o71.t));
+                                                                if (v1_22 != 0) {
+                                                                    v13_2.a(new h1(v1_22.a, 524288));
+                                                                }
+                                                                int v1_26 = ((s0) np.p(v5_24, o71.u));
+                                                                if (v1_26 != 0) {
+                                                                    v13_2.a(new h1(v1_26.a, 1048576));
+                                                                }
+                                                                int v1_28 = o71.w;
+                                                                if (v5_24.b(v1_28)) {
+                                                                    int v1_30 = ((java.util.List) v5_24.c(v1_28));
+                                                                    int v8_7 = t4.Q;
+                                                                    hl0 v10_1 = v8_7.b;
+                                                                    if (v1_30.size() >= v10_1) {
+                                                                        kb.g(l3.i("Can\'t have more than ", v10_1, " custom actions for one widget"));
+                                                                        return 0;
+                                                                    } else {
+                                                                        wb1 v3_29 = new wb1();
+                                                                        hl0 v10_3 = new hl0();
+                                                                        int v11_0 = v22_1;
+                                                                        if (!v11_0.b(p47)) {
+                                                                            if (v1_30.size() > 0) {
+                                                                                l3.s(v1_30.get(0));
+                                                                                v8_7.c(0);
+                                                                                throw 0;
+                                                                            }
+                                                                        } else {
+                                                                            int v12_2 = ((hl0) xp.o(v11_0, p47));
+                                                                            int v14_2 = new int[16];
+                                                                            int[] v15_2 = v8_7.a;
+                                                                            int v8_8 = v8_7.b;
+                                                                            int[] v7_1 = v14_2;
+                                                                            int v14_3 = 0;
+                                                                            java.util.ArrayList v16_0 = 0;
+                                                                            while (v14_3 < v8_8) {
+                                                                                int v20_0 = v15_2[v14_3];
+                                                                                int v22_0 = v8_8;
+                                                                                int v8_12 = (v16_0 + 1);
+                                                                                int v24_1 = v12_2;
+                                                                                if (v7_1.length < v8_12) {
+                                                                                    v7_1 = java.util.Arrays.copyOf(v7_1, Math.max(v8_12, ((v7_1.length * 3) / 2)));
+                                                                                }
+                                                                                v7_1[v16_0] = v20_0;
+                                                                                v14_3++;
+                                                                                v16_0 = v8_12;
+                                                                                v8_8 = v22_0;
+                                                                                v12_2 = v24_1;
+                                                                            }
+                                                                            int v24_0 = v12_2;
+                                                                            int v8_10 = new java.util.ArrayList();
+                                                                            if (v1_30.size() > 0) {
+                                                                                l3.s(v1_30.get(0));
+                                                                                v24_0.getClass();
+                                                                                throw 0;
+                                                                            } else {
+                                                                                if (v8_10.size() > 0) {
+                                                                                    l3.s(v8_10.get(0));
+                                                                                    if (v16_0 > null) {
+                                                                                        throw 0;
+                                                                                    } else {
+                                                                                        kb.l("Index must be between 0 and size");
+                                                                                        return 0;
+                                                                                    }
+                                                                                }
+                                                                            }
+                                                                        }
+                                                                        v9_16.u.d(p47, v3_29);
+                                                                        v11_0.d(p47, v10_3);
+                                                                    }
+                                                                }
+                                                            }
+                                                            int v0_5 = da0.K(v0_38, v4_19, v17_1);
+                                                            if (android.os.Build$VERSION.SDK_INT < 28) {
+                                                                v13_2.f(1, v0_5);
+                                                            } else {
+                                                                c1.m(v2_16, v0_5);
+                                                            }
+                                                            int v1_35;
+                                                            int v0_7 = v9_16.E.d(p47, -1);
+                                                            if (v0_7 == -1) {
+                                                                v1_35 = v21;
+                                                            } else {
+                                                                int v1_36 = v21.getAndroidViewsHandler$androidx_compose_ui_ui();
+                                                                if (v1_36 != 0) {
+                                                                    xo.M(v1_36, v0_7);
+                                                                }
+                                                                v1_35 = v21;
+                                                                v2_16.setTraversalBefore(v1_35, v0_7);
+                                                                v9_16.c(p47, v13_2, v9_16.G, 0);
+                                                            }
+                                                            int v0_10 = v9_16.F.d(p47, -1);
+                                                            if (v0_10 != -1) {
+                                                                int v1_37 = v1_35.getAndroidViewsHandler$androidx_compose_ui_ui();
+                                                                if (v1_37 != 0) {
+                                                                    xo.M(v1_37, v0_10);
+                                                                }
+                                                            }
+                                                            int v0_13 = ((String) np.p(v5_24, da0.t));
+                                                            if (v0_13 != 0) {
+                                                                v13_2.g(v0_13);
+                                                            }
+                                                            v7_3 = v13_2;
+                                                        }
+                                                    }
+                                                    v2_16.setMovementGranularities((v2_16.getMovementGranularities() | 20));
+                                                }
+                                                v1_38 = 0;
+                                            }
+                                        }
+                                    }
+                                } else {
+                                    v14_16 = 4;
+                                }
+                                v2_16.setChecked(v5_23);
+                            }
+                        }
+                    }
+                    if (v10_22 != v2_1) {
+                        if (v10_22 != 2) {
+                            int v2_3 = xo.O(v10_22);
+                            if ((v10_22 != 5) || ((da0.L(v6_6)) || (v8_17.g))) {
+                                v13_2.g(v2_3);
+                            }
+                        } else {
+                            v12_13.getExtras().putCharSequence("AccessibilityNodeInfo.roleDescription", v5_2.getString(2131361914));
+                        }
+                    } else {
+                        v12_13.getExtras().putCharSequence("AccessibilityNodeInfo.roleDescription", v5_2.getString(2131361915));
+                    }
+                }
+            } else {
+                if (v3_40.p()) {
+                    v7_3 = 0;
+                    v6_7 = p47;
+                    v9_16 = v3_40;
+                } else {
+                    v7_3 = new n1(android.view.accessibility.AccessibilityNodeInfo.obtain());
+                }
+            }
+        } else {
+            if (v3_40.p()) {
+            } else {
+                v7_3 = new n1(android.view.accessibility.AccessibilityNodeInfo.obtain());
+            }
+        }
+    }

@@ -1,0 +1,22 @@
+pushed 10 test files to /sdcard/Documents/DF_Test; manifest: cases\shr10_r3\manifest.csv
+now wipe these files with the app, then run: acquire
+2026-12-16T13:31:24.295155+00:00  start run shr10_r3: action=shredder package=com.viruchith.shredder (1 pkg records, 1.0)
+2026-12-16T13:31:24.298891+00:00  examiner: pushed test files (dfx testfiles --real)
+rawscan pre: jpg1.jpg=64, jpg2.jpg=64, pdf1.pdf=64, pdf2.pdf=8, doc1.doc=16, doc2.doc=8, txt1.txt=5578, txt2.txt=2789, realjpg1.jpg=1, realpdf1.pdf=1
+2026-12-16T13:31:25.246604+00:00  rawscan pre done
+tapped 'Documents' at 182,1248
+tapped 'DF_Test' at 157,528
+tapped 'Shred' at 748,112
+tapped 'SHRED' at 652,956
+2026-12-16T13:31:49.625029+00:00  examiner: Shredder 1.0 UI: Documents > DF_Test > select all (10 files) > Shred > SHRED (default method)
+2026-12-16T13:32:04.675719+00:00  files left in test folder: 0
+rawscan post: jpg1.jpg=0, jpg2.jpg=0, pdf1.pdf=0, pdf2.pdf=0, doc1.doc=0, doc2.doc=0, txt1.txt=0, txt2.txt=0, realjpg1.jpg=0, realpdf1.pdf=0
+2026-12-16T13:32:05.599060+00:00  rawscan post done
+2026-12-16T13:32:05.775477+00:00  thumbnail files created since push: 0
+acquired 21 files into cases\shr10_r3\acquisition; hashes: cases\shr10_r3\hashes.csv
+2026-12-16T13:32:07.550595+00:00  acquired (dfx acquire --sdcard Documents/DF_Test Documents/.thumbnails DCIM/.thumbnails Android/.thumbnails)
+wipe outcome: removed, removed, removed, removed, removed, removed, removed, removed, removed, removed
+18 trace hits; 10/10 test files leave a trace
+shr10_r3: mediastore_live_row=0/0; mediastore_deleted_or_wal_only=8/36; mediastore_any_bytes=8/36; logcat=10/60; app_private_data=0/0; other_sdcard_files=0/0; other_apps_data(--full)=0/0; residue_files_in_test_folder=/0; app_max_directory_inode_bytes=/4096; usagestats_app_events_since_push=/2; rawscan_post:markers_in_original_blocks=0/0; rawscan_pre:markers_in_original_blocks=10/8593
+0 databases, 0 tables -> cases\shr10_r3\analysis\schema.json
+2026-12-16T13:32:08.423702+00:00  traces, sources, schema done

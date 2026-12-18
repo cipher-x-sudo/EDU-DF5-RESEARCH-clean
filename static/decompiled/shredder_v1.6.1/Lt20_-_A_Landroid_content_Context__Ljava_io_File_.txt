@@ -1,0 +1,29 @@
+// Lt20;->A(Landroid/content/Context;)Ljava/io/File;
+
+    public static java.io.File A(android.content.Context p5)
+    {
+        java.io.File v5_1 = p5.getCacheDir();
+        if (v5_1 != null) {
+            String v1_2 = new StringBuilder(".font");
+            v1_2.append(android.os.Process.myPid());
+            v1_2.append("-");
+            v1_2.append(android.os.Process.myTid());
+            v1_2.append("-");
+            String v1_0 = v1_2.toString();
+            int v2_1 = 0;
+            while (v2_1 < 100) {
+                java.io.File v3_3 = new java.io.File(v5_1, y3.g(v1_0, v2_1));
+                try {
+                    if (!v3_3.createNewFile()) {
+                        v2_1++;
+                    } else {
+                        return v3_3;
+                    }
+                } catch (java.io.IOException) {
+                }
+            }
+            return 0;
+        } else {
+            return 0;
+        }
+    }

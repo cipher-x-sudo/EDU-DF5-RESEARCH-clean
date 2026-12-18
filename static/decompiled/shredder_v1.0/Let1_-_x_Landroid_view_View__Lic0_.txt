@@ -1,0 +1,30 @@
+// Let1;->x(Landroid/view/View;)Lic0;
+
+    private ic0 x(android.view.View p5)
+    {
+        if (android.os.Build$VERSION.SDK_INT >= 30) {
+            ic0 v4_2 = new UnsupportedOperationException;
+            v4_2("getVisibleInsets() should not be called on API >= 30. Use WindowInsets.isVisible() instead.");
+            throw v4_2;
+        } else {
+            if (!et1.i) {
+                et1.z();
+            }
+            int v0_1 = et1.j;
+            if ((v0_1 != 0) && ((et1.k != null) && (et1.l != null))) {
+                int v5_1 = v0_1.invoke(p5, 0);
+                if (v5_1 != 0) {
+                    int v5_4 = ((android.graphics.Rect) et1.l.get(et1.m.get(v5_1)));
+                    if (v5_4 == 0) {
+                        return 0;
+                    } else {
+                        return ic0.b(v5_4.left, v5_4.top, v5_4.right, v5_4.bottom);
+                    }
+                } else {
+                    android.util.Log.w("WindowInsetsCompat", "Failed to get visible insets. getViewRootImpl() returned null from the provided view. This means that the view is either not attached or the method has been overridden", new NullPointerException());
+                    return 0;
+                }
+            }
+            return 0;
+        }
+    }

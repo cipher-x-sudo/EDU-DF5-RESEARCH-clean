@@ -1,0 +1,14 @@
+// Lcom/norypt/ashes/service/WipeService;->a()Ld4/y;
+
+    public final d4.y a()
+    {
+        int v0_0 = this.getApplication();
+        v5.j.c(v0_0, "null cannot be cast to non-null type com.norypt.ashes.AshesApp");
+        int v0_2 = ((com.norypt.ashes.AshesApp) v0_0).d;
+        if (v0_2 == 0) {
+            v5.j.j("graph");
+            throw 0;
+        } else {
+            return v0_2;
+        }
+    }

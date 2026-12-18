@@ -1,0 +1,13 @@
+// Lkc1;-><clinit>()V
+
+    static kc1()
+    {
+        kc1.a = new java.security.SecureRandom();
+        kc1.b = new java.util.concurrent.ThreadPoolExecutor(Runtime.getRuntime().availableProcessors(), Runtime.getRuntime().availableProcessors(), 60, java.util.concurrent.TimeUnit.SECONDS, new java.util.concurrent.LinkedBlockingQueue());
+        kc1.c = mo1.h(Float.valueOf(0));
+        kc1.d = mo1.h(y00.f);
+        kc1.e = mo1.h(Integer.valueOf(0));
+        kc1.f = new java.util.concurrent.atomic.AtomicLong(0);
+        kc1.g = new java.util.concurrent.atomic.AtomicLong(0);
+        return;
+    }

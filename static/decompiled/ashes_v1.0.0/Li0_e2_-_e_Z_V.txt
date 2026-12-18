@@ -1,0 +1,33 @@
+// Li0/e2;->e(Z)V
+
+    public final void e(boolean p9)
+    {
+        this.w = 1;
+        if ((p9 != 0) && (this.p.b == 0)) {
+            this.z(this.n());
+            this.A((this.c.length - this.l), this.g);
+            int v9_3 = this.k;
+            java.util.Arrays.fill(this.c, v9_3, (this.l + v9_3), 0);
+            this.E();
+        }
+        int v9_4 = this.b;
+        int v0_5 = this.g;
+        Object[] v1_1 = this.c;
+        int v2_1 = this.k;
+        java.util.ArrayList v3 = this.d;
+        java.util.HashMap v4 = this.e;
+        j.x v5 = this.f;
+        i0.b2 v6 = this.a;
+        if (!v6.j) {
+            i0.m1.a("Unexpected writer close()");
+        }
+        v6.j = 0;
+        v6.d = v9_4;
+        v6.e = v0_5;
+        v6.f = v1_1;
+        v6.g = v2_1;
+        v6.l = v3;
+        v6.m = v4;
+        v6.n = v5;
+        return;
+    }

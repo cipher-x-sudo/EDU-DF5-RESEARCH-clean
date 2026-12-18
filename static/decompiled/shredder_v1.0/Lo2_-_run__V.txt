@@ -1,0 +1,356 @@
+// Lo2;->run()V
+
+    public final void run()
+    {
+        Object v2_9 = 0;
+        int v4_4 = 1;
+        int v5_0 = 0;
+        Throwable v0_71 = this.g;
+        switch (this.f) {
+            case 0:
+                android.view.View v1_22 = ((android.app.Activity) v0_71);
+                if (!v1_22.isFinishing()) {
+                    Object v2_13 = q2.g;
+                    Throwable v0_32 = q2.f;
+                    int v5_3 = android.os.Build$VERSION.SDK_INT;
+                    if (v5_3 < 28) {
+                        try {
+                            if ((((v5_3 != 26) && (v5_3 != 27)) || (v0_32 != null)) && ((q2.e != null) || (q2.d != null))) {
+                                int v9_10 = q2.c.get(v1_22);
+                                if (v9_10 != 0) {
+                                    Boolean v8_6 = q2.b.get(v1_22);
+                                    if (v8_6 != null) {
+                                        int v10_1 = v1_22.getApplication();
+                                        int v11_4 = new p2(v1_22);
+                                        v10_1.registerActivityLifecycleCallbacks(v11_4);
+                                        v2_13.post(new g2(1, v11_4, v9_10, 0));
+                                        if ((v5_3 != 26) && (v5_3 != 27)) {
+                                            v4_4 = 0;
+                                        }
+                                        int v4_5;
+                                        int v5_4;
+                                        if (v4_4 == 0) {
+                                            v4_5 = v10_1;
+                                            v5_4 = v11_4;
+                                            v1_22.recreate();
+                                        } else {
+                                            Integer.valueOf(0);
+                                            long v15 = 0;
+                                            v4_5 = v10_1;
+                                            v5_4 = v11_4;
+                                            v0_32.invoke(v8_6, new Object[] {v9_10, Boolean.FALSE}));
+                                        }
+                                        v2_13.post(new g2(2, v4_5, v5_4, 0));
+                                        return;
+                                    } else {
+                                    }
+                                } else {
+                                }
+                            }
+                        } catch (Throwable) {
+                        }
+                        v1_22.recreate();
+                    } else {
+                        v1_22.recreate();
+                    }
+                }
+                return;
+            case 1:
+                Throwable v0_28 = ((v5) v0_71);
+                android.os.Trace.beginSection("measureAndLayout");
+                try {
+                    v0_28.i.u(1);
+                    android.os.Trace.endSection();
+                    android.os.Trace.beginSection("checkForSemanticsChanges");
+                    try {
+                        v0_28.i();
+                        android.os.Trace.endSection();
+                        v0_28.O = 0;
+                        return;
+                    } catch (Throwable v0_30) {
+                        android.os.Trace.endSection();
+                        throw v0_30;
+                    }
+                } catch (Throwable v0_29) {
+                    android.os.Trace.endSection();
+                    throw v0_29;
+                }
+                v0_28.i();
+                android.os.Trace.endSection();
+                v0_28.O = 0;
+                return;
+            case 2:
+                Throwable v0_24 = ((n6) v0_71);
+                Object v2_10 = v0_24.f;
+                if (v0_24.h()) {
+                    android.os.Trace.beginSection("ContentCapture:changeChecker");
+                    try {
+                        v2_10.u(1);
+                        android.view.View v1_10 = v0_24.q;
+                        int v4_3 = v1_10.b;
+                        android.view.View v1_11 = v1_10.a;
+                        g2 v6_1 = (v1_11.length - 2);
+                    } catch (Throwable v0_27) {
+                        android.os.Trace.endSection();
+                        throw v0_27;
+                    }
+                    if (v6_1 >= null) {
+                        p4 v3_8 = 0;
+                        while(true) {
+                            long v7_0 = v1_11[v3_8];
+                            if (((((~ v7_0) << 7) & v7_0) & -9187201950435737472) != -9187201950435737472) {
+                                int v9_8 = (8 - ((~ (v3_8 - v6_1)) >> 31));
+                                int v11_2 = v5_0;
+                                while (v11_2 < v9_8) {
+                                    int v19_2;
+                                    if ((255 & v7_0) >= 128) {
+                                        v19_2 = v6_1;
+                                    } else {
+                                        int v14_1 = v4_3[((v3_8 << 3) + v11_2)];
+                                        if (v0_24.g().a(v14_1)) {
+                                        } else {
+                                            v19_2 = v6_1;
+                                            v0_24.i.add(new mq(v14_1, v0_24.p, nq.g, 0));
+                                            v0_24.m.r(kp1.a);
+                                        }
+                                    }
+                                    v7_0 >>= 8;
+                                    v11_2++;
+                                    v6_1 = v19_2;
+                                }
+                                if (v9_8 != 8) {
+                                    break;
+                                }
+                            }
+                            if (v3_8 == v6_1) {
+                                break;
+                            }
+                            v3_8++;
+                            v5_0 = 0;
+                        }
+                    }
+                    android.os.Trace.beginSection("ContentCapture:sendAppearEvents");
+                    try {
+                        v0_24.j(v2_10.getSemanticsOwner().a(), v0_24.r);
+                    } catch (Throwable v0_26) {
+                        android.os.Trace.endSection();
+                        throw v0_26;
+                    }
+                    android.os.Trace.endSection();
+                    v0_24.f(v0_24.g());
+                    v0_24.n();
+                    v0_24.s = 0;
+                    android.os.Trace.endSection();
+                }
+                return;
+            case 3:
+                Throwable v0_23 = ((u9) v0_71).h;
+                if (v0_23 != null) {
+                    v0_23.finish();
+                }
+                return;
+            case 4:
+                ((com.viruchith.shredder.MainActivity) v0_71).invalidateOptionsMenu();
+                return;
+            case 5:
+                Throwable v0_20 = ((qn) v0_71);
+                android.view.View v1_7 = v0_20.g;
+                if (v1_7 != null) {
+                    v1_7.run();
+                    v0_20.g = 0;
+                }
+                return;
+            case 6:
+                un.a(((un) v0_71));
+                return;
+            case 7:
+                Throwable v0_18 = ((java.util.ArrayList) v0_71);
+                if (v0_18.contains(0)) {
+                    v0_18.remove(0);
+                    throw 0;
+                } else {
+                    return;
+                }
+            case 8:
+                android.view.View v1_28 = ((l40) v0_71);
+                if (v1_28.h != null) {
+                    try {
+                        Object v2_1 = v1_28.c();
+                        int v4_0 = v2_1.e;
+                    } catch (Throwable v0_15) {
+                        p4 v3_7 = v1_28.h;
+                        if (v3_7 != null) {
+                            v3_7.v(v0_15);
+                        }
+                        v1_28.b();
+                    }
+                    if (v4_0 == 2) {
+                    }
+                    if (v4_0 != 0) {
+                        p4 v3_1 = new StringBuilder("fetchFonts result is not OK. (");
+                        v3_1.append(v4_0);
+                        v3_1.append(")");
+                        throw new RuntimeException(v3_1.toString());
+                    } else {
+                        android.os.Trace.beginSection("EmojiCompat.FontRequestEmojiCompatConfig.buildTypeface");
+                        p4 v3_2 = v1_28.a;
+                        v1_28.c.getClass();
+                        Throwable v0_6 = new c50[] {v2_1});
+                        b80.p("TypefaceCompat.createFromFontInfo");
+                        Throwable v0_7 = po1.a.s(v3_2, v0_6, 0);
+                        android.os.Trace.endSection();
+                        Object v2_6 = j90.x(v1_28.a, v2_1.a);
+                        if ((v2_6 == null) || (v0_7 == null)) {
+                            throw new RuntimeException("Unable to open file.");
+                        } else {
+                            try {
+                                android.os.Trace.beginSection("EmojiCompat.MetadataRepo.create");
+                                p4 v3_6 = new p4(v0_7, j90.C(v2_6));
+                            } catch (Throwable v0_11) {
+                                android.os.Trace.endSection();
+                                throw v0_11;
+                            }
+                            android.os.Trace.endSection();
+                            android.os.Trace.endSection();
+                            Throwable v0_13 = v1_28.h;
+                            if (v0_13 != null) {
+                                v0_13.x(v3_6);
+                            }
+                            v1_28.b();
+                        }
+                    }
+                } else {
+                }
+                return;
+            case 9:
+                Throwable v0_78 = ((t11) v0_71);
+                android.view.View v1_26 = v0_78.k;
+                if (v0_78.g == 0) {
+                    v0_78.h = 1;
+                    v1_26.d(hj0.ON_PAUSE);
+                }
+                if ((v0_78.f == 0) && (v0_78.h)) {
+                    v1_26.d(hj0.ON_STOP);
+                    v0_78.i = 1;
+                }
+                return;
+            case 10:
+                i51.a(((i51) v0_71));
+                return;
+            case 11:
+                android.view.View v1_5 = ((com.viruchith.shredder.ShredderService) v0_71);
+                Throwable v0 = kc1.a;
+                Throwable v0_25 = android.os.Environment.getExternalStorageDirectory();
+                v0_25.getClass();
+                kc1.a("[Wiping Free Space]");
+                g2 v6_3 = System.currentTimeMillis();
+                Boolean v8_1 = new StringBuilder("wipe_free_space_");
+                v8_1.append(v6_3);
+                v8_1.append(".tmp");
+                p4 v3_12 = new java.io.File(v0_25, v8_1.toString());
+                try {
+                    g2 v6_13 = new java.io.RandomAccessFile(v3_12, "rw");
+                    try {
+                        Throwable v0_55 = new byte[1048576];
+                    } catch (Throwable v0_62) {
+                        long v7_4 = v0_62;
+                        try {
+                            throw v7_4;
+                        } catch (Throwable v0_67) {
+                            Boolean v8_10 = v0_67;
+                            try {
+                                v6_13.close();
+                            } catch (Throwable v0_68) {
+                                rd0.g(v7_4, v0_68);
+                            }
+                            throw v8_10;
+                        }
+                    }
+                    while(true) {
+                        kc1.a.nextBytes(v0_55);
+                        v6_13.write(v0_55);
+                    }
+                } catch (java.io.IOException) {
+                    v3_12.delete();
+                    kc1.a("[Free Space Wiped]");
+                    Throwable v0_72 = v1_5.getSystemService("device_policy");
+                    v0_72.getClass();
+                    try {
+                        ((android.app.admin.DevicePolicyManager) v0_72).wipeData(0);
+                    } catch (SecurityException) {
+                        ((android.app.NotificationManager) v1_5.getSystemService(android.app.NotificationManager)).notify(1, v1_5.a("Failed: Device Admin not enabled."));
+                    }
+                    v1_5.stopSelf();
+                    return;
+                } catch (Throwable v0_69) {
+                    v3_12.delete();
+                    kc1.a("[Free Space Wiped]");
+                    throw v0_69;
+                }
+            case 12:
+                Throwable v0_77 = ((android.view.View) v0_71);
+                ((android.view.inputmethod.InputMethodManager) v0_77.getContext().getSystemService("input_method")).showSoftInput(v0_77, 0);
+                return;
+            default:
+                Throwable v0_36 = ((al1) v0_71);
+                android.view.View v1_23 = v0_36.b;
+                v0_36.n = 0;
+                g2 v6_12 = v0_36.m;
+                Throwable v0_37 = v0_36.a;
+                if (v0_37.isFocused()) {
+                    Throwable v0_42 = v6_12.f;
+                    long v7_3 = v6_12.h;
+                    Boolean v8_7 = 0;
+                    int v9_11 = 0;
+                    while (v9_11 < v7_3) {
+                        int v10_4 = ((zk1) v0_42[v9_11]);
+                        int v11_6 = v10_4.ordinal();
+                        if (v11_6 == 0) {
+                            v2_9 = Boolean.TRUE;
+                            v8_7 = v2_9;
+                        } else {
+                            if (v11_6 == 1) {
+                                v2_9 = Boolean.FALSE;
+                            } else {
+                                if ((v11_6 != 2) && (v11_6 != 3)) {
+                                    pj.q();
+                                    return;
+                                } else {
+                                    if (!rd0.h(v2_9, Boolean.FALSE)) {
+                                        Boolean v8_9;
+                                        if (v10_4 != zk1.h) {
+                                            v8_9 = 0;
+                                        } else {
+                                            v8_9 = 1;
+                                        }
+                                        v8_7 = Boolean.valueOf(v8_9);
+                                    }
+                                }
+                            }
+                        }
+                        v9_11++;
+                    }
+                    v6_12.g();
+                    if (rd0.h(v2_9, Boolean.TRUE)) {
+                        ((android.view.inputmethod.InputMethodManager) ((xg0) v1_23.b).getValue()).restartInput(((android.view.View) v1_23.a));
+                    }
+                    if (v8_7 != null) {
+                        if (!v8_7.booleanValue()) {
+                            ((d61) ((d61) v1_23.c).g).l();
+                        } else {
+                            ((d61) ((d61) v1_23.c).g).m();
+                        }
+                    }
+                    if (rd0.h(v2_9, Boolean.FALSE)) {
+                        ((android.view.inputmethod.InputMethodManager) ((xg0) v1_23.b).getValue()).restartInput(((android.view.View) v1_23.a));
+                    }
+                } else {
+                    Throwable v0_39 = v0_37.getRootView().findFocus();
+                    if ((v0_39 == null) || (v0_39.onCheckIsTextEditor() != 1)) {
+                    } else {
+                        v6_12.g();
+                    }
+                }
+                return;
+        }
+    }

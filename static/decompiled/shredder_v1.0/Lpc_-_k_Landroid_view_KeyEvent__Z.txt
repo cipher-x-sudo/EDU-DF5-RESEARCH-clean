@@ -1,0 +1,168 @@
+// Lpc;->k(Landroid/view/KeyEvent;)Z
+
+    public final boolean k(android.view.KeyEvent p7)
+    {
+        oc v0_0 = this.h;
+        int v2 = 1;
+        if ((!(v0_0 instanceof xe0)) && (v0_0 == null)) {
+            if ((p7.getKeyCode() != 82) || (!this.k.f.dispatchKeyEvent(p7))) {
+                oc v0_8 = p7.getKeyCode();
+                if (p7.getAction() != 0) {
+                    if (v0_8 == 4) {
+                        boolean v7_6 = this.K;
+                        this.K = 0;
+                        oc v0_9 = this.q(0);
+                        if (!v0_9.m) {
+                            boolean v6_25;
+                            boolean v7_7 = this.q;
+                            if (!v7_7) {
+                                boolean v6_20 = this.r();
+                                if (v6_20) {
+                                    boolean v6_21 = v6_20.e;
+                                    if (v6_21) {
+                                        boolean v6_24 = ((cn1) v6_21).a.O;
+                                        if (v6_24) {
+                                            boolean v7_8 = v6_24.g;
+                                            if (v7_8) {
+                                                if (!v6_24) {
+                                                    v7_8 = 0;
+                                                }
+                                                if (!v7_8) {
+                                                    v6_25 = 1;
+                                                    if (v6_25) {
+                                                        return 1;
+                                                    }
+                                                    return 0;
+                                                } else {
+                                                    v7_8.collapseActionView();
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                                v6_25 = 0;
+                            } else {
+                                v7_7.a();
+                            }
+                        } else {
+                            if (v7_6) {
+                                return 1;
+                            } else {
+                                this.j(v0_9, 1);
+                                return 1;
+                            }
+                        }
+                    } else {
+                        if (v0_8 == 82) {
+                            if (this.q == null) {
+                                boolean v6_15;
+                                oc v0_12 = this.q(0);
+                                boolean v1_11 = this.n;
+                                android.content.Context v3_1 = this.i;
+                                if (!v1_11) {
+                                    boolean v1_19 = v0_12.m;
+                                    if ((!v1_19) && (!v0_12.l)) {
+                                        if (!v0_12.k) {
+                                            v6_15 = 0;
+                                        } else {
+                                            boolean v1_22;
+                                            if (!v0_12.o) {
+                                                v1_22 = 1;
+                                            } else {
+                                                v0_12.k = 0;
+                                                v1_22 = this.v(v0_12, p7);
+                                            }
+                                            if (!v1_22) {
+                                            } else {
+                                                this.t(v0_12, p7);
+                                                v6_15 = 1;
+                                            }
+                                        }
+                                    } else {
+                                        this.j(v0_12, 1);
+                                        v6_15 = v1_19;
+                                    }
+                                } else {
+                                    v1_11.k();
+                                    boolean v1_14 = ((cn1) v1_11.j).a;
+                                    if (v1_14.getVisibility() != 0) {
+                                    } else {
+                                        boolean v1_15 = v1_14.f;
+                                        if ((!v1_15) || ((!v1_15.x) || (android.view.ViewConfiguration.get(v3_1).hasPermanentMenuKey()))) {
+                                        } else {
+                                            boolean v1_23 = this.n;
+                                            v1_23.k();
+                                            boolean v1_4 = ((cn1) v1_23.j).a.f;
+                                            if (v1_4) {
+                                                boolean v1_5 = v1_4.y;
+                                                if ((v1_5) && (v1_5.h())) {
+                                                    boolean v6_8 = this.n;
+                                                    v6_8.k();
+                                                    boolean v6_12 = ((cn1) v6_8.j).a.f;
+                                                    if (!v6_12) {
+                                                    } else {
+                                                        boolean v6_13 = v6_12.y;
+                                                        if ((!v6_13) || (!v6_13.c())) {
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                            if ((this.N) || (!this.v(v0_12, p7))) {
+                                            } else {
+                                                boolean v6_1 = this.n;
+                                                v6_1.k();
+                                                boolean v6_5 = ((cn1) v6_1.j).a.f;
+                                                if (!v6_5) {
+                                                } else {
+                                                    boolean v6_6 = v6_5.y;
+                                                    if ((!v6_6) || (!v6_6.l())) {
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                                if (!v6_15) {
+                                    return 1;
+                                } else {
+                                    boolean v6_18 = ((android.media.AudioManager) v3_1.getApplicationContext().getSystemService("audio"));
+                                    if (!v6_18) {
+                                        android.util.Log.w("AppCompatDelegate", "Couldn\'t get audio manager");
+                                        return 1;
+                                    } else {
+                                        v6_18.playSoundEffect(0);
+                                        return 1;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                } else {
+                    if (v0_8 == 4) {
+                        if ((p7.getFlags() & 128) == 0) {
+                            v2 = 0;
+                        }
+                        this.K = v2;
+                        return 0;
+                    } else {
+                        if (v0_8 == 82) {
+                            if (p7.getRepeatCount() == 0) {
+                                oc v0_5 = this.q(0);
+                                if (!v0_5.m) {
+                                    this.v(v0_5, p7);
+                                    return 1;
+                                }
+                            }
+                            return 1;
+                        }
+                    }
+                }
+                return 0;
+            }
+        } else {
+            oc v0_13 = this.j.getDecorView();
+            if ((v0_13 == null) || (!b80.s(v0_13, p7))) {
+            }
+        }
+        return 1;
+    }

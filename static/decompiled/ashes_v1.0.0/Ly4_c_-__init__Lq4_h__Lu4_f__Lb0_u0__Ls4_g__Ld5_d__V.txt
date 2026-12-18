@@ -1,0 +1,21 @@
+// Ly4/c;-><init>(Lq4/h; Lu4/f; Lb0/u0; Ls4/g; Ld5/d;)V
+
+    public c(q4.h p3, u4.f p4, b0.u0 p5, s4.g p6, d5.d p7)
+    {
+        java.security.SecureRandom v0_1 = new java.security.SecureRandom();
+        v5.j.e(p4, "verify");
+        this.a = p3;
+        this.b = p4;
+        this.c = p5;
+        this.d = p6;
+        this.e = p7;
+        long v4_1 = java.nio.ByteBuffer.allocateDirect(4194304);
+        v5.j.d(v4_1, "allocateDirect(...)");
+        this.f = v4_1;
+        long v4_2 = new byte[4194304];
+        this.g = v4_2;
+        java.util.Random v3_2 = new byte[4194304];
+        this.h = v3_2;
+        this.i = new java.util.Random(v0_1.nextLong());
+        return;
+    }

@@ -1,0 +1,9 @@
+{
+  "label": "post",
+  "device": "/dev/block/sdc3",
+  "utc": "2026-12-17T18:53:06.377751+00:00",
+  "ro.crypto.state": "unsupported",
+  "ro.crypto.type": "",
+  "full_scan_bytes": 137438953472,
+  "full_scan_seconds": 889
+}

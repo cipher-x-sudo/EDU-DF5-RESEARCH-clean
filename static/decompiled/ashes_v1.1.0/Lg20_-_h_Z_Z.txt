@@ -1,0 +1,91 @@
+// Lg20;->h(Z)Z
+
+    public final boolean h(boolean p17)
+    {
+        java.util.ArrayList v8 = this.r;
+        java.nio.file.Path v9 = this.i;
+        int v0_7 = this.f;
+        String v3_8 = v0_7.g;
+        int v0_8 = v0_7.f;
+        this.o(pu0.h, 1, ((long) v0_8));
+        int v11 = 0;
+        try {
+            a21.m(v9);
+            java.util.ArrayList v12_1 = new java.util.ArrayList(Math.min(v0_8, 65536));
+            java.nio.file.Path v2_1 = 0;
+        } catch (int v0_1) {
+            v8.add(0.concat(g20.c(v0_1)));
+            return 0;
+        } catch (int v0_4) {
+            if (!p17) {
+                v8.add(0.concat(g20.c(v0_4)));
+                return 0;
+            } else {
+                return 1;
+            }
+        }
+        while(true) {
+            java.nio.file.Path v4_4 = jz0.g;
+            if (v2_1 >= v0_8) {
+                break;
+            }
+            try {
+                if ((v2_1 % 256) == 0) {
+                    this.a();
+                    this.G = ((long) v2_1);
+                    java.nio.file.Path v5_4 = new StringBuilder();
+                    v5_4.append(v2_1);
+                    v5_4.append(" of ");
+                    v5_4.append(v0_8);
+                    v5_4.append(" names");
+                    this.I = v5_4.toString();
+                    this.d(0);
+                }
+                java.nio.file.Path v5_7 = new StringBuilder((v3_8 + 2));
+                v5_7.append("n-");
+                yq0 v6_0 = 0;
+                while (v6_0 < v3_8) {
+                    v5_7.append("ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789_-".charAt(this.k.nextInt(64)));
+                    v6_0++;
+                }
+                java.nio.file.Path v5_9 = v9.resolve(v5_7.toString());
+                try {
+                    v5_9.getClass();
+                    a21.h(v5_9).close();
+                } catch (in0) {
+                    if (!v12_1.isEmpty()) {
+                        int v0_12 = 0;
+                    } else {
+                        if (!p17) {
+                        } else {
+                            v0_12 = 1;
+                        }
+                    }
+                    java.nio.file.Path v2_12 = v4_4;
+                    this.z = v12_1.size();
+                    g20.g(this, v2_12, 3, v12_1.size(), 0, 8);
+                    try {
+                        a21.j(v9);
+                    } catch (Throwable) {
+                    }
+                    java.nio.file.Path v2_0 = this.m();
+                    String v3_0 = v12_1.iterator();
+                    v3_0.getClass();
+                }
+                v12_1.add(v5_9);
+                v2_1++;
+            } catch (int v0_0) {
+                this.z = v12_1.size();
+                g20.g(this, v4_4, 3, v12_1.size(), 0, 8);
+                try {
+                    a21.j(v9);
+                } catch (Throwable) {
+                }
+                cb v1_1 = this.m();
+                java.nio.file.Path v2_5 = v12_1.iterator();
+                v2_5.getClass();
+            }
+        }
+        v2_12 = v4_4;
+        v0_12 = 0;
+    }

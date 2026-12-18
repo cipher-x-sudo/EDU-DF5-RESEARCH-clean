@@ -1,0 +1,91 @@
+// Lml1;->e(Landroid/content/Context; Lm10; Landroid/content/res/Resources;)Landroid/graphics/Typeface;
+
+    public final android.graphics.Typeface e(android.content.Context p12, m10 p13, android.content.res.Resources p14)
+    {
+        int v13_1 = p13.a;
+        int v1 = 0;
+        try {
+            if (this.e != null) {
+                try {
+                    java.io.File v5_1 = this.d.newInstance(0);
+                } catch (reflect.InvocationTargetException) {
+                    v5_1 = 0;
+                }
+                if (v5_1 == null) {
+                }
+                while (v1 < v13_1.length) {
+                    Throwable v0_2 = v13_1[v1];
+                    if (this.q(p12, v5_1, v0_2.a, v0_2.e, v0_2.b, v0_2.c, android.graphics.fonts.FontVariationAxis.fromFontVariationSettings(v0_2.d))) {
+                        v1++;
+                    } else {
+                        this.h.invoke(v5_1, 0);
+                    }
+                }
+                if (this.t(v5_1)) {
+                    return this.s(v5_1);
+                }
+            } else {
+                android.util.Log.w("TypefaceCompatApi26Impl", "Unable to collect necessary private methods. Fallback to legacy implementation.");
+                ml1.u();
+                try {
+                    Throwable v11_8 = ml1.k.newInstance(0);
+                    Throwable v0_5 = v13_1.length;
+                    int v3_0 = 0;
+                } catch (Throwable v0_6) {
+                    throw new RuntimeException(v0_6);
+                } catch (Throwable v0_6) {
+                } catch (Throwable v0_6) {
+                }
+                while (v3_0 < v0_5) {
+                    boolean v4_1 = v13_1[v3_0];
+                    java.io.File v5_0 = tc1.e(p12);
+                    if (v5_0 != null) {
+                        try {
+                            try {
+                                String v6_2 = p14.openRawResource(v4_1.f);
+                                try {
+                                    int v7_1 = tc1.b(v5_0, v6_2);
+                                } catch (Throwable v0_8) {
+                                    Throwable v11_14 = v0_8;
+                                    if (v6_2 != null) {
+                                        v6_2.close();
+                                    }
+                                    throw v11_14;
+                                }
+                                if (v6_2 != null) {
+                                    v6_2.close();
+                                }
+                                if ((v7_1 == 0) || (!ml1.r(v11_8, v5_0.getPath(), v4_1.b, v4_1.c))) {
+                                    v5_0.delete();
+                                    return 0;
+                                } else {
+                                    v5_0.delete();
+                                    v3_0++;
+                                }
+                            } catch (Throwable v0_8) {
+                                v6_2 = 0;
+                            }
+                        } catch (RuntimeException) {
+                            v5_0.delete();
+                            return 0;
+                        } catch (Throwable v0_1) {
+                            Throwable v11_1 = v0_1;
+                            v5_0.delete();
+                            throw v11_1;
+                        }
+                    }
+                }
+                ml1.u();
+                try {
+                    RuntimeException v12_4 = reflect.Array.newInstance(ml1.j, 1);
+                    reflect.Array.set(v12_4, 0, v11_8);
+                    return ((android.graphics.Typeface) ml1.m.invoke(0, new Object[] {v12_4})));
+                } catch (Throwable v0_7) {
+                    throw new RuntimeException(v0_7);
+                } catch (Throwable v0_7) {
+                }
+            }
+        } catch (reflect.InvocationTargetException) {
+        }
+        return 0;
+    }

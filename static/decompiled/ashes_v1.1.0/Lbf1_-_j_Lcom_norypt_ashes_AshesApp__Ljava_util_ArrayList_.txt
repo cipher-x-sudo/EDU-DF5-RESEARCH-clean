@@ -1,0 +1,68 @@
+// Lbf1;->j(Lcom/norypt/ashes/AshesApp;)Ljava/util/ArrayList;
+
+    public static java.util.ArrayList j(com.norypt.ashes.AshesApp p15)
+    {
+        java.util.ArrayList v0_1 = new java.util.ArrayList();
+        v0_1.add(bf1.i("internal", "Internal storage", new java.io.File(p15.getFilesDir(), "ashes"), 1, 0));
+        android.os.storage.StorageManager v1_3 = ((android.os.storage.StorageManager) p15.getSystemService(android.os.storage.StorageManager));
+        java.io.File[] v4_0 = p15.getExternalFilesDirs(0);
+        v4_0.getClass();
+        int v7 = v4_0.length;
+        int v8 = 0;
+        vc1 v9_0 = 0;
+        while (v8 < v7) {
+            int v10_0 = v4_0[v8];
+            int v11 = (v9_0 + 1);
+            if ((v10_0 != 0) && ((v9_0 != null) && (da0.s(android.os.Environment.getExternalStorageState(v10_0), "mounted")))) {
+                int v12_2;
+                android.os.storage.StorageVolume v13_2;
+                if (v1_3 == null) {
+                    v12_2 = 0;
+                    v13_2 = v12_2;
+                } else {
+                    try {
+                        v12_2 = v1_3.getStorageVolume(v10_0);
+                    } catch (int v12_3) {
+                        v13_2 = new y01(v12_3);
+                    }
+                }
+                if ((v13_2 instanceof y01)) {
+                    v13_2 = 0;
+                }
+                int v12_5;
+                android.os.storage.StorageVolume v13_3 = ((android.os.storage.StorageVolume) v13_2);
+                if (v13_3 == null) {
+                    v12_5 = "SD card";
+                } else {
+                    v12_5 = v13_3.getDescription(p15);
+                    if (v12_5 == 0) {
+                    } else {
+                        if (ad1.x(v12_5)) {
+                            v12_5 = 0;
+                        }
+                        if (v12_5 == 0) {
+                        }
+                    }
+                }
+                String v14_1;
+                if (v13_3 == null) {
+                    v14_1 = l3.h("external-", v9_0);
+                } else {
+                    v14_1 = v13_3.getUuid();
+                    if (v14_1 == null) {
+                    }
+                }
+                int v10_1;
+                vc1 v9_2 = new java.io.File(v10_0, "ashes");
+                if (v13_3 == null) {
+                    v10_1 = 1;
+                } else {
+                    v10_1 = v13_3.isRemovable();
+                }
+                v0_1.add(bf1.i(v14_1, v12_5, v9_2, 0, v10_1));
+            }
+            v8++;
+            v9_0 = v11;
+        }
+        return v0_1;
+    }

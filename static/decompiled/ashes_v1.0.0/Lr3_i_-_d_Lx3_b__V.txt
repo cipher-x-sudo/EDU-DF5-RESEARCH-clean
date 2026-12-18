@@ -1,0 +1,67 @@
+// Lr3/i;->d(Lx3/b;)V
+
+    public final void d(x3.b p14)
+    {
+        v5.j.e(p14, "database");
+        if (!p14.j()) {
+            try {
+                String v0_6 = this.a.h.readLock();
+                v5.j.d(v0_6, "readWriteLock.readLock()");
+                v0_6.lock();
+                try {
+                    try {
+                        Throwable v2_1 = this.i.a();
+                    } catch (Throwable v14_1) {
+                        throw v14_1;
+                    }
+                    if (v2_1 != null) {
+                        if (!p14.l()) {
+                            p14.a();
+                        } else {
+                            p14.b();
+                        }
+                        int v3_1 = v2_1.length;
+                        int v5 = 0;
+                        int v6_0 = 0;
+                        while (v5 < v3_1) {
+                            String[] v7_0 = v2_1[v5];
+                            int v8 = (v6_0 + 1);
+                            if (v7_0 == 1) {
+                                this.c(p14, v6_0);
+                            } else {
+                                if (v7_0 == 2) {
+                                    int v6_1 = this.e[v6_0];
+                                    int v9_2 = 0;
+                                    while (v9_2 < 3) {
+                                        String v10_1 = r3.i.n[v9_2];
+                                        String v11_1 = new StringBuilder("DROP TRIGGER IF EXISTS ");
+                                        v11_1.append(r3.g.a(v6_1, v10_1));
+                                        String v10_3 = v11_1.toString();
+                                        v5.j.d(v10_3, "StringBuilder().apply(builderAction).toString()");
+                                        p14.g(v10_3);
+                                        v9_2++;
+                                    }
+                                } else {
+                                }
+                            }
+                            v5++;
+                            v6_0 = v8;
+                        }
+                        p14.p();
+                        p14.f();
+                    } else {
+                    }
+                    v0_6.unlock();
+                    return;
+                } catch (Throwable v14_2) {
+                    v0_6.unlock();
+                    throw v14_2;
+                }
+            } catch (Throwable v14_4) {
+                android.util.Log.e("ROOM", "Cannot run invalidation tracker. Is the db closed?", v14_4);
+            } catch (Throwable v14_3) {
+                android.util.Log.e("ROOM", "Cannot run invalidation tracker. Is the db closed?", v14_3);
+            }
+        }
+        return;
+    }

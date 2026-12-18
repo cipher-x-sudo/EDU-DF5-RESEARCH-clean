@@ -1,0 +1,8 @@
+// Lus/spotco/extirpater/Utils;->generateRandomByteArray(Ljava/util/Random; I)[B
+
+    public static byte[] generateRandomByteArray(java.util.Random p0, int p1)
+    {
+        byte[] v1_1 = new byte[p1];
+        p0.nextBytes(v1_1);
+        return v1_1;
+    }

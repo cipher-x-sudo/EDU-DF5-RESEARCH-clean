@@ -1,0 +1,21 @@
+pushed 10 test files to /sdcard/Documents/DF_Test; manifest: cases\ctlC_ashes_r2\manifest.csv
+now wipe these files with the app, then run: acquire
+2026-12-18T09:28:32.609971+00:00  examiner: emptied test folder before push (10 file(s) left by earlier runs removed with rm)
+2026-12-18T09:28:32.711781+00:00  start run ctlC_ashes_r2: action=fm package=com.norypt.ashes (1 pkg records, 1.0.0)
+2026-12-18T09:28:32.714519+00:00  examiner: pushed test files (dfx testfiles --real)
+rawscan pre: jpg1.jpg=64, jpg2.jpg=16, pdf1.pdf=8, pdf2.pdf=8, doc1.doc=32, doc2.doc=16, txt1.txt=630, txt2.txt=5041, realjpg1.jpg=1, realpdf1.pdf=1
+2026-12-18T09:28:33.774138+00:00  rawscan pre done
+tapped 'Select all' at 677,1167
+tapped 'Yes' at 717,885
+2026-12-18T09:29:14.689368+00:00  examiner: Fossify File Manager 1.6.5: Documents > DF_Test > long-press > Select all (10) > Delete > 'Are you sure you want to delete 10 items?' > Yes
+2026-12-18T09:29:14.761688+00:00  files left in test folder: 0
+rawscan post: jpg1.jpg=64, jpg2.jpg=16, pdf1.pdf=8, pdf2.pdf=8, doc1.doc=32, doc2.doc=16, txt1.txt=630, txt2.txt=5041, realjpg1.jpg=1, realpdf1.pdf=1
+2026-12-18T09:29:15.987136+00:00  rawscan post done
+2026-12-18T09:29:16.200846+00:00  thumbnail files created since push: 0
+acquired 17 files into cases\ctlC_ashes_r2\acquisition; hashes: cases\ctlC_ashes_r2\hashes.csv
+2026-12-18T09:29:19.190196+00:00  acquired (dfx acquire --sdcard Documents/DF_Test Documents/.thumbnails DCIM/.thumbnails Android/.thumbnails)
+wipe outcome: removed, removed, removed, removed, removed, removed, removed, removed, removed, removed
+21 trace hits; 10/10 test files leave a trace
+ctlC_ashes_r2: mediastore_live_row=0/0; mediastore_deleted_or_wal_only=8/62; mediastore_any_bytes=8/62; logcat=10/117; app_private_data=0/0; other_sdcard_files=0/0; other_apps_data(--full)=0/0; residue_files_in_test_folder=/0; app_max_directory_inode_bytes=/4096; usagestats_app_events_since_push=/0; rawscan_post:markers_in_original_blocks=10/5817; rawscan_pre:markers_in_original_blocks=10/5817
+0 databases, 0 tables -> cases\ctlC_ashes_r2\analysis\schema.json
+2026-12-18T09:29:20.212746+00:00  traces, sources, schema done

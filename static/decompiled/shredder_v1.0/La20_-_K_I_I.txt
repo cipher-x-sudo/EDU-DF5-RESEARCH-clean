@@ -1,0 +1,18 @@
+// La20;->K(I)I
+
+    public final int K(int p5)
+    {
+        int v0_0 = this.j();
+        android.content.res.TypedArray v4_3 = this.h();
+        if ((v0_0 != 0) && (v4_3 != null)) {
+            android.util.TypedValue v2_1 = new android.util.TypedValue();
+            v0_0.getTheme().resolveAttribute(p5, v2_1, 1);
+            android.content.res.TypedArray v4_1 = v4_3.obtainStyledAttributes(v2_1.data, new int[] {p5}));
+            int v5_2 = v4_1.getColor(0, 0);
+            v4_1.recycle();
+            return v5_2;
+        } else {
+            android.util.Log.w("FingerprintFragment", "Unable to get themed color. Context or activity is null.");
+            return 0;
+        }
+    }

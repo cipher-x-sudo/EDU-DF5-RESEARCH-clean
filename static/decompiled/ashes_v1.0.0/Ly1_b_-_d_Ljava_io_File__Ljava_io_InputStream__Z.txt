@@ -1,0 +1,46 @@
+// Ly1/b;->d(Ljava/io/File; Ljava/io/InputStream;)Z
+
+    public static boolean d(java.io.File p5, java.io.InputStream p6)
+    {
+        android.os.StrictMode$ThreadPolicy v0 = android.os.StrictMode.allowThreadDiskWrites();
+        int v2_1 = 0;
+        try {
+            StringBuilder v3_3 = new java.io.FileOutputStream(p5, 0);
+            try {
+                int v5_7 = new byte[1024];
+            } catch (int v5_2) {
+                v2_1 = v3_3;
+                StringBuilder v3_1 = new StringBuilder();
+                v3_1.append("Error copying resource contents to temp file: ");
+                v3_1.append(v5_2.getMessage());
+                android.util.Log.e("TypefaceCompatUtil", v3_1.toString());
+                y1.b.b(v2_1);
+                android.os.StrictMode.setThreadPolicy(v0);
+                return 0;
+            } catch (int v5_1) {
+                v2_1 = v3_3;
+                y1.b.b(v2_1);
+                android.os.StrictMode.setThreadPolicy(v0);
+                throw v5_1;
+            }
+            while(true) {
+                int v2_0 = p6.read(v5_7);
+                if (v2_0 == -1) {
+                    break;
+                }
+                v3_3.write(v5_7, 0, v2_0);
+            }
+            y1.b.b(v3_3);
+            android.os.StrictMode.setThreadPolicy(v0);
+            return 1;
+        } catch (int v5_2) {
+            v3_1 = new StringBuilder();
+            v3_1.append("Error copying resource contents to temp file: ");
+            v3_1.append(v5_2.getMessage());
+            android.util.Log.e("TypefaceCompatUtil", v3_1.toString());
+            y1.b.b(v2_1);
+            android.os.StrictMode.setThreadPolicy(v0);
+            return 0;
+        } catch (int v5_1) {
+        }
+    }

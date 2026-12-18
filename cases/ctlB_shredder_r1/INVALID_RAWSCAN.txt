@@ -1,0 +1,5 @@
+rawscan_pre/post of this run are INVALID: they were read through a stale block-device page cache
+(the preceding whole-filesystem scan in ctlA_shredder_r1 had cached the partition; dfx.py did not yet
+drop caches before raw reads). Inode/extent and data reads could return pre-write content.
+Trace results (traces.csv, MediaStore, logcat) are unaffected. Fixed in dfx.py (flush_caches) on 2026-12-16;
+control B was repeated as ctlB_shredder_r2..r4.

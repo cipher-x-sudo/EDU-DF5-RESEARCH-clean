@@ -1,0 +1,9 @@
+2026-12-16T14:13:58.394874+00:00  start run ctlA_ashes_r3: action=none package=com.norypt.ashes (1 pkg records, 1.0.0)
+2026-12-16T14:13:58.397977+00:00  examiner: pushed test files (dfx testfiles --real)
+2026-12-16T14:13:59.415251+00:00  rawscan pre done
+2026-12-16T14:14:29.462592+00:00  examiner: no action, waited 30 s
+2026-12-16T14:14:29.517858+00:00  files left in test folder: 10
+2026-12-16T14:14:30.506279+00:00  rawscan post done
+2026-12-16T14:14:30.697115+00:00  thumbnail files created since push: 0
+2026-12-16T14:14:32.893826+00:00  acquired (dfx acquire --sdcard Documents/DF_Test Documents/.thumbnails DCIM/.thumbnails Android/.thumbnails)
+2026-12-16T14:14:33.860817+00:00  traces, sources, schema done

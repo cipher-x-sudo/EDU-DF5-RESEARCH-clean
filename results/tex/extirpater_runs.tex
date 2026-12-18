@@ -1,0 +1,21 @@
+\begin{table}[H]
+\centering
+\scriptsize
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{|l|c|c|c|c|c|>{\raggedright\arraybackslash}X|}
+\hline
+\rowcolor{light_blue_bg}\textbf{Run} & \textbf{\shortstack{Stop\\after (s)}} & \textbf{\shortstack{Guest GB\\written}} & \textbf{\shortstack{Markers\\written}} & \textbf{\shortstack{Post: orig.\\blocks}} & \textbf{\shortstack{Post:\\whole fs}} & \textbf{Note} \\
+\hline
+ext16\_r1 & 688 & n/a & 7230 & 7230 & 7193 & old stop rule; GB not measured \\ \hline
+ext16\_r2 & 638 & 35 & 2982 & 2982 & n/a &  \\ \hline
+ext16\_r3 & 647 & 30 & 4393 & 4393 & n/a &  \\ \hline
+ext18fr\_r1 & 634 & 35 & 2201 & 2201 & 2201 &  \\ \hline
+ext18fr\_r2 & 643 & 30 & 4143 & 4141 & n/a &  \\ \hline
+ext18fr\_r3 & 639 & 30 & 6165 & 6163 & n/a &  \\ \hline
+ext18up\_r1 & 61 & 10 & 4159 & 4159 & 1388 & runner stop at 61 s failed: app kept writing about 25 min until force-stopped (guest free fell to 40 GB) \\ \hline
+ext18up\_r2 & 639 & 33 & 8275 & 8275 & n/a &  \\ \hline
+ext18up\_r3 & 637 & 29 & 6874 & 6874 & n/a &  \\ \hline
+\end{tabularx}
+\caption{Extirpater runs (time-boxed). Seconds and GB from each run's \texttt{runlog.txt} (GB = guest free space at start minus minimum during the run); markers from \texttt{rawscan\_post.csv}. The whole-filesystem scan runs 15--36 min after the original-block read, so blocks can be reused in between.}
+\label{tab:extruns}
+\end{table}

@@ -1,0 +1,10 @@
+// Lcom/viruchith/shredder/MainActivity;->onPause()V
+
+    public final void onPause()
+    {
+        super.onPause();
+        this.A = 0;
+        ((m50) this.x.g).y.t(5);
+        this.y.d(hj0.ON_PAUSE);
+        return;
+    }

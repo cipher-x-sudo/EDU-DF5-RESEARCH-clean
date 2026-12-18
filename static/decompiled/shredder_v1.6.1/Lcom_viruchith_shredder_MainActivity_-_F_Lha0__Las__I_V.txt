@@ -1,0 +1,137 @@
+// Lcom/viruchith/shredder/MainActivity;->F(Lha0; Las; I)V
+
+    public final void F(ha0 p41, as p42, int p43)
+    {
+        int v1_27;
+        ha0 v0_0 = p41;
+        as v6_0 = p42;
+        p42.Y(-1390927674);
+        if (!p42.h(p41)) {
+            v1_27 = 2;
+        } else {
+            v1_27 = 4;
+        }
+        int v1_2;
+        int v24_0 = (p43 | v1_27);
+        if ((v24_0 & 3) == 2) {
+            v1_2 = 0;
+        } else {
+            v1_2 = 1;
+        }
+        int v15_1;
+        if (!p42.O((v24_0 & 1), v1_2)) {
+            v15_1 = 0;
+            p42.R();
+        } else {
+            int v12_2 = ((android.content.Context) p42.j(androidx.compose.ui.platform.AndroidCompositionLocals_androidKt.b));
+            long v13_2 = dp.a;
+            int v1_22 = ft0.K(ph0.o(pk1.b, ((bp) p42.j(v13_2)).n, nw.W), 1103101952);
+            int v2_23 = aj.c(f4.j, 0);
+            int v3_15 = Long.hashCode(p42.T);
+            int v4_11 = p42.l();
+            int v1_23 = f6.F(p42, v1_22);
+            rr.c.getClass();
+            int v5_6 = qr.b;
+            p42.a0();
+            if (!p42.S) {
+                p42.k0();
+            } else {
+                p42.k(v5_6);
+            }
+            as v7_11 = qr.e;
+            u00.J(p42, v7_11, v2_23);
+            int v2_24 = qr.d;
+            u00.J(p42, v2_24, v4_11);
+            int v4_12 = qr.f;
+            u00.y(p42, Integer.valueOf(v3_15), v4_12);
+            int v3_17 = qr.g;
+            u00.E(p42, v3_17);
+            int v8_14 = qr.c;
+            u00.J(p42, v8_14, v1_23);
+            int v1_26 = lp.a(nw.f, f4.r, p42, 54);
+            as v10_2 = Long.hashCode(p42.T);
+            int v11_7 = p42.l();
+            int v9_6 = tu0.a;
+            s20 v14_4 = f6.F(p42, v9_6);
+            p42.a0();
+            if (!p42.S) {
+                p42.k0();
+            } else {
+                p42.k(v5_6);
+            }
+            u00.J(p42, v7_11, v1_26);
+            u00.J(p42, v2_24, v11_7);
+            y3.o(v10_2, p42, v4_12, p42, v3_17);
+            u00.J(p42, v8_14, v14_4);
+            int v1_3 = ro.A;
+            if (v1_3 == 0) {
+                int v1_0 = new zd0("Filled.Dangerous", 1103101952, 1103101952, 1103101952, 1103101952, 0, 0, 0, 96);
+                int v2_1 = new xl1(wo.b);
+                int v3_2 = new hk1(25);
+                v3_2.y(1098624532, 1077936128);
+                v3_2.t(1090802156);
+                v3_2.w(1077936128, 1090802156);
+                v3_2.K(1089386578);
+                v3_2.w(1090802156, 1101529088);
+                v3_2.u(1089386578);
+                v3_2.w(1101529088, 1098624532);
+                v3_2.J(1090802156);
+                v3_2.w(1098624532, 1077936128);
+                v3_2.k();
+                v3_2.y(1099431936, 1098635018);
+                v3_2.w(1098635018, 1099431936);
+                v3_2.w(1094713344, 1096034550);
+                v3_2.w(1090791670, 1099431936);
+                v3_2.w(1088421888, 1098635018);
+                v3_2.w(1093392138, 1094713344);
+                v3_2.w(1088421888, 1090791670);
+                v3_2.w(1090791670, 1088421888);
+                v3_2.w(1094713344, 1093392138);
+                v3_2.w(1098635018, 1088421888);
+                v3_2.w(1099431936, 1090791670);
+                v3_2.w(1096034550, 1094713344);
+                v3_2.w(1099431936, 1098635018);
+                v3_2.k();
+                zd0.a(v1_0, ((java.util.ArrayList) v3_2.f), v2_1);
+                v1_3 = v1_0.b();
+                ro.A = v1_3;
+            }
+            int v4_3 = wo.g;
+            wd0.a(v1_3, "Unsecured Device", pk1.f(v9_6, 1115684864), v4_3, p42, 3504, 0);
+            t00.b(p42, pk1.b(v9_6, 1098907648));
+            as v7_3 = py1.a;
+            android.content.Context v26_0 = v12_2;
+            s20 v27_0 = v13_2;
+            s20 v36 = v7_3;
+            tu0 v37 = v9_6;
+            cu1.b("Security Lock Required", 0, v4_3, u00.w(22), 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, ((ny1) p42.j(v7_3)).g, p42, 24966, 0, 131050);
+            as v6_1 = p42;
+            int v1_8 = v37;
+            t00.b(p42, pk1.b(v1_8, 1094713344));
+            ha0 v0_2 = v1_8;
+            cu1.b("For your security, Secure Shredder requires a lock screen (PIN, Pattern, Password, or Biometrics) to safeguard your files. Please configure device lock security in your system settings.", ft0.M(v1_8, 1098907648, 0, 2), ((bp) v6_1.j(v27_0)).o, u00.w(14), 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, ((ny1) v6_1.j(v36)).k, p42, 24630, 0, 131048);
+            t00.b(p42, pk1.b(v0_2, 1103101952));
+            int v1_14 = v26_0;
+            int v2_13 = p42.h(v1_14);
+            int v3_9 = p42.L();
+            if ((v2_13 != 0) || (v3_9 == ur.a)) {
+                v15_1 = 0;
+                v3_9 = new zq0(v1_14, 0);
+                p42.h0(v3_9);
+            } else {
+                v15_1 = 0;
+            }
+            f6.a(((ha0) v3_9), 0, 0, 0, 0, 0, 0, 0, zx1.k, p42, 805306368, 510);
+            t00.b(p42, pk1.b(v0_2, 1094713344));
+            v0_0 = p41;
+            f6.f(p41, 0, 0, 0, 0, 0, zx1.l, p42, ((v24_0 & 14) | 805306368), 510);
+            v6_0 = p42;
+            p42.p(1);
+            p42.p(1);
+        }
+        int v1_20 = v6_0.r();
+        if (v1_20 != 0) {
+            v1_20.d = new ar0(this, v0_0, p43, v15_1);
+        }
+        return;
+    }

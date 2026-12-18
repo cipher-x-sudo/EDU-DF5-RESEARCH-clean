@@ -1,0 +1,27 @@
+// Lcom/viruchith/shredder/ShredderService;->b(Ljava/lang/String; Ljava/lang/String; Ljava/lang/String; Z)Landroid/app/Notification;
+
+    public final android.app.Notification b(String p5, String p6, String p7, boolean p8)
+    {
+        android.app.PendingIntent v0_1 = new android.content.Intent(this, com.viruchith.shredder.MainActivity);
+        v0_1.setFlags(536870912);
+        android.app.PendingIntent v0_2 = android.app.PendingIntent.getActivity(this, 0, v0_1, 201326592);
+        vy0 v1_1 = new vy0(this, this.e);
+        v1_1.f = vy0.h(p5);
+        if (p6 == null) {
+            p6 = "";
+        }
+        v1_1.g = vy0.h(p6);
+        java.util.ArrayList v5_4 = ((android.app.Notification) v1_1.k);
+        v5_4.icon = 17301564;
+        v5_4.flags = (v5_4.flags | 8);
+        v1_1.h = v0_2;
+        if (p8) {
+            java.util.ArrayList v5_6 = new android.content.Intent(this, com.viruchith.shredder.ShredderService);
+            v5_6.setAction("com.viruchith.shredder.action.CANCEL_FREE_SPACE_WIPE");
+            v5_6.putExtra("sessionId", p7);
+            v1_1.a.add(new uy0(android.app.PendingIntent.getService(this, 701, v5_6, 201326592)));
+        }
+        android.app.Notification v4_2 = v1_1.a();
+        v4_2.getClass();
+        return v4_2;
+    }

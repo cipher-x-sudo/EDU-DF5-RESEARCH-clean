@@ -1,0 +1,87 @@
+// Lcom/viruchith/shredder/MainActivity;->r(Ljava/util/List; Ljava/util/List; Z Lsa0; Lsa0; Las; I)V
+
+    public final void r(java.util.List p33, java.util.List p34, boolean p35, sa0 p36, sa0 p37, as p38, int p39)
+    {
+        wu1 v3_5;
+        p33.getClass();
+        p34.getClass();
+        p36.getClass();
+        p37.getClass();
+        p38.Y(324256496);
+        if (!p38.h(p33)) {
+            v3_5 = 2;
+        } else {
+            v3_5 = 4;
+        }
+        jq1 v4_12;
+        if (!p38.g(p35)) {
+            v4_12 = 128;
+        } else {
+            v4_12 = 256;
+        }
+        jq1 v4_14;
+        if (!p38.h(this)) {
+            v4_14 = 65536;
+        } else {
+            v4_14 = 131072;
+        }
+        jq1 v4_17;
+        wu1 v3_13 = (((p39 | v3_5) | v4_12) | v4_14);
+        if ((74899 & v3_13) == 74898) {
+            v4_17 = 0;
+        } else {
+            v4_17 = 1;
+        }
+        td0 v8_1;
+        if (!p38.O((v3_13 & 1), v4_17)) {
+            v8_1 = p38;
+            p38.R();
+        } else {
+            if ((!p33.isEmpty()) || (p35)) {
+                long v10_4;
+                p38.W(544701058);
+                wu1 v3_20 = ((p38.h(p33) | p38.h(this)) | p38.h(p34));
+                as v5_7 = p38.L();
+                if ((v3_20 != null) || (v5_7 == ur.a)) {
+                    v10_4 = 0;
+                    as v0_6 = new y7(p33, this, p34, p36, p37, 2);
+                    p38.h0(v0_6);
+                    v5_7 = v0_6;
+                } else {
+                    v10_4 = 0;
+                }
+                as v5_10 = v10_4;
+                m00.h(pk1.b, 0, 0, 0, 0, 0, 0, 0, 0, ((sa0) v5_7), p38, 6, 510);
+                v8_1 = p38;
+                p38.p(v5_10);
+            } else {
+                p38.W(544127217);
+                wu1 v3_2 = ft0.K(x2.Q(pk1.b, x2.J(p38), 1), 1107296256);
+                jq1 v4_3 = aj.c(f4.j, 0);
+                as v5_0 = Long.hashCode(p38.T);
+                int v9_1 = p38.l();
+                wu1 v3_4 = f6.F(p38, v3_2);
+                rr.c.getClass();
+                p38.a0();
+                if (!p38.S) {
+                    p38.k0();
+                } else {
+                    p38.k(qr.b);
+                }
+                u00.J(p38, qr.e, v4_3);
+                u00.J(p38, qr.d, v9_1);
+                u00.y(p38, Integer.valueOf(v5_0), qr.f);
+                u00.E(p38, qr.g);
+                u00.J(p38, qr.c, v3_4);
+                cu1.b("No files found or directory unreadable.\nPull down or tap Refresh to reload.", 0, wo.d, 0, 0, 0, 0, 0, new jq1(3), 0, 0, 0, 0, 0, ((ny1) p38.j(py1.a)).j, p38, 390, 0, 130042);
+                v8_1 = p38;
+                p38.p(1);
+                p38.p(0);
+            }
+        }
+        td0 v8_2 = v8_1.r();
+        if (v8_2 != null) {
+            v8_2.d = new td0(this, p33, p34, p35, p36, p37, p39);
+        }
+        return;
+    }

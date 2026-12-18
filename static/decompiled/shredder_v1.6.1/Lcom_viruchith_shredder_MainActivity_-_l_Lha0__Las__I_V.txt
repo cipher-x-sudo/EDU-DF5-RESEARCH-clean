@@ -1,0 +1,39 @@
+// Lcom/viruchith/shredder/MainActivity;->l(Lha0; Las; I)V
+
+    public final void l(ha0 p18, as p19, int p20)
+    {
+        ar0 v2_0;
+        int v1_0 = "1.6.1";
+        p18.getClass();
+        p19.Y(-831946935);
+        if ((p20 & 3) == 2) {
+            v2_0 = 0;
+        } else {
+            v2_0 = 1;
+        }
+        if (!p19.O((p20 & 1), v2_0)) {
+            p19.R();
+        } else {
+            ar0 v2_4 = ((android.content.Context) p19.j(androidx.compose.ui.platform.AndroidCompositionLocals_androidKt.b));
+            com.viruchith.shredder.MainActivity v3_1 = p19.f(v2_4);
+            int v6_0 = p19.L();
+            if ((v3_1 != null) || (v6_0 == ur.a)) {
+                try {
+                    com.viruchith.shredder.MainActivity v3_5 = v2_4.getPackageManager().getPackageInfo(v2_4.getPackageName(), 0).versionName;
+                } catch (Exception) {
+                    p19.h0(v1_0);
+                    v6_0 = v1_0;
+                }
+                if (v3_5 == null) {
+                } else {
+                    v1_0 = v3_5;
+                }
+            }
+            m00.j(0, ro.L(-419961843, new fr0(p18, 0), p19), 0, 0, 0, 0, 0, 0, 0, ro.L(1729670872, new gr0(x2.J(p19), ((String) v6_0), v2_4), p19), p19, 805306416, 509);
+        }
+        int v1_4 = p19.r();
+        if (v1_4 != 0) {
+            v1_4.d = new ar0(this, p18, p20, 1);
+        }
+        return;
+    }

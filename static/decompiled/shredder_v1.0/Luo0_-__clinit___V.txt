@@ -1,0 +1,16 @@
+// Luo0;-><clinit>()V
+
+    static uo0()
+    {
+        try {
+            if (android.os.Build$VERSION.SDK_INT <= 28) {
+                Class[] v2_1 = new Class[1];
+                v2_1[0] = Boolean.TYPE;
+                uo0.H = android.widget.PopupWindow.getDeclaredMethod("setTouchModal", v2_1);
+            }
+        } catch (NoSuchMethodException) {
+            android.util.Log.i("MenuPopupWindow", "Could not find method setTouchModal() on PopupWindow. Oh well.");
+            return;
+        }
+        return;
+    }

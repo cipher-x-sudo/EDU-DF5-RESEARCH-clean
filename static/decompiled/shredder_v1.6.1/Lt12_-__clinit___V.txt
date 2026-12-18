@@ -1,0 +1,16 @@
+// Lt12;-><clinit>()V
+
+    static t12()
+    {
+        try {
+            String v0_2 = android.view.View.getDeclaredMethod("computeFitSystemWindows", new Class[] {android.graphics.Rect, android.graphics.Rect}));
+            t12.a = v0_2;
+        } catch (NoSuchMethodException) {
+            android.util.Log.d("ViewUtils", "Could not find method computeFitSystemWindows. Oh well.");
+            return;
+        }
+        if (!v0_2.isAccessible()) {
+            v0_2.setAccessible(1);
+        }
+        return;
+    }

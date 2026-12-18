@@ -1,0 +1,26 @@
+// Lol1;->g(Landroid/content/Context; Ljava/util/List;)Landroid/graphics/Typeface;
+
+    public final android.graphics.Typeface g(android.content.Context p6, java.util.List p7)
+    {
+        String v6_1 = p6.getContentResolver();
+        try {
+            android.graphics.fonts.FontFamily v0_3 = this.r(((z10[]) p7.get(0)), v6_1);
+        } catch (android.graphics.Typeface v5_5) {
+            android.util.Log.w("TypefaceCompatApi29Impl", "Font load failed", v5_5);
+            return 0;
+        }
+        if (v0_3 != null) {
+            android.graphics.Typeface$CustomFallbackBuilder v2_1 = new android.graphics.Typeface$CustomFallbackBuilder(v0_3);
+            int v3 = 1;
+            while (v3 < p7.size()) {
+                android.graphics.fonts.FontFamily v4_3 = this.r(((z10[]) p7.get(v3)), v6_1);
+                if (v4_3 != null) {
+                    v2_1.addCustomFallback(v4_3);
+                }
+                v3++;
+            }
+            return v2_1.setStyle(ol1.q(v0_3).getStyle()).build();
+        } else {
+            return 0;
+        }
+    }

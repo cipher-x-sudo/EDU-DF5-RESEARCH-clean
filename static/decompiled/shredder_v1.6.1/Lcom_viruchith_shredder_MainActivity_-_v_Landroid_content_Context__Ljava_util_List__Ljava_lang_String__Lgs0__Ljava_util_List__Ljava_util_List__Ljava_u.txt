@@ -1,0 +1,132 @@
+// Lcom/viruchith/shredder/MainActivity;->v(Landroid/content/Context; Ljava/util/List; Ljava/lang/String; Lgs0; Ljava/util/List; Ljava/util/List; Ljava/util/List; Ljava/lang/String; Los0; Lns0; Lsa0; Lha0; Lsa0; Lha0; Lsa0; Lsa0; Lsa0; Lha0; Lha0; Las; I)V
+
+    public final void v(android.content.Context p25, java.util.List p26, String p27, gs0 p28, java.util.List p29, java.util.List p30, java.util.List p31, String p32, os0 p33, ns0 p34, sa0 p35, ha0 p36, sa0 p37, ha0 p38, sa0 p39, sa0 p40, sa0 p41, ha0 p42, ha0 p43, as p44, int p45)
+    {
+        com.viruchith.shredder.MainActivity v1_0;
+        p44.Y(-79294078);
+        if (!p44.h(p25)) {
+            v1_0 = 2;
+        } else {
+            v1_0 = 4;
+        }
+        gs0 v5_3;
+        java.util.List v6_1 = 16;
+        if (!p44.h(p26)) {
+            v5_3 = 16;
+        } else {
+            v5_3 = 32;
+        }
+        gs0 v5_8;
+        if (!p44.f(p27)) {
+            v5_8 = 128;
+        } else {
+            v5_8 = 256;
+        }
+        gs0 v5_10;
+        ha0 v13_7 = 1024;
+        if (!p44.f(p28)) {
+            v5_10 = 1024;
+        } else {
+            v5_10 = 2048;
+        }
+        gs0 v5_12;
+        if (!p44.h(p29)) {
+            v5_12 = 8192;
+        } else {
+            v5_12 = 16384;
+        }
+        sa0 v16_3;
+        if (!p44.h(p31)) {
+            v16_3 = 524288;
+        } else {
+            v16_3 = 1048576;
+        }
+        sa0 v16_5;
+        if (!p44.f(p32)) {
+            v16_5 = 4194304;
+        } else {
+            v16_5 = 8388608;
+        }
+        java.util.List v3_7;
+        if (!p44.d(p33.ordinal())) {
+            v3_7 = 33554432;
+        } else {
+            v3_7 = 67108864;
+        }
+        java.util.List v3_10;
+        sa0 v17_2 = 268435456;
+        if (!p44.d(p34.ordinal())) {
+            v3_10 = 268435456;
+        } else {
+            v3_10 = 536870912;
+        }
+        java.util.List v3_12;
+        int v21_1 = (((((((((p45 | v1_0) | v5_3) | v5_8) | v5_10) | v5_12) | v16_3) | v16_5) | v3_7) | v3_10);
+        if (!p44.h(p35)) {
+            v3_12 = 2;
+        } else {
+            v3_12 = 4;
+        }
+        if (p44.h(p36)) {
+            v6_1 = 32;
+        }
+        if (p44.h(p38)) {
+            v13_7 = 2048;
+        }
+        if (p44.h(this)) {
+            v17_2 = 536870912;
+        }
+        String v4_2;
+        int v22_0 = ((((115040640 | v3_12) | v6_1) | v13_7) | v17_2);
+        if (((v21_1 & 306783379) != 306783378) || ((v22_0 & 306783379) != 306783378)) {
+            v4_2 = 1;
+        } else {
+            v4_2 = 0;
+        }
+        ns0 v11_0;
+        gs0 v5_0;
+        sa0 v14_1;
+        if (!p44.O((v21_1 & 1), v4_2)) {
+            v14_1 = p37;
+            v11_0 = p39;
+            v5_0 = p44;
+            p44.R();
+        } else {
+            String v4_5 = m10.q(gk1.l, p44);
+            java.util.List v7_3 = m10.q(gk1.m, p44);
+            sa0 v12_1 = lp.a(nw.d, f4.q, p44, 0);
+            sa0 v14_3 = Long.hashCode(p44.T);
+            ha0 v15_0 = p44.l();
+            ha0 v13_3 = f6.F(p44, tu0.a);
+            rr.c.getClass();
+            p44.a0();
+            if (!p44.S) {
+                p44.k0();
+            } else {
+                p44.k(qr.b);
+            }
+            u00.J(p44, qr.e, v12_1);
+            u00.J(p44, qr.d, v15_0);
+            u00.y(p44, Integer.valueOf(v14_3), qr.f);
+            u00.E(p44, qr.g);
+            u00.J(p44, qr.c, v13_3);
+            nc.b(ro.L(-1796071920, new mr0(v7_3, v4_5, 0), p44), 0, 0, ro.L(-547928389, new nr0(p30, this, p25, p31, p38, p42, p43), p44), 0, 0, 0, p44, 3078, 246);
+            com.viruchith.shredder.MainActivity v1_7 = (v22_0 << 6);
+            this.G(p26, p27, p35, p36, p44, (((((v21_1 >> 3) & 126) | (v1_7 & 896)) | (v1_7 & 7168)) | ((v22_0 >> 15) & 57344)));
+            android.content.Context v2_5 = ((v22_0 >> 21) & 896);
+            v14_1 = p37;
+            this.n(p28, p37, p44, ((((v21_1 >> 9) & 14) | 48) | v2_5));
+            int v22_1 = (v22_0 >> 9);
+            v11_0 = p39;
+            this.x(p32, p39, p44, ((((v21_1 >> 21) & 14) | 48) | v2_5));
+            android.content.Context v2_6 = (v21_1 >> 18);
+            this.y(p29, p30, p33, p34, p40, p41, p44, ((((((v21_1 >> 12) & 126) | (v2_6 & 896)) | (v2_6 & 7168)) | 221184) | (v22_1 & 3670016)));
+            v5_0 = p44;
+            p44.p(1);
+        }
+        or0 v0_17 = v5_0.r();
+        if (v0_17 != null) {
+            v0_17.d = new or0(this, p25, p26, p27, p28, p29, p30, p31, p32, p33, p34, p35, p36, v14_1, p38, v11_0, p40, p41, p42, p43, p45);
+        }
+        return;
+    }

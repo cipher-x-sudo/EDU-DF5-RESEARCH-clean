@@ -1,0 +1,7 @@
+// Lgk1;->t(Landroid/content/Context; Landroid/net/Uri;)V
+
+    public static void t(android.content.Context p5, android.net.Uri p6)
+    {
+        boolean v0_0 = p5.getContentResolver();
+        android.os.ParcelFileDescriptor v1_4 = android.provider.DocumentsContract.renameDocument(v0_0, p6, gk1.p());
+    }

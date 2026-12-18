@@ -1,0 +1,10 @@
+// Lvq0;->T()V
+
+    public final void T()
+    {
+        this.d = 0;
+        this.f = 0;
+        java.util.Arrays.fill(this.g, 0, this.h, 0);
+        this.h = 0;
+        return;
+    }

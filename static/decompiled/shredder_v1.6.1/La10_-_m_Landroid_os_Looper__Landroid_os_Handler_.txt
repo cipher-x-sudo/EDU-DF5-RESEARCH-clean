@@ -1,0 +1,32 @@
+// La10;->m(Landroid/os/Looper;)Landroid/os/Handler;
+
+    public static android.os.Handler m(android.os.Looper p4)
+    {
+        if (android.os.Build$VERSION.SDK_INT < 28) {
+            try {
+                return ((android.os.Handler) android.os.Handler.getDeclaredConstructor(new Class[] {android.os.Looper, android.os.Handler$Callback, Boolean.TYPE})).newInstance(new Object[] {p4, 0, Boolean.TRUE})));
+            } catch (RuntimeException v0_9) {
+                android.util.Log.w("HandlerCompat", "Unable to invoke Handler(Looper, Callback, boolean) constructor", v0_9);
+                return new android.os.Handler(p4);
+            } catch (RuntimeException v0_9) {
+                android.util.Log.w("HandlerCompat", "Unable to invoke Handler(Looper, Callback, boolean) constructor", v0_9);
+                return new android.os.Handler(p4);
+            } catch (RuntimeException v0_9) {
+                android.util.Log.w("HandlerCompat", "Unable to invoke Handler(Looper, Callback, boolean) constructor", v0_9);
+                return new android.os.Handler(p4);
+            } catch (Error v4_1) {
+                Error v4_2 = v4_1.getCause();
+                if ((v4_2 instanceof RuntimeException)) {
+                    throw ((RuntimeException) v4_2);
+                } else {
+                    if (!(v4_2 instanceof Error)) {
+                        throw new RuntimeException(v4_2);
+                    } else {
+                        throw ((Error) v4_2);
+                    }
+                }
+            }
+        } else {
+            return st.b(p4);
+        }
+    }

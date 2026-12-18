@@ -1,0 +1,36 @@
+// Lpl1;->s(Lz10;)Landroid/graphics/fonts/Font;
+
+    public final android.graphics.fonts.Font s(z10 p4)
+    {
+        String v3_1;
+        String v3_0 = p4.a;
+        String v4_2 = p4.e;
+        if (!java.util.Objects.equals(v3_0.getScheme(), "systemfont")) {
+            v3_1 = 0;
+        } else {
+            v3_1 = v3_0.getAuthority();
+        }
+        if (v3_1 != null) {
+            String v3_2 = android.graphics.Typeface.create(v3_1, 0);
+            android.graphics.Typeface vtmp5 = android.graphics.Typeface.create(android.graphics.Typeface.DEFAULT, 0);
+            if ((v3_2 == null) || (v3_2.equals(vtmp5))) {
+                v3_2 = 0;
+            }
+            if (v3_2 != null) {
+                String v3_3 = kl1.d(v3_2);
+                if (v3_3 != null) {
+                    if (!android.text.TextUtils.isEmpty(v4_2)) {
+                        try {
+                            return new android.graphics.fonts.Font$Builder(v3_3).setFontVariationSettings(v4_2).build();
+                        } catch (java.io.IOException) {
+                            android.util.Log.e("TypefaceCompatApi31Impl", "Failed to clone Font instance. Fall back to provider font.");
+                            return 0;
+                        }
+                    } else {
+                        return v3_3;
+                    }
+                }
+            }
+        }
+        return 0;
+    }

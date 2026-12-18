@@ -1,0 +1,67 @@
+// Lhz;->z(Landroid/os/Bundle;)Landroid/view/LayoutInflater;
+
+    public final android.view.LayoutInflater z(android.os.Bundle p8)
+    {
+        Throwable v8_1 = super.z(p8);
+        String v0_3 = this.d0;
+        if ((v0_3 == null) || (this.f0)) {
+            if (n90.H(2)) {
+                String v0_1 = new StringBuilder("getting layout inflater for DialogFragment ");
+                v0_1.append(this);
+                String v0_2 = v0_1.toString();
+                if (this.d0) {
+                    android.util.Log.d("FragmentManager", "mCreatingDialog = true: ".concat(v0_2));
+                } else {
+                    android.util.Log.d("FragmentManager", "mShowsDialog = false: ".concat(v0_2));
+                    return v8_1;
+                }
+            }
+        } else {
+            if ((v0_3 != null) && (!this.l0)) {
+                try {
+                    this.f0 = 1;
+                    android.app.Dialog v4_0 = this.J();
+                    this.h0 = v4_0;
+                } catch (Throwable v8_2) {
+                    this.f0 = 0;
+                    throw v8_2;
+                }
+                if (!this.d0) {
+                    this.h0 = 0;
+                } else {
+                    fz v5_1 = this.a0;
+                    if ((v5_1 == 1) || (v5_1 == 2)) {
+                        v4_0.requestWindowFeature(1);
+                    } else {
+                        if (v5_1 == 3) {
+                            fz v5_2 = v4_0.getWindow();
+                            if (v5_2 == null) {
+                            } else {
+                                v5_2.addFlags(24);
+                            }
+                        }
+                    }
+                    android.app.Dialog v4_1 = this.k();
+                    if (v4_1 != null) {
+                        this.h0.setOwnerActivity(((android.app.Activity) v4_1));
+                    }
+                    this.h0.setCancelable(this.c0);
+                    this.h0.setOnCancelListener(this.Y);
+                    this.h0.setOnDismissListener(this.Z);
+                    this.l0 = 1;
+                }
+                this.f0 = 0;
+            }
+            if (n90.H(2)) {
+                String v0_8 = new StringBuilder("get layout inflater for DialogFragment ");
+                v0_8.append(this);
+                v0_8.append(" from dialog context");
+                android.util.Log.d("FragmentManager", v0_8.toString());
+            }
+            android.view.LayoutInflater v7_6 = this.h0;
+            if (v7_6 != null) {
+                return v8_1.cloneInContext(v7_6.getContext());
+            }
+        }
+        return v8_1;
+    }

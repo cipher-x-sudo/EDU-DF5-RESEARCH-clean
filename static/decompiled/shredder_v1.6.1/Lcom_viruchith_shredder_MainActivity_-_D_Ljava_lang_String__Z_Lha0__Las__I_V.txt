@@ -1,0 +1,39 @@
+// Lcom/viruchith/shredder/MainActivity;->D(Ljava/lang/String; Z Lha0; Las; I)V
+
+    public final void D(String p16, boolean p17, ha0 p18, as p19, int p20)
+    {
+        as0 v0_8;
+        p18.getClass();
+        p19.Y(686555697);
+        if (!p19.g(p17)) {
+            v0_8 = 16;
+        } else {
+            v0_8 = 32;
+        }
+        com.viruchith.shredder.MainActivity v1_1;
+        if (!p19.h(p18)) {
+            v1_1 = 128;
+        } else {
+            v1_1 = 256;
+        }
+        com.viruchith.shredder.MainActivity v1_3;
+        as0 v0_1 = ((p20 | v0_8) | v1_1);
+        if ((v0_1 & 147) == 146) {
+            v1_3 = 0;
+        } else {
+            v1_3 = 1;
+        }
+        String v14;
+        if (!p19.O((v0_1 & 1), v1_3)) {
+            v14 = p16;
+            p19.R();
+        } else {
+            v14 = p16;
+            f6.f(p18, pk1.b(tu0.a, 1107296256), 0, 0, 0, new h21(1082130432, 1073741824, 1082130432, 1073741824), ro.L(-387543762, new p9(1, p16, p17), p19), p19, (((v0_1 >> 6) & 14) | 817889328), 380);
+        }
+        r91 v6_1 = p19.r();
+        if (v6_1 != null) {
+            v6_1.d = new as0(this, v14, p17, p18, p20);
+        }
+        return;
+    }

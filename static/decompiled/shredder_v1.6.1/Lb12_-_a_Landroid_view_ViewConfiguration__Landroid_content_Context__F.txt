@@ -1,0 +1,21 @@
+// Lb12;->a(Landroid/view/ViewConfiguration; Landroid/content/Context;)F
+
+    public static float a(android.view.ViewConfiguration p3, android.content.Context p4)
+    {
+        if (android.os.Build$VERSION.SDK_INT >= 25) {
+            String v0_4 = b12.a;
+            if (v0_4 != null) {
+                try {
+                    return ((float) ((Integer) v0_4.invoke(p3, 0)).intValue());
+                } catch (Exception) {
+                    android.util.Log.i("ViewConfigCompat", "Could not find method getScaledScrollFactor() on ViewConfiguration");
+                }
+            }
+        }
+        String v3_5 = new android.util.TypedValue();
+        if (!p4.getTheme().resolveAttribute(16842829, v3_5, 1)) {
+            return 0;
+        } else {
+            return v3_5.getDimension(p4.getResources().getDisplayMetrics());
+        }
+    }

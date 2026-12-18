@@ -1,0 +1,38 @@
+// Lgk1;->e(Ljava/io/File;)Ljava/util/ArrayList;
+
+    public static java.util.ArrayList e(java.io.File p6)
+    {
+        java.util.ArrayList v0_1 = new java.util.ArrayList();
+        if (p6.exists()) {
+            boolean v1_2 = p6.listFiles();
+            int v2 = 0;
+            if (!v1_2) {
+                v1_2 = new java.io.File[0];
+            }
+            int v3 = v1_2.length;
+            while (v2 < v3) {
+                String v4_0 = v1_2[v2];
+                try {
+                    v4_0.getClass();
+                    gk1.h(p6, v4_0);
+                } catch (String v4_3) {
+                    v0_1.add(v4_3);
+                    gk1.b("[Warning] Temporary wipe artifact cleanup failed.");
+                    v2++;
+                }
+                if (!v4_0.isDirectory()) {
+                    gk1.u(v4_0);
+                } else {
+                    v0_1.addAll(gk1.e(v4_0));
+                    if ((!v4_0.exists()) || (v4_0.delete())) {
+                    } else {
+                        gk1.b("[Warning] Temporary directory cleanup failed.");
+                    }
+                }
+            }
+            if ((p6.exists()) && (!p6.delete())) {
+                gk1.b("[Warning] Wipe session directory cleanup incomplete.");
+            }
+        }
+        return v0_1;
+    }

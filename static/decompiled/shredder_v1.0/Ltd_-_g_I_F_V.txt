@@ -1,0 +1,37 @@
+// Ltd;->g(I F)V
+
+    public final void g(int p3, float p4)
+    {
+        int v0_7;
+        int v0_0 = this.j;
+        if (v0_0 != 0) {
+            v0_7 = v0_0.getResources();
+        } else {
+            v0_7 = android.content.res.Resources.getSystem();
+        }
+        boolean v3_2 = android.util.TypedValue.applyDimension(p3, p4, v0_7.getDisplayMetrics());
+        android.widget.TextView v4_1 = this.i;
+        if (v3_2 != v4_1.getPaint().getTextSize()) {
+            v4_1.getPaint().setTextSize(v3_2);
+            boolean v3_1 = v4_1.isInLayout();
+            if (v4_1.getLayout() != null) {
+                this.b = 0;
+                try {
+                    Exception v2_2 = td.d("nullLayouts");
+                } catch (Exception v2_3) {
+                    android.util.Log.w("ACTVAutoSizeHelper", "Failed to invoke TextView#nullLayouts() method", v2_3);
+                    if (v3_1) {
+                        v4_1.forceLayout();
+                    } else {
+                        v4_1.requestLayout();
+                    }
+                    v4_1.invalidate();
+                }
+                if (v2_2 == null) {
+                } else {
+                    v2_2.invoke(v4_1, 0);
+                }
+            }
+        }
+        return;
+    }

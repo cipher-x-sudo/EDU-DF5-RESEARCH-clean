@@ -1,0 +1,16 @@
+// Lyu;->onAnimationEnd(Landroid/view/animation/Animation;)V
+
+    public final void onAnimationEnd(android.view.animation.Animation p4)
+    {
+        p4.getClass();
+        String v4_1 = this.a;
+        v4_1.a.post(new l6(v4_1, 1, this.b));
+        if (z50.H(2)) {
+            String v3_2 = new StringBuilder;
+            v3_2("Animation from operation ");
+            v3_2.append(0);
+            v3_2.append(" has ended.");
+            android.util.Log.v("FragmentManager", v3_2.toString());
+        }
+        return;
+    }

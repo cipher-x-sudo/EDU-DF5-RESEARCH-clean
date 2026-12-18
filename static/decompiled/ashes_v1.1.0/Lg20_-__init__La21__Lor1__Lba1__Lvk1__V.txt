@@ -1,0 +1,46 @@
+// Lg20;-><init>(La21; Lor1; Lba1; Lvk1;)V
+
+    public g20(a21 p4, or1 p5, ba1 p6, vk1 p7)
+    {
+        c20 v0 = c20.l;
+        java.security.SecureRandom v1_1 = new java.security.SecureRandom();
+        p6.getClass();
+        this.a = p4;
+        this.b = p5;
+        this.c = p6;
+        this.d = p7;
+        this.e = v0;
+        String v4_1 = p5.f;
+        this.f = v4_1;
+        this.g = p5.d;
+        long v6_2 = p5.b;
+        long v5_1 = p5.a;
+        pu0 v7_2 = new StringBuilder(".ashes-ws-");
+        v7_2.append(v5_1);
+        long v6_3 = v6_2.resolve(v7_2.toString());
+        v6_3.getClass();
+        this.h = v6_3;
+        long v6_4 = v6_3.resolve("names");
+        v6_4.getClass();
+        this.i = v6_4;
+        long v6_6 = new byte[32];
+        v1_1.nextBytes(v6_6);
+        this.j = new ua0(v6_6, v5_1);
+        this.k = new java.util.Random(v1_1.nextLong());
+        String v4_3 = java.nio.ByteBuffer.allocateDirect(v4_1.a);
+        v4_3.getClass();
+        this.l = v4_3;
+        this.q = new java.util.ArrayList();
+        this.r = new java.util.ArrayList();
+        this.s = new java.util.ArrayList();
+        this.t = 1;
+        this.u = 1;
+        this.v = oy.g;
+        long v5_7 = ((Number) v0.a()).longValue();
+        this.D = v5_7;
+        this.E = pu0.e;
+        this.F = 1;
+        this.I = "";
+        this.K = v5_7;
+        return;
+    }

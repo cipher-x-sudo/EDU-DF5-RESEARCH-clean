@@ -1,0 +1,11 @@
+// Lb0/u0;->a()V
+
+    public void a()
+    {
+        int v0_1 = ((byte[]) this.c);
+        int v1 = v0_1.length;
+        v5.j.e(v0_1, "<this>");
+        java.util.Arrays.fill(v0_1, 0, v1, 0);
+        this.b = 1;
+        return;
+    }

@@ -1,0 +1,27 @@
+// Lus/spotco/extirpater/Utils;->deleteFilesByPrefix(Ljava/io/File; Ljava/lang/String;)V
+
+    public static void deleteFilesByPrefix(java.io.File p5, String p6)
+    {
+        try {
+            Exception v5_1 = p5.listFiles();
+            v5_1.getClass();
+            int v0 = v5_1.length;
+            int v1 = 0;
+        } catch (Exception v5_2) {
+            v5_2.printStackTrace();
+            return;
+        }
+        while (v1 < v0) {
+            Exception v2 = v5_1[v1];
+            if (v2.isFile()) {
+                boolean v3_1 = new StringBuilder();
+                v3_1.append(v2);
+                v3_1.append("");
+                if (v3_1.toString().contains(p6)) {
+                    v2.delete();
+                }
+            }
+            v1++;
+        }
+        return;
+    }

@@ -1,0 +1,16 @@
+// Lcom/viruchith/shredder/ShredderService;->c(Ljava/lang/String;)Landroid/app/Notification;
+
+    public final android.app.Notification c(String p4)
+    {
+        android.app.PendingIntent v0_1 = new android.content.Intent(this, com.viruchith.shredder.MainActivity);
+        v0_1.setFlags(536870912);
+        android.app.PendingIntent v0_2 = android.app.PendingIntent.getActivity(this, 0, v0_1, 201326592);
+        vy0 v1_1 = new vy0(this, this.e);
+        v1_1.f = vy0.h("Secure Shredder");
+        v1_1.g = vy0.h(p4);
+        ((android.app.Notification) v1_1.k).icon = 17301564;
+        v1_1.h = v0_2;
+        android.app.Notification v3_6 = v1_1.a();
+        v3_6.getClass();
+        return v3_6;
+    }

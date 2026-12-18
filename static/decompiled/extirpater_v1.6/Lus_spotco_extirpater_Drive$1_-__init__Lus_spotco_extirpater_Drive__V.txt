@@ -1,0 +1,7 @@
+// Lus/spotco/extirpater/Drive$1;-><init>(Lus/spotco/extirpater/Drive;)V
+
+    Drive$1(us.spotco.extirpater.Drive p1)
+    {
+        this.this$0 = p1;
+        return;
+    }

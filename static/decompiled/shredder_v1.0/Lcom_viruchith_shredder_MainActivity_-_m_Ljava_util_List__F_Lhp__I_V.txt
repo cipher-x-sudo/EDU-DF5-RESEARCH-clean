@@ -1,0 +1,221 @@
+// Lcom/viruchith/shredder/MainActivity;->m(Ljava/util/List; F Lhp; I)V
+
+    public final void m(java.util.List p50, float p51, hp p52, int p53)
+    {
+        int v2_0;
+        java.util.List v0_0 = p50;
+        hp v7_1 = p52;
+        p50.getClass();
+        p52.X(-933339882);
+        if (!p52.h(p50)) {
+            v2_0 = 2;
+        } else {
+            v2_0 = 4;
+        }
+        int v3_1;
+        if (!p52.c(p51)) {
+            v3_1 = 16;
+        } else {
+            v3_1 = 32;
+        }
+        int v3_12;
+        int v2_10 = ((p53 | v2_0) | v3_1);
+        if ((v2_10 & 19) == 18) {
+            v3_12 = 0;
+        } else {
+            v3_12 = 1;
+        }
+        if (!p52.O((v2_10 & 1), v3_12)) {
+            p52.R();
+        } else {
+            int v3_16 = p52.L();
+            int v4_8 = bp.a;
+            if (v3_16 == v4_8) {
+                v3_16 = f90.M(Boolean.FALSE);
+                p52.g0(v3_16);
+            }
+            int v3_25 = ((nr0) v3_16);
+            int v5_7 = rc1.a;
+            int v8_6 = gm.b;
+            int v6_24 = tn0.L(mo1.x(nt.e(v5_7, v8_6, c6.q)), 1098907648);
+            u10 v11_8 = d4.r;
+            int v12_15 = vm.a(v11_8, p52, 0);
+            long v17_4 = v11_8;
+            int v10_6 = Long.hashCode(p52.T);
+            u10 v11_9 = p52.l();
+            int v6_25 = c6.R(p52, v6_24);
+            yo.c.getClass();
+            hp v18_2 = v8_6;
+            int v8_8 = xo.b;
+            p52.Z();
+            if (!p52.S) {
+                p52.j0();
+            } else {
+                p52.k(v8_8);
+            }
+            y60 v9_12 = xo.e;
+            i80.G(p52, v9_12, v12_15);
+            int v12_16 = xo.d;
+            i80.G(p52, v12_16, v11_9);
+            u10 v11_10 = xo.f;
+            i80.A(p52, Integer.valueOf(v10_6), v11_10);
+            int v10_8 = xo.g;
+            i80.E(p52, v10_8);
+            int v13_5 = xo.c;
+            i80.G(p52, v13_5, v6_25);
+            int v6_26 = p52.L();
+            if (v6_26 == v4_8) {
+                v6_26 = new w9(v3_25, 5);
+                p52.g0(v6_26);
+            }
+            int v6_30 = tn0.M(c6.w(v5_7, 0, 0, ((n60) v6_26), 15), 0, 1082130432, 1);
+            java.util.List v0_1 = v51.a(c6.h, d4.q, p52, 54);
+            int v14_1 = Long.hashCode(p52.T);
+            int v15_0 = p52.l();
+            int v6_0 = c6.R(p52, v6_30);
+            p52.Z();
+            up v23_0 = v2_10;
+            if (!p52.S) {
+                p52.j0();
+            } else {
+                p52.k(v8_8);
+            }
+            i80.G(p52, v9_12, v0_1);
+            i80.G(p52, v12_16, v15_0);
+            i80.A(p52, Integer.valueOf(v14_1), v11_10);
+            i80.E(p52, v10_8);
+            i80.G(p52, v13_5, v6_0);
+            java.util.List v0_4 = new vg0(1065353216, 1);
+            int v2_5 = vm.a(v17_4, p52, 0);
+            int v6_1 = Long.hashCode(p52.T);
+            int v14_4 = p52.l();
+            java.util.List v0_5 = c6.R(p52, v0_4);
+            p52.Z();
+            if (!p52.S) {
+                p52.j0();
+            } else {
+                p52.k(v8_8);
+            }
+            java.util.List v0_7;
+            i80.G(p52, v9_12, v2_5);
+            i80.G(p52, v12_16, v14_4);
+            i80.A(p52, Integer.valueOf(v6_1), v11_10);
+            i80.E(p52, v10_8);
+            i80.G(p52, v13_5, v0_5);
+            if ((v23_0 & 112) != 32) {
+                v0_7 = 0;
+            } else {
+                v0_7 = 1;
+            }
+            int v2_7 = p52.L();
+            if ((v0_7 != null) || (v2_7 == v4_8)) {
+                v2_7 = new mm0(p51);
+                p52.g0(v2_7);
+            }
+            int v2_16;
+            int v4_0 = gm.h;
+            int v20_0 = v12_16;
+            up v23_1 = v8_8;
+            an v24 = v9_12;
+            java.util.List v0_10 = v3_25;
+            float v28 = v4_8;
+            h5 v27 = v10_8;
+            long v25_1 = v18_2;
+            int v15_4 = v11_10;
+            h21.a(((n60) v2_7), rc1.b(v5_7, 1090519040), v4_0, gm.c, 0, 0, 0, p52, 3504);
+            int v2_11 = hp0.a;
+            i80.i(p52, rc1.b(v2_11, 1082130432));
+            int v3_8 = ((int) (1120403456 * p51));
+            int v6_5 = new StringBuilder("Progress: ");
+            v6_5.append(v3_8);
+            v6_5.append("%");
+            com.viruchith.shredder.MainActivity v34 = v0_10;
+            an v37 = v13_5;
+            an v36 = v15_4;
+            an v35 = v20_0;
+            java.util.List v0_11 = v2_11;
+            el1.b(v6_5.toString(), 0, v4_0, v80.q(14), 0, 0, 0, 0, 0, 0, 0, 0, p52, 24960, 0, 262122);
+            v7_1 = p52;
+            p52.p(1);
+            if (!((Boolean) v34.getValue()).booleanValue()) {
+                v2_16 = y80.a;
+                if (v2_16 == 0) {
+                    int v2_17 = new ia0("Filled.KeyboardArrowUp", 1103101952, 1103101952, 1103101952, 1103101952, 0, 0, 0, 96);
+                    y60 v9_4 = new zd1(v25_1);
+                    u10 v11_4 = new java.util.ArrayList(32);
+                    v11_4.add(new ox0(1089281720, 1098288988));
+                    v11_4.add(new nx0(1094713344, 1093486510));
+                    v11_4.add(new vx0(1083367752, 1083346780));
+                    v11_4.add(new nx0(1099956224, 1096810496));
+                    v11_4.add(new vx0(-1061158912, -1061158912));
+                    v11_4.add(new vx0(-1061158912, 1086324736));
+                    v11_4.add(kx0.c);
+                    ia0.a(v2_17, v11_4, v9_4);
+                    v2_16 = v2_17.b();
+                    y80.a = v2_16;
+                }
+            } else {
+                v2_16 = v80.d;
+                if (v2_16 == 0) {
+                    u10 v11_6 = new ia0("Filled.KeyboardArrowDown", 1103101952, 1103101952, 1103101952, 1103101952, 0, 0, 0, 96);
+                    int v2_19 = new zd1(v25_1);
+                    y60 v9_6 = new java.util.ArrayList(32);
+                    v9_6.add(new ox0(1089281720, 1091137700));
+                    v9_6.add(new nx0(1094713344, 1095940178));
+                    v9_6.add(new vx0(1083367752, -1064136868));
+                    v9_6.add(new nx0(1099956224, 1092616192));
+                    v9_6.add(new vx0(-1061158912, 1086324736));
+                    v9_6.add(new vx0(-1061158912, -1061158912));
+                    v9_6.add(new vx0(1068792545, -1078691103));
+                    v9_6.add(kx0.c);
+                    ia0.a(v11_6, v9_6, v2_19);
+                    v2_16 = v11_6.b();
+                    v80.d = v2_16;
+                }
+            }
+            int v15_7;
+            ga0.a(v2_16, 0, tn0.N(v0_11, 1098907648, 0, 14), gm.f, p52, 3504, 0);
+            p52.p(1);
+            if (!((Boolean) v34.getValue()).booleanValue()) {
+                v0_0 = p50;
+                v15_7 = 0;
+                p52.W(1989760194);
+            } else {
+                p52.W(2006071991);
+                i80.i(p52, rc1.b(v0_11, 1094713344));
+                java.util.List v0_12 = rc1.b(v0_11, 1131413504);
+                v15_7 = 0;
+                int v2_28 = nh.d(d4.g, 0);
+                int v3_27 = Long.hashCode(p52.T);
+                int v4_14 = p52.l();
+                java.util.List v0_13 = c6.R(p52, v0_12);
+                p52.Z();
+                if (!p52.S) {
+                    p52.j0();
+                } else {
+                    p52.k(v23_1);
+                }
+                i80.G(p52, v24, v2_28);
+                i80.G(p52, v35, v4_14);
+                i80.A(p52, Integer.valueOf(v3_27), v36);
+                i80.E(p52, v27);
+                i80.G(p52, v37, v0_13);
+                v0_0 = p50;
+                int v2_33 = p52.h(p50);
+                int v3_29 = p52.L();
+                if ((v2_33 != 0) || (v3_29 == v28)) {
+                    v3_29 = new o(15, p50);
+                    p52.g0(v3_29);
+                }
+                f90.a(3078, 502, 0, 0, 0, p52, 0, ((y60) v3_29), 0, rc1.b, 0, 1, 0);
+                p52.p(1);
+            }
+            p52.p(v15_7);
+            p52.p(1);
+        }
+        int v1_2 = v7_1.r();
+        if (v1_2 != 0) {
+            v1_2.d = new nm0(this, v0_0, p51, p53);
+        }
+        return;
+    }

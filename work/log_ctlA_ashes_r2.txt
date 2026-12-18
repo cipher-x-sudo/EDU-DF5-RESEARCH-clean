@@ -1,0 +1,18 @@
+pushed 10 test files to /sdcard/Documents/DF_Test; manifest: cases\ctlA_ashes_r2\manifest.csv
+now wipe these files with the app, then run: acquire
+2026-12-16T14:08:15.575837+00:00  start run ctlA_ashes_r2: action=none package=com.norypt.ashes (1 pkg records, 1.0.0)
+2026-12-16T14:08:15.579827+00:00  examiner: pushed test files (dfx testfiles --real)
+rawscan pre: jpg1.jpg=64, jpg2.jpg=8, pdf1.pdf=64, pdf2.pdf=16, doc1.doc=64, doc2.doc=32, txt1.txt=2521, txt2.txt=5041, realjpg1.jpg=1, realpdf1.pdf=1
+2026-12-16T14:08:16.584781+00:00  rawscan pre done
+2026-12-16T14:08:46.639487+00:00  examiner: no action, waited 30 s
+2026-12-16T14:08:46.696633+00:00  files left in test folder: 10
+rawscan post: jpg1.jpg=64, jpg2.jpg=8, pdf1.pdf=64, pdf2.pdf=16, doc1.doc=64, doc2.doc=32, txt1.txt=2521, txt2.txt=5041, realjpg1.jpg=1, realpdf1.pdf=1
+2026-12-16T14:08:47.772778+00:00  rawscan post done
+2026-12-16T14:08:48.010979+00:00  thumbnail files created since push: 0
+acquired 27 files into cases\ctlA_ashes_r2\acquisition; hashes: cases\ctlA_ashes_r2\hashes.csv
+2026-12-16T14:08:50.266874+00:00  acquired (dfx acquire --sdcard Documents/DF_Test Documents/.thumbnails DCIM/.thumbnails Android/.thumbnails)
+wipe outcome: intact (not wiped), intact (not wiped), intact (not wiped), intact (not wiped), intact (not wiped), intact (not wiped), intact (not wiped), intact (not wiped), intact (not wiped), intact (not wiped)
+25 trace hits; 10/10 test files leave a trace
+ctlA_ashes_r2: mediastore_live_row=10/10; mediastore_deleted_or_wal_only=0/0; mediastore_any_bytes=10/194; logcat=10/62; app_private_data=0/0; other_sdcard_files=0/0; other_apps_data(--full)=0/0; residue_files_in_test_folder=/0; app_max_directory_inode_bytes=/4096; usagestats_app_events_since_push=/0; rawscan_post:markers_in_original_blocks=10/7812; rawscan_pre:markers_in_original_blocks=10/7812
+0 databases, 0 tables -> cases\ctlA_ashes_r2\analysis\schema.json
+2026-12-16T14:08:51.269938+00:00  traces, sources, schema done

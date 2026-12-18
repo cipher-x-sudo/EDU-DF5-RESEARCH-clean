@@ -1,0 +1,84 @@
+{
+ "app": "homeassistant",
+ "old": 37,
+ "new": 38,
+ "db": "HomeAssistantDB.db",
+ "changes": [
+  {
+   "kind": "column_added",
+   "table": "button_widgets",
+   "column": "server_id",
+   "new_type": "INTEGER",
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt Migration37to38 common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt:539 ALTER TABLE `button_widgets` ADD COLUMN `server_id`"
+  },
+  {
+   "kind": "column_added",
+   "table": "camera_widgets",
+   "column": "server_id",
+   "new_type": "INTEGER",
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt Migration37to38 common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt:540"
+  },
+  {
+   "kind": "column_added",
+   "table": "media_player_controls_widgets",
+   "column": "server_id",
+   "new_type": "INTEGER",
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt Migration37to38 common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt:542"
+  },
+  {
+   "kind": "column_added",
+   "table": "static_widget",
+   "column": "server_id",
+   "new_type": "INTEGER",
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt Migration37to38 common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt:544"
+  },
+  {
+   "kind": "column_added",
+   "table": "template_widgets",
+   "column": "server_id",
+   "new_type": "INTEGER",
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt Migration37to38 common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt:545"
+  },
+  {
+   "kind": "column_added",
+   "table": "notification_history",
+   "column": "server_id",
+   "new_type": "INTEGER",
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt Migration37to38 common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt:546 (nullable, DEFAULT NULL)"
+  },
+  {
+   "kind": "column_added",
+   "table": "qs_tiles",
+   "column": "server_id",
+   "new_type": "INTEGER",
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt Migration37to38 common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt:547"
+  },
+  {
+   "kind": "table_added",
+   "table": "servers",
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt Migration37to38 common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt:549 CREATE TABLE IF NOT EXISTS `servers`"
+  },
+  {
+   "kind": "column_added",
+   "table": "sensors",
+   "column": "server_id",
+   "new_type": "INTEGER",
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt Migration37to38 common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt:550-558 _new_sensors with `server_id` INTEGER NOT NULL DEFAULT 0, INSERT ... SELECT (server_id not copied), DROP sensors, RENAME _new_sensors TO sensors"
+  }
+ ],
+ "index_changes": [],
+ "constraint_changes": [
+  {
+   "kind": "primary_key_changed",
+   "table": "sensors",
+   "old": [
+    "id"
+   ],
+   "new": [
+    "id",
+    "server_id"
+   ],
+   "evidence": "common/src/main/kotlin/io/homeassistant/companion/android/database/migration/DatabaseMigration.kt:550-552 PRIMARY KEY(`id`, `server_id`)"
+  }
+ ]
+}

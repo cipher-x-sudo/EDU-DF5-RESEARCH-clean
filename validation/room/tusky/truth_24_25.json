@@ -1,0 +1,14 @@
+{
+ "app": "tusky",
+ "old": 24,
+ "new": 25,
+ "db": "tuskyDB.db",
+ "changes": [
+  {
+   "kind": "table_added",
+   "table": "DraftEntity",
+   "evidence": "app/src/main/java/com/keylesspalace/tusky/db/AppDatabase.java:405 MIGRATION_24_25 CREATE TABLE IF NOT EXISTS `DraftEntity`"
+  }
+ ],
+ "index_changes": []
+}

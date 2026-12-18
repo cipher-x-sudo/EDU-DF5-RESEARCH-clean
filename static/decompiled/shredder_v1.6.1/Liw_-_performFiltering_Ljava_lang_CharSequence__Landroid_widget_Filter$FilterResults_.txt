@@ -1,0 +1,35 @@
+// Liw;->performFiltering(Ljava/lang/CharSequence;)Landroid/widget/Filter$FilterResults;
+
+    public final android.widget.Filter$FilterResults performFiltering(CharSequence p4)
+    {
+        String v4_4;
+        int v3_2 = ((lo1) this.a);
+        int v0_2 = v3_2.p;
+        if (p4 != null) {
+            v4_4 = p4.toString();
+        } else {
+            v4_4 = "";
+        }
+        if ((v0_2.getVisibility() != 0) || (v0_2.getWindowVisibility() != 0)) {
+            int v3_3 = 0;
+        } else {
+            try {
+                v3_3 = v3_2.f(v3_2.q, v4_4);
+            } catch (int v3_4) {
+                android.util.Log.w("SuggestionsAdapter", "Search suggestions query threw an exception.", v3_4);
+            }
+            if (v3_3 == 0) {
+            } else {
+                v3_3.getCount();
+            }
+        }
+        String v4_3 = new android.widget.Filter$FilterResults();
+        if (v3_3 == 0) {
+            v4_3.count = 0;
+            v4_3.values = 0;
+        } else {
+            v4_3.count = v3_3.getCount();
+            v4_3.values = v3_3;
+        }
+        return v4_3;
+    }

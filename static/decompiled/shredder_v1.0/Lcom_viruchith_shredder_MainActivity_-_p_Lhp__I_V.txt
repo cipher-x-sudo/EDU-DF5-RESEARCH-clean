@@ -1,0 +1,118 @@
+// Lcom/viruchith/shredder/MainActivity;->p(Lhp; I)V
+
+    public final void p(hp p19, int p20)
+    {
+        int v0_0;
+        p19.X(-1606973981);
+        if (!p19.h(this)) {
+            v0_0 = 2;
+        } else {
+            v0_0 = 4;
+        }
+        yn v2_0;
+        int v0_3 = (v0_0 | p20);
+        if ((v0_3 & 3) == 2) {
+            v2_0 = 0;
+        } else {
+            v2_0 = 1;
+        }
+        com.viruchith.shredder.MainActivity v15_1;
+        if (!p19.O((v0_3 & 1), v2_0)) {
+            v15_1 = this;
+            p19.R();
+        } else {
+            yn v2_3 = ((android.content.Context) p19.j(j6.b));
+            int v0_26 = p19.L();
+            int v3_9 = bp.a;
+            if (v0_26 == v3_9) {
+                v0_26 = f90.M(android.os.Environment.getExternalStorageDirectory());
+                p19.g0(v0_26);
+            }
+            nr0 v7_3 = ((nr0) v0_26);
+            int v0_28 = p19.L();
+            if (v0_28 == v3_9) {
+                v0_28 = new td1();
+                p19.g0(v0_28);
+            }
+            int v0_30 = ((td1) v0_28);
+            long v6_2 = p19.L();
+            if (v6_2 == v3_9) {
+                v6_2 = f90.M("");
+                p19.g0(v6_2);
+            }
+            long v6_4 = ((nr0) v6_2);
+            long v8_2 = p19.L();
+            if (v8_2 == v3_9) {
+                v8_2 = f90.M(cn0.f);
+                p19.g0(v8_2);
+            }
+            nr0 v9_3 = ((nr0) v8_2);
+            long v8_4 = p19.L();
+            if (v8_4 == v3_9) {
+                v8_4 = f90.M(bn0.f);
+                p19.g0(v8_4);
+            }
+            long v8_6 = ((nr0) v8_4);
+            int v10_3 = f90.n(kc1.c, p19);
+            yn v11_3 = f90.n(kc1.d, p19);
+            int v13_4 = f90.n(kc1.e, p19);
+            com.viruchith.shredder.MainActivity v15_2 = p19.L();
+            if (v15_2 == v3_9) {
+                v15_2 = f90.M(Integer.valueOf(0));
+                p19.g0(v15_2);
+            }
+            int v16;
+            com.viruchith.shredder.MainActivity v15_4 = ((nr0) v15_2);
+            int v13_8 = Integer.valueOf(((Number) v13_4.getValue()).intValue());
+            int v5_1 = p19.L();
+            if (v5_1 != v3_9) {
+                v16 = v0_30;
+            } else {
+                v16 = v0_30;
+                v5_1 = new an0(v15_4, 0, 0);
+                p19.g0(v5_1);
+            }
+            int v0_6;
+            c6.e(p19, ((c70) v5_1), v13_8);
+            if (android.os.Build$VERSION.SDK_INT < 30) {
+                if (qu1.g(v2_3, "android.permission.WRITE_EXTERNAL_STORAGE") != 0) {
+                    v0_6 = 0;
+                } else {
+                    v0_6 = 1;
+                }
+            } else {
+                v0_6 = c1.t();
+            }
+            int v5_4 = p19.L();
+            if (v5_4 == v3_9) {
+                v5_4 = f90.M(Boolean.valueOf(v0_6));
+                p19.g0(v5_4);
+            }
+            int v13_1 = ((nr0) v5_4);
+            int v0_9 = new v2(1);
+            int v5_7 = (p19.h(this) | p19.h(v2_3));
+            int v4_1 = p19.L();
+            if ((v5_7 != 0) || (v4_1 == v3_9)) {
+                v4_1 = new dg(this, v2_3, v13_1);
+                p19.g0(v4_1);
+            }
+            gn0 v17_1 = bm.N(v0_9, ((y60) v4_1), p19, 0);
+            int v0_11 = new v2(1);
+            int v4_4 = p19.L();
+            if (v4_4 == v3_9) {
+                v4_4 = new l1(18);
+                p19.g0(v4_4);
+            }
+            int v5_11 = v7_3;
+            nr0 v7_0 = v9_3;
+            nr0 v9_0 = v15_4;
+            int v4_7 = v16;
+            v15_1 = this;
+            j90.a(0, bm.M(-1672196185, new vm0(this, v2_3, bm.N(v0_11, ((y60) v4_4), p19, 48), v4_7, v5_11, v6_4, v7_0, v8_6, v9_0), p19), bm.M(-541409560, new x9(this, v11_3, v10_3, 5), p19), 0, 0, 0, 0, 0, 0, bm.M(-1300034510, new wm0(this, v2_3, v17_1, v4_7, v13_1, v9_0, v5_11, v6_4, v7_0, v8_6), p19), p19, 805306800);
+        }
+        int v0_22 = p19.r();
+        if (v0_22 != 0) {
+            v0_22.d = new om0(v15_1, p20);
+        }
+        return;
+    }

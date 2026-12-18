@@ -1,0 +1,20 @@
+// Lj2/a0;->doFrame(J)V
+
+    public final void doFrame(long p5)
+    {
+        switch (this.d) {
+            case 0:
+                ((Runnable) this.e).run();
+                return;
+            default:
+                android.os.Handler v6_1;
+                Runnable v5_4 = ((android.content.Context) this.e);
+                if (android.os.Build$VERSION.SDK_INT < 28) {
+                    v6_1 = new android.os.Handler(android.os.Looper.getMainLooper());
+                } else {
+                    v6_1 = b.t.c(android.os.Looper.getMainLooper());
+                }
+                v6_1.postDelayed(new q3.d(v5_4, 0), ((long) (new java.util.Random().nextInt(Math.max(1000, 1)) + 5000)));
+                return;
+        }
+    }

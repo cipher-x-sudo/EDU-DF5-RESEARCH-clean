@@ -1,0 +1,11 @@
+test_file,status,current_size,percent_original_blocks,overwrite_pattern
+DF_ctlA_shredder_r1_jpg1.jpg,intact (not wiped),65558,100,
+DF_ctlA_shredder_r1_jpg2.jpg,intact (not wiped),262166,100,
+DF_ctlA_shredder_r1_pdf1.pdf,intact (not wiped),262160,100,
+DF_ctlA_shredder_r1_pdf2.pdf,intact (not wiped),65552,100,
+DF_ctlA_shredder_r1_doc1.doc,intact (not wiped),32776,100,
+DF_ctlA_shredder_r1_doc2.doc,intact (not wiped),262152,100,
+DF_ctlA_shredder_r1_txt1.txt,intact (not wiped),131072,100,
+DF_ctlA_shredder_r1_txt2.txt,intact (not wiped),131072,100,
+DF_ctlA_shredder_r1_realjpg1.jpg,intact (not wiped),108252,100,
+DF_ctlA_shredder_r1_realpdf1.pdf,intact (not wiped),456456,100,

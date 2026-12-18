@@ -1,0 +1,191 @@
+// La9;->a()Ljava/lang/Object;
+
+    public final Object a()
+    {
+        kp1 v2_11 = 0;
+        Object[] v4_0 = 0;
+        Throwable v0_64 = this.g;
+        switch (this.f) {
+            case 0:
+                c6.J(((b9) v0_64));
+                return kp1.a;
+            case 1:
+                return ((fi1) v0_64).n0();
+            case 2:
+                return ((ii) ((hi) v0_64)).c;
+            case 3:
+                return ((g31) v0_64);
+            case 4:
+                ((com.viruchith.shredder.MainActivity) v0_64).reportFullyDrawn();
+                return 0;
+            case 5:
+                return ((bj0) v0_64).d();
+            case 6:
+                return new dk1(((vv0) v0_64), 0);
+            case 7:
+                ((si1) v0_64).close();
+                return kp1.a;
+            case 8:
+                Throwable v0_41 = ((android.view.View) ((bc0) v0_64).g).getContext().getSystemService("input_method");
+                v0_41.getClass();
+                return ((android.view.inputmethod.InputMethodManager) v0_41);
+            case 9:
+                return Integer.valueOf(((ni0) v0_64).g().n);
+            case 10:
+                return new android.view.inputmethod.BaseInputConnection(((cj0) v0_64).a, 0);
+            case 11:
+                Throwable v0_29 = ((gk) v0_64).p();
+                if (!(v0_29 instanceof pk)) {
+                    v4_0 = v0_29;
+                }
+                return ((aq0) v4_0);
+            case 12:
+                Throwable v0_25 = ((Number) ((n60) v0_64).a()).floatValue();
+                if (v0_25 >= 0) {
+                    v2_11 = v0_25;
+                }
+                if (v2_11 > 1065353216) {
+                    v2_11 = 1065353216;
+                }
+                return Float.valueOf(v2_11);
+            case 13:
+                Throwable v0_20 = ((j61) v0_64);
+                kp1 v2_12 = v0_20.i;
+                if (v2_12 == null) {
+                    pj.r("Value should be initialized");
+                } else {
+                    v4_0 = v0_20.f.f(v0_20, v2_12);
+                }
+                return v4_0;
+            case 14:
+                Throwable v0_17 = ((q61) v0_64).h;
+                if (v0_17 != null) {
+                    String v1_11 = new uw0[0];
+                    String v1_14 = rd0.j(((uw0[]) java.util.Arrays.copyOf(v1_11, 0)));
+                    v0_17.h(v1_14);
+                    if (!v1_14.isEmpty()) {
+                        v4_0 = v1_14;
+                    }
+                }
+                return v4_0;
+            case 15:
+                return v2.z(((wr1) v0_64));
+            case 16:
+                Throwable v0_12 = ((a71) v0_64);
+                v0_12.g().a(new f31(0, v0_12));
+                return kp1.a;
+            case 17:
+                Throwable v0_9 = ((j81) v0_64);
+                String v1_8 = ((h7) nt.l(v0_9, cw0.a));
+                v0_9.F = v1_8;
+                if (v1_8 != null) {
+                    v4_0 = new g7(v1_8.a, v1_8.b, v1_8.c, v1_8.d);
+                }
+                v0_9.G = v4_0;
+                return kp1.a;
+            case 18:
+                return ((android.view.ViewParent) v0_64);
+            case 19:
+                Throwable v0_6 = ((sb1) v0_64);
+                String v1_1 = v0_6.h;
+                if ((((pc1) v1_1.getValue()).a != 9205357640488583168) && (!pc1.c(((pc1) v1_1.getValue()).a))) {
+                    Throwable v0_7 = v0_6.f;
+                    v1_1.getValue();
+                    v4_0 = v0_7.c;
+                }
+                return v4_0;
+            case 20:
+                ((com.viruchith.shredder.ShredderService) v0_64).stopSelf();
+                return kp1.a;
+            case 21:
+                String v1_27 = ((vd1) v0_64);
+                do {
+                    if (!v1_27.c) {
+                        v1_27.c = 1;
+                        try {
+                            Throwable v0_69 = v1_27.f;
+                            Object[] v4_3 = v0_69.f;
+                            Throwable v0_71 = v0_69.h;
+                            int v5_0 = 0;
+                        } catch (Throwable v0_1) {
+                            v1_27.c = 0;
+                            throw v0_1;
+                        }
+                        while (v5_0 < v0_71) {
+                            y60 v6_2 = ((ud1) v4_3[v5_0]);
+                            ir0 v7_1 = v6_2.g;
+                            long[] v9 = v7_1.a;
+                            int v10_2 = (v9.length - 2);
+                            if (v10_2 >= 0) {
+                                int v11 = 0;
+                                while(true) {
+                                    long v12 = v9[v11];
+                                    if (((((~ v12) << 7) & v12) & -9187201950435737472) != -9187201950435737472) {
+                                        Object v15_1 = 8;
+                                        int v14_8 = (8 - ((~ (v11 - v10_2)) >> 31));
+                                        int v3_0 = 0;
+                                        while (v3_0 < v14_8) {
+                                            Object v21_1;
+                                            if ((v12 & 255) >= 128) {
+                                                v21_1 = v15_1;
+                                            } else {
+                                                v21_1 = v15_1;
+                                                v6_2.a.g(v7_1.b[((v11 << 3) + v3_0)]);
+                                            }
+                                            v12 >>= v21_1;
+                                            v3_0++;
+                                            v15_1 = v21_1;
+                                        }
+                                        if (v14_8 != v15_1) {
+                                            break;
+                                        }
+                                    }
+                                    if (v11 == v10_2) {
+                                        break;
+                                    }
+                                    v11++;
+                                }
+                            }
+                            v7_1.b();
+                            v5_0++;
+                        }
+                        v1_27.c = 0;
+                    }
+                } while(v1_27.b());
+                return kp1.a;
+            case 22:
+                String v1_22 = ai1.b(((android.app.RemoteAction) v0_64));
+                if (android.os.Build$VERSION.SDK_INT < 34) {
+                    v1_22.send();
+                } else {
+                    try {
+                        c90.s(v1_22, c90.d(android.app.ActivityOptions.makeBasic()).toBundle());
+                    } catch (Throwable v0_63) {
+                        int v3_6 = new StringBuilder("error sending pendingIntent: ");
+                        v3_6.append(v1_22);
+                        v3_6.append(" error: ");
+                        v3_6.append(v0_63);
+                        android.util.Log.e("TextClassification", v3_6.toString());
+                    }
+                }
+                return kp1.a;
+            case 23:
+                Throwable v0_18;
+                Throwable v0_10 = ((vi1) v0_64);
+                if (!v0_10.s) {
+                    v0_18 = ei1.b;
+                } else {
+                    v0_18 = d90.i(v0_10);
+                }
+                return v0_18;
+            case 24:
+                return new mx(d90.C(1103101952, 1098907648, ((oj1) v0_64).a()));
+            default:
+                Throwable v0_58 = ((ul1) v0_64);
+                v0_58.D = 0;
+                v80.u(v0_58);
+                i80.B(v0_58);
+                c6.J(v0_58);
+                return Boolean.TRUE;
+        }
+    }
