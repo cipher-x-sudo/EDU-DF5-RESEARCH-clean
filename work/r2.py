@@ -6,7 +6,7 @@ Every examiner step is appended with a UTC time to cases/RUN/runlog.txt (chain o
 """
 import datetime as dt, os, re, subprocess, sys, time
 
-S = "127.0.0.1:16384"
+S = os.environ.get("ANDROID_SERIAL", "127.0.0.1:16384")
 DIR = "/sdcard/Documents/DF_Test"
 SDCARD = ["Documents/DF_Test", "Documents/.thumbnails", "DCIM/.thumbnails", "Android/.thumbnails"]
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

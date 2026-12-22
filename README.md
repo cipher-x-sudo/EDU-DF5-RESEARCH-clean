@@ -43,7 +43,7 @@ Every condition was run 3 times on a MuMu Android 15 emulator.
 | `Project_Report.tex` / `.pdf` | The report (built from `work/preamble.tex` + `work/body.tex` + generated tables) |
 | `Slides.tex` / `.pdf`, `VIVA_NOTES.md` | Presentation and viva notes |
 | `cases/<run>/` | Per run: `manifest.csv` (test files, inodes, extents), `hashes.csv`, `runlog.txt` (UTC examiner log), `testfiles/`, `analysis/` (traces, sources, raw scans). **No `acquisition/`** (see below) |
-| `results/` | Generated tables: `r2_runs.csv`, `f1_controls.csv`, `f2_content.csv`, `extirpater_runs.csv`, `custody.csv`, and `tex/` |
+| `results/` | Generated tables: `r2_runs.csv`, `f1_controls.csv`, `f2_content.csv`, `extirpater_runs.csv`, `custody.csv`, and `tex/`; `screens/` = screenshots (terminal output of real runs; phone shots of the demo run `demo_ctlC`, not counted in tables) |
 | `validation/` | Real Room schema drift (`room/`), evaluation results (`results/`), spot-check of the labels |
 | `static/` | APK provenance and static analysis of the six wiper APKs |
 | `apks/` | The six wiper APKs with SHA-256 |

@@ -274,9 +274,64 @@ The threshold has no effect between 0.4 and 0.8 on this data (also none from 0.1
 \subsection{Realistic case scenario}
 A fictional suspect's phone was filled with a year of planted data (contacts, SMS, calls, photos, documents, apps; \texttt{scenario/ground\_truth.json}) and six sensitive files were wiped with Ashes 1.1.0. The names of all six were recovered from MediaStore, logcat (wipe time) and, with \texttt{acquire --full}, the gallery app's database (\texttt{scenario/WIPE\_FINDINGS.md}). Those files were in host-shared folders (Camera, Screenshots, Download), so the scenario says nothing about content recovery.
 
+
 \begin{resultbox}{Results (supported by the tables above)}
 On ext4, Shredder (1.0, 1.6.1) and Ashes (1.0.0, 1.1.0) left no marker of the original content in the scanned runs, while a plain or file-manager delete left all of it; a time-boxed Extirpater run (about a quarter of the free space) left almost all of it. The file names stayed recoverable in every condition, but from OS-level sources (MediaStore, examiner-caused logcat) that the controls also produce; deleted MediaStore records also appear after a normal file-manager delete, so they are not wiper traces. Traces found only in wiper runs are the wiper's usagestats events, Ashes 1.0.0's residue files, Shredder 1.6.1's in-place files and Extirpater's inflated app-directory inode. Between versions the apps changed their storage layout, not their schemas; the Ashes orphan database comes from the upgrade path. On real Room drift the diff reached precision \NDiffPrecision{} and recall \NDiffRecall{} (\NDiffTP{} of \NDiffTruth{} labelled changes), and adaptive queries used the correct mapping in \NAdaptiveCorrect{} of \NQueries{} queries, recovering more fields than fixed queries at L1 and L2. The synthetic self-test is shown only as an illustration.
 \end{resultbox}
+
+\subsection{Screenshots}
+Phone screenshots were taken with \texttt{adb exec-out screencap -p}; terminal screenshots are rendered from the real output of the shown command (\texttt{work/termshot.py}). All files are in \texttt{results/screens/} and \texttt{scenario/screens/}. \textbf{The phone screenshots of control C, Shredder and Extirpater come from separate demonstration runs (\texttt{demo\_ctlC}, \texttt{demo\_shredder}, \texttt{demo\_extirpater}; \texttt{work/demo\_shots.py}) that were not acquired and are not counted in any table.} The terminal screenshots show files of the counted runs.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.24\linewidth]{results/screens/demo_ctlC/04_tap.png}\hfill
+\includegraphics[width=0.24\linewidth]{results/screens/demo_ctlC/08_tap_Selectall.png}\hfill
+\includegraphics[width=0.24\linewidth]{results/screens/demo_ctlC/09_confirm_dialog.png}\hfill
+\includegraphics[width=0.24\linewidth]{results/screens/demo_ctlC/10_after_delete.png}
+\caption{Control C (file-manager delete), demonstration run, not counted in the tables. Fossify File Manager 1.6.5: the ten pushed test files in \texttt{Documents/DF\_Test}; all ten selected; the confirmation dialog; the folder after ``Yes''.}\label{fig:ctlc}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.24\linewidth]{results/screens/demo_shredder/06_tap_DFTest.png}\hfill
+\includegraphics[width=0.24\linewidth]{results/screens/demo_shredder/07_tap.png}\hfill
+\includegraphics[width=0.24\linewidth]{results/screens/demo_shredder/08_tap_Shred.png}\hfill
+\includegraphics[width=0.24\linewidth]{results/screens/demo_shredder/10_after.png}
+\caption{Shredder 1.6.1, demonstration run (\texttt{demo\_shredder}), not counted in the tables: the ten test files; all selected; the app's ``Confirm In-Place Shredding'' dialog; progress 100\,\% with the files still listed, as the files are overwritten in place (run log: 10 files left in the folder, as in the counted 1.6.1 runs). The device PIN that 1.6.1 asks for at launch was set for this run only and cleared afterwards; the PIN screen captures are black.}\label{fig:shr}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.24\linewidth]{results/screens/demo_extirpater/02_launch.png}\hfill
+\includegraphics[width=0.24\linewidth]{results/screens/demo_extirpater/03_tap_START.png}\hfill
+\includegraphics[width=0.24\linewidth]{results/screens/demo_extirpater/04_tap.png}\hfill
+\includegraphics[width=0.24\linewidth]{results/screens/demo_extirpater/05_after.png}
+\caption{Extirpater 1.8, demonstration run (\texttt{demo\_extirpater}, time-boxed to 60\,s), not counted in the tables: idle; erasing after START; stopped after the examiner's STOP; after the app removed its fill files. The ``used'' label does not refresh during a run, so the runner reads free space with \texttt{df} (run log: about 6\,GB written, free space back to the start value).}\label{fig:ext}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.24\linewidth]{scenario/screens/01_picker_search_screenshot.png}\qquad
+\includegraphics[width=0.24\linewidth]{scenario/screens/04_confirm_screen.png}
+\caption{Scenario wipe with Ashes 1.1.0 (fictional data). Left: the system file picker used to choose the files. Right: a capture of the Ashes confirmation screen. Every capture of the Ashes app itself came out black apart from the status bar; this is consistent with the app blocking screen capture (\texttt{FLAG\_SECURE}), which was not checked further. The Ashes steps are therefore documented by the run logs, not by screenshots.}\label{fig:ashes}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{results/screens/t02_rawscan_shredder.png}\\[4pt]
+\includegraphics[width=0.72\linewidth]{results/screens/t03_rawscan_control_c.png}
+\caption{Raw partition check (F2). Top: Shredder 1.0 run \texttt{shr10\_r1}, before the wipe (every marker in the original blocks) and after it (0 markers in the original blocks and 0 on the whole file system). Bottom: control C run \texttt{ctlC\_shredder\_r1} after the file-manager delete (markers still in the original blocks).}\label{fig:rawscan}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.49\linewidth]{results/screens/t04_sources_shredder.png}\hfill
+\includegraphics[width=0.49\linewidth]{results/screens/t05_sources_control_c.png}\\[4pt]
+\includegraphics[width=\linewidth]{results/screens/t07_tables.png}
+\caption{Trace sources. Top: \texttt{sources.csv} of \texttt{shr10\_r1} (left) and of control C \texttt{ctlC\_shredder\_r1} (right). Bottom: \texttt{work/tables.py} building Table~\ref{tab:f1_shredder} from all runs; only the usagestats row is wiper-specific.}\label{fig:sources}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{results/screens/t06_runlog_extirpater.png}\\[4pt]
+\includegraphics[width=\linewidth]{scenario/screens/term_06_logcat_wipe_time.png}\\[4pt]
+\includegraphics[width=\linewidth]{results/screens/t08_spotcheck.png}\\[4pt]
+\includegraphics[width=0.62\linewidth]{results/screens/t09_selftest_synthetic.png}
+\caption{From top: the time-stamped run log of the time-boxed Extirpater 1.8 run \texttt{ext18fr\_r1} (one line is cut at 150 characters by the renderer); the wipe time in logcat in the scenario; the F5 label check (\texttt{work/spotcheck\_truth.py}); \textbf{the synthetic self-test}, shown only as an illustration.}\label{fig:term}
+\end{figure}
 
 % =====================================================================
 \section{Data Handling}

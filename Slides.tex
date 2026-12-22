@@ -71,6 +71,20 @@
 \tabin{\otiny}{results/tex/f2_content.tex}\vspace{-1ex}{\tiny Marker = \texttt{DFMARK} string in every 4\,KiB block; counts from raw \texttt{dd} reads of the userdata partition.}
 \end{frame}
 
+\begin{frame}{Screenshots: wiper vs.\ file-manager delete}
+\begin{columns}[T]
+\column{0.3\textwidth}\centering
+\includegraphics[height=0.55\textheight]{results/screens/demo_ctlC/09_confirm_dialog.png}\\
+{\tiny Control C, Fossify File Manager (demo run, not in tables)}
+\column{0.68\textwidth}\centering
+\includegraphics[height=0.36\textheight]{results/screens/t02_rawscan_shredder.png}\\
+{\tiny Shredder 1.0 (\texttt{shr10\_r1}): markers before / after the wipe}\\[3pt]
+\includegraphics[height=0.24\textheight]{results/screens/t03_rawscan_control_c.png}\\
+{\tiny Control C (\texttt{ctlC\_shredder\_r1}): markers still in the original blocks}
+\end{columns}
+{\tiny Captures of the Ashes UI came out black (likely screen-capture blocking, not checked), so its steps are shown by run logs only.}
+\end{frame}
+
 \begin{frame}{Version change: storage layout, not schema}
 \tabin{\oscriptsize}{results/tex/storage_drift.tex}
 \begin{itemize}\small

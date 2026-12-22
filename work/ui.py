@@ -1,7 +1,7 @@
 """Experiment helper: drive the emulator UI. ui.py dump | tap TEXT | tapxy X Y | shot NAME"""
-import re, subprocess, sys, time
+import os, re, subprocess, sys, time
 
-S = ["adb", "-s", "127.0.0.1:16384"]
+S = ["adb", "-s", os.environ.get("ANDROID_SERIAL", "127.0.0.1:16384")]
 
 def run(*a):
     return subprocess.run(S + list(a), capture_output=True).stdout

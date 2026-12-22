@@ -30,6 +30,7 @@ for i, c in enumerate([(255, 95, 86), (255, 189, 46), (39, 201, 63)]):
 d.text((90, 8), "Git Bash - E:\\DF", fill=(200, 200, 200), font=font)
 for i, l in enumerate(lines):
     d.text((20, 50 + i * lh), l, fill=(249, 241, 165) if i == 0 else (204, 204, 204), font=font)
-Path("E:/DF/scenario/screens").mkdir(parents=True, exist_ok=True)
-im.save(f"E:/DF/scenario/screens/{name}.png")
-print(f"saved scenario/screens/{name}.png ({len(lines)} lines)")
+rel = f"{name}.png" if "/" in name else f"scenario/screens/{name}.png"  # NAME may be a path like results/screens/x
+(Path("E:/DF") / rel).parent.mkdir(parents=True, exist_ok=True)
+im.save(Path("E:/DF") / rel)
+print(f"saved {rel} ({len(lines)} lines)")
